@@ -8,3 +8,5 @@ number,date,step,what was tried,setting or key,text used,result,passed (yes/no),
 7,2026-12-24,2,"same, whole maker left out for cipher kinds too",10 measures,same,"language 0/6, cipher 36/45, nonsense 0/6",no,the commit that added this row
 8,2026-12-24,2,"same, one measure dropped at a time","9 measures, 10 runs",same,nonsense at best 3/6 (without M1 or M3); language always 0/6,no,the commit that added this row
 9,2026-12-24,2,extra after seeing the result: 1 and 3 neighbours instead of 5,4 runs,same,see RESULTS.md; not the plan's test and not a pass,-,the commit that added this row
+10,2026-12-24,3,"the ten measures on the open pages, paragraph text",6 versions of the main copy and 3 of the Takahashi copy,open pages,"see results/step3_manuscript.csv; 8 of 9 published figures within 15%, M7 is 48% lower",no,the commit that added this row
+11,2026-12-24,3,extra check of the line-end tie with a shuffle that keeps words at line ends and line starts,300 shuffles,"open pages, A, B, all",see RESULTS.md,-,the commit that added this row

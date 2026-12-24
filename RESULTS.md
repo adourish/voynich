@@ -17,3 +17,22 @@ Each made-up text was labelled by its 5 nearest neighbours among the others, wit
 | shuffle (15) | 0 | 0 | 0 | 15 | 100% |
 
 The pass mark was 80% right in each of language, cipher and nonsense. Two of three fail.
+
+## Step 3. The manuscript's numbers (open pages, paragraph text)
+
+Main copy, unsure spaces kept. Full tables: `results/step3_manuscript.csv`.
+
+| Measure | Currier A | Currier B | Both | Published |
+|---|---|---|---|---|
+| M1 letters | 2.17 | 2.00 | 2.11 | 2.11 |
+| M2 word order | -1.4% | 0.0% | 0.7% | 0.79% |
+| M3 join | 0.133 | 0.253 | 0.199 | about 0.20 |
+| M4 line end | -0.30 | -0.07 | -0.07 | about 0 |
+| M5 space rule | 0.70 | 0.77 | 0.74 | 0.73 |
+| M6 split words | 0.141 | 0.169 | 0.172 | 0.186 |
+| M7 endings | 0.011 | 0.014 | 0.014 | 0.027 |
+| M8 one-offs | 71% | 68% | 69% | about 70% |
+| M9 word pairs | 0.089 | 0.082 | 0.078 | 0.071 |
+| M10 near copies | 0.074 | 0.066 | 0.089 | - |
+
+Eight of nine published figures are matched within 15%. M7 is not (48% lower); the write-up below explains.

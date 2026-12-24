@@ -123,6 +123,18 @@ Groups with fewer than 4 leaves stay open. Whole leaves, because a scribe may co
   is not proof of a bug, but it must be explained before going on.
 - **Done when:** the table is filled in, for all six versions.
 
+> **Note, 24 December 2026, written before step 3 was run.**
+>
+> 1. Step 2 failed its mark for language and for nonsense. So the neighbour label of the manuscript is reported
+>    as a description only. It may not be used to choose between the three answers.
+> 2. The control texts are cut to the same pages (all open, Currier A only, Currier B only) before comparing.
+> 3. "Within 15%" cannot be worked out for M4, whose published value is about 0. We read it as: between -0.15
+>    and +0.15.
+> 4. Our M2 is our own recipe (the source's recipe was not read), and the published figures cover the whole book
+>    and all kinds of text, not paragraph text on the open pages. Gaps are expected for M2 and M8. A gap in M1,
+>    M3, M5, M6, M7 or M9 needs an explanation.
+> 5. M1 counts EVA letters, as the published figure does. The other measures count signs (`glyphs()`).
+
 ## Step 4. How much could be hidden from us?
 
 - **Question:** if there *were* a message, would we notice?
@@ -134,6 +146,18 @@ Groups with fewer than 4 leaves stay open. Whole leaves, because a scribe may co
   say "no message larger than this".
 - **What could fool us:** using signs in the message that the nonsense never uses. Use the same sign set for both.
 - **Done when:** the limit is in `RESULTS.md`.
+
+> **Note, 24 December 2026, written before step 4 was run.**
+>
+> 1. Step 2 showed the labels only know a nonsense text when texts by the *same maker* are among the neighbours.
+>    Here they are (three self-copied texts are in the pool), so the step can still be run. But its limit will
+>    hold only for "a cipher hidden in this one kind of nonsense". Say so.
+> 2. "Found" means: the label is anything but "nonsense".
+> 3. Added: 20 texts with 0% cipher, to see how often plain nonsense is "found" by mistake. If more than 4 of
+>    these 20 are "found", the step has no power and no limit is given.
+> 4. Lines to replace are picked at random over the whole text. Every sign is one character in these texts, for
+>    the nonsense part too, so that both parts are split the same way. New seeds are used (101 to 120), not the
+>    three in the pool. The cipher is `controls.verbose` on the Latin travel text, one key per fake.
 
 ## Step 5. The main question: did a habit put the spaces in?
 
