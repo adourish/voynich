@@ -1,1 +1,5 @@
 number,date,step,what was tried,setting or key,text used,result,passed (yes/no),commit
+1,2026-12-24,1,word-pair measure (M9) without taking off the shuffle mean,"as the paper's page describes it, 100 shuffles",20 fully shuffled copies of the Latin travel text,"mean +0.0103, pass mark is under 0.01",no,the commit that added this row
+2,2026-12-24,1,"word-pair measure (M9) with the shuffle mean taken off, as the plan's table says",100 shuffles,same 20 texts; then 60 more with 30 shuffles,"mean +0.0092 (60 more texts: +0.005, one text varies by about 0.027)",yes,the commit that added this row
+3,2026-12-24,1,letter measure (M1) same after simple substitution,"Latin and Hebrew, key 1",control texts,same to 0.001,yes,the commit that added this row
+4,2026-12-24,1,"M2, M3, M6, M7 average zero on shuffled texts",100 shuffles each,20 fully shuffled copies of the Latin travel text,"means 0.0000, 0.0001, 0.0017, 0.0000",yes,the commit that added this row
