@@ -33,7 +33,7 @@ for a, b, s in T_all.places:
     cnt[(a, b)] += 1
     sp[(a, b)] += s
 overall = sum(sp.values()) / sum(cnt.values())
-learned = {k: sp[k] / cnt[k] for k in cnt}
+learned = {k: (sp[k] + 5 * overall) / (cnt[k] + 5) for k in cnt}   # smoothed: rare pairs pulled to the mean
 sign_freq = Counter(x for p in ms for (words, g, _) in p["lines"] for w in words for x in glyphs(w))
 inventory = [s for s, _ in sign_freq.most_common(20)]
 inv_w = [sign_freq[s] for s in inventory]

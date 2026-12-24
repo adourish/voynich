@@ -1,0 +1,72 @@
+cipher/learned/unit n=20
+  words    raw 18251.0000..31469.0000 (mean 24458.8500)  excess +0.0000..+0.0000 (mean +0.0000)
+  join     raw 0.4931..1.4295 (mean 1.0327)  excess +0.4895..+1.4240 (mean +1.0269)
+  le       raw 0.1149..0.3001 (mean 0.2103)  excess +0.0653..+0.2166 (mean +0.1421)
+  le/join  raw 0.1172..0.3569 (mean 0.2178)  excess +0.0737..+0.2764 (mean +0.1493)
+  split    raw 0.3919..0.6328 (mean 0.5323)  excess -0.0206..+0.1091 (mean +0.0432)
+  endings  raw 0.0717..0.3740 (mean 0.1534)  excess +0.0686..+0.3671 (mean +0.1476)
+  space    raw 0.3153..0.5229 (mean 0.4369)  excess +0.0000..+0.0000 (mean +0.0000)
+secs 9
+cipher/learned/any n=20
+  words    raw 18259.0000..31750.0000 (mean 24605.5500)  excess +0.0000..+0.0000 (mean +0.0000)
+  join     raw 0.4735..1.4266 (mean 1.0224)  excess +0.4700..+1.4208 (mean +1.0165)
+  le       raw 0.6639..1.3563 (mean 1.0247)  excess +0.6195..+1.2653 (mean +0.9541)
+  le/join  raw 0.6205..1.4601 (mean 1.0596)  excess +0.5787..+1.3826 (mean +0.9929)
+  split    raw 0.3999..0.6080 (mean 0.5182)  excess -0.0300..+0.0809 (mean +0.0344)
+  endings  raw 0.0624..0.3693 (mean 0.1417)  excess +0.0590..+0.3624 (mean +0.1359)
+  space    raw 0.3119..0.5218 (mean 0.4357)  excess +0.0000..+0.0000 (mean +0.0000)
+secs 9
+cipher/random/unit n=20
+  words    raw 18804.0000..31312.0000 (mean 23563.9000)  excess +0.0000..+0.0000 (mean +0.0000)
+  join     raw 0.8461..1.6775 (mean 1.2335)  excess +0.8428..+1.6739 (mean +1.2273)
+  le       raw 0.1149..0.3001 (mean 0.2103)  excess +0.0636..+0.2198 (mean +0.1393)
+  le/join  raw 0.1031..0.2482 (mean 0.1737)  excess +0.0575..+0.1708 (mean +0.1159)
+  split    raw 0.4682..0.5975 (mean 0.5277)  excess +0.0264..+0.0748 (mean +0.0502)
+  endings  raw 0.0812..0.4183 (mean 0.1801)  excess +0.0746..+0.4146 (mean +0.1740)
+  space    raw 0.1490..0.3994 (mean 0.2774)  excess +0.0000..+0.0000 (mean +0.0000)
+secs 9
+cipher/random/any n=20
+  words    raw 18980.0000..31283.0000 (mean 23689.8000)  excess +0.0000..+0.0000 (mean +0.0000)
+  join     raw 0.8475..1.6708 (mean 1.2164)  excess +0.8441..+1.6672 (mean +1.2102)
+  le       raw 0.6639..1.3563 (mean 1.0247)  excess +0.6170..+1.2564 (mean +0.9517)
+  le/join  raw 0.6702..1.0412 (mean 0.8506)  excess +0.6303..+0.9648 (mean +0.7940)
+  split    raw 0.4594..0.6009 (mean 0.5224)  excess +0.0215..+0.0840 (mean +0.0499)
+  endings  raw 0.0780..0.4102 (mean 0.1725)  excess +0.0712..+0.4067 (mean +0.1664)
+  space    raw 0.1527..0.3982 (mean 0.2776)  excess +0.0000..+0.0000 (mean +0.0000)
+secs 9
+copy/learned/unit n=20
+  words    raw 23697.0000..26161.0000 (mean 25075.1000)  excess +0.0000..+0.0000 (mean +0.0000)
+  join     raw 0.2115..0.2668 (mean 0.2353)  excess +0.1993..+0.2532 (mean +0.2219)
+  le       raw 0.1103..0.1842 (mean 0.1523)  excess -0.0074..+0.0571 (mean +0.0316)
+  le/join  raw 0.5082..0.7755 (mean 0.6484)  excess -0.0360..+0.2570 (mean +0.1424)
+  split    raw 0.2586..0.3089 (mean 0.2835)  excess -0.0354..+0.0023 (mean -0.0142)
+  endings  raw 0.0255..0.0443 (mean 0.0337)  excess +0.0115..+0.0283 (mean +0.0191)
+  space    raw 0.3717..0.3958 (mean 0.3843)  excess +0.0000..+0.0000 (mean +0.0000)
+secs 12
+copy/learned/any n=20
+  words    raw 23998.0000..26492.0000 (mean 25342.8000)  excess +0.0000..+0.0000 (mean +0.0000)
+  join     raw 0.2049..0.2580 (mean 0.2307)  excess +0.1914..+0.2426 (mean +0.2174)
+  le       raw 0.1385..0.1881 (mean 0.1656)  excess +0.0176..+0.0665 (mean +0.0448)
+  le/join  raw 0.5555..0.8963 (mean 0.7216)  excess +0.0812..+0.3268 (mean +0.2085)
+  split    raw 0.2554..0.3012 (mean 0.2772)  excess -0.0318..-0.0072 (mean -0.0234)
+  endings  raw 0.0242..0.0381 (mean 0.0321)  excess +0.0123..+0.0226 (mean +0.0180)
+  space    raw 0.3708..0.3963 (mean 0.3842)  excess +0.0000..+0.0000 (mean +0.0000)
+secs 11
+copy/random/unit n=20
+  words    raw 20436.0000..24919.0000 (mean 22914.5500)  excess +0.0000..+0.0000 (mean +0.0000)
+  join     raw 0.4170..0.5786 (mean 0.5000)  excess +0.4020..+0.5608 (mean +0.4854)
+  le       raw 0.1103..0.1842 (mean 0.1521)  excess -0.0049..+0.0579 (mean +0.0284)
+  le/join  raw 0.1999..0.3893 (mean 0.3068)  excess -0.0091..+0.1032 (mean +0.0593)
+  split    raw 0.2260..0.2840 (mean 0.2610)  excess -0.0357..+0.0010 (mean -0.0142)
+  endings  raw 0.0404..0.0745 (mean 0.0568)  excess +0.0237..+0.0589 (mean +0.0413)
+  space    raw 0.2050..0.2881 (mean 0.2505)  excess +0.0000..+0.0000 (mean +0.0000)
+secs 11
+copy/random/any n=20
+  words    raw 20723.0000..25198.0000 (mean 23064.4000)  excess +0.0000..+0.0000 (mean +0.0000)
+  join     raw 0.4153..0.5762 (mean 0.4998)  excess +0.4010..+0.5594 (mean +0.4855)
+  le       raw 0.1398..0.1885 (mean 0.1653)  excess +0.0107..+0.0658 (mean +0.0417)
+  le/join  raw 0.2692..0.4400 (mean 0.3327)  excess +0.0264..+0.1499 (mean +0.0860)
+  split    raw 0.2270..0.2761 (mean 0.2551)  excess -0.0367..-0.0080 (mean -0.0205)
+  endings  raw 0.0383..0.0726 (mean 0.0556)  excess +0.0219..+0.0580 (mean +0.0404)
+  space    raw 0.2049..0.2870 (mean 0.2513)  excess +0.0000..+0.0000 (mean +0.0000)
+secs 11

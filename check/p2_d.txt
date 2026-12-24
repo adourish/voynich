@@ -1,0 +1,22 @@
+A: join raw 0.1851; excess page +0.1324 page_pos +0.1350 line +0.1282
+   line-end raw 0.1378; excess page -0.0407 page_pos -0.0216 le_first -0.0107
+   middle-only join: pairs 4652 raw 0.1915 base 0.0600 ex +0.1315
+   left is line-first: pairs 1091 raw 0.2481 ex(page_pos) +0.0956
+   right is line-last: pairs 1041 raw 0.3142 ex(page_pos) +0.1542
+   in-line join at n=933 pairs: plug-in 0.2927+-0.0206, MM 0.2287; line-end plug-in 0.1378 MM 0.0860
+   entropy last sign: line-last 2.827 vs in-line 2.689; first sign: line-first 3.045 vs in-line 3.477
+B: join raw 0.2721; excess page +0.2529 page_pos +0.2541 line +0.2462
+   line-end raw 0.0691; excess page -0.0154 page_pos -0.0169 le_first -0.0087
+   middle-only join: pairs 12551 raw 0.2743 base 0.0216 ex +0.2527
+   left is line-first: pairs 1987 raw 0.3371 ex(page_pos) +0.2712
+   right is line-last: pairs 1984 raw 0.3427 ex(page_pos) +0.2677
+   in-line join at n=1615 pairs: plug-in 0.3310+-0.0205, MM 0.2995; line-end plug-in 0.0691 MM 0.0311
+   entropy last sign: line-last 2.521 vs in-line 2.251; first sign: line-first 3.099 vs in-line 3.209
+all: join raw 0.2200; excess page +0.1991 page_pos +0.2000 line +0.1945
+   line-end raw 0.0664; excess page -0.0130 page_pos -0.0091 le_first -0.0042
+   middle-only join: pairs 17453 raw 0.2245 base 0.0228 ex +0.2016
+   left is line-first: pairs 3164 raw 0.2606 ex(page_pos) +0.1956
+   right is line-last: pairs 3111 raw 0.2693 ex(page_pos) +0.1985
+   in-line join at n=2613 pairs: plug-in 0.2667+-0.0154, MM 0.2375; line-end plug-in 0.0664 MM 0.0385
+   entropy last sign: line-last 2.674 vs in-line 2.411; first sign: line-first 3.112 vs in-line 3.370
+secs 5

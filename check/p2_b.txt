@@ -1,0 +1,13 @@
+unit=eva A tokens=8227
+    join=0.1643 (base 0.0399, ex +0.1244, z 69.3)  le=0.1150 (base 0.1312, ex -0.0162, z -1.0)  space=0.7153 (base 0.0108, ex +0.7045, z 824.1)  split=0.2478 (base 0.0976, ex +0.1503, z 5.3)  endings=0.0510 (base 0.0411, ex +0.0098, z 3.5)  hapax=0.7108 (base nan, ex +nan, z nan)  near=0.2278 (base 0.1612, ex +0.0666, z 17.0)  le/join raw=0.700 excess=-0.131
+unit=eva B tokens=18714
+    join=0.2604 (base 0.0158, ex +0.2445, z 230.2)  le=0.0617 (base 0.0725, ex -0.0109, z -1.2)  space=0.7787 (base 0.0043, ex +0.7744, z 2464.6)  split=0.2905 (base 0.1254, ex +0.1652, z 10.9)  endings=0.0287 (base 0.0143, ex +0.0145, z 14.7)  hapax=0.6821 (base nan, ex +nan, z nan)  near=0.2371 (base 0.1746, ex +0.0625, z 28.3)  le/join raw=0.237 excess=-0.044
+unit=eva all tokens=27455
+    join=0.2091 (base 0.0159, ex +0.1932, z 178.2)  le=0.0562 (base 0.0615, ex -0.0053, z -0.8)  space=0.7518 (base 0.0039, ex +0.7478, z 3846.8)  split=0.3341 (base 0.1586, ex +0.1755, z 8.4)  endings=0.0302 (base 0.0161, ex +0.0141, z 11.8)  hapax=0.6861 (base nan, ex +nan, z nan)  near=0.2331 (base 0.1511, ex +0.0820, z 75.2)  le/join raw=0.269 excess=-0.027
+unit=group2 A tokens=8227
+    join=0.2029 (base 0.0680, ex +0.1348, z 53.1)  le=0.1763 (base 0.2266, ex -0.0503, z -2.5)  space=0.6926 (base 0.0207, ex +0.6719, z 687.0)  split=0.2478 (base 0.1086, ex +0.1392, z 5.3)  endings=0.0789 (base 0.0660, ex +0.0129, z 3.5)  hapax=0.7108 (base nan, ex +nan, z nan)  near=0.3127 (base 0.2369, ex +0.0757, z 31.3)  le/join raw=0.869 excess=-0.373
+unit=group2 B tokens=18714
+    join=0.2798 (base 0.0260, ex +0.2538, z 154.6)  le=0.0872 (base 0.1142, ex -0.0270, z -2.3)  space=0.7602 (base 0.0082, ex +0.7519, z 1584.0)  split=0.2905 (base 0.1185, ex +0.1720, z 9.5)  endings=0.0455 (base 0.0247, ex +0.0208, z 14.4)  hapax=0.6821 (base nan, ex +nan, z nan)  near=0.2935 (base 0.2233, ex +0.0702, z 29.4)  le/join raw=0.312 excess=-0.106
+unit=group2 all tokens=27455
+    join=0.2281 (base 0.0270, ex +0.2011, z 127.7)  le=0.0815 (base 0.1068, ex -0.0253, z -2.7)  space=0.7306 (base 0.0073, ex +0.7234, z 2719.8)  split=0.3341 (base 0.1599, ex +0.1742, z 9.1)  endings=0.0447 (base 0.0266, ex +0.0181, z 10.4)  hapax=0.6861 (base nan, ex +nan, z nan)  near=0.2982 (base 0.2038, ex +0.0945, z 64.3)  le/join raw=0.357 excess=-0.126
+secs 33

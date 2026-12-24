@@ -1,0 +1,8 @@
+MS B                           N~8000: join raw/MM/ex 0.2886/0.2750/+0.2549  endings 0.0399/0.0299/+0.0146  wordmi share 0.619/0.593/-0.0220  lineend 0.1231/0.0587/-0.0186  hapax 0.689 split ex +0.132 near ex +0.066
+MS all                         N~8000: join raw/MM/ex 0.2507/0.2346/+0.2092  endings 0.0484/0.0362/+0.0132  wordmi share 0.655/0.632/-0.0205  lineend 0.1418/0.0797/-0.0275  hapax 0.705 split ex +0.120 near ex +0.087
+latin_1484_travel.plain        N~8000: join raw/MM/ex 0.0595/0.0330/+0.0213  endings 0.1021/0.0836/+0.0733  wordmi share 0.746/0.742/+0.0044  lineend 0.2770/0.1291/+0.0195  hapax 0.729 split ex +0.000 near ex +0.002
+latin_1484_travel.verbose.1    N~8000: join raw/MM/ex 0.0245/0.0154/+0.0126  endings 0.0607/0.0510/+0.0501  wordmi share 0.746/0.742/+0.0044  lineend 0.1035/0.0441/+0.0132  hapax 0.729 split ex +0.000 near ex -0.001
+latin_1484_travel.shuffled.1   N~8000: join raw/MM/ex 0.0404/0.0125/+0.0016  endings 0.0277/0.0077/-0.0018  wordmi share 0.745/0.740/-0.0002  lineend 0.2773/0.1265/+0.0188  hapax 0.739 split ex +0.004 near ex -0.002
+self_copy.1                    N~8000: join raw/MM/ex 0.0612/0.0363/+0.0120  endings 0.1441/0.1197/+0.0573  wordmi share 0.919/0.940/-0.0003  lineend 0.3245/0.1526/+0.0586  hapax 0.714 split ex +0.000 near ex +0.342
+table_grille.1                 N~8000: join raw/MM/ex 0.0367/0.0300/+0.0243  endings 0.0574/0.0532/+0.0479  wordmi share 0.613/0.593/+0.1600  lineend 0.0957/0.0548/+0.0178  hapax 0.043 split ex -0.091 near ex -0.006
+secs 32
