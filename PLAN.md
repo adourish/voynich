@@ -85,6 +85,23 @@ Groups with fewer than 4 leaves stay open. Whole leaves, because a scribe may co
   brothers makes the score too good. So also report leaving out the whole maker.
 - **Done when:** a table of right and wrong labels is in `RESULTS.md`.
 
+> **Note, 24 December 2026, written before step 2 was run.** Three things the plan left open or got wrong.
+> The marks above stay as they are.
+>
+> 1. *The prediction "plain language is easy to spot" cannot come true as written.* A simple substitution (one
+>    letter becomes one other sign) has, by its making, the same ten numbers as its plain text: no measure knows
+>    which alphabet it is looking at. Each book has one plain text and three substitution texts on the same spot,
+>    so the neighbours of a plain text will mostly be labelled "cipher". We expect the language class to fail the
+>    80% mark for this reason alone. We will also report plain and substitution counted as one group
+>    ("readable letter for letter"), as extra information, not as a pass.
+> 2. *The 15 word-shuffled texts are a fourth label, "shuffle".* They stay in the pool of neighbours. The 80% mark
+>    is read on language, cipher and nonsense, as written.
+> 3. *Missing numbers.* M4 is not given when M3 is under 0.005 (nothing to divide by). The distance between two
+>    texts is the mean squared difference over the measures both have.
+>
+> Also fixed now: signs are single characters for language, cipher and shuffle texts, and `glyphs()` for nonsense.
+> "Leave the whole maker out" is done for the two nonsense makers, and, as a harder extra, for each cipher kind.
+
 ## Step 3. Measure the manuscript (open pages)
 
 - **Question:** where does the book sit among the fakes?

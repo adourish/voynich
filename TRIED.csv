@@ -3,3 +3,8 @@ number,date,step,what was tried,setting or key,text used,result,passed (yes/no),
 2,2026-12-24,1,"word-pair measure (M9) with the shuffle mean taken off, as the plan's table says",100 shuffles,same 20 texts; then 60 more with 30 shuffles,"mean +0.0092 (60 more texts: +0.005, one text varies by about 0.027)",yes,the commit that added this row
 3,2026-12-24,1,letter measure (M1) same after simple substitution,"Latin and Hebrew, key 1",control texts,same to 0.001,yes,the commit that added this row
 4,2026-12-24,1,"M2, M3, M6, M7 average zero on shuffled texts",100 shuffles each,20 fully shuffled copies of the Latin travel text,"means 0.0000, 0.0001, 0.0017, 0.0000",yes,the commit that added this row
+5,2026-12-24,2,"label each control text by its 5 nearest neighbours, one source left out","10 measures, scaled by spread",71 control texts and the Latin plant list,"language 0/6, cipher 45/45, nonsense 0/6, shuffle 15/15",no,the commit that added this row
+6,2026-12-24,2,"same, whole nonsense maker left out",10 measures,same,"language 0/6, cipher 45/45, nonsense 0/6",no,the commit that added this row
+7,2026-12-24,2,"same, whole maker left out for cipher kinds too",10 measures,same,"language 0/6, cipher 36/45, nonsense 0/6",no,the commit that added this row
+8,2026-12-24,2,"same, one measure dropped at a time","9 measures, 10 runs",same,nonsense at best 3/6 (without M1 or M3); language always 0/6,no,the commit that added this row
+9,2026-12-24,2,extra after seeing the result: 1 and 3 neighbours instead of 5,4 runs,same,see RESULTS.md; not the plan's test and not a pass,-,the commit that added this row
