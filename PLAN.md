@@ -102,6 +102,12 @@ Groups with fewer than 4 leaves stay open. Whole leaves, because a scribe may co
 > Also fixed now: signs are single characters for language, cipher and shuffle texts, and `glyphs()` for nonsense.
 > "Leave the whole maker out" is done for the two nonsense makers, and, as a harder extra, for each cipher kind.
 
+> **Outcome, 24 December 2026, written after step 2.** The mark was missed for language (0 of 6) and for
+> nonsense (0 of 6). Cipher was 45 of 45. The prediction was half right: nonsense was called "cipher", but so
+> was plain language, for the reason given in point 1. Seen only afterwards: with three texts per nonsense
+> maker and five neighbours, a nonsense text cannot win the vote once one of its brothers is taken out. The
+> mark stays missed.
+
 ## Step 3. Measure the manuscript (open pages)
 
 - **Question:** where does the book sit among the fakes?
@@ -134,6 +140,12 @@ Groups with fewer than 4 leaves stay open. Whole leaves, because a scribe may co
 >    and all kinds of text, not paragraph text on the open pages. Gaps are expected for M2 and M8. A gap in M1,
 >    M3, M5, M6, M7 or M9 needs an explanation.
 > 5. M1 counts EVA letters, as the published figure does. The other measures count signs (`glyphs()`).
+
+> **Outcome, 24 December 2026, written after step 3.** Eight of nine published figures were matched within 15%.
+> M7 was 48% lower; before its shuffle mean is taken off it is 0.032 against the published 0.027, so the recipe
+> is the likely cause. M4 was inside -0.15 to +0.15 for B and for all pages, and outside for A (-0.30); a
+> shuffle that keeps words at line ends gives -0.05 for A. The second agent later showed that M2 changes sign
+> with the way it is counted, so the M2 row of the prediction table should not be leaned on.
 
 ## Step 4. How much could be hidden from us?
 
@@ -227,6 +239,11 @@ Groups with fewer than 4 leaves stay open. Whole leaves, because a scribe may co
 >    cut that ignores the rule makes none. If so, the prediction "V4 fails on M4" was wrong.
 > 10. The manuscript's own values are the main copy with unsure spaces kept (step 3).
 > 11. The fakes have no drawings and no paragraph breaks. Every line end inside a page counts for M4.
+
+> **Outcome, 24 December 2026, written after step 5.** No maker passed, in A or in B. Predictions: "V1, V2 and
+> N1 fail" was right. "V4 fails on M4" was right, and the guess in point 9 above was wrong. "V3 and N3 both
+> reach M4" was wrong: only the twin T3a did, in B. On M6, neither V3 nor N3 passed in B. Looked at only after
+> the result, and so not a pass: with unsure spaces ignored, T3a holds M4, M6 and M7 in B.
 
 ## Step 6. Try to read it, ignoring the spaces
 
