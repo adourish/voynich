@@ -200,6 +200,34 @@ Groups with fewer than 4 leaves stay open. Whole leaves, because a scribe may co
   weak if it is more than three times as wide as the gap between the A and B values.
 - **Done when:** a 7 by 10 table for A and for B, with ranges, is in `RESULTS.md`.
 
+> **Note, 24 December 2026, written before step 5 was run.** How the open points were filled in
+> (`src/step5.py`). Predictions and marks stay as they are.
+>
+> 1. *The pool:* every single sign seen 100 times or more in open paragraph text, plus the 50 most common
+>    two-sign and the 50 most common three-sign pieces inside words. The same pool for every maker, for A and B.
+> 2. *Cipher key:* each plaintext letter gets 1 to 3 code groups from the pool, none the start of another, so
+>    the text can be read back without spaces. A setting is: book, number of groups, how long the groups tend
+>    to be, and the key itself.
+> 3. *Lines for stream makers:* each line gets about as many signs as the manuscript line in the same place.
+>    V3, T3 and N3 end a line only at the end of a code group or copied unit. V4 cuts anywhere.
+> 4. *N3:* self-copied units (as N1's words) written as one stream, then spaced by the rule, line by line.
+> 5. *The twin T3* takes V3's ten best settings and shuffles the plaintext letters. It has no search of its
+>    own, because a twin must share the machinery. So there are 9 searches of 500 settings for each of A and B.
+> 6. *Learned table (a):* one for A and one for B, each from its own open pages; the same table for all makers.
+>    Pairs seen fewer than 5 times get the overall gap chance. *Random tables (b):* `controls.space_table`,
+>    with the share of "breaking" pairs between 0.1 and 0.5 as part of the setting.
+> 7. *Fit:* the sum, over M1, M8, M10 and mean word length, of the squared gap to the manuscript's value, each
+>    gap counted in tenths of that value. While searching, M10's shuffle mean uses 10 shuffles, not 100, to
+>    save time. The 100 final texts get the full measures.
+> 8. *Seeds:* each of the 10 seeds takes another passage of the book and new random draws; the key stays.
+> 9. *A known weakness of M4, found in step 3:* its shuffle moves words away from line ends, which pushed the
+>    Currier A value to -0.30 when a fairer shuffle gives about 0. The fakes get the same treatment, so the
+>    comparison is like for like, but an M4 pass or fail in Currier A is weak. We also expect now, before the
+>    run, that V4 may pass M4 after all: any gap rule that picks pairs makes a tie inside lines, and a line
+>    cut that ignores the rule makes none. If so, the prediction "V4 fails on M4" was wrong.
+> 10. The manuscript's own values are the main copy with unsure spaces kept (step 3).
+> 11. The fakes have no drawings and no paragraph breaks. Every line end inside a page counts for M4.
+
 ## Step 6. Try to read it, ignoring the spaces
 
 Only do this if V3 passed step 5, or if both V3 and N3 did.

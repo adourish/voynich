@@ -1,0 +1,7 @@
+MS A tokens=8227 pairs=6762 le=933 Hw=9.697
+    h2=2.1702 (base 3.8694, ex -1.6992, z -1613.9)  wordmi=0.6621 (base 0.6812, ex -0.0191, z -10.7)  join=0.1851 (base 0.0535, ex +0.1316, z 44.4)  le=0.1378 (base 0.1763, ex -0.0385, z -2.3)  space=0.7037 (base 0.0160, ex +0.6877, z 740.6)  split=0.2478 (base 0.0985, ex +0.1493, z 5.3)  endings=0.0559 (base 0.0461, ex +0.0097, z 3.4)  hapax=0.7108 (base nan, ex +nan, z nan)  near=0.2851 (base 0.2119, ex +0.0732, z 19.6)  le/join raw=0.744 excess=-0.293
+MS B tokens=18714 pairs=16512 le=1615 Hw=9.722
+    h2=1.9847 (base 3.8884, ex -1.9037, z -3588.0)  wordmi=0.5581 (base 0.5769, ex -0.0188, z -18.0)  join=0.2721 (base 0.0196, ex +0.2525, z 226.2)  le=0.0691 (base 0.0865, ex -0.0174, z -2.0)  space=0.7706 (base 0.0061, ex +0.7645, z 1974.2)  split=0.2905 (base 0.1196, ex +0.1709, z 8.1)  endings=0.0300 (base 0.0155, ex +0.0145, z 11.3)  hapax=0.6821 (base nan, ex +nan, z nan)  near=0.2700 (base 0.2033, ex +0.0668, z 18.1)  le/join raw=0.254 excess=-0.069
+MS all tokens=27455 pairs=23687 le=2613 Hw=10.156
+    h2=2.1070 (base 3.8982, ex -1.7912, z -5010.6)  wordmi=0.5650 (base 0.5818, ex -0.0168, z -17.8)  join=0.2200 (base 0.0210, ex +0.1991, z 168.8)  le=0.0664 (base 0.0789, ex -0.0124, z -1.6)  space=0.7421 (base 0.0055, ex +0.7366, z 3101.4)  split=0.3341 (base 0.1594, ex +0.1747, z 7.7)  endings=0.0318 (base 0.0177, ex +0.0141, z 15.4)  hapax=0.6861 (base nan, ex +nan, z nan)  near=0.2735 (base 0.1854, ex +0.0881, z 46.6)  le/join raw=0.302 excess=-0.062
+secs 33

@@ -36,3 +36,8 @@ Main copy, unsure spaces kept. Full tables: `results/step3_manuscript.csv`.
 | M10 near copies | 0.074 | 0.066 | 0.089 | - |
 
 Eight of nine published figures are matched within 15%. M7 is not (48% lower); the write-up below explains.
+
+## Step 4. How much could be hidden?
+
+Cipher lines hidden in self-copied nonsense were found 0, 4, 10, 20, 20 and 20 times out of 20
+at 0, 5, 10, 25, 50 and 100% of the lines. The limit is 25%.
