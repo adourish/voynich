@@ -1,0 +1,215 @@
+# The plan
+
+**Written 24 December 2026, before any analysis.** Only the loader check had been run.
+Do not change a prediction or a pass mark after seeing a result. If one turns out to be wrong, leave it, add a dated
+note under it, and say so in `RESULTS.md`.
+
+## The three answers we choose between
+
+- **Language**: real words, written in an unknown script.
+- **Cipher**: a real text turned into other signs by a rule that can be undone.
+- **Nonsense**: made by a rule or habit, with nothing to read.
+
+"We cannot tell" is a proper fourth answer.
+
+## Our guess before starting
+
+| Outcome | Chance |
+|---|---|
+| We cannot tell cipher from nonsense, but learn something about the spaces | 60% |
+| Nonsense fits clearly best | 25% |
+| A cipher with rule-made spaces fits clearly best | 12% |
+| A plain language fits best | 2% |
+| A decoding idea passes the last test | 1% |
+
+## Words used here
+
+- **Open pages / held-back pages**: 171 pages we may study, 56 we may not (`data/holdout.json`).
+- **Sign**: one written shape. `loader.glyphs()` counts `ch`, `sh`, `cth`, `ckh`, `cph`, `cfh` as one each.
+- **Fake**: a text we made, so we know what it is.
+- **Twin**: the same cipher run on a plaintext whose letters were shuffled first. Same machinery, no message.
+- **In range**: the manuscript's number lies inside the middle 95% of at least 100 fakes from one maker.
+- **Shuffled baseline**: the same measure on the same words in random order. We subtract it, because small samples
+  always show some pattern by luck.
+
+## The held-back pages
+
+25 whole leaves, 56 pages, about 8,700 words (22%). Chosen with seed 408 inside each section and Currier language.
+Groups with fewer than 4 leaves stay open. Whole leaves, because a scribe may copy from the other side.
+
+**Limit, stated now:** other people's papers used the whole book, and we have read them. So these pages guard against
+*our* over-fitting. They are not secret from the world.
+
+---
+
+## Step 1. Build the measures, using fakes only
+
+- **Question:** do our measuring tools give the right answer when we know the answer?
+- **Data:** `data/controls/`, `data/compare/`. No manuscript.
+- **Method:** write `src/measures.py` with the ten measures below, and a hand-worked test for each.
+  Information is in bits. "Tie" means mutual information: how much one thing tells you about another.
+  Subtract the mean of 100 shuffles where it says so. Skip pairs with a drawing between them (gap `-`).
+
+| Code | Measure | Shuffle to subtract | Published value |
+|---|---|---|---|
+| M1 letters | h2: unsureness about the next letter, spaces counted | none | 2.11 (Takahashi copy) |
+| M2 word order | tie between neighbouring words, top 2,000 words, as a share of word entropy | inside lines | 0.79% |
+| M3 join | tie: last sign of a word, first sign of the next, inside a line | inside pages | about 0.20 |
+| M4 line end | the M3 tie across a line end inside a paragraph, divided by M3 | inside pages | about 0 |
+| M5 space rule | share of the unsureness about "space or not" removed by the two signs around the gap | none | 0.73 |
+| M6 split words | share of words that also appear somewhere as two neighbours | inside pages | 0.186 |
+| M7 endings | tie: last sign of a word, last sign of the next | inside pages | 0.027 |
+| M8 one-offs | share of different words that appear only once | none | about 70% |
+| M9 word pairs | do pairs that share a line also do so in the other half? (Zhang and Sheng 2026, section 5.1) | inside pages | 0.071 |
+| M10 near copies | share of words one change away from one of the last 10 words | whole text | - |
+
+- **What counts for language / cipher / nonsense:** nothing yet. This step tests the tools.
+- **What could fool us:** a bug that helps the answer we like. Text length changes most of these numbers, so always
+  compare texts with the same page and line shape.
+- **Pass mark:** M1 must be the same for a text and its simple substitution (to 0.001). M2, M3, M6, M7 and M9 must
+  average within 0.01 of zero over 20 fully shuffled texts.
+- **Done when:** all tests pass and `src/measures.py` is committed. After that it is frozen.
+
+## Step 2. Can the measures tell our fakes apart?
+
+- **Question:** if we did not know what a fake was, would the ten numbers tell us?
+- **Data:** all 71 control texts, plus `latin_1753_catalogue` cut into the same shape. It is a list, not prose, and
+  lists may look unlike language. It fills only about two thirds of the shape, so compare it with fakes cut to the
+  same length.
+- **Method:** leave one source out (one book, or one seed of a nonsense maker), label it by its nearest neighbours in
+  the other texts (each measure scaled by its spread, 5 neighbours), repeat for all. Then drop one measure at a time.
+- **Prediction:** plain language is easy to spot. Many-signs-per-letter ciphers and nonsense get mixed up.
+- **What counts:** at least 80% right in *each* of the three classes means the measures may be used to choose between
+  them. Under 80% for a pair of classes means we may **not** use them to choose between that pair.
+- **What could fool us:** three seeds of one maker are nearly the same text. Leaving out one seed but keeping its
+  brothers makes the score too good. So also report leaving out the whole maker.
+- **Done when:** a table of right and wrong labels is in `RESULTS.md`.
+
+## Step 3. Measure the manuscript (open pages)
+
+- **Question:** where does the book sit among the fakes?
+- **Data:** open pages, paragraph text only (kinds starting with P). Six versions: Currier A, Currier B and both
+  together, each with unsure spaces kept and ignored. Then the Takahashi copy as a check.
+- **Method:** the ten measures. Compare with the control texts and the published values.
+
+| Measure | Language predicts | Cipher predicts | Nonsense predicts |
+|---|---|---|---|
+| M1 letters | above 2.7 | near 2.1 if one letter becomes several signs | near 2.1 possible |
+| M2 word order | above 2% | 1 to 2% | under 1% |
+| M3 join | under 0.15 | near 0, unless spaces ignore the code | near 0 |
+| M4 line end | 0.7 to 1.3 | near 1, unless each line starts afresh | near 0 only if each line starts afresh |
+| M9 word pairs | above 0.13 | above 0.13 for word codes, low for letter codes | near 0 |
+
+- **What could fool us:** A and B mixed together make false patterns, so A and B alone are the main result.
+  Lists are not prose. The unsure spaces are the transcriber's opinion.
+- **Pass mark:** our numbers should be within 15% of the published ones. Published ones cover the whole book, so a gap
+  is not proof of a bug, but it must be explained before going on.
+- **Done when:** the table is filled in, for all six versions.
+
+## Step 4. How much could be hidden from us?
+
+- **Question:** if there *were* a message, would we notice?
+- **Data:** self-copying nonsense, with a real Latin passage enciphered into part of it.
+- **Method:** replace 5, 10, 25, 50 and 100% of the lines with a many-signs-per-letter cipher of Latin. 20 fakes each.
+  Run step 2's labelling.
+- **Prediction:** under 25% goes unnoticed.
+- **What counts:** the smallest share found at least 16 times out of 20 is our limit. Any "no message" claim must
+  say "no message larger than this".
+- **What could fool us:** using signs in the message that the nonsense never uses. Use the same sign set for both.
+- **Done when:** the limit is in `RESULTS.md`.
+
+## Step 5. The main question: did a habit put the spaces in?
+
+- **Question:** can one simple space rule explain the joins (M3 to M7), and does it work better on a cipher or on
+  nonsense?
+- **The idea.** Suppose the scribe wrote a stream of signs and left a gap wherever two shapes "looked right" apart.
+  Many gaps would then fall *inside* the code for one letter. That ties the two sides of a gap together. If the
+  scribe never split a letter's code over two lines, the tie would stop at the line end. That is what the book shows.
+  But nonsense copied as a stream, with the same gap rule, might show it too.
+- **Data:** open pages for fitting. Plaintexts: Latin, Italian, German, Hebrew. Finnish is the decoy.
+- **Method:** seven text makers, same effort each: 500 random settings, keep the 10 best, 10 seeds of each = 100 texts.
+  - Fit only on M1, M8, M10 and average word length. **M3 to M7 are never used for fitting.**
+  - Code groups are drawn from the 1 to 3 sign pieces common on the open pages, the same pool for every maker.
+  - The space rule is a table: the chance of a gap between each pair of signs. Use it two ways. (a) learned from the
+    open pages, the same table for all makers; (b) random tables from `controls.space_table`. In (a) M3 and M5 are
+    partly built in, so **M4, M6 and M7 are the fair test**.
+
+| Maker | Text | Spaces | Lines |
+|---|---|---|---|
+| V1 | many-signs cipher | where the real words end | - |
+| V2 | many-signs cipher | after every one or two letters (like Naibbe) | - |
+| V3 | many-signs cipher | by the rule | end only where a letter's code ends |
+| V4 | many-signs cipher | by the rule | may cut a letter's code |
+| T3 | twin of V3, no message | by the rule | as V3 |
+| N1 | self-copied words | the copied words | - |
+| N3 | self-copied stream | by the rule | each line starts afresh |
+
+- **Pass mark for a maker:** M4, M6 and M7 all in range, in Currier B, and again in Currier A. M3 and M5 as well under (b).
+- **What each result would mean:**
+  - V3 passes, N3 fails: the first clear point for a cipher. T3 should pass with V3. That is fine: it shows these
+    measures see the *method*, not the message.
+  - N3 passes, V3 fails: a point for nonsense.
+  - Both pass: the gaps are a pen habit and the "words" are not words. It does not settle cipher or nonsense, but it
+    means every word-based decoding starts from a mistake. Go to step 6 ignoring spaces.
+  - Neither passes: the idea is wrong. Say so.
+- **Prediction:** V1, V2 and N1 fail. V4 fails on M4. V3 and N3 both reach M4. M6 is the hard one: 50% that neither
+  passes it.
+- **What could fool us:** giving one maker more tries than another; judging by M3 when the table came from the book;
+  makers whose texts vary so wildly that anything is "in range". So also report how wide each range is, and call a pass
+  weak if it is more than three times as wide as the gap between the A and B values.
+- **Done when:** a 7 by 10 table for A and for B, with ranges, is in `RESULTS.md`.
+
+## Step 6. Try to read it, ignoring the spaces
+
+Only do this if V3 passed step 5, or if both V3 and N3 did.
+
+- **Question:** does a solver that can read our own V3 ciphers find anything in the book?
+- **Data:** `*.train.txt` to learn each language; V3 fakes to test the solver; then open pages.
+- **Method:** the solver looks for groups of signs and gives each a letter, so that letters follow each other as in the
+  language. Same time limit for every language and every text. First on fakes, then the book.
+- **Gate:** it must get at least 70% of the letters right on V3 fakes of the same length, in a language, before that
+  language may be tried on the book. If not, that language is "not tested", never "ruled out".
+- **What counts for a cipher:** the book scores better than all 100 twins and all 100 N3 texts, in one language, on open
+  lines the solver did not learn from (every fifth line).
+- **What counts against:** the solver reads the fakes, and the book scores like twins and nonsense.
+- **What could fool us:** Finnish. If the decoy scores as well as the others, the test is broken: stop. A solver always
+  finds *something* that looks a bit like language.
+- **Done when:** a table of language by text type, with the number of runs.
+
+## Step 7. Give any single decoding idea a fair trial
+
+- **Question:** does this exact idea beat luck?
+- **Data:** open pages only.
+- **Method:** before running, write one row in `TRIED.csv` with the full rule: which signs give which letters, what is
+  done with spaces, which language, and how much choice the reader has. The rule must be a program. If a person must
+  choose between readings, it is not a rule.
+  - Make the key on the pages of one half of the open leaves, score it on the other half.
+  - Score: how well a letter model of the language guesses the output, in bits per letter.
+  - Run the *whole search* again on 200 fakes: page-shuffled book, letter-shuffled book, self-copied, twins.
+- **Pass mark to earn the last test:** better than all 200 fakes, in Currier A and in B (or in one, if that was written
+  down first), with at least 6 out of 10 words found in a word list of the language's own time.
+- **What could fool us:** too much freedom (shuffled letters, dropped vowels, "abbreviations"). Every free choice must
+  also be given to the fakes.
+- **Done when:** every idea tried has a row, pass or fail.
+
+## Step 8. The last test, on the held-back pages
+
+One go per idea. No second try.
+
+- **Before opening:** commit the frozen program and key, `measures.py`, and the number of rows in `TRIED.csv` (call it N).
+- **Method:** `load(which="heldback", reason="final test of idea ...")`. The access goes into the log by itself. Run the
+  frozen program. Run it on at least 1,000 fakes with the held-back shape.
+- **An idea is believed only if all four hold:**
+  1. The share of fakes that score as well is at most 0.01 divided by N. With more than 10 ideas, make more fakes.
+  2. It passes in both Currier languages, or in the one named before.
+  3. The same whole search, run on 20 made-up books, finds nothing as good.
+  4. It gives running sense across at least three different sections without changing the rule.
+- **Also do here:** check the step 5 result once on the held-back pages. It holds if the winning maker is still in
+  range on M4, M6 and M7 for the B pages.
+- **What could fool us:** peeking. If anyone looked at these pages while building an idea, the test is void for it.
+- **Done when:** the result is written down, whatever it is.
+
+## Step 9. Write it up
+
+`RESULTS.md`: the answer in the first line; what was tried and how many times; what failed; what we could not have
+seen (step 4); which of our guesses at the top were wrong. **Done when** a person with no background can read it once.

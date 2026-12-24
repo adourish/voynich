@@ -1,0 +1,158 @@
+{
+ "seed": 408,
+ "share": 0.25,
+ "unit": "leaf (both sides, all foldout panels)",
+ "leaves": [
+  "f6",
+  "f8",
+  "f18",
+  "f19",
+  "f31",
+  "f32",
+  "f36",
+  "f42",
+  "f44",
+  "f45",
+  "f46",
+  "f47",
+  "f48",
+  "f49",
+  "f50",
+  "f51",
+  "f69",
+  "f72",
+  "f80",
+  "f83",
+  "f99",
+  "f102",
+  "f105",
+  "f114",
+  "f116"
+ ],
+ "pages": [
+  "f6r",
+  "f6v",
+  "f8r",
+  "f8v",
+  "f18r",
+  "f18v",
+  "f19r",
+  "f19v",
+  "f31r",
+  "f31v",
+  "f32r",
+  "f32v",
+  "f36r",
+  "f36v",
+  "f42r",
+  "f42v",
+  "f44r",
+  "f44v",
+  "f45r",
+  "f45v",
+  "f46r",
+  "f46v",
+  "f47r",
+  "f47v",
+  "f48r",
+  "f48v",
+  "f49r",
+  "f49v",
+  "f50r",
+  "f50v",
+  "f51r",
+  "f51v",
+  "f69r",
+  "f69v",
+  "f72r1",
+  "f72r2",
+  "f72r3",
+  "f72v3",
+  "f72v2",
+  "f72v1",
+  "f80r",
+  "f80v",
+  "f83r",
+  "f83v",
+  "f99r",
+  "f99v",
+  "f102r1",
+  "f102r2",
+  "f102v2",
+  "f102v1",
+  "f105r",
+  "f105v",
+  "f114r",
+  "f114v",
+  "f116r",
+  "f116v"
+ ],
+ "groups": [
+  {
+   "section": "balneological",
+   "language": "B",
+   "leaves": 9,
+   "held_back": 2
+  },
+  {
+   "section": "herbal",
+   "language": "A",
+   "leaves": 46,
+   "held_back": 12
+  },
+  {
+   "section": "herbal",
+   "language": "B",
+   "leaves": 15,
+   "held_back": 4
+  },
+  {
+   "section": "herbal",
+   "language": "none",
+   "leaves": 1,
+   "held_back": 0
+  },
+  {
+   "section": "pharmaceutical",
+   "language": "A",
+   "leaves": 6,
+   "held_back": 2
+  },
+  {
+   "section": "sky",
+   "language": "B",
+   "leaves": 1,
+   "held_back": 0
+  },
+  {
+   "section": "sky",
+   "language": "none",
+   "leaves": 7,
+   "held_back": 2
+  },
+  {
+   "section": "stars",
+   "language": "A",
+   "leaves": 1,
+   "held_back": 0
+  },
+  {
+   "section": "stars",
+   "language": "B",
+   "leaves": 12,
+   "held_back": 3
+  },
+  {
+   "section": "text only",
+   "language": "A",
+   "leaves": 1,
+   "held_back": 0
+  },
+  {
+   "section": "text only",
+   "language": "B",
+   "leaves": 2,
+   "held_back": 0
+  }
+ ]
+}
