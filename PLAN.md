@@ -299,3 +299,84 @@ One go per idea. No second try.
 
 `RESULTS.md`: the answer in the first line; what was tried and how many times; what failed; what we could not have
 seen (step 4); which of our guesses at the top were wrong. **Done when** a person with no background can read it once.
+
+---
+
+## Follow-ups to step 5
+
+**Written 24 December 2026, evening, after steps 1 to 5 and before any of these runs.** The three ideas came from
+looking at the step 5 results. So these are follow-ups, not clean tests: a pass here is a lead, never a result.
+Nothing above is changed. If a prediction or mark below turns out wrong, it stays and gets a dated note.
+
+Code: `src/followup.py`. Same limits as before: open pages only, no decoding.
+
+**Two things used by all three.**
+
+- *The fairer line-end figure, M4f.* As M4, but its shuffle moves words only between places of the same kind
+  (line-first, line-last, middle, alone in the line) on the same page. M3, in the bottom of the ratio, is as
+  frozen. `measures.py` is not touched; every text gets both M4 and M4f.
+- *In range* means what it meant in step 5: the book's number lies inside the middle 95% of a maker's 100 texts.
+
+### Follow-up 1. A cipher whose lines end at the end of a word
+
+- **Question:** hint 1 in `RESULTS.md` says a cipher with a real message leaks a link across line ends, and the
+  book does not. Does that leak go away if the scribe ends every line at the end of a plain-text word?
+- **Makers:** V5 is V3 with one change: a line ends only at the end of a plain-text word (a word is added to a
+  line if that brings the line nearer the manuscript line's length in signs). T5 is its twin: letters shuffled
+  over the whole text, word lengths kept. V5a and T5a use the learned space table, V5b and T5b random tables.
+  V5 uses the very same 500 settings as V3, number for number, so only the line cut differs. Ten best by fit,
+  ten seeds each, 100 texts. The twins take their cipher's ten best settings.
+- **Book:** as in step 5 (main copy, unsure spaces kept), Currier B and A.
+- **Mark:** hint 1 falls away if the book's line-end figure is in range for V5a in Currier B. We read M4 and
+  M4f. If they disagree, M4f decides, because step 3 showed M4's shuffle is unfair. Currier A is reported too.
+- **Predictions:** V5a's middle line-end figure is below V3a's (85%). The book is in V5a's range in B, so hint 1
+  falls away (55%). T5 looks like T3.
+- **What could fool us:** V5's lines are a little less even in length than V3's.
+
+### Follow-up 2. Step 5 again, unsure spaces ignored, fairer line-end figure
+
+- **Question:** T3a missed step 5 only on two soft spots. Does anything pass when both are removed?
+- **Book:** main copy with unsure spaces ignored (`commas="join"`). Shapes, the pool, the learned space tables
+  and the fitting targets are all taken again from that version.
+- **Makers:** all eleven of step 5, searched again from the start (500 settings, ten best, ten seeds, 100
+  texts; twins take their cipher's ten best), plus V5a, V5b, T5a, T5b. Fitting as in step 5 (M1, M8, M10, word
+  length; never M3 to M7).
+- **Mark for a maker:** M4f, M6 and M7 all in range, in Currier B and again in Currier A. One hundred texts a
+  maker, so the mark can be met.
+- **What each result would mean:**
+  - Only twins pass: the closest fit is still text with no message in it. A lead for nonsense, not proof.
+  - A real-message maker (V1 to V5) passes: a lead for a cipher, and a reason to ask for step 6.
+  - Nothing passes: the near-miss in step 5 was luck.
+- **Step 6:** the plan's rule is "only if V3 passed step 5, or both V3 and N3 did". Step 5 is done and V3 did
+  not pass. A follow-up cannot change that. If V3 or V5 passes here, we say so and ask; we do not start step 6.
+- **Predictions:** T3a passes in B (65%). T3a passes in B and A (40%). Some real-message maker passes in B and
+  A (15%). N3a or N3b passes in B and A (5%). N1 fails.
+- **What could fool us:** we chose this version because T3a looked good in it. Fifteen makers and two languages
+  give many chances for one lucky pass. A pass with a range more than three times the gap between the A and B
+  values is weak, as in step 5.
+
+### Follow-up 3. Timm and Schinner's own program
+
+- **What we found before any run:** the authors publish their program at
+  https://github.com/TorstenTimm/SelfCitationTextgenerator (MIT licence; commit `a6ede22` of 29 November
+  2019). It is Java source and a prebuilt Java file. Java is not on this laptop, and we were told to install
+  nothing and run no prebuilt files. So **the program itself was not run.**
+- **Rebuild:** not done. The source is about 400,000 characters with large built-in tables, and we have only
+  outlines of the method, not the full paper. A partial rebuild would be one more stand-in of ours.
+- **What we do instead:** the authors publish one text that their program made, with the settings in its first
+  lines (1,200 lines, 10,832 words, seed 19, started from one open-page line, f103v). We measure that text. It
+  is their output, not our rebuild. It is one text, so there is no range of 100.
+- **Method:** cut the sample into blocks of 10 pages (29 lines a page, their setting; at least 2,500 words).
+  Cut the book's open Currier B pages, in order, into blocks of at least 2,500 words; the same for A. Measure
+  every block with the ten measures and M4f.
+- **Mark:** on a measure, the sample "fits" if the middle value of its blocks lies between the lowest and the
+  highest of the book's B blocks (unsure spaces kept; "ignored" is reported beside it). The sample passes if it
+  fits on M4f, M6 and M7. About four sample blocks and seven book blocks, so the mark can be met.
+- **Predictions:** it fails the mark, because its join (M3) is near zero (80%). It fits on M1, the letters
+  (60%), and on M10, near copies (50%).
+- **What could fool us:** one seed, one setting, and a text made to look like quire 20. Small blocks are noisy,
+  which makes "fits" easy. A miss on a measure counts for more than a fit.
+
+### The second look
+
+A separate agent, not told the results, checks the main finding of each follow-up with its own code.

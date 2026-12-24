@@ -48,8 +48,9 @@ _plain = {}
 class Book:
     """Shapes, the pool of sign pieces, the learned space table and the fitting targets."""
 
-    def __init__(self, language):
-        every = paragraph_pages(load())
+    def __init__(self, language, commas="split"):
+        """commas: "split" keeps the transcriber's unsure spaces (step 5), "join" ignores them (follow-up)."""
+        every = paragraph_pages(load(commas=commas))
         pages = pick(every, language)
         lines = [[l for l in p.lines if l.kind[0] == "P" and l.words] for p in pages]
         self.word_shape = [[len(l.words) for l in page] for page in lines]
@@ -85,6 +86,7 @@ class Book:
         self.overall = sum(gap.values()) / sum(seen.values())
         self.learned = {pair: gap[pair] / n for pair, n in seen.items() if n >= 5}
         t = m.from_manuscript(pages, glyphs)
+        self.text = t
         self.target = t.fit_numbers(np.random.default_rng(0), 100)
 
 

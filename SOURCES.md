@@ -36,6 +36,24 @@ part of the same book is kept as `.train.txt`.
 - Many-signs-per-letter cipher: the general idea; for a real worked one see the Naibbe cipher
   (free licence, credit needed, not downloaded: https://github.com/greshko/naibbe-cipher)
 
+## Timm and Schinner's program (follow-up 3, 24 December 2026)
+
+| What | Detail |
+|---|---|
+| Address | https://github.com/TorstenTimm/SelfCitationTextgenerator (the authors' own repository) |
+| Version | commit `a6ede2202dd7ad6285ce2c007bf22c2a0e7709b7`, last change 29 November 2019; no release numbers |
+| Licence | MIT, copyright 2019 Torsten Timm; a copy is kept beside the files |
+| Kept here | `data/timm_schinner/`: `generated_text.txt` (a text their program made, with its settings in the first lines), `conf.properties` and `PROPERTIES.md` (their settings and what they mean), `LICENSE` |
+| Not downloaded | the Java source, the prebuilt `text-generator.jar`, the graphs |
+| Run? | **No.** It needs Java, which is not on this laptop. Nothing was installed and no prebuilt file was run. Only the sample text was read and measured. |
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| `data/timm_schinner/generated_text.txt` | 62,795 | `1e954a17b157e83f04ea21353ba877f70084b828b812fab3944347ac2888dc11` |
+| `data/timm_schinner/conf.properties` | 5,512 | `308af498cd5da6957e7f9d06e01efff0273856d7f59d5e15205edae86f9061ee` |
+| `data/timm_schinner/PROPERTIES.md` | 5,844 | `488d873c2ad6c77d4adfedd2ee1268b93c51b930ca9be5c8abcae1ccad91e1e6` |
+| `data/timm_schinner/LICENSE` | 1,069 | `3621db279bfbb241057694d91c22895b4c5210e3c161ecef89c8402d091eb029` |
+
 ## Checksums (SHA-256)
 
 Check with `python src/checksums.py --check`.

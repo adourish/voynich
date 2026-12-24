@@ -1,3 +1,4 @@
 * text=auto eol=lf
 data/transliteration/* -text
 data/raw/* -text
+data/timm_schinner/* -text
