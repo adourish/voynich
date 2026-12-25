@@ -1,0 +1,206 @@
+{
+ "latin_1753_plant_list, one entry a line": {
+  "lines": 2675,
+  "words": 17853,
+  "words per line": 6.67,
+  "pairs inside lines": 15178,
+  "line ends": 2608,
+  "tie inside lines": [
+   0.4229,
+   0.389,
+   0.4569
+  ],
+  "tie across line ends": [
+   0.2479,
+   0.1871,
+   0.3087
+  ],
+  "tie across line ends, pairs re-dealt over the whole text": [
+   0.2632,
+   0.2065,
+   0.3199
+  ],
+  "habit score across line ends": {
+   "value": 0.002649023344377403,
+   "low": -0.05857615344025721,
+   "high": 0.06536875327773739,
+   "pairs": 2608,
+   "pages": 67
+  },
+  "habit score inside lines (other blocks' table)": {
+   "value": 0.8917101021507854,
+   "low": 0.8601748260912312,
+   "high": 0.925368047613107,
+   "pairs": 15178,
+   "pages": 67
+  },
+  "beyond the edge sign": {
+   "second word: rest after the first sign": [
+    0.8775,
+    0.8378,
+    0.9172
+   ],
+   "second word: its last two signs": [
+    0.801,
+    0.7576,
+    0.8443
+   ],
+   "second word: whole word": [
+    0.9157,
+    0.8757,
+    0.9556
+   ],
+   "first word: rest before the last sign": [
+    0.5898,
+    0.5529,
+    0.6267
+   ],
+   "first word: its first two signs": [
+    0.3201,
+    0.2896,
+    0.3506
+   ],
+   "first word: whole word": [
+    0.6047,
+    0.5667,
+    0.6426
+   ]
+  }
+ },
+ "finnish_1849_verse, printed verse lines": {
+  "lines": 13389,
+  "words": 40000,
+  "words per line": 2.99,
+  "pairs inside lines": 26611,
+  "line ends": 13054,
+  "tie inside lines": [
+   0.0647,
+   0.0566,
+   0.0727
+  ],
+  "tie across line ends": [
+   0.0037,
+   0.0,
+   0.0074
+  ],
+  "tie across line ends, pairs re-dealt over the whole text": [
+   0.0049,
+   0.0012,
+   0.0086
+  ],
+  "habit score across line ends": {
+   "value": 0.0012190275486370422,
+   "low": -0.00436749726880757,
+   "high": 0.006360167225719518,
+   "pairs": 13054,
+   "pages": 335
+  },
+  "habit score inside lines (other blocks' table)": {
+   "value": 0.12320860039251136,
+   "low": 0.11663897894610081,
+   "high": 0.12996046755923585,
+   "pairs": 26611,
+   "pages": 335
+  },
+  "beyond the edge sign": {
+   "second word: rest after the first sign": [
+    0.3149,
+    0.2919,
+    0.3378
+   ],
+   "second word: its last two signs": [
+    0.0695,
+    0.0592,
+    0.0799
+   ],
+   "second word: whole word": [
+    0.3355,
+    0.3131,
+    0.3579
+   ],
+   "first word: rest before the last sign": [
+    0.6224,
+    0.5875,
+    0.6574
+   ],
+   "first word: its first two signs": [
+    0.6259,
+    0.6075,
+    0.6442
+   ],
+   "first word: whole word": [
+    0.6201,
+    0.5837,
+    0.6564
+   ]
+  }
+ },
+ "latin_1753_plant_list, entries of 3 words or more": {
+  "lines": 2013,
+  "words": 17167,
+  "words per line": 8.53,
+  "pairs inside lines": 15154,
+  "line ends": 1962,
+  "tie inside lines": [
+   0.4231,
+   0.3881,
+   0.4581
+  ],
+  "tie across line ends": [
+   0.248,
+   0.1906,
+   0.3054
+  ],
+  "tie across line ends, pairs re-dealt over the whole text": [
+   0.2773,
+   0.2127,
+   0.342
+  ],
+  "habit score across line ends": {
+   "value": -0.018749110393229833,
+   "low": -0.10760413023355278,
+   "high": 0.07622808167544484,
+   "pairs": 1962,
+   "pages": 51
+  },
+  "habit score inside lines (other blocks' table)": {
+   "value": 0.8917025721676438,
+   "low": 0.8569740066676653,
+   "high": 0.9266051391806063,
+   "pairs": 15154,
+   "pages": 51
+  },
+  "beyond the edge sign": {
+   "second word: rest after the first sign": [
+    0.8866,
+    0.8505,
+    0.9226
+   ],
+   "second word: its last two signs": [
+    0.8124,
+    0.7663,
+    0.8585
+   ],
+   "second word: whole word": [
+    0.9247,
+    0.8869,
+    0.9625
+   ],
+   "first word: rest before the last sign": [
+    0.605,
+    0.5666,
+    0.6434
+   ],
+   "first word: its first two signs": [
+    0.3301,
+    0.2996,
+    0.3606
+   ],
+   "first word: whole word": [
+    0.6206,
+    0.5833,
+    0.6578
+   ]
+  }
+ }
+}

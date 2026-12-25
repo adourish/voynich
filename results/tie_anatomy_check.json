@@ -1,0 +1,2067 @@
+{
+ "B": {
+  "counts": {
+   "pages": 30,
+   "words": 9298,
+   "pairs inside lines": 8228
+  },
+  "tie": [
+   0.2512,
+   0.2262,
+   0.2761
+  ],
+  "1 which pairs": {
+   "total bits": 0.2507,
+   "top cells": [
+    {
+     "last": "y",
+     "first": "q",
+     "bits": 0.1098,
+     "share": 0.438,
+     "running share": 0.438,
+     "seen": 1219,
+     "expected": 725
+    },
+    {
+     "last": "r",
+     "first": "a",
+     "bits": 0.057,
+     "share": 0.2274,
+     "running share": 0.6654,
+     "seen": 271,
+     "expected": 78
+    },
+    {
+     "last": "n",
+     "first": "ch",
+     "bits": 0.0392,
+     "share": 0.1564,
+     "running share": 0.8217,
+     "seen": 405,
+     "expected": 231
+    },
+    {
+     "last": "s",
+     "first": "a",
+     "bits": 0.0289,
+     "share": 0.1151,
+     "running share": 0.9368,
+     "seen": 91,
+     "expected": 15
+    },
+    {
+     "last": "n",
+     "first": "o",
+     "bits": 0.0262,
+     "share": 0.1046,
+     "running share": 1.0414,
+     "seen": 446,
+     "expected": 321
+    },
+    {
+     "last": "l",
+     "first": "k",
+     "bits": 0.02,
+     "share": 0.0797,
+     "running share": 1.1211,
+     "seen": 109,
+     "expected": 38
+    },
+    {
+     "last": "o",
+     "first": "l",
+     "bits": 0.0199,
+     "share": 0.0792,
+     "running share": 1.2004,
+     "seen": 71,
+     "expected": 14
+    },
+    {
+     "last": "y",
+     "first": "l",
+     "bits": 0.0178,
+     "share": 0.0711,
+     "running share": 1.2714,
+     "seen": 348,
+     "expected": 268
+    },
+    {
+     "last": "l",
+     "first": "ch",
+     "bits": 0.0144,
+     "share": 0.0575,
+     "running share": 1.329,
+     "seen": 264,
+     "expected": 201
+    },
+    {
+     "last": "n",
+     "first": "sh",
+     "bits": 0.0136,
+     "share": 0.0544,
+     "running share": 1.3833,
+     "seen": 184,
+     "expected": 126
+    },
+    {
+     "last": "y",
+     "first": "d",
+     "bits": 0.0125,
+     "share": 0.05,
+     "running share": 1.4333,
+     "seen": 276,
+     "expected": 198
+    },
+    {
+     "last": "l",
+     "first": "sh",
+     "bits": 0.0123,
+     "share": 0.049,
+     "running share": 1.4823,
+     "seen": 169,
+     "expected": 110
+    }
+   ],
+   "cells above zero": 22,
+   "sum of plus cells": 0.469,
+   "sum of minus cells": -0.2183,
+   "most avoided": [
+    {
+     "last": "y",
+     "first": "ch",
+     "bits": -0.029,
+     "seen": 409,
+     "expected": 637
+    },
+    {
+     "last": "y",
+     "first": "sh",
+     "bits": -0.0234,
+     "seen": 220,
+     "expected": 349
+    },
+    {
+     "last": "y",
+     "first": "o",
+     "bits": -0.0187,
+     "seen": 766,
+     "expected": 885
+    },
+    {
+     "last": "n",
+     "first": "q",
+     "bits": -0.0173,
+     "seen": 106,
+     "expected": 263
+    },
+    {
+     "last": "l",
+     "first": "q",
+     "bits": -0.0151,
+     "seen": 112,
+     "expected": 229
+    },
+    {
+     "last": "r",
+     "first": "q",
+     "bits": -0.0121,
+     "seen": 65,
+     "expected": 223
+    }
+   ],
+   "habit axes": {
+    "real": [
+     0.2347,
+     0.0753,
+     0.0616,
+     0.0168,
+     0.0053,
+     0.0031,
+     0.0022,
+     0.0007
+    ],
+    "shuffle mean": [
+     0.0066,
+     0.0044,
+     0.0031,
+     0.0022,
+     0.0016,
+     0.0011,
+     0.0007,
+     0.0004
+    ],
+    "shuffle 97.5% of the largest": 0.0097,
+    "axes above the shuffle": 4,
+    "share of axis 1": 0.6005,
+    "share of axes 1-2": 0.7835,
+    "share of axes 1-3": 0.9405
+   },
+   "axis 1 last signs": [
+    [
+     "r",
+     -0.6
+    ],
+    [
+     "s",
+     -0.38
+    ],
+    [
+     "n",
+     -0.31
+    ],
+    [
+     "o",
+     0.18
+    ],
+    [
+     "y",
+     0.6
+    ]
+   ],
+   "axis 1 first signs": [
+    [
+     "a",
+     -0.65
+    ],
+    [
+     "ch",
+     -0.22
+    ],
+    [
+     "sh",
+     -0.2
+    ],
+    [
+     "o",
+     -0.18
+    ],
+    [
+     "r",
+     0.17
+    ],
+    [
+     "d",
+     0.19
+    ],
+    [
+     "l",
+     0.29
+    ],
+    [
+     "q",
+     0.51
+    ]
+   ],
+   "axis 2 last signs": [
+    [
+     "o",
+     -0.51
+    ],
+    [
+     "s",
+     -0.48
+    ],
+    [
+     "r",
+     -0.25
+    ],
+    [
+     "l",
+     0.17
+    ],
+    [
+     "n",
+     0.61
+    ]
+   ],
+   "axis 2 first signs": [
+    [
+     "a",
+     -0.62
+    ],
+    [
+     "l",
+     -0.42
+    ],
+    [
+     "r",
+     -0.24
+    ],
+    [
+     "o",
+     0.23
+    ],
+    [
+     "sh",
+     0.24
+    ],
+    [
+     "ch",
+     0.46
+    ]
+   ],
+   "axis 3 last signs": [
+    [
+     "l",
+     -0.66
+    ],
+    [
+     "o",
+     -0.56
+    ],
+    [
+     "other",
+     -0.17
+    ],
+    [
+     "r",
+     0.17
+    ],
+    [
+     "s",
+     0.2
+    ],
+    [
+     "y",
+     0.39
+    ]
+   ],
+   "axis 3 first signs": [
+    [
+     "k",
+     -0.57
+    ],
+    [
+     "l",
+     -0.34
+    ],
+    [
+     "r",
+     -0.26
+    ],
+    [
+     "ch",
+     -0.24
+    ],
+    [
+     "sh",
+     -0.16
+    ],
+    [
+     "o",
+     0.16
+    ],
+    [
+     "a",
+     0.21
+    ],
+    [
+     "q",
+     0.54
+    ]
+   ],
+   "one two-way split": [
+    0.1135,
+    0.0967,
+    0.1302
+   ],
+   "leave one sign out": [
+    {
+     "side": "first",
+     "sign": "a",
+     "tie left": 0.1869,
+     "pairs left": 0.9335
+    },
+    {
+     "side": "last",
+     "sign": "r",
+     "tie left": 0.2133,
+     "pairs left": 0.8578
+    },
+    {
+     "side": "first",
+     "sign": "q",
+     "tie left": 0.2163,
+     "pairs left": 0.8096
+    },
+    {
+     "side": "last",
+     "sign": "y",
+     "tie left": 0.217,
+     "pairs left": 0.5371
+    },
+    {
+     "side": "last",
+     "sign": "o",
+     "tie left": 0.2322,
+     "pairs left": 0.9761
+    },
+    {
+     "side": "last",
+     "sign": "s",
+     "tie left": 0.2349,
+     "pairs left": 0.9731
+    },
+    {
+     "side": "last",
+     "sign": "n",
+     "tie left": 0.236,
+     "pairs left": 0.8323
+    },
+    {
+     "side": "first",
+     "sign": "l",
+     "tie left": 0.2402,
+     "pairs left": 0.9296
+    },
+    {
+     "side": "first",
+     "sign": "k",
+     "tie left": 0.2419,
+     "pairs left": 0.968
+    },
+    {
+     "side": "first",
+     "sign": "r",
+     "tie left": 0.2456,
+     "pairs left": 0.9787
+    },
+    {
+     "side": "first",
+     "sign": "s",
+     "tie left": 0.2507,
+     "pairs left": 0.9821
+    },
+    {
+     "side": "first",
+     "sign": "t",
+     "tie left": 0.2507,
+     "pairs left": 0.9847
+    },
+    {
+     "side": "last",
+     "sign": "d",
+     "tie left": 0.251,
+     "pairs left": 0.9859
+    },
+    {
+     "side": "first",
+     "sign": "y",
+     "tie left": 0.2539,
+     "pairs left": 0.9773
+    },
+    {
+     "side": "first",
+     "sign": "d",
+     "tie left": 0.2548,
+     "pairs left": 0.948
+    },
+    {
+     "side": "first",
+     "sign": "sh",
+     "tie left": 0.26,
+     "pairs left": 0.9084
+    },
+    {
+     "side": "last",
+     "sign": "l",
+     "tie left": 0.2636,
+     "pairs left": 0.8539
+    },
+    {
+     "side": "first",
+     "sign": "ch",
+     "tie left": 0.2682,
+     "pairs left": 0.8326
+    },
+    {
+     "side": "first",
+     "sign": "o",
+     "tie left": 0.3105,
+     "pairs left": 0.7676
+    }
+   ],
+   "drop the heaviest signs one after another": [
+    {
+     "dropped": "first sign a",
+     "tie left": [
+      0.1868,
+      0.1651,
+      0.2086
+     ],
+     "pairs left": 0.9335
+    },
+    {
+     "dropped": "first sign q",
+     "tie left": [
+      0.1501,
+      0.1293,
+      0.1708
+     ],
+     "pairs left": 0.7431
+    },
+    {
+     "dropped": "first sign l",
+     "tie left": [
+      0.1208,
+      0.1029,
+      0.1388
+     ],
+     "pairs left": 0.6727
+    },
+    {
+     "dropped": "first sign k",
+     "tie left": [
+      0.1001,
+      0.0845,
+      0.1157
+     ],
+     "pairs left": 0.6407
+    },
+    {
+     "dropped": "first sign r",
+     "tie left": [
+      0.0789,
+      0.0632,
+      0.0946
+     ],
+     "pairs left": 0.6195
+    }
+   ],
+   "tie with all signs": 0.2502
+  },
+  "2 what carries it": {
+   "last1 of the first word with the first sign of the second": [
+    0.2512,
+    0.2262,
+    0.2761
+   ],
+   "pen of the first word with the first sign of the second": [
+    0.2014,
+    0.175,
+    0.2278
+   ],
+   "last2 of the first word with the first sign of the second": [
+    0.2904,
+    0.2634,
+    0.3174
+   ],
+   "last3 of the first word with the first sign of the second": [
+    0.3007,
+    0.2674,
+    0.3339
+   ],
+   "len of the first word with the first sign of the second": [
+    0.0586,
+    0.0452,
+    0.0719
+   ],
+   "word of the first word with the first sign of the second": [
+    0.2411,
+    0.2014,
+    0.2808
+   ],
+   "extra beyond the last sign: pen": [
+    0.0447,
+    0.0339,
+    0.0554
+   ],
+   "extra beyond the last sign: last2": [
+    0.0396,
+    0.0296,
+    0.0496
+   ],
+   "extra beyond the last sign: last3": [
+    0.0674,
+    0.0498,
+    0.085
+   ],
+   "extra beyond the last sign: len": [
+    0.0445,
+    0.0325,
+    0.0566
+   ],
+   "extra beyond the last sign: word": [
+    0.0788,
+    0.0515,
+    0.106
+   ],
+   "last sign of the first word with second of the second": [
+    0.1845,
+    0.1608,
+    0.2082
+   ],
+   "last sign of the first word with first2 of the second": [
+    0.2785,
+    0.2493,
+    0.3078
+   ],
+   "last sign of the first word with first3 of the second": [
+    0.2829,
+    0.2514,
+    0.3145
+   ],
+   "last sign of the first word with len of the second": [
+    0.0497,
+    0.0395,
+    0.0599
+   ],
+   "last sign of the first word with word of the second": [
+    0.2081,
+    0.1802,
+    0.2359
+   ],
+   "extra beyond the first sign: second": [
+    0.0456,
+    0.0325,
+    0.0587
+   ],
+   "extra beyond the first sign: first2": [
+    0.032,
+    0.0203,
+    0.0437
+   ],
+   "extra beyond the first sign: first3": [
+    0.0513,
+    0.0292,
+    0.0734
+   ],
+   "extra beyond the first sign: len": [
+    0.0172,
+    0.0085,
+    0.0258
+   ],
+   "extra beyond the first sign: word": [
+    0.0359,
+    0.0138,
+    0.0579
+   ],
+   "last sign with last sign (as M7)": [
+    0.013,
+    0.0044,
+    0.0216
+   ],
+   "first sign with first sign": [
+    0.0666,
+    0.0495,
+    0.0837
+   ],
+   "2 words away: last sign with first sign": [
+    0.0084,
+    0.0002,
+    0.0165
+   ],
+   "2 words away: pairs": 7182,
+   "3 words away: last sign with first sign": [
+    0.0046,
+    -0.0038,
+    0.0129
+   ],
+   "3 words away: pairs": 6161,
+   "2 words away, holding the middle word's last sign still": [
+    0.0052,
+    -0.0025,
+    0.0129
+   ],
+   "2 words away, holding the middle word's first sign still": [
+    0.0036,
+    -0.0042,
+    0.0113
+   ]
+  },
+  "3 which gaps": {
+   "pairs": {
+    "sure space": 7559,
+    "unsure space": 669,
+    "drawing": 80,
+    "line end": 792
+   },
+   "habit score across: unsure space": {
+    "value": 0.816740944405655,
+    "low": 0.7119497192174108,
+    "high": 0.9190219726221432,
+    "pairs": 669,
+    "pages": 30
+   },
+   "habit score across: sure space (other pages' table)": {
+    "value": 0.444114143856408,
+    "low": 0.4151656223416906,
+    "high": 0.46568349371486173,
+    "pairs": 7559,
+    "pages": 30
+   },
+   "habit score across: drawing": {
+    "value": 0.15557990606432828,
+    "low": 0.07935321433754289,
+    "high": 0.2294022116402036,
+    "pairs": 80,
+    "pages": 8
+   },
+   "habit score across: line end": {
+    "value": 0.09059852329841322,
+    "low": 0.02186342907995489,
+    "high": 0.15755343435466368,
+    "pairs": 792,
+    "pages": 30
+   },
+   "plain tie across: sure space": [
+    0.2087,
+    0.1841,
+    0.2332
+   ],
+   "plain tie across: unsure space": [
+    0.5553,
+    0.4726,
+    0.6379
+   ],
+   "plain tie across: drawing": [
+    0.0985,
+    -0.171,
+    0.368
+   ],
+   "plain tie across: line end": [
+    0.0113,
+    -0.0261,
+    0.0488
+   ],
+   "habit score: sure spaces in lines with a drawing": {
+    "value": 0.47376948435478583,
+    "low": 0.33465942461458065,
+    "high": 0.6246689470795594,
+    "pairs": 393,
+    "pages": 8
+   },
+   "habit score: first pair of a line": {
+    "value": 0.49874887181060784,
+    "low": 0.4482813167197471,
+    "high": 0.5535273696623951,
+    "pairs": 891,
+    "pages": 30
+   },
+   "habit score: last pair of a line": {
+    "value": 0.4888133221513767,
+    "low": 0.4142132781782823,
+    "high": 0.5512039072533823,
+    "pairs": 857,
+    "pages": 30
+   },
+   "habit score: pairs in the middle": {
+    "value": 0.4258641030224819,
+    "low": 0.4002236701650185,
+    "high": 0.4487556750908358,
+    "pairs": 5814,
+    "pages": 30
+   },
+   "habit score: sure spaces right beside a drawing": {
+    "value": 0.5073639883048789,
+    "low": 0.3037624303444209,
+    "high": 0.8324815637181275,
+    "pairs": 113,
+    "pages": 8
+   },
+   "do words by a drawing look like line-edge words (mean log2 odds, standard error, words)": {
+    "end: line-last words": [
+     0.691,
+     0.067,
+     990
+    ],
+    "end: words before a drawing": [
+     -0.127,
+     0.138,
+     80
+    ],
+    "end: middle words": [
+     -0.255,
+     0.005,
+     7182
+    ],
+    "start: line-first words": [
+     1.339,
+     0.061,
+     990
+    ],
+    "start: words after a drawing": [
+     -0.391,
+     0.277,
+     80
+    ],
+    "start: middle words": [
+     -1.285,
+     0.023,
+     7182
+    ]
+   }
+  },
+  "5 what else": {
+   "nothing held still (whole language re-dealt)": [
+    0.2532,
+    0.2271,
+    0.2793
+   ],
+   "page held still": [
+    0.2512,
+    0.2262,
+    0.2761
+   ],
+   "page and place from the line start held still": [
+    0.2486,
+    0.2223,
+    0.2749
+   ],
+   "page and place from the line end held still": [
+    0.2498,
+    0.2247,
+    0.2749
+   ],
+   "line held still": [
+    0.2414,
+    0.2144,
+    0.2684
+   ],
+   "section balneological (2443 pairs)": [
+    0.2458,
+    0.1902,
+    0.3015
+   ],
+   "section herbal (988 pairs)": [
+    0.2586,
+    0.1722,
+    0.345
+   ],
+   "section stars (4283 pairs)": [
+    0.2648,
+    0.2341,
+    0.2955
+   ],
+   "scribe 2 (4062 pairs)": [
+    0.2388,
+    0.1995,
+    0.2782
+   ],
+   "scribe 3 (4166 pairs)": [
+    0.2668,
+    0.2342,
+    0.2995
+   ],
+   "first half of the pages, in book order": [
+    0.2701,
+    0.2184,
+    0.3218
+   ],
+   "second half of the pages, in book order": [
+    0.2444,
+    0.214,
+    0.2749
+   ]
+  },
+  "4 choosing or changing": {
+   "book": {
+    "second word: rest after the first sign": [
+     0.0522,
+     0.0304,
+     0.0741
+    ],
+    "second word: its last two signs": [
+     0.0165,
+     0.0063,
+     0.0266
+    ],
+    "second word: whole word": [
+     0.0359,
+     0.0138,
+     0.0579
+    ],
+    "first word: rest before the last sign": [
+     0.0811,
+     0.0538,
+     0.1083
+    ],
+    "first word: its first two signs": [
+     0.0699,
+     0.0496,
+     0.0902
+    ],
+    "first word: whole word": [
+     0.0788,
+     0.0515,
+     0.106
+    ]
+   },
+   "planted: none": {
+    "strength": 0.0,
+    "tie": [
+     0.0005,
+     -0.0034,
+     0.0036
+    ],
+    "second word: rest after the first sign": [
+     -0.0017,
+     -0.01,
+     0.0045
+    ],
+    "second word: its last two signs": [
+     0.002,
+     -0.0038,
+     0.0079
+    ],
+    "second word: whole word": [
+     -0.0012,
+     -0.0074,
+     0.0057
+    ],
+    "first word: rest before the last sign": [
+     -0.0001,
+     -0.0119,
+     0.0089
+    ],
+    "first word: its first two signs": [
+     -0.001,
+     -0.005,
+     0.0024
+    ],
+    "first word: whole word": [
+     -0.0007,
+     -0.0131,
+     0.0117
+    ]
+   },
+   "planted: choose": {
+    "strength": 1.016,
+    "tie": [
+     0.26,
+     0.2475,
+     0.2778
+    ],
+    "second word: rest after the first sign": [
+     -0.0013,
+     -0.0131,
+     0.0129
+    ],
+    "second word: its last two signs": [
+     -0.0005,
+     -0.0055,
+     0.0047
+    ],
+    "second word: whole word": [
+     -0.0035,
+     -0.0119,
+     0.0095
+    ],
+    "first word: rest before the last sign": [
+     -0.0025,
+     -0.0164,
+     0.0171
+    ],
+    "first word: its first two signs": [
+     -0.0021,
+     -0.0062,
+     0.0031
+    ],
+    "first word: whole word": [
+     -0.0022,
+     -0.0167,
+     0.014
+    ]
+   },
+   "planted: change first": {
+    "strength": 0.98,
+    "tie": [
+     0.2604,
+     0.2445,
+     0.2702
+    ],
+    "second word: rest after the first sign": [
+     -0.0005,
+     -0.007,
+     0.0109
+    ],
+    "second word: its last two signs": [
+     -0.0005,
+     -0.007,
+     0.0077
+    ],
+    "second word: whole word": [
+     0.0,
+     -0.0144,
+     0.0142
+    ],
+    "first word: rest before the last sign": [
+     0.0026,
+     -0.005,
+     0.0156
+    ],
+    "first word: its first two signs": [
+     -0.0004,
+     -0.0048,
+     0.0038
+    ],
+    "first word: whole word": [
+     0.003,
+     -0.0066,
+     0.0155
+    ]
+   },
+   "planted: change last": {
+    "strength": 0.973,
+    "tie": [
+     0.2459,
+     0.2342,
+     0.2591
+    ],
+    "second word: rest after the first sign": [
+     -0.0012,
+     -0.0083,
+     0.0131
+    ],
+    "second word: its last two signs": [
+     -0.002,
+     -0.0065,
+     0.0016
+    ],
+    "second word: whole word": [
+     -0.0017,
+     -0.0115,
+     0.0061
+    ],
+    "first word: rest before the last sign": [
+     0.0013,
+     -0.0071,
+     0.0228
+    ],
+    "first word: its first two signs": [
+     -0.001,
+     -0.0082,
+     0.0061
+    ],
+    "first word: whole word": [
+     -0.0004,
+     -0.0118,
+     0.0175
+    ]
+   }
+  }
+ },
+ "A": {
+  "counts": {
+   "pages": 40,
+   "words": 3308,
+   "pairs inside lines": 2678
+  },
+  "tie": [
+   0.1442,
+   0.112,
+   0.1765
+  ],
+  "1 which pairs": {
+   "total bits": 0.1444,
+   "top cells": [
+    {
+     "last": "y",
+     "first": "k",
+     "bits": 0.0305,
+     "share": 0.2112,
+     "running share": 0.2112,
+     "seen": 93,
+     "expected": 48
+    },
+    {
+     "last": "y",
+     "first": "q",
+     "bits": 0.0266,
+     "share": 0.1845,
+     "running share": 0.3957,
+     "seen": 130,
+     "expected": 89
+    },
+    {
+     "last": "o",
+     "first": "r",
+     "bits": 0.0264,
+     "share": 0.1831,
+     "running share": 0.5789,
+     "seen": 21,
+     "expected": 2
+    },
+    {
+     "last": "r",
+     "first": "ch",
+     "bits": 0.0232,
+     "share": 0.1609,
+     "running share": 0.7398,
+     "seen": 145,
+     "expected": 108
+    },
+    {
+     "last": "l",
+     "first": "d",
+     "bits": 0.0218,
+     "share": 0.1511,
+     "running share": 0.8909,
+     "seen": 100,
+     "expected": 69
+    },
+    {
+     "last": "s",
+     "first": "a",
+     "bits": 0.0171,
+     "share": 0.1185,
+     "running share": 1.0094,
+     "seen": 18,
+     "expected": 3
+    },
+    {
+     "last": "o",
+     "first": "l",
+     "bits": 0.017,
+     "share": 0.1177,
+     "running share": 1.1271,
+     "seen": 15,
+     "expected": 2
+    },
+    {
+     "last": "o",
+     "first": "k",
+     "bits": 0.014,
+     "share": 0.0971,
+     "running share": 1.2242,
+     "seen": 29,
+     "expected": 11
+    },
+    {
+     "last": "r",
+     "first": "o",
+     "bits": 0.0119,
+     "share": 0.0825,
+     "running share": 1.3067,
+     "seen": 87,
+     "expected": 63
+    },
+    {
+     "last": "y",
+     "first": "t",
+     "bits": 0.0115,
+     "share": 0.0798,
+     "running share": 1.3865,
+     "seen": 41,
+     "expected": 23
+    },
+    {
+     "last": "l",
+     "first": "ch",
+     "bits": 0.0113,
+     "share": 0.0785,
+     "running share": 1.465,
+     "seen": 147,
+     "expected": 128
+    },
+    {
+     "last": "y",
+     "first": "d",
+     "bits": 0.0094,
+     "share": 0.0649,
+     "running share": 1.5299,
+     "seen": 138,
+     "expected": 117
+    }
+   ],
+   "cells above zero": 39,
+   "sum of plus cells": 0.355,
+   "sum of minus cells": -0.2106,
+   "most avoided": [
+    {
+     "last": "y",
+     "first": "ch",
+     "bits": -0.0275,
+     "seen": 160,
+     "expected": 216
+    },
+    {
+     "last": "y",
+     "first": "sh",
+     "bits": -0.0115,
+     "seen": 61,
+     "expected": 84
+    },
+    {
+     "last": "y",
+     "first": "o",
+     "bits": -0.0091,
+     "seen": 102,
+     "expected": 127
+    },
+    {
+     "last": "o",
+     "first": "ch",
+     "bits": -0.009,
+     "seen": 27,
+     "expected": 47
+    },
+    {
+     "last": "r",
+     "first": "d",
+     "bits": -0.0077,
+     "seen": 39,
+     "expected": 59
+    },
+    {
+     "last": "r",
+     "first": "q",
+     "bits": -0.0071,
+     "seen": 27,
+     "expected": 44
+    }
+   ],
+   "habit axes": {
+    "real": [
+     0.173,
+     0.0843,
+     0.0355,
+     0.0129,
+     0.009,
+     0.0052,
+     0.0024,
+     0.0015
+    ],
+    "shuffle mean": [
+     0.0155,
+     0.0109,
+     0.0081,
+     0.006,
+     0.0042,
+     0.0028,
+     0.0017,
+     0.0009
+    ],
+    "shuffle 97.5% of the largest": 0.0219,
+    "axes above the shuffle": 3,
+    "share of axis 1": 0.5753,
+    "share of axes 1-2": 0.8563,
+    "share of axes 1-3": 0.9171
+   },
+   "axis 1 last signs": [
+    [
+     "o",
+     -0.82
+    ],
+    [
+     "y",
+     -0.25
+    ],
+    [
+     "n",
+     0.2
+    ],
+    [
+     "s",
+     0.27
+    ],
+    [
+     "r",
+     0.34
+    ]
+   ],
+   "axis 1 first signs": [
+    [
+     "r",
+     -0.57
+    ],
+    [
+     "k",
+     -0.46
+    ],
+    [
+     "l",
+     -0.45
+    ],
+    [
+     "t",
+     -0.21
+    ],
+    [
+     "s",
+     -0.15
+    ],
+    [
+     "sh",
+     0.16
+    ],
+    [
+     "a",
+     0.18
+    ],
+    [
+     "o",
+     0.2
+    ],
+    [
+     "ch",
+     0.25
+    ]
+   ],
+   "axis 2 last signs": [
+    [
+     "y",
+     -0.61
+    ],
+    [
+     "r",
+     0.3
+    ],
+    [
+     "o",
+     0.49
+    ],
+    [
+     "s",
+     0.5
+    ]
+   ],
+   "axis 2 first signs": [
+    [
+     "d",
+     -0.33
+    ],
+    [
+     "q",
+     -0.32
+    ],
+    [
+     "k",
+     -0.26
+    ],
+    [
+     "t",
+     -0.22
+    ],
+    [
+     "ch",
+     0.16
+    ],
+    [
+     "sh",
+     0.16
+    ],
+    [
+     "l",
+     0.3
+    ],
+    [
+     "r",
+     0.47
+    ],
+    [
+     "a",
+     0.53
+    ]
+   ],
+   "axis 3 last signs": [
+    [
+     "d",
+     -0.55
+    ],
+    [
+     "s",
+     -0.48
+    ],
+    [
+     "y",
+     -0.35
+    ],
+    [
+     "m",
+     -0.2
+    ],
+    [
+     "r",
+     0.24
+    ],
+    [
+     "n",
+     0.27
+    ],
+    [
+     "l",
+     0.39
+    ]
+   ],
+   "axis 3 first signs": [
+    [
+     "a",
+     -0.68
+    ],
+    [
+     "q",
+     -0.33
+    ],
+    [
+     "k",
+     -0.3
+    ],
+    [
+     "y",
+     -0.21
+    ],
+    [
+     "t",
+     -0.18
+    ],
+    [
+     "o",
+     0.17
+    ],
+    [
+     "d",
+     0.2
+    ],
+    [
+     "r",
+     0.22
+    ],
+    [
+     "ch",
+     0.3
+    ]
+   ],
+   "one two-way split": [
+    0.0538,
+    0.0388,
+    0.0687
+   ],
+   "leave one sign out": [
+    {
+     "side": "last",
+     "sign": "o",
+     "tie left": 0.1034,
+     "pairs left": 0.9272
+    },
+    {
+     "side": "first",
+     "sign": "k",
+     "tie left": 0.1083,
+     "pairs left": 0.9459
+    },
+    {
+     "side": "last",
+     "sign": "s",
+     "tie left": 0.1301,
+     "pairs left": 0.95
+    },
+    {
+     "side": "last",
+     "sign": "r",
+     "tie left": 0.1382,
+     "pairs left": 0.8338
+    },
+    {
+     "side": "first",
+     "sign": "y",
+     "tie left": 0.1468,
+     "pairs left": 0.9593
+    },
+    {
+     "side": "first",
+     "sign": "s",
+     "tie left": 0.1474,
+     "pairs left": 0.9563
+    },
+    {
+     "side": "first",
+     "sign": "cth",
+     "tie left": 0.1483,
+     "pairs left": 0.9571
+    },
+    {
+     "side": "last",
+     "sign": "y",
+     "tie left": 0.1488,
+     "pairs left": 0.6673
+    },
+    {
+     "side": "first",
+     "sign": "d",
+     "tie left": 0.1493,
+     "pairs left": 0.8682
+    },
+    {
+     "side": "last",
+     "sign": "n",
+     "tie left": 0.1499,
+     "pairs left": 0.8727
+    },
+    {
+     "side": "first",
+     "sign": "q",
+     "tie left": 0.15,
+     "pairs left": 0.9003
+    },
+    {
+     "side": "first",
+     "sign": "sh",
+     "tie left": 0.1546,
+     "pairs left": 0.9063
+    },
+    {
+     "side": "last",
+     "sign": "l",
+     "tie left": 0.1613,
+     "pairs left": 0.8032
+    },
+    {
+     "side": "first",
+     "sign": "o",
+     "tie left": 0.1626,
+     "pairs left": 0.8574
+    },
+    {
+     "side": "first",
+     "sign": "ch",
+     "tie left": 0.169,
+     "pairs left": 0.758
+    }
+   ],
+   "drop the heaviest signs one after another": [
+    {
+     "dropped": "last sign o",
+     "tie left": [
+      0.1043,
+      0.0758,
+      0.1327
+     ],
+     "pairs left": 0.9272
+    },
+    {
+     "dropped": "last sign y",
+     "tie left": [
+      0.0617,
+      0.03,
+      0.0934
+     ],
+     "pairs left": 0.5945
+    },
+    {
+     "dropped": "first sign k",
+     "tie left": [
+      0.0531,
+      0.0247,
+      0.0815
+     ],
+     "pairs left": 0.5859
+    },
+    {
+     "dropped": "last sign l",
+     "tie left": [
+      0.0349,
+      -0.0143,
+      0.084
+     ],
+     "pairs left": 0.3936
+    },
+    {
+     "dropped": "last sign s",
+     "tie left": [
+      0.0268,
+      -0.0157,
+      0.0693
+     ],
+     "pairs left": 0.3435
+    }
+   ],
+   "tie with all signs": 0.1441
+  },
+  "2 what carries it": {
+   "last1 of the first word with the first sign of the second": [
+    0.1442,
+    0.112,
+    0.1765
+   ],
+   "pen of the first word with the first sign of the second": [
+    0.1211,
+    0.0911,
+    0.1512
+   ],
+   "last2 of the first word with the first sign of the second": [
+    0.1946,
+    0.1499,
+    0.2392
+   ],
+   "last3 of the first word with the first sign of the second": [
+    0.1746,
+    0.1189,
+    0.2302
+   ],
+   "len of the first word with the first sign of the second": [
+    0.0453,
+    0.024,
+    0.0666
+   ],
+   "word of the first word with the first sign of the second": [
+    0.0999,
+    0.0431,
+    0.1567
+   ],
+   "extra beyond the last sign: pen": [
+    0.0366,
+    0.0181,
+    0.055
+   ],
+   "extra beyond the last sign: last2": [
+    0.0489,
+    0.0248,
+    0.073
+   ],
+   "extra beyond the last sign: last3": [
+    0.0485,
+    0.0138,
+    0.0833
+   ],
+   "extra beyond the last sign: len": [
+    0.0245,
+    0.0054,
+    0.0437
+   ],
+   "extra beyond the last sign: word": [
+    0.0327,
+    -0.01,
+    0.0754
+   ],
+   "last sign of the first word with second of the second": [
+    0.0754,
+    0.0496,
+    0.1012
+   ],
+   "last sign of the first word with first2 of the second": [
+    0.1737,
+    0.1328,
+    0.2147
+   ],
+   "last sign of the first word with first3 of the second": [
+    0.1505,
+    0.0918,
+    0.2091
+   ],
+   "last sign of the first word with len of the second": [
+    0.0271,
+    0.0093,
+    0.0449
+   ],
+   "last sign of the first word with word of the second": [
+    0.1137,
+    0.0616,
+    0.1658
+   ],
+   "extra beyond the first sign: second": [
+    0.0264,
+    0.0075,
+    0.0453
+   ],
+   "extra beyond the first sign: first2": [
+    0.0351,
+    0.0075,
+    0.0626
+   ],
+   "extra beyond the first sign: first3": [
+    0.0395,
+    -0.0091,
+    0.0881
+   ],
+   "extra beyond the first sign: len": [
+    0.0154,
+    -0.0011,
+    0.0319
+   ],
+   "extra beyond the first sign: word": [
+    0.0397,
+    -0.0042,
+    0.0837
+   ],
+   "last sign with last sign (as M7)": [
+    0.0145,
+    -0.0114,
+    0.0403
+   ],
+   "first sign with first sign": [
+    0.0432,
+    0.0189,
+    0.0675
+   ],
+   "2 words away: last sign with first sign": [
+    -0.0097,
+    -0.0285,
+    0.0091
+   ],
+   "2 words away: pairs": 2090,
+   "3 words away: last sign with first sign": [
+    -0.0098,
+    -0.0406,
+    0.021
+   ],
+   "3 words away: pairs": 1572,
+   "2 words away, holding the middle word's last sign still": [
+    -0.0064,
+    -0.0281,
+    0.0153
+   ],
+   "2 words away, holding the middle word's first sign still": [
+    -0.0062,
+    -0.0265,
+    0.0141
+   ]
+  },
+  "3 which gaps": {
+   "pairs": {
+    "sure space": 2446,
+    "unsure space": 232,
+    "drawing": 164,
+    "line end": 390
+   },
+   "habit score across: unsure space": {
+    "value": 0.7390649163954157,
+    "low": 0.5943464900799942,
+    "high": 0.8773597974859252,
+    "pairs": 232,
+    "pages": 40
+   },
+   "habit score across: sure space (other pages' table)": {
+    "value": 0.18992866290762234,
+    "low": 0.1643520704571669,
+    "high": 0.21728605463265438,
+    "pairs": 2446,
+    "pages": 40
+   },
+   "habit score across: drawing": {
+    "value": 0.037674470202531514,
+    "low": -0.06581170892788317,
+    "high": 0.12179663643601855,
+    "pairs": 164,
+    "pages": 29
+   },
+   "habit score across: line end": {
+    "value": 0.029758579480715943,
+    "low": -0.04976346463405915,
+    "high": 0.09330456746003013,
+    "pairs": 390,
+    "pages": 40
+   },
+   "plain tie across: sure space": [
+    0.0914,
+    0.0663,
+    0.1165
+   ],
+   "plain tie across: unsure space": [
+    0.5118,
+    0.3508,
+    0.6728
+   ],
+   "plain tie across: drawing": [
+    0.0146,
+    -0.1332,
+    0.1624
+   ],
+   "plain tie across: line end": [
+    -0.0103,
+    -0.0723,
+    0.0517
+   ],
+   "habit score: sure spaces in lines with a drawing": {
+    "value": 0.22660509273519117,
+    "low": 0.16093330182383686,
+    "high": 0.2964975069741684,
+    "pairs": 734,
+    "pages": 29
+   },
+   "habit score: first pair of a line": {
+    "value": 0.23366497710588635,
+    "low": 0.1826675630816072,
+    "high": 0.2833512445515161,
+    "pairs": 428,
+    "pages": 40
+   },
+   "habit score: last pair of a line": {
+    "value": 0.21233727993832358,
+    "low": 0.13628371287621246,
+    "high": 0.27257224625466175,
+    "pairs": 386,
+    "pages": 40
+   },
+   "habit score: pairs in the middle": {
+    "value": 0.17051517557599047,
+    "low": 0.13132648907813965,
+    "high": 0.2072127672296238,
+    "pairs": 1640,
+    "pages": 40
+   },
+   "habit score: sure spaces right beside a drawing": {
+    "value": 0.2482372589526698,
+    "low": 0.13599949097635552,
+    "high": 0.3410991620381731,
+    "pairs": 238,
+    "pages": 29
+   },
+   "do words by a drawing look like line-edge words (mean log2 odds, standard error, words)": {
+    "end: line-last words": [
+     0.484,
+     0.064,
+     466
+    ],
+    "end: words before a drawing": [
+     0.021,
+     0.072,
+     164
+    ],
+    "end: middle words": [
+     -0.385,
+     0.02,
+     2090
+    ],
+    "start: line-first words": [
+     0.65,
+     0.057,
+     466
+    ],
+    "start: words after a drawing": [
+     0.087,
+     0.105,
+     164
+    ],
+    "start: middle words": [
+     -0.769,
+     0.036,
+     2090
+    ]
+   }
+  },
+  "5 what else": {
+   "nothing held still (whole language re-dealt)": [
+    0.1495,
+    0.1164,
+    0.1826
+   ],
+   "page held still": [
+    0.1442,
+    0.112,
+    0.1765
+   ],
+   "page and place from the line start held still": [
+    0.1391,
+    0.1062,
+    0.172
+   ],
+   "page and place from the line end held still": [
+    0.1434,
+    0.1094,
+    0.1775
+   ],
+   "line held still": [
+    0.1315,
+    0.0992,
+    0.1638
+   ],
+   "section herbal (2297 pairs)": [
+    0.1544,
+    0.1183,
+    0.1904
+   ],
+   "scribe 1 (2678 pairs)": [
+    0.1442,
+    0.112,
+    0.1765
+   ],
+   "first half of the pages, in book order": [
+    0.14,
+    0.0939,
+    0.1861
+   ],
+   "second half of the pages, in book order": [
+    0.1428,
+    0.094,
+    0.1916
+   ]
+  },
+  "4 choosing or changing": {
+   "book": {
+    "second word: rest after the first sign": [
+     0.0336,
+     -0.0059,
+     0.073
+    ],
+    "second word: its last two signs": [
+     0.0065,
+     -0.02,
+     0.0329
+    ],
+    "second word: whole word": [
+     0.0397,
+     -0.0042,
+     0.0837
+    ],
+    "first word: rest before the last sign": [
+     0.0361,
+     -0.0137,
+     0.086
+    ],
+    "first word: its first two signs": [
+     0.0277,
+     -0.0068,
+     0.0622
+    ],
+    "first word: whole word": [
+     0.0327,
+     -0.01,
+     0.0754
+    ]
+   },
+   "planted: none": {
+    "strength": 0.0,
+    "tie": [
+     0.0002,
+     -0.0128,
+     0.0117
+    ],
+    "second word: rest after the first sign": [
+     0.0,
+     -0.0352,
+     0.0139
+    ],
+    "second word: its last two signs": [
+     0.0011,
+     -0.0057,
+     0.0079
+    ],
+    "second word: whole word": [
+     0.0008,
+     -0.0063,
+     0.0118
+    ],
+    "first word: rest before the last sign": [
+     -0.0072,
+     -0.0242,
+     0.0105
+    ],
+    "first word: its first two signs": [
+     -0.002,
+     -0.0165,
+     0.0085
+    ],
+    "first word: whole word": [
+     -0.01,
+     -0.0265,
+     0.006
+    ]
+   },
+   "planted: choose": {
+    "strength": 0.891,
+    "tie": [
+     0.1558,
+     0.1419,
+     0.1702
+    ],
+    "second word: rest after the first sign": [
+     -0.0001,
+     -0.0193,
+     0.0171
+    ],
+    "second word: its last two signs": [
+     -0.0,
+     -0.0096,
+     0.0062
+    ],
+    "second word: whole word": [
+     -0.0006,
+     -0.0148,
+     0.0152
+    ],
+    "first word: rest before the last sign": [
+     -0.0035,
+     -0.0281,
+     0.0282
+    ],
+    "first word: its first two signs": [
+     -0.0021,
+     -0.0117,
+     0.0147
+    ],
+    "first word: whole word": [
+     -0.0033,
+     -0.0316,
+     0.0261
+    ]
+   },
+   "planted: change first": {
+    "strength": 0.887,
+    "tie": [
+     0.1543,
+     0.1365,
+     0.1711
+    ],
+    "second word: rest after the first sign": [
+     -0.0033,
+     -0.0276,
+     0.0194
+    ],
+    "second word: its last two signs": [
+     -0.003,
+     -0.0126,
+     0.0051
+    ],
+    "second word: whole word": [
+     0.0025,
+     -0.0178,
+     0.0212
+    ],
+    "first word: rest before the last sign": [
+     -0.0062,
+     -0.0364,
+     0.0114
+    ],
+    "first word: its first two signs": [
+     -0.0051,
+     -0.0258,
+     0.0115
+    ],
+    "first word: whole word": [
+     -0.0086,
+     -0.0283,
+     0.0011
+    ]
+   },
+   "planted: change last": {
+    "strength": 0.91,
+    "tie": [
+     0.1484,
+     0.1232,
+     0.1738
+    ],
+    "second word: rest after the first sign": [
+     -0.0048,
+     -0.0234,
+     0.0272
+    ],
+    "second word: its last two signs": [
+     -0.0024,
+     -0.0193,
+     0.0204
+    ],
+    "second word: whole word": [
+     -0.0014,
+     -0.0185,
+     0.0191
+    ],
+    "first word: rest before the last sign": [
+     -0.0059,
+     -0.0203,
+     0.0124
+    ],
+    "first word: its first two signs": [
+     -0.0079,
+     -0.0195,
+     0.0084
+    ],
+    "first word: whole word": [
+     -0.0024,
+     -0.0123,
+     0.0042
+    ]
+   }
+  }
+ }
+}

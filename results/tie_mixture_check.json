@@ -1,0 +1,1360 @@
+{
+ "B": {
+  "y then q": {
+   "pairs seen": 1219,
+   "put in front": {
+    "book": [
+     0.02,
+     0.0,
+     0.1
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.03,
+     0.0,
+     0.05
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.36,
+     0.32,
+     0.4
+    ],
+    "share of fitting words that had to be changed": 0.16
+   },
+   "put in front of its usual follower": {
+    "book": [
+     0.27,
+     0.22,
+     0.46
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.25,
+     0.19,
+     0.31
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.4,
+     0.36,
+     0.45
+    ],
+    "share of fitting words that had to be changed": 0.6
+   },
+   "first sign swapped": {
+    "book": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.01,
+     0.0,
+     0.02
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.41,
+     0.38,
+     0.43
+    ],
+    "share of fitting words that had to be changed": 0.16
+   },
+   "first sign dropped": {
+    "book": [
+     0.0,
+     0.0,
+     0.03
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.01,
+     0.0,
+     0.04
+    ],
+    "share of fitting words that had to be changed": 1.0
+   }
+  },
+  "r then a": {
+   "pairs seen": 271,
+   "put in front": {
+    "book": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.64,
+     0.59,
+     0.7
+    ],
+    "share of fitting words that had to be changed": 0.18
+   },
+   "put in front of its usual follower": {
+    "book": [
+     0.02,
+     0.0,
+     0.09
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.01,
+     0.0,
+     0.1
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "share of fitting words that had to be changed": 1.0
+   },
+   "first sign swapped": {
+    "book": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.68,
+     0.62,
+     0.73
+    ],
+    "share of fitting words that had to be changed": 0.18
+   },
+   "first sign dropped": {
+    "book": [
+     0.57,
+     0.39,
+     0.89
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.69,
+     0.55,
+     0.8
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.76,
+     0.67,
+     0.87
+    ],
+    "share of fitting words that had to be changed": 1.0
+   }
+  },
+  "n then ch": {
+   "pairs seen": 405,
+   "put in front": {
+    "book": [
+     0.0,
+     0.0,
+     0.06
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.02,
+     0.0,
+     0.08
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.44,
+     0.36,
+     0.5
+    ],
+    "share of fitting words that had to be changed": 0.17
+   },
+   "put in front of its usual follower": {
+    "book": [
+     0.01,
+     0.0,
+     0.03
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.01,
+     0.0,
+     0.01
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.01,
+     0.0,
+     0.04
+    ],
+    "share of fitting words that had to be changed": 1.0
+   },
+   "first sign swapped": {
+    "book": [
+     0.05,
+     0.04,
+     0.15
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.06,
+     0.01,
+     0.1
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.51,
+     0.41,
+     0.57
+    ],
+    "share of fitting words that had to be changed": 0.17
+   },
+   "first sign dropped": {
+    "book": [
+     0.1,
+     0.01,
+     0.28
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.25,
+     0.09,
+     0.39
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.33,
+     0.23,
+     0.43
+    ],
+    "share of fitting words that had to be changed": 1.0
+   }
+  },
+  "n then o": {
+   "pairs seen": 446,
+   "put in front": {
+    "book": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.27,
+     0.22,
+     0.32
+    ],
+    "share of fitting words that had to be changed": 0.14
+   },
+   "put in front of its usual follower": {
+    "book": [
+     0.06,
+     0.02,
+     0.14
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.05,
+     0.02,
+     0.11
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.04,
+     0.01,
+     0.07
+    ],
+    "share of fitting words that had to be changed": 1.0
+   },
+   "first sign swapped": {
+    "book": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.34,
+     0.28,
+     0.37
+    ],
+    "share of fitting words that had to be changed": 0.14
+   },
+   "first sign dropped": {
+    "book": [
+     0.44,
+     0.31,
+     0.66
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.42,
+     0.37,
+     0.48
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.54,
+     0.43,
+     0.63
+    ],
+    "share of fitting words that had to be changed": 0.43
+   }
+  },
+  "l then k": {
+   "pairs seen": 109,
+   "put in front": {
+    "book": [
+     0.0,
+     0.0,
+     0.08
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.03,
+     0.0,
+     0.12
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.68,
+     0.57,
+     0.81
+    ],
+    "share of fitting words that had to be changed": 0.06
+   },
+   "put in front of its usual follower": {
+    "book": [
+     0.0,
+     0.0,
+     0.11
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.01,
+     0.0,
+     0.03
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.02,
+     0.0,
+     0.05
+    ],
+    "share of fitting words that had to be changed": 1.0
+   },
+   "first sign swapped": {
+    "book": [
+     0.04,
+     0.0,
+     0.15
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.1,
+     0.05,
+     0.19
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.71,
+     0.6,
+     0.84
+    ],
+    "share of fitting words that had to be changed": 0.06
+   },
+   "first sign dropped": {
+    "book": [
+     1.0,
+     0.79,
+     1.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.93,
+     0.86,
+     1.0
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.87,
+     0.74,
+     0.96
+    ],
+    "share of fitting words that had to be changed": 0.6
+   }
+  }
+ },
+ "B first word changed (text read backwards)": {
+  "q then y": {
+   "pairs seen": 1219,
+   "put in front": {
+    "book": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.36,
+     0.32,
+     0.39
+    ],
+    "share of fitting words that had to be changed": 0.62
+   },
+   "put in front of its usual follower": {
+    "book": [
+     0.06,
+     0.02,
+     0.11
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.02,
+     0.0,
+     0.04
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.01,
+     0.0,
+     0.03
+    ],
+    "share of fitting words that had to be changed": 1.0
+   },
+   "first sign swapped": {
+    "book": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.42,
+     0.38,
+     0.45
+    ],
+    "share of fitting words that had to be changed": 0.62
+   },
+   "first sign dropped": {
+    "book": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.01,
+     0.0,
+     0.01
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.01,
+     0.0,
+     0.01
+    ],
+    "share of fitting words that had to be changed": 1.0
+   }
+  },
+  "a then r": {
+   "pairs seen": 271,
+   "put in front": {
+    "book": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.69,
+     0.63,
+     0.75
+    ],
+    "share of fitting words that had to be changed": 0.46
+   },
+   "put in front of its usual follower": {
+    "book": [
+     0.06,
+     0.0,
+     0.13
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.02,
+     0.0,
+     0.07
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.04,
+     0.0,
+     0.16
+    ],
+    "share of fitting words that had to be changed": 1.0
+   },
+   "first sign swapped": {
+    "book": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.69,
+     0.62,
+     0.74
+    ],
+    "share of fitting words that had to be changed": 0.46
+   },
+   "first sign dropped": {
+    "book": [
+     0.19,
+     0.0,
+     0.34
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.1,
+     0.0,
+     0.17
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.07,
+     0.0,
+     0.2
+    ],
+    "share of fitting words that had to be changed": 1.0
+   }
+  },
+  "ch then n": {
+   "pairs seen": 405,
+   "put in front": {
+    "book": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.43,
+     0.38,
+     0.47
+    ],
+    "share of fitting words that had to be changed": 0.18
+   },
+   "put in front of its usual follower": {
+    "book": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "share of fitting words that had to be changed": 1.0
+   },
+   "first sign swapped": {
+    "book": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.45,
+     0.41,
+     0.48
+    ],
+    "share of fitting words that had to be changed": 0.18
+   },
+   "first sign dropped": {
+    "book": [
+     NaN,
+     NaN,
+     NaN
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.01,
+     0.0,
+     0.03
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.01,
+     0.0,
+     0.02
+    ],
+    "share of fitting words that had to be changed": 1.0
+   }
+  },
+  "o then n": {
+   "pairs seen": 446,
+   "put in front": {
+    "book": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.26,
+     0.21,
+     0.31
+    ],
+    "share of fitting words that had to be changed": 0.09
+   },
+   "put in front of its usual follower": {
+    "book": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "share of fitting words that had to be changed": 1.0
+   },
+   "first sign swapped": {
+    "book": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.29,
+     0.24,
+     0.35
+    ],
+    "share of fitting words that had to be changed": 0.09
+   },
+   "first sign dropped": {
+    "book": [
+     NaN,
+     NaN,
+     NaN
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.01,
+     0.0,
+     0.02
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "share of fitting words that had to be changed": 1.0
+   }
+  },
+  "k then l": {
+   "pairs seen": 109,
+   "put in front": {
+    "book": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.62,
+     0.49,
+     0.72
+    ],
+    "share of fitting words that had to be changed": 0.35
+   },
+   "put in front of its usual follower": {
+    "book": [
+     0.19,
+     0.0,
+     0.44
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.04,
+     0.0,
+     0.11
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.15,
+     0.0,
+     0.36
+    ],
+    "share of fitting words that had to be changed": 1.0
+   },
+   "first sign swapped": {
+    "book": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.01
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.63,
+     0.55,
+     0.78
+    ],
+    "share of fitting words that had to be changed": 0.35
+   },
+   "first sign dropped": {
+    "book": [
+     0.28,
+     0.0,
+     0.49
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.18,
+     0.05,
+     0.29
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.18,
+     0.0,
+     0.8
+    ],
+    "share of fitting words that had to be changed": 1.0
+   }
+  }
+ },
+ "A": {
+  "r then a": {
+   "pairs seen": 14,
+   "put in front": {
+    "book": [
+     NaN,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     NaN,
+     NaN,
+     NaN
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     NaN,
+     NaN,
+     NaN
+    ],
+    "share of fitting words that had to be changed": 0.02
+   },
+   "put in front of its usual follower": {
+    "book": [
+     NaN,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     NaN,
+     NaN,
+     NaN
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     NaN,
+     NaN,
+     NaN
+    ],
+    "share of fitting words that had to be changed": 1.0
+   },
+   "first sign swapped": {
+    "book": [
+     NaN,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     NaN,
+     NaN,
+     NaN
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     NaN,
+     NaN,
+     NaN
+    ],
+    "share of fitting words that had to be changed": 0.02
+   },
+   "first sign dropped": {
+    "book": [
+     NaN,
+     0.18,
+     1.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     NaN,
+     NaN,
+     NaN
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     NaN,
+     NaN,
+     NaN
+    ],
+    "share of fitting words that had to be changed": 0.17
+   }
+  },
+  "y then q": {
+   "pairs seen": 130,
+   "put in front": {
+    "book": [
+     0.07,
+     0.0,
+     0.35
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.04,
+     0.0,
+     0.11
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.31,
+     0.23,
+     0.46
+    ],
+    "share of fitting words that had to be changed": 0.04
+   },
+   "put in front of its usual follower": {
+    "book": [
+     0.45,
+     0.21,
+     0.71
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.38,
+     0.22,
+     0.44
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.42,
+     0.15,
+     0.56
+    ],
+    "share of fitting words that had to be changed": 0.27
+   },
+   "first sign swapped": {
+    "book": [
+     0.1,
+     0.0,
+     0.32
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.05,
+     0.0,
+     0.12
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.39,
+     0.25,
+     0.56
+    ],
+    "share of fitting words that had to be changed": 0.04
+   },
+   "first sign dropped": {
+    "book": [
+     NaN,
+     NaN,
+     NaN
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "share of fitting words that had to be changed": 1.0
+   }
+  },
+  "l then d": {
+   "pairs seen": 100,
+   "put in front": {
+    "book": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.16,
+     0.01,
+     0.23
+    ],
+    "share of fitting words that had to be changed": 0.08
+   },
+   "put in front of its usual follower": {
+    "book": [
+     0.0,
+     0.0,
+     0.31
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.2,
+     0.0,
+     0.42
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.15,
+     0.01,
+     0.24
+    ],
+    "share of fitting words that had to be changed": 1.0
+   },
+   "first sign swapped": {
+    "book": [
+     0.0,
+     0.0,
+     0.12
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.01,
+     0.0,
+     0.03
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.28,
+     0.0,
+     0.38
+    ],
+    "share of fitting words that had to be changed": 0.08
+   },
+   "first sign dropped": {
+    "book": [
+     0.19,
+     0.0,
+     0.6
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.27,
+     0.1,
+     0.41
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.2,
+     0.0,
+     0.48
+    ],
+    "share of fitting words that had to be changed": 1.0
+   }
+  },
+  "y then k": {
+   "pairs seen": 93,
+   "put in front": {
+    "book": [
+     0.31,
+     0.2,
+     0.64
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.35,
+     0.23,
+     0.54
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.38,
+     0.22,
+     0.51
+    ],
+    "share of fitting words that had to be changed": 0.04
+   },
+   "put in front of its usual follower": {
+    "book": [
+     0.22,
+     0.08,
+     0.51
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.34,
+     0.23,
+     0.54
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.47,
+     0.4,
+     0.58
+    ],
+    "share of fitting words that had to be changed": 0.17
+   },
+   "first sign swapped": {
+    "book": [
+     0.49,
+     0.37,
+     0.76
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.45,
+     0.33,
+     0.64
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.5,
+     0.43,
+     0.53
+    ],
+    "share of fitting words that had to be changed": 0.04
+   },
+   "first sign dropped": {
+    "book": [
+     0.66,
+     0.42,
+     0.88
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.78,
+     0.65,
+     0.94
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.66,
+     0.44,
+     0.85
+    ],
+    "share of fitting words that had to be changed": 0.54
+   }
+  }
+ },
+ "A first word changed (text read backwards)": {
+  "a then r": {
+   "pairs seen": 14,
+   "put in front": {
+    "book": [
+     NaN,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     NaN,
+     NaN,
+     NaN
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     NaN,
+     NaN,
+     NaN
+    ],
+    "share of fitting words that had to be changed": 0.13
+   },
+   "put in front of its usual follower": {
+    "book": [
+     NaN,
+     0.0,
+     0.36
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     NaN,
+     NaN,
+     NaN
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     NaN,
+     NaN,
+     NaN
+    ],
+    "share of fitting words that had to be changed": 0.96
+   },
+   "first sign swapped": {
+    "book": [
+     NaN,
+     0.0,
+     0.43
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     NaN,
+     NaN,
+     NaN
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     NaN,
+     NaN,
+     NaN
+    ],
+    "share of fitting words that had to be changed": 0.13
+   },
+   "first sign dropped": {
+    "book": [
+     NaN,
+     0.0,
+     0.23
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     NaN,
+     NaN,
+     NaN
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     NaN,
+     NaN,
+     NaN
+    ],
+    "share of fitting words that had to be changed": 1.0
+   }
+  },
+  "q then y": {
+   "pairs seen": 130,
+   "put in front": {
+    "book": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.23,
+     0.01,
+     0.43
+    ],
+    "share of fitting words that had to be changed": 0.19
+   },
+   "put in front of its usual follower": {
+    "book": [
+     0.0,
+     0.0,
+     0.02
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.02,
+     0.0,
+     0.04
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.02
+    ],
+    "share of fitting words that had to be changed": 1.0
+   },
+   "first sign swapped": {
+    "book": [
+     0.0,
+     0.0,
+     0.08
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.02,
+     0.0,
+     0.06
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.31,
+     0.16,
+     0.47
+    ],
+    "share of fitting words that had to be changed": 0.19
+   },
+   "first sign dropped": {
+    "book": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.02,
+     0.0,
+     0.05
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.01,
+     0.0,
+     0.05
+    ],
+    "share of fitting words that had to be changed": 1.0
+   }
+  },
+  "d then l": {
+   "pairs seen": 100,
+   "put in front": {
+    "book": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.24,
+     0.08,
+     0.36
+    ],
+    "share of fitting words that had to be changed": 0.11
+   },
+   "put in front of its usual follower": {
+    "book": [
+     0.15,
+     0.01,
+     0.4
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.12,
+     0.0,
+     0.27
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.26,
+     0.07,
+     0.42
+    ],
+    "share of fitting words that had to be changed": 1.0
+   },
+   "first sign swapped": {
+    "book": [
+     0.0,
+     0.0,
+     0.06
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.01,
+     0.0,
+     0.05
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.33,
+     0.22,
+     0.42
+    ],
+    "share of fitting words that had to be changed": 0.11
+   },
+   "first sign dropped": {
+    "book": [
+     0.0,
+     0.0,
+     0.09
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.05,
+     0.0,
+     0.12
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.11,
+     0.04,
+     0.19
+    ],
+    "share of fitting words that had to be changed": 1.0
+   }
+  },
+  "k then y": {
+   "pairs seen": 93,
+   "put in front": {
+    "book": [
+     0.02,
+     0.0,
+     0.09
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.01,
+     0.0,
+     0.03
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.38,
+     0.22,
+     0.51
+    ],
+    "share of fitting words that had to be changed": 0.44
+   },
+   "put in front of its usual follower": {
+    "book": [
+     0.0,
+     0.0,
+     0.09
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.01,
+     0.0,
+     0.05
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.01,
+     0.0,
+     0.02
+    ],
+    "share of fitting words that had to be changed": 1.0
+   },
+   "first sign swapped": {
+    "book": [
+     0.02,
+     0.0,
+     0.17
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.01,
+     0.0,
+     0.02
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.49,
+     0.36,
+     0.62
+    ],
+    "share of fitting words that had to be changed": 0.44
+   },
+   "first sign dropped": {
+    "book": [
+     0.09,
+     0.0,
+     0.21
+    ],
+    "if chosen (8 made texts): mean, low, high": [
+     0.03,
+     0.0,
+     0.06
+    ],
+    "if changed this way (8 made texts): mean, low, high": [
+     0.01,
+     0.0,
+     0.07
+    ],
+    "share of fitting words that had to be changed": 1.0
+   }
+  }
+ }
+}

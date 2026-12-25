@@ -1,0 +1,152 @@
+{
+ "seed": 20261224,
+ "unit": "leaf",
+ "explore": [
+  "f1",
+  "f2",
+  "f3",
+  "f4",
+  "f9",
+  "f10",
+  "f11",
+  "f14",
+  "f15",
+  "f23",
+  "f24",
+  "f25",
+  "f29",
+  "f33",
+  "f35",
+  "f37",
+  "f39",
+  "f41",
+  "f53",
+  "f57",
+  "f58",
+  "f66",
+  "f68",
+  "f71",
+  "f75",
+  "f79",
+  "f82",
+  "f85-86",
+  "f89",
+  "f93",
+  "f94",
+  "f95",
+  "f96",
+  "f101",
+  "f106",
+  "f108",
+  "f111",
+  "f112"
+ ],
+ "check": [
+  "f5",
+  "f7",
+  "f13",
+  "f16",
+  "f17",
+  "f20",
+  "f21",
+  "f22",
+  "f26",
+  "f27",
+  "f28",
+  "f30",
+  "f34",
+  "f38",
+  "f40",
+  "f43",
+  "f52",
+  "f54",
+  "f55",
+  "f56",
+  "f65",
+  "f67",
+  "f70",
+  "f73",
+  "f76",
+  "f77",
+  "f78",
+  "f81",
+  "f84",
+  "f87",
+  "f88",
+  "f90",
+  "f100",
+  "f103",
+  "f104",
+  "f107",
+  "f113",
+  "f115"
+ ],
+ "groups": [
+  {
+   "section": "balneological",
+   "language": "B",
+   "leaves": 7,
+   "explore": 3
+  },
+  {
+   "section": "herbal",
+   "language": "A",
+   "leaves": 34,
+   "explore": 17
+  },
+  {
+   "section": "herbal",
+   "language": "B",
+   "leaves": 11,
+   "explore": 6
+  },
+  {
+   "section": "herbal",
+   "language": "none",
+   "leaves": 1,
+   "explore": 0
+  },
+  {
+   "section": "pharmaceutical",
+   "language": "A",
+   "leaves": 4,
+   "explore": 2
+  },
+  {
+   "section": "sky",
+   "language": "B",
+   "leaves": 1,
+   "explore": 1
+  },
+  {
+   "section": "sky",
+   "language": "none",
+   "leaves": 5,
+   "explore": 2
+  },
+  {
+   "section": "stars",
+   "language": "A",
+   "leaves": 1,
+   "explore": 1
+  },
+  {
+   "section": "stars",
+   "language": "B",
+   "leaves": 9,
+   "explore": 4
+  },
+  {
+   "section": "text only",
+   "language": "A",
+   "leaves": 1,
+   "explore": 1
+  },
+  {
+   "section": "text only",
+   "language": "B",
+   "leaves": 2,
+   "explore": 1
+  }
+ ]
+}

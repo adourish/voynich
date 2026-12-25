@@ -1,0 +1,68 @@
+{
+ "B": {
+  "sure space": [
+   0.688,
+   0.603,
+   0.804
+  ],
+  "unsure space": [
+   1.895,
+   1.755,
+   2.034
+  ],
+  "drawing": [
+   0.078,
+   -0.543,
+   0.618
+  ],
+  "line end": [
+   -0.063,
+   -0.279,
+   0.139
+  ],
+  "inside-word liking of the main pairs (log2; above 0 = liked inside words)": {
+   "y then q": -4.53,
+   "r then a": 0.69,
+   "n then ch": -5.93,
+   "n then o": -4.93,
+   "l then k": 1.67,
+   "s then a": 2.32,
+   "o then l": 2.21,
+   "l then d": -0.91,
+   "y then k": -0.49
+  }
+ },
+ "A": {
+  "sure space": [
+   0.382,
+   0.271,
+   0.515
+  ],
+  "unsure space": [
+   1.407,
+   1.159,
+   1.646
+  ],
+  "drawing": [
+   0.436,
+   0.059,
+   0.777
+  ],
+  "line end": [
+   0.1,
+   -0.131,
+   0.308
+  ],
+  "inside-word liking of the main pairs (log2; above 0 = liked inside words)": {
+   "y then q": -4.91,
+   "r then a": -0.74,
+   "n then ch": -8.86,
+   "n then o": -4.76,
+   "l then k": -1.25,
+   "s then a": 1.03,
+   "o then l": 2.27,
+   "l then d": 0.42,
+   "y then k": 0.77
+  }
+ }
+}

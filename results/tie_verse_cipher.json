@@ -1,0 +1,330 @@
+{
+ "keys": [
+  {
+   "seed": 1,
+   "own lines": {
+    "inside": 0.0141,
+    "across": 0.0028
+   },
+   "arbitrary cuts": {
+    "inside": 0.0088,
+    "across": 0.0063
+   },
+   "scrambled": {
+    "inside": 0.0006,
+    "across": -0.0013
+   }
+  },
+  {
+   "seed": 2,
+   "own lines": {
+    "inside": 0.0058,
+    "across": 0.0008
+   },
+   "arbitrary cuts": {
+    "inside": 0.0025,
+    "across": 0.0015
+   },
+   "scrambled": {
+    "inside": 0.0006,
+    "across": 0.0002
+   }
+  },
+  {
+   "seed": 3,
+   "own lines": {
+    "inside": 0.01,
+    "across": -0.0002
+   },
+   "arbitrary cuts": {
+    "inside": 0.0067,
+    "across": 0.0048
+   },
+   "scrambled": {
+    "inside": 0.0,
+    "across": 0.0018
+   }
+  },
+  {
+   "seed": 4,
+   "own lines": {
+    "inside": 0.0084,
+    "across": 0.0003
+   },
+   "arbitrary cuts": {
+    "inside": 0.003,
+    "across": 0.0054
+   },
+   "scrambled": {
+    "inside": 0.0005,
+    "across": 0.0005
+   }
+  },
+  {
+   "seed": 5,
+   "own lines": {
+    "inside": 0.0108,
+    "across": 0.0011
+   },
+   "arbitrary cuts": {
+    "inside": 0.0068,
+    "across": 0.0046
+   },
+   "scrambled": {
+    "inside": -0.0001,
+    "across": 0.0001
+   }
+  },
+  {
+   "seed": 6,
+   "own lines": {
+    "inside": 0.0184,
+    "across": 0.0012
+   },
+   "arbitrary cuts": {
+    "inside": 0.0118,
+    "across": 0.0105
+   },
+   "scrambled": {
+    "inside": -0.0004,
+    "across": 0.0003
+   }
+  },
+  {
+   "seed": 7,
+   "own lines": {
+    "inside": 0.0129,
+    "across": 0.0003
+   },
+   "arbitrary cuts": {
+    "inside": 0.006,
+    "across": 0.009
+   },
+   "scrambled": {
+    "inside": 0.0006,
+    "across": 0.0025
+   }
+  },
+  {
+   "seed": 8,
+   "own lines": {
+    "inside": 0.0065,
+    "across": 0.0014
+   },
+   "arbitrary cuts": {
+    "inside": 0.0042,
+    "across": 0.0008
+   },
+   "scrambled": {
+    "inside": 0.0003,
+    "across": -0.0004
+   }
+  },
+  {
+   "seed": 9,
+   "own lines": {
+    "inside": 0.0099,
+    "across": 0.001
+   },
+   "arbitrary cuts": {
+    "inside": 0.005,
+    "across": 0.0062
+   },
+   "scrambled": {
+    "inside": 0.0011,
+    "across": 0.0018
+   }
+  },
+  {
+   "seed": 10,
+   "own lines": {
+    "inside": 0.012,
+    "across": 0.0008
+   },
+   "arbitrary cuts": {
+    "inside": 0.006,
+    "across": 0.0069
+   },
+   "scrambled": {
+    "inside": -0.0001,
+    "across": 0.0008
+   }
+  },
+  {
+   "seed": 11,
+   "own lines": {
+    "inside": 0.0112,
+    "across": 0.0009
+   },
+   "arbitrary cuts": {
+    "inside": 0.0067,
+    "across": 0.0068
+   },
+   "scrambled": {
+    "inside": -0.0002,
+    "across": -0.0014
+   }
+  },
+  {
+   "seed": 12,
+   "own lines": {
+    "inside": 0.0131,
+    "across": 0.0005
+   },
+   "arbitrary cuts": {
+    "inside": 0.0077,
+    "across": 0.0091
+   },
+   "scrambled": {
+    "inside": -0.0,
+    "across": -0.0008
+   }
+  },
+  {
+   "seed": 13,
+   "own lines": {
+    "inside": 0.0161,
+    "across": 0.0007
+   },
+   "arbitrary cuts": {
+    "inside": 0.007,
+    "across": 0.0113
+   },
+   "scrambled": {
+    "inside": -0.0001,
+    "across": -0.0002
+   }
+  },
+  {
+   "seed": 14,
+   "own lines": {
+    "inside": 0.0101,
+    "across": -0.0002
+   },
+   "arbitrary cuts": {
+    "inside": 0.0062,
+    "across": 0.0036
+   },
+   "scrambled": {
+    "inside": -0.0001,
+    "across": 0.0
+   }
+  },
+  {
+   "seed": 15,
+   "own lines": {
+    "inside": 0.0258,
+    "across": 0.0001
+   },
+   "arbitrary cuts": {
+    "inside": 0.0168,
+    "across": 0.0122
+   },
+   "scrambled": {
+    "inside": 0.001,
+    "across": -0.0005
+   }
+  },
+  {
+   "seed": 16,
+   "own lines": {
+    "inside": 0.0192,
+    "across": 0.0017
+   },
+   "arbitrary cuts": {
+    "inside": 0.0114,
+    "across": 0.0119
+   },
+   "scrambled": {
+    "inside": -0.0001,
+    "across": -0.0001
+   }
+  },
+  {
+   "seed": 17,
+   "own lines": {
+    "inside": 0.0149,
+    "across": 0.0005
+   },
+   "arbitrary cuts": {
+    "inside": 0.0088,
+    "across": 0.0056
+   },
+   "scrambled": {
+    "inside": -0.0007,
+    "across": -0.0011
+   }
+  },
+  {
+   "seed": 18,
+   "own lines": {
+    "inside": 0.0207,
+    "across": 0.0016
+   },
+   "arbitrary cuts": {
+    "inside": 0.0113,
+    "across": 0.0142
+   },
+   "scrambled": {
+    "inside": 0.0001,
+    "across": 0.0001
+   }
+  },
+  {
+   "seed": 19,
+   "own lines": {
+    "inside": 0.0259,
+    "across": 0.0006
+   },
+   "arbitrary cuts": {
+    "inside": 0.0152,
+    "across": 0.0138
+   },
+   "scrambled": {
+    "inside": -0.0003,
+    "across": -0.0011
+   }
+  },
+  {
+   "seed": 20,
+   "own lines": {
+    "inside": 0.0233,
+    "across": -0.0013
+   },
+   "arbitrary cuts": {
+    "inside": 0.013,
+    "across": 0.0146
+   },
+   "scrambled": {
+    "inside": 0.001,
+    "across": 0.0012
+   }
+  }
+ ],
+ "summary": {
+  "tie inside lines, own lines: middle, lowest, highest": [
+   0.013,
+   0.0058,
+   0.0259
+  ],
+  "leak share, own lines: middle, lowest, highest": [
+   0.054,
+   -0.056,
+   0.215
+  ],
+  "leak share, arbitrary cuts: middle, lowest, highest": [
+   0.961,
+   0.19,
+   1.8
+  ],
+  "keys where own lines leak less than arbitrary cuts": 19,
+  "scrambled: tie inside lines, middle and highest": [
+   0.0,
+   0.0011
+  ],
+  "scrambled: tie across line ends, middle and highest": [
+   0.0001,
+   0.0025
+  ]
+ }
+}

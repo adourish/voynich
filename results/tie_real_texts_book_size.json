@@ -1,0 +1,138 @@
+{
+ "latin_1753_plant_list, one entry a line": {
+  "lines": 1493,
+  "words": 9404,
+  "words per line": 6.3,
+  "pairs inside lines": 7911,
+  "line ends": 1456,
+  "tie inside lines": [
+   0.4882,
+   0.448,
+   0.5284
+  ],
+  "tie across line ends": [
+   0.2631,
+   0.1937,
+   0.3326
+  ],
+  "tie across line ends, pairs re-dealt over the whole text": [
+   0.2676,
+   0.2014,
+   0.3338
+  ],
+  "habit score across line ends": {
+   "value": -0.057884039219110416,
+   "low": -0.1731439205315473,
+   "high": 0.04468171192876907,
+   "pairs": 1456,
+   "pages": 37
+  },
+  "habit score inside lines (other blocks' table)": {
+   "value": 0.9647725320042267,
+   "low": 0.9345707905204992,
+   "high": 1.00164644576745,
+   "pairs": 7911,
+   "pages": 37
+  },
+  "beyond the edge sign": {
+   "second word: rest after the first sign": [
+    0.817,
+    0.7665,
+    0.8675
+   ],
+   "second word: its last two signs": [
+    0.7944,
+    0.7464,
+    0.8423
+   ],
+   "second word: whole word": [
+    0.854,
+    0.806,
+    0.902
+   ],
+   "first word: rest before the last sign": [
+    0.616,
+    0.5701,
+    0.6618
+   ],
+   "first word: its first two signs": [
+    0.3711,
+    0.3264,
+    0.4159
+   ],
+   "first word: whole word": [
+    0.6209,
+    0.572,
+    0.6698
+   ]
+  }
+ },
+ "finnish_1849_verse, printed verse lines": {
+  "lines": 3176,
+  "words": 9403,
+  "words per line": 2.96,
+  "pairs inside lines": 6227,
+  "line ends": 3139,
+  "tie inside lines": [
+   0.0709,
+   0.0548,
+   0.0869
+  ],
+  "tie across line ends": [
+   0.01,
+   -0.0058,
+   0.0259
+  ],
+  "tie across line ends, pairs re-dealt over the whole text": [
+   0.0105,
+   -0.0016,
+   0.0225
+  ],
+  "habit score across line ends": {
+   "value": 0.0066021503786775305,
+   "low": -0.0037179022660777292,
+   "high": 0.017907617703673204,
+   "pairs": 3139,
+   "pages": 37
+  },
+  "habit score inside lines (other blocks' table)": {
+   "value": 0.11664505542820977,
+   "low": 0.10297967900126276,
+   "high": 0.12877817861144633,
+   "pairs": 6227,
+   "pages": 37
+  },
+  "beyond the edge sign": {
+   "second word: rest after the first sign": [
+    0.2987,
+    0.2535,
+    0.3439
+   ],
+   "second word: its last two signs": [
+    0.0965,
+    0.0738,
+    0.1192
+   ],
+   "second word: whole word": [
+    0.314,
+    0.2682,
+    0.3597
+   ],
+   "first word: rest before the last sign": [
+    0.5469,
+    0.4765,
+    0.6174
+   ],
+   "first word: its first two signs": [
+    0.7086,
+    0.6587,
+    0.7584
+   ],
+   "first word: whole word": [
+    0.5454,
+    0.4705,
+    0.6203
+   ]
+  }
+ }
+}

@@ -359,7 +359,7 @@ Code: `src/followup.py`. Same limits as before: open pages only, no decoding.
 
 - **What we found before any run:** the authors publish their program at
   https://github.com/TorstenTimm/SelfCitationTextgenerator (MIT licence; commit `a6ede22` of 29 November
-  2019). It is Java source and a prebuilt Java file. Java was not installed, and we were told to install
+  2019). It is Java source and a prebuilt Java file. Java was not installed, and we chose to install
   nothing and run no prebuilt files. So **the program itself was not run.**
 - **Rebuild:** not done. The source is about 400,000 characters with large built-in tables, and we have only
   outlines of the method, not the full paper. A partial rebuild would be one more stand-in of ours.
@@ -405,3 +405,161 @@ A separate agent, not told the results, checks the main finding of each follow-u
 - **Second look.** A separate agent agreed on all three with its own code (`check2/`). It added that Italian
   plain text still leaks across line ends cut at word ends. Details in `RESULTS.md`.
 - **Step 6.** Not earned. The rule in step 5 stands, and no real-message maker passed the follow-up either.
+
+---
+
+## Follow-up 4. Taking the join apart
+
+**Started 24 December 2026, late evening.** Exploratory. No decoding. Code: `src/tie.py`, `src/tie_explore.py`
+and later files whose names start with `tie_`. `measures.py` is not touched.
+
+**How the leaves are used.** The open leaves were split in two by page labels only (section and Currier
+language), seed 20261224, list in `data/tie_split.json`. One half is for exploring. The other half is touched
+only after the claims are written here and committed; the loader refuses it before that. To be frank: the
+overall size of the join, and its stop at line ends, were already measured on all open leaves in steps 3 to 5.
+So the second half is fresh only for the finer questions asked here. The held-back leaves are never loaded.
+
+### Part written first: a cipher of verse in its own lines
+
+Written before this test was run. The plain (not enciphered) verse and plant list were being measured at the
+time, and their numbers had not been looked at.
+
+- **Question:** if a message sits in closed lines, such as verse, does a many-signs cipher of it still leak a
+  link across line ends?
+- **Text:** the Finnish verse of 1849 from `data/raw/pg7000.txt`, in its printed verse lines, first 40,000 words.
+- **Cipher:** `controls.verbose`, two code groups per letter, 20 keys (seeds 1 to 20). Three versions for each key:
+  1. *Own lines:* the verse lines as printed.
+  2. *Arbitrary cuts:* the same words in the same order, with the same line lengths dealt out in random order,
+     so line ends fall anywhere.
+  3. *Scrambled:* all letters of the plain text shuffled over the whole text first (word lengths and lines
+     kept), then the same cipher.
+- **Measure:** the tie between the last sign of a word and the first sign of the next, inside lines (second
+  words re-dealt inside blocks of 40 lines) and across line ends (line-end pairs re-dealt inside the same
+  blocks). The *leak share* is the second divided by the first.
+- **Pass mark:** "closed lines stop the leak under a cipher" holds if, over the 20 keys, the middle leak share
+  for own lines is under 0.25, the middle leak share for arbitrary cuts is over 0.5, and own lines is below
+  arbitrary cuts for at least 18 of the 20 keys.
+- **Void if:** the middle tie inside lines is under 0.01 bits for the enciphered verse. Then there is nothing
+  to leak and the test says nothing.
+- **Scrambled:** expected to have no tie inside lines at all (under 0.005), so no share is worked out.
+- **Prediction:** the mark is met (65%). The main way to miss: this verse repeats a line's thought in the next
+  line, which may tie neighbouring lines together.
+- **What could fool us:** one poem in one language. Its plain letters have only a weak tie to start with.
+
+> **Outcome of the verse cipher test, 24 December 2026.** The mark was met. Tie inside lines of the enciphered
+> verse: middle 0.013 bits (above the 0.01 "void" line, but only just). Leak share with own lines: middle 0.05.
+> With arbitrary cuts: middle 0.96. Own lines leaked less for 19 of 20 keys. Scrambled: no tie anywhere.
+> To be frank: the tie to leak is small here, so this is a clean but thin result.
+
+### Follow-up 4 claims, written before the second half was touched
+
+Written 24 December 2026 after exploring on the first half (36 Currier B pages with 9,416 words; 44 Currier A
+pages with 4,919 words). The numbers in brackets are what the first half showed. Each claim is checked on the
+second half with the same programs, unchanged: `src/tie_explore.py check`, `src/tie_more.py mix check`,
+`src/tie_more.py inside check`, `src/tie_makers.py check`. Ranges are the value give or take 1.96 standard
+errors, found by leaving out one page at a time. Nothing below may be changed after the second half is run.
+
+Several of these are already in print for the whole book (see `SEARCH.md`): that y then q is about half the
+tie, that the tie reaches only the next word, that place in the line explains little, that it stops at line
+ends and perhaps at drawings. For those, the check is whether *our* numbers hold on leaves we had not used for
+this question. They are not new claims.
+
+**Claim 1. Several habits, two big ones.** In Currier B:
+(a) y then q is the biggest single pair and carries 30% to 60% of the tie [44%];
+(b) r then a is the second biggest [27%];
+(c) at least three "habit axes" stand above the shuffle [4];
+(d) with the five heaviest signs dropped one after another, some tie is left: its range stays above zero
+    [0.066, range 0.053 to 0.079].
+In Currier A: (e) y then q carries under 30% [20%]. *Pass:* all five. *Chance we give it:* 60%.
+
+**Claim 2. The last sign and the first sign carry nearly all of it, and it reaches one word only.**
+(a) In B and in A, what the whole first word adds beyond its last sign is under 40% of the tie
+    [B 0.061 of 0.262; A 0.057 of 0.133: note A is at 43%, so we expect A may fail];
+(b) in B, the same for what the rest of the second word adds beyond its first sign [0.038];
+(c) in B and in A, the tie two words away is under 0.02 bits [0.008; 0.009], and three words away its range
+    holds zero.
+*Pass:* (a) in B, (b), and (c). *Chance:* 75%.
+
+**Claim 3. The tie stops at a drawing, as at a line end, and is stronger at unsure spaces.**
+"Habit score": how much of the sure-space habit (learned on other pages) shows across a kind of gap.
+(a) In B, the score across drawings is under half of the score for sure spaces in the same lines
+    [0.08, range 0.01 to 0.20, against 0.46, range 0.35 to 0.54; only 120 pairs];
+(b) in A, the same [0.04 against 0.16; 202 pairs];
+(c) in B and in A, the range of the score across line ends holds zero [-0.03; 0.02];
+(d) in B and in A, the score across unsure spaces is above the score across sure spaces, and their ranges do
+    not overlap [B 0.92 against 0.46; A 0.62 against 0.18];
+(e) in B and in A, words just after a drawing look partly like line-first words: their mean "start" score
+    lies between that of middle words and that of line-first words [B 0.09 between -1.32 and 1.57].
+*Pass:* (a), (c) and (d). (b) and (e) are reported. *Chance:* 55%, because drawing gaps are few.
+
+**Claim 4. Words are chosen to fit, not changed to fit, as far as this test can see.**
+The test and what each cause gives are described at the top of `src/tie_more.py`. For y then q in B:
+(a) the two crude change rules (first sign swapped for q; q put in front of any word) give a changed share
+    under 0.15, below the lowest of the eight made texts in which words really were changed that way
+    [0.01 and 0.05, against 0.41 and 0.34];
+(b) the fine rule (q put in front of a word that starts with o) gives a changed share below the lowest of the
+    eight changed texts [0.25 against 0.34], and inside the lowest-to-highest span of the eight chosen texts
+    [0.19 to 0.33].
+*Pass:* (a) and (b). *Chance:* (a) 90%, (b) 50%. If (b) fails we say "cannot tell chosen from changed for the
+one realistic rule", which is nearly what the first half already says: its range (0.23 to 0.39) reaches the
+changed texts.
+Also reported, no mark: the same for r then a, n then ch, n then o, l then k, and for the first word of the pair.
+
+**Claim 5. It is not place in the line, page, scribe or drift.** In B and in A the tie moves by less than 0.02
+bits whether the shuffle holds still nothing, the page, the page and the place counted from the line start, or
+the page and the place counted from the line end; and by less than 0.03 when it holds the line still
+[B 0.264, 0.262, 0.261, 0.262, 0.251]. Every section and scribe with 800 pairs or more has a tie whose range
+is above zero. *Pass:* all. *Chance:* 85%.
+
+**Claim 6. Two kinds of pair.** In B, taking "liked inside words" to mean above 0 in the inside-word table:
+y then q, n then ch and n then o are not liked inside words; r then a, l then k, s then a and o then l are
+[-4.5, -5.9, -4.9; 0.7, 1.7, 2.3, 2.2]. And over all pairs, the inside-word liking across sure spaces is above
+zero with its range clear of zero, and higher still across unsure spaces [0.69; 1.90]. *Pass:* all.
+*Chance:* 70%.
+
+**Claim 7. The edge sign is most of the story in the book, and a small part of it in real text.** No second
+half is needed for the real texts; the book's side is claim 2. Stated here so it cannot be reshaped: at the
+book's size, the whole second word adds 0.31 (verse) and 0.85 (plant list) bits beyond its first sign, and the
+whole first word adds 0.55 and 0.62 beyond its last sign. In the book's first half these are 0.02 and 0.06.
+*Pass:* in the second half of B both stay under 0.15.  *Chance:* 90%.
+
+**Claim 8. Neither maker gets everything.** The two makers are described at the top of `src/tie_makers.py`.
+Both had 300 settings; the ten best of each are frozen in `results/tie_makers_search.json`. On the second
+half's shape and numbers:
+(a) the copy-and-change maker C has the join in range and letters within 0.05 of the book's [2.02 against
+    2.00], and the tie across its line ends is under 0.03 bits;
+(b) C misses at least six of the twelve scored numbers [it missed ten on the first half; among them split
+    words, the space rule, words seen once, near copies, and the inside-word liking];
+(c) the cipher maker V does not get letters as easy to guess as the book's: its whole range is above the
+    book's value by 0.2 or more [2.38 to 2.80 against 2.00];
+(d) V leaks across line ends: its middle value is above 0.03 bits [0.087];
+(e) V misses at least six of the twelve.
+*Pass:* all five. *Chance:* 80%.
+A known soft spot, seen on the first half: the book's own line-end value is a little below zero (-0.02, give or
+take 0.03), which puts it just outside C's narrow range. So "in range" is also reported with the book's own
+noise allowed for.
+
+**What was tried while exploring, and will not be run again on the second half:** a page-bootstrap error range
+(dropped: it pushes every tie upward); a first test of chosen-against-changed built on what the rest of the
+word knows (dropped: made texts showed it cannot tell the two apart); a first inside-word table that divided
+by the wrong totals (replaced). All are in `TRIED.csv`.
+
+> **Outcome of the claims, 24 December 2026, after the one run on the second half.** Nothing above was changed.
+>
+> - Claim 1: passed. y then q 44%, r then a 23% and second, 4 axes, 0.079 left (0.063 to 0.095); A 18%.
+> - Claim 2: passed. Whole first word adds 31% of the tie in B (and 23% in A, which we had expected to fail);
+>   rest of the second word 21%; two words away 0.008 in B and -0.010 in A; three words away holds zero.
+> - Claim 3: **failed.** Part (c): in B the habit score across line ends was 0.09 (0.02 to 0.16), not zero.
+>   Parts (a) and (d) held: drawings 0.16 against 0.47 for sure spaces in the same lines; unsure spaces 0.82
+>   against 0.44 in B and 0.74 against 0.19 in A. The reported parts (b) and (e) also held.
+> - Claim 4: passed. Crude rules 0.00 and 0.02, against 0.38 and 0.32 at the lowest. Fine rule 0.27, below the
+>   lowest changed text (0.36) and inside the chosen span (0.19 to 0.31). Its range, 0.22 to 0.46, again
+>   reaches the changed texts, so this is a lean and not a settled point.
+> - Claim 5: passed. B 0.253, 0.251, 0.249, 0.250, line 0.241. A 0.150, 0.144, 0.139, 0.143, line 0.132.
+> - Claim 6: passed. y then q -6.1, n then ch -9.5, n then o -4.4; r then a 0.9, l then k 1.6, s then a 2.2,
+>   o then l 2.3; sure spaces 0.41 (0.28 to 0.53), unsure 1.66.
+> - Claim 7: passed. 0.036 and 0.079, both under 0.15.
+> - Claim 8: passed. C: join in range, letters 0.03 above the book at its middle (0.054 at the top of its
+>   range), line-end tie 0.002, 8 of 12 missed. V: letters 0.40 or more above, leak 0.085, 8 of 12 missed.
+>
+> Seven of eight. The write-up is `TIE.md`.

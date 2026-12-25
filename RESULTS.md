@@ -24,6 +24,22 @@ A search of forums, blogs and drafts (`SEARCH.md`) showed that some of what we w
 
 The tables below are unchanged.
 
+## Follow-up 4: the tie between words, taken apart (24 December 2026)
+
+Full write-up, tables and picture: `TIE.md`. In short:
+
+- The tie is at least two habits. In Currier B nearly half of it is one pair: a word ending in `y`, then a
+  word starting with `q`. A second group (`r` then `a`, `l` then `k` and others) looks like the inside of a
+  word carrying on over a narrow space.
+- It reaches one word only, is the same all along the line and on every page, and falls to a third or less
+  across a drawing in the line. So it is made while writing, by what stands next to what on the page.
+- `q` words look picked to follow `y`, not changed to fit. We are only a little over 6 in 10 sure.
+- A copy-and-change maker and a cipher were each given the same simple change and 300 tries. Both then make
+  the tie. Each still misses 8 of 12 other numbers.
+- Eight claims were written before the second half of the open leaves was used. Seven held. The one that did
+  not: in Currier B a fifth of the habit still showed across line ends, where we had claimed none.
+- Much of this was already in print for the whole book. `TIE.md` says which parts.
+
 ## What changed from the first version, and why
 
 Three follow-up checks were written into the plan before they were run. They are
