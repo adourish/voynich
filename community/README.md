@@ -13,3 +13,4 @@ says how it relates to our work. An older, shorter list is in [../COMMUNITY.md](
 | [f116v-charm.md](f116v-charm.md) | oladabas (Voynich Ninja) | The last-page "charm" line matches a known medieval charm against imprisonment. |
 | [hypnerotomachia-parallels.md](hypnerotomachia-parallels.md) | Worldmaster777 (Reddit) | Imagery parallels with the Hypnerotomachia Poliphili; an Alberti-author idea. |
 | [plant-identifications.md](plant-identifications.md) | Pitiful-Slice-8791 (Reddit) | Naming the plant drawings: knapweed, a fern, violas, bugloss. |
+| [evidence-ledger.md](evidence-ledger.md) | lit1337 (Reddit) | A large pre-registered statistical audit of the manuscript, ~190 rounds, shared as a public spreadsheet. |

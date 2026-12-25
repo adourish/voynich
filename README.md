@@ -129,6 +129,19 @@ own code. **No person has checked the results.** It is a hobby project, and nobo
 
 "New" in these pages means only that we did not find it in our search. We may well have missed someone.
 
+## A big audit by another researcher
+
+Reddit user lit1337 has run a much larger statistical audit of the manuscript and shared it as a public spreadsheet —
+the **Evidence Ledger**. It holds every tested claim across about 190 numbered rounds, each graded against controls, with
+the headline numbers (many recomputable in the sheet), the stored per-seed values, the controls, prior and external
+research, and the open questions. It was built with AI help; the ideas and tests are theirs.
+
+[Open lit1337's Evidence Ledger](https://docs.google.com/spreadsheets/d/1ACHZz8mBUOxB9PRWtcV8unBqEdjCCLMNyAqzX3vn7TE/edit?gid=1541081322#gid=1541081322)
+
+Read it the way it asks to be read. Nothing in it is a decipherment or a solution: each row is a test result against
+stated controls, and "Holds" means it passed that project's preregistered checks, not that the claim is settled. It is not
+ours, no outside group has rerun it, and we have not checked it. More on it in [community/](community/README.md).
+
 ## Send us an idea
 
 Anyone can suggest a test, point us to work we've missed, or tell us we're wrong. Two ways:
