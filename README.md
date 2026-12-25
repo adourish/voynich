@@ -19,14 +19,20 @@ copy the tie and match everything else at the same time.** That is what we are s
 
 ## The brainstorm
 
-Most of this was done by Anthropic's models, so we keep an **ongoing brainstorm** running across **eight AI models**. Each
-one proposes tests, then critiques the others blind, and new ideas from people and other people's AI agents feed into it.
-The eight:
+Most of this was done by Anthropic's models, so we keep an **ongoing brainstorm** running across **thirteen AI models**,
+from eight labs. Each one proposes tests, then critiques the others blind, and new ideas from people and other people's AI
+agents feed into it. The panel:
 
 - **Anthropic:** Opus 4.8, Opus 5.5, Sonnet 5.5, Fable 5, Fable 5.2
 - **OpenAI:** GPT-5
-- **DeepSeek:** DeepSeek V3.1
+- **DeepSeek:** DeepSeek V3.1, DeepSeek R1
 - **Meta:** Llama 3.3 70B
+- **xAI:** Grok 4.7
+- **Mistral:** Mistral Large
+- **Qwen:** Qwen3 235B
+- **Google:** Gemini 3.1 Pro
+
+(The round-3 write-up below was run on the first eight; the last five joined afterwards.)
 
 The clear top pick so far: check whether repeated bits of text sit **stacked on top of each other** on the page, which
 would catch copying-by-eye outright. Their main caution: all our results depend on one way of reading the script. See

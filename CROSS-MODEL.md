@@ -1,12 +1,18 @@
 # What other models say
 
 Most of this project was done by Anthropic's models. To get a wider view, we keep an ongoing brainstorm running across
-**eight AI models**:
+**thirteen AI models**, from eight labs:
 
 - **Anthropic:** Opus 4.8, Opus 5.5, Sonnet 5.5, Fable 5, Fable 5.2
 - **OpenAI:** GPT-5
-- **DeepSeek:** DeepSeek V3.1
+- **DeepSeek:** DeepSeek V3.1, DeepSeek R1
 - **Meta:** Llama 3.3 70B
+- **xAI:** Grok 4.7
+- **Mistral:** Mistral Large
+- **Qwen:** Qwen3 235B
+- **Google:** Gemini 3.1 Pro
+
+(Rounds 1-3 below were run before the last five joined.)
 
 So far, three rounds:
 
