@@ -1840,3 +1840,192 @@ Claims for the second half, each with its mark:
 
 If claims 1 and 2 hold we say: no repeating key that changes a few percent of the signs or more, with a period
 of 2 to 120 signs or 2 to 40 words, and no round of 2 to 5 lines or 2 to 6 pages; with the blind spot named.
+
+## Follow-up 11. A cipher with many spellings of changing length, and a number code in the book's own sign order
+
+Written 25 December 2026, before any of it was run on the book. Exploratory. No decoding. The held-back
+leaves stay shut. Code: `src/verbose_*.py`, all new files. Write-up: `VERBOSE.md`.
+
+**The question.** Our earlier ciphers wrote each letter as one fixed small group of signs. Two ideas were
+left open by `PERIOD.md` and `NUMBERS.md`:
+
+1. A *many-spellings cipher* ("verbose homophonic"): each plain letter can be written as one of K groups of
+   signs, a group is 1 to 4 signs long, and a state that changes through the text picks which group is used.
+2. A *number code in the book's own sign order*: each plain word is swapped for a number from a code book,
+   and the number is written in slots that follow the order signs keep inside the book's words.
+
+Does either reach the book on the ten frozen measures and the hard ones at the same time?
+
+**Built from descriptions only.** The many-spellings cipher follows what is published about the Naibbe
+cipher (Greshko 2025), as read in public summaries: the plain text is cut into pieces of one or two letters,
+each written word is one such piece, a letter has about 18 spellings spread over six tables used in shares
+of about 5:2:2:2:1:1, and playing cards pick the table. We do not have its tables. Its program was not
+downloaded or run. The line-reset version is from the one-line public description in `SEARCH.md`: the last
+sign written picks the next table, and it starts again at each line.
+
+**The two makers** (`src/verbose_make.py`). Both take a real text (Latin 1484 or Italian 1350s) and the
+book's layout.
+
+*Many-spellings cipher.* Its choices:
+
+- What a written word is: a plain word, or a piece of one or two plain letters (the published way).
+- K, the number of spellings a letter has: 2, 4 or 8.
+- The rule for the rolling choice, five of them:
+  1. *cards*: a fresh chance draw for each letter (the published way), even or uneven shares;
+  2. *counter by letter*: spelling 1, 2, ... K, 1, 2, ... never starting again (a hidden repeating key);
+  3. *counter by word*: the same, stepping once a word;
+  4. *counter by letter, starting again at each line*;
+  5. *last sign*: the last sign written picks the spelling; each line starts fresh.
+- One table for every place in the word, or separate tables for the first, middle and last letter of a word
+  (for pieces: a lone letter, the first of two, the second of two).
+- How long the groups are (weights for 1, 2, 3 and 4 signs), and whether a letter's spellings are look-alikes
+  that differ by one sign.
+- The groups are runs of signs taken from the first half of the book (runs seen at word starts, word ends,
+  anywhere, or as whole short words). No group is the start of another in the same table, so the text can
+  be read back; a test checks that.
+
+*Number code.* Its choices:
+
+- The code book: every different word of the plain text gets K numbers (K is 2, 4 or 8), listed by how common
+  the word is, by the alphabet, or by chance; a word's K numbers are next to each other or far apart.
+- The notation: the book's own sign order (the one row of signs fitted in follow-up 5, on the first half)
+  is cut into 3 to 6 slots. Each slot has its own digits: nothing (for zero), each of its signs, and if
+  needed doubled signs and two signs in row order. A number is its digits written slot after slot.
+- Which end of the row holds the small digits, and which digit strings stand for the low digits.
+- The same five rolling rules pick which of the word's K numbers is written.
+- *Fresh lines and carried numbers*: a share of the longer numbers is written as two words, cut between
+  slots, and never over a line end.
+
+**Same search for both.** For each maker and each Currier language: 400 settings drawn by chance, then two
+rounds of 100 small changes around the 20 best, for each of two ways of fitting. That is 800 settings a maker
+and language, 3,200 in all, every one counted. No setting is added by hand afterwards. If a maker needs a
+design change after its first run, the other gets the same number of fresh tries, and both are in `TRIED.csv`.
+
+**Fitted and held out.** Fitting uses the first half only.
+
+- *Narrow fit*: letters (M1), signs in a word, words seen once (M8) and the tie (M3). Four numbers.
+- *Wide fit*: those four plus split words (M6) and near copies (M10). Six numbers.
+- Never fitted: word order (M2), share of the tie left at line ends (M4), the space rule (M5), endings of
+  neighbours (M7), pairs that come back (M9), the tie across line ends in bits, the tie two words away, the
+  share of the tie in its biggest pair, what the whole first word adds, the slot order score and the period
+  finder. The table of which sign follows which across a space is **not** given to either maker (follow-up
+  4 gave it; here the tie has to come from the maker's own rule).
+- The loss is the sum of squared gaps, each gap divided by a fixed scale: letters 0.1, signs in a word 0.4,
+  seen once 0.07, tie 0.03, split words 0.03, near copies 0.015.
+- Put in, not explained, and said so: the sign runs and the sign order come from the first half of the
+  book. So easy letters and some slot order are partly built in for both makers.
+
+**Scoring.** For each maker, fit and language the 10 best settings are frozen. Each makes 5 texts with new
+seeds. On the second half the same frozen settings, sign runs and sign order are used with the second
+half's layout, new seeds and a later part of each plain text.
+
+- *A hit*: the range of the maker's 5 texts (lowest to highest) overlaps the book's own range (its value
+  give or take 1.96 standard errors, found by leaving out one eighth of the pages at a time).
+- *The seven hard ones*: the tie; the tie across line ends (bits); split words; near copies; words seen
+  once; the slot order score (one text a setting; the book's range is its lowest to highest fold); and the
+  period finder (200 shuffles on one text of each of the 3 best settings; a hit means not flagged, as the
+  book was not; flagged means comb, columns or Fourier view at a chance of 0.0125 or less, the mark used for
+  made-up texts in follow-up 10).
+- Also counted: hits among the ten frozen measures, and hits among the never-fitted ones.
+
+**The key under a changing-length step** (made-up texts first, no book words). `PERIOD.md` warned that a
+key could hide under a step that writes letters as a varying number of signs. Test: Latin in the
+many-spellings cipher with the three counter rules, K of 2, 4 and 8, and groups of exactly 1 sign, 1 to 2
+signs and 1 to 4 signs, with made-up signs, on the first half's layout. Is each flagged by the follow-up 10
+finder? The cards rule and the last-sign rule are run too; they have no period, so the finder should pass
+them, and then the period test says nothing about them either way.
+
+**What would make us call the many-spellings cipher alive, dead or still open** (fixed now):
+
+- **Alive**: on the second half, in at least one Currier language, some frozen setting hits all seven hard
+  ones at once, misses at most 2 of the other never-fitted numbers, and reads back. We would then say
+  "alive on our tests", not "this is the method".
+- **Dead, as we built it**: on the second half, in both Currier languages and under both fits, the best
+  frozen setting still misses 3 or more of the seven hard ones. That is a statement about this family with
+  these rules and 3,200 tries. It cannot show that no cipher of the kind exists.
+- **Still open**: anything between. For example 5 or 6 of the seven, or all seven only when four of them
+  were fitted and most never-fitted numbers are missed.
+- **The number code does better** if its best setting has 2 or more hard hits more than the cipher's best
+  in both Currier languages on the second half. It does worse if it has 2 or more fewer. Otherwise "about
+  the same".
+- **The key escape**: closed for counters if every counter text with groups of 1 to 4 signs is flagged;
+  still open if some are not flagged.
+
+**Our guess before running.** Cipher alive 8%, still open 42%, dead as built 50%. Number code better than
+the cipher 15%, about the same 45%, worse 40%. At least one counter text with groups of 1 to 4 signs slips
+past the period finder: 60% (most likely at K of 8). A setting that hits the tie and its stop at line ends
+together without being given the book's table: 70% (the last-sign rule should do it). Split words and near
+copies hit together when not fitted: 15%.
+
+**What earlier steps already used** (frankly). Both halves of the open leaves have been measured many
+times. The book's ten numbers, the tie and its parts, the slot order score and the period result are known
+for both halves (steps 3 to 5, follow-ups 4, 5 and 10). So the second half is not fresh about the book.
+It is fresh for one thing: where these two makers land. Its job here is to guard against settings that fit
+the first half by luck. Earlier results about this kind of cipher: our one-spelling and two-spelling
+ciphers missed the letters and the words seen once (step 5, follow-ups 4 and 8); the cipher of follow-up 4
+was given the book's own table for the tie and still missed 8 of 12 other numbers. Others have tested the
+published Naibbe cipher itself with its own tables and an equal search (Zhang and Sheng 2026: 4 to 6 of
+their 15 held-out numbers). So a miss here would repeat what is in print; a pass would be news.
+
+### Follow-up 11 claims, written before the second half was touched
+
+25 December 2026. Numbers: `results/verbose_keys.json`, `results/verbose_search_*.json`,
+`results/verbose_full_explore_*.json`, `results/verbose_hits_explore.json`.
+
+What the first half showed:
+
+- **Step 1, made-up signs.** 26 of 27 counter keys were still flagged when each letter was written as a
+  changing number of signs. With groups of 1 to 4 signs the comb stood only 7 to 15 spreads up (143 to 388
+  with one sign a letter), and one text slipped past: counter by letter, fresh each line, 2 spellings. The
+  cards rule and the last-sign rule were not flagged, as expected.
+- **The search.** 800 settings a maker and language. The cipher could not build its tables for 116 (B) and
+  140 (A) of them, the number code for 22 and 14. Best loss, narrow fit: cipher 28.1 (B) and 10.4 (A);
+  number code 0.65 and 0.18. So the cipher does not even reach the four fitted numbers together.
+- **Hard ones, best frozen setting with all seven measured.** Cipher: 3 of 7 in Currier A (both fits), 0 and
+  1 of 7 in B. Number code: 5 of 7 in A (both fits), 3 and 4 of 7 in B.
+- **Near copies** are missed by all 80 frozen settings: every text lies between -0.012 and 0.015, the book
+  at 0.064 (B) and 0.072 (A).
+- **Slot order.** The number code is far too orderly: 0.91 to 0.94 against the book's 0.27 (B) and 0.21 (A).
+  The cipher is mostly too loose: 0.06 to 0.26.
+- **Words seen once.** The cipher in B has 27% to 38% against the book's 68%.
+- **Period finder.** 9 of 12 scanned cipher texts and 9 of 12 number-code texts were flagged, the book was
+  not. The rules that fit best are counters, and the finder sees them.
+- One fix before any score was seen: a lone `c` or `h` was left out of the sign row, and the search started
+  again from the beginning. One slip: for a short time a second search ran beside the first by mistake; its
+  output was thrown away and written again by the proper run.
+
+Claims for the second half, each with its mark. The frozen settings, sign runs and sign order are those of
+the first half; the layout, seeds and plain text are new.
+
+1. *The cipher is dead as built.* In both Currier languages and under both fits, the best frozen cipher
+   setting (among the three with all seven measured) misses 3 or more of the seven hard ones. Our guess: 85%.
+2. *Nobody makes near copies.* No frozen setting of either maker hits near copies (M10), in A or in B.
+   Our guess: 90%.
+3. *The slot order is missed from both sides.* No number-code setting hits it (all too orderly), and at
+   most 3 of the 40 cipher settings do. Our guess: 80%.
+4. *The cipher has too few words seen once in B.* All 20 frozen cipher settings miss M8 in B. Our guess: 90%.
+5. *The number code does better than the cipher.* Its best setting has 2 or more hard hits more than the
+   cipher's best, in A and in B. Our guess: 60%.
+6. *The number code is not alive either.* Its best setting misses 2 or more of the seven in A and in B.
+   Our guess: 90%.
+7. *The number code keeps its fitted numbers.* Under the narrow fit, its first-ranked setting hits at least
+   3 of the 4 fitted numbers in A and in B. Our guess: 65%.
+
+If claim 1 holds we say "dead as we built it, with 3,200 tries"; if it fails by one hit we say "still open".
+
+### Follow-up 11, the second half (run once, 25 December 2026)
+
+All seven claims held. Numbers: `results/verbose_full_check_*.json`, `results/verbose_hits_check.json`.
+Write-up: `VERBOSE.md`.
+
+- Claim 1 held: the cipher's best frozen setting reaches 3 of 7 hard ones in A and 1 of 7 in B. By the mark
+  set before running, the many-spellings cipher is **dead as we built it**.
+- Claims 2 to 4 held: near copies 0 of 80 settings; slot order hit by 0 of 40 number-code and 1 of 40 cipher
+  settings; words seen once missed by all 20 cipher settings in B.
+- Claims 5 to 7 held: the number code does better (5 against 3 in A, 4 against 1 in B), is not alive
+  (misses 2 and 3 of the seven), and keeps 3 of its 4 fitted numbers.
+- The key escape: 26 of 27 counter texts were flagged, so by the mark it is "still open" by one text (a
+  counter of 2 that starts again each line, under groups of 1 to 4 signs).
+- Seen after the run and marked as such: all 40 frozen number-code settings use carried numbers, so none
+  reads back with certainty; and the cipher with 8 spellings was searched less, because 206 of its 256
+  failed settings had 8 spellings.

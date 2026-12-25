@@ -631,3 +631,19 @@ Full write-up: `PERIOD.md`. Picture: `results/period.png`. Plan and claims: `PLA
   a key that restarts each line.
 - Four of six claims held on the second half. The two misses were side claims (gatherings in Currier A,
   and a hump at one line's length).
+
+## Follow-up 11: a many-spellings cipher, and a number code in the book's sign order (25 December 2026)
+
+Full write-up: `VERBOSE.md`. Picture: `results/verbose.png`. Plan and claims: `PLAN.md`, "Follow-up 11".
+
+- The many-spellings cipher (each letter written as one of 2 to 8 groups of 1 to 4 signs, picked by a
+  rolling rule) is dead as we built it. With 800 settings a Currier language, its best reaches 3 of the
+  seven hard measures in Currier A and 1 of seven in Currier B, in both halves.
+- A number code written in the book's own sign order does better: 5 of seven in A, 4 of seven in B. It
+  gets the tie, its stop at line ends and split words together, but only by cutting numbers in two, which
+  makes the text unreadable. Its words are far too orderly (0.92 against the book's 0.27).
+- Neither maker makes near copies: 0 of 80 frozen settings, both halves.
+- A counter key was still found in 26 of 27 made-up texts where each letter was a changing number of
+  signs. So that escape from follow-up 10 is nearly closed for short counters.
+- All seven claims held on the second half. Both makers had the same search: 3,200 settings in all.
+- Others had already found the published cipher of this kind short on held-out numbers.

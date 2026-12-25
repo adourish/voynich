@@ -24,11 +24,11 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 | A many-signs-per-letter code, fixed | Built it, fitted it, scored it | No nearer: misses the tie and split words | [RESULTS.md](RESULTS.md) |
 | Copy-and-change nonsense | Our stand-in, and the authors' own sample | No single maker fits everything | [RESULTS.md](RESULTS.md) |
 | A table and a card with holes | Built it, scored it | Worse than copying | [KNOWN.md](KNOWN.md) |
-| Numbers or data (16 kinds) | Counts, lists, star tables, accounts, number codes | Ruled out for plain numbers; a number code is open | [NUMBERS.md](NUMBERS.md) |
+| Numbers or data (16 kinds) | Counts, lists, star tables, accounts, number codes | Ruled out for plain numbers. A number code gets close only by cutting numbers in two, which cannot be read | [NUMBERS.md](NUMBERS.md), [VERBOSE.md](VERBOSE.md) |
 | Recipes or remedies | Against 286 real recipes from about 1390 | Ruled out: the book hardly repeats itself | [RECIPES.md](RECIPES.md) |
 | Shortened Latin | Built by the scribes' own rules | Ruled out: letters get harder, not easier | [IDEAS.md](IDEAS.md) |
 | Each word is one symbol (like a Chinese character) | Free, and built from parts | No nearer: no tie, word shape too stiff | [IDEAS.md](IDEAS.md) |
-| A code with many, changing spellings per letter | Being tested now | Open | results coming |
+| A code with many, changing spellings per letter | Built our own, 3,200 settings | No single setting fits; a cipher of this exact kind: open, about 6 in 10 against | [VERBOSE.md](VERBOSE.md) |
 
 ## How was it written?
 
@@ -59,8 +59,7 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 
 ## Still open
 
-- A code with many, changing spellings for each letter (being tested).
-- A number code that uses the manuscript's own order of signs.
+- A cipher with many, changing spellings for each letter, if it also copies earlier words (the one escape left).
 - Measuring the gaps the typist was unsure of, by eye, on the photos.
 - What makes the tie so strong, and what makes the line-start habit.
 
