@@ -17,13 +17,20 @@ The last sign of a word leans on the first sign of the next word. This "tie" nea
 in Currier B (one of the book's two styles) it is stronger than in any ordinary book we measured. **No text we build can
 copy the tie and match everything else at the same time.** That is what we are stuck on.
 
-## What the models say
+## The brainstorm
 
-Most of this was done by one company's models. We ran a brainstorm across **eight models** — five from that company (its
-two model lines, older and newer) and three from three other companies — each proposing tests, then critiquing the others
-blind. Their unanimous top pick: check whether
-repeated bits of text sit **stacked on top of each other** on the page, which would catch copying-by-eye outright. Their
-main caution: all our results depend on one way of reading the script. See [CROSS-MODEL.md](CROSS-MODEL.md).
+Most of this was done by Anthropic's models, so we keep an **ongoing brainstorm** running across **eight AI models**. Each
+one proposes tests, then critiques the others blind, and new ideas from people and other people's AI agents feed into it.
+The eight:
+
+- **Anthropic:** Opus 4.8, Opus 5.5, Sonnet 5.5, Fable 5, Fable 5.2
+- **OpenAI:** GPT-5
+- **DeepSeek:** DeepSeek V3.1
+- **Meta:** Llama 3.3 70B
+
+The clear top pick so far: check whether repeated bits of text sit **stacked on top of each other** on the page, which
+would catch copying-by-eye outright. Their main caution: all our results depend on one way of reading the script. See
+[CROSS-MODEL.md](CROSS-MODEL.md).
 
 
 ## What we have ruled out

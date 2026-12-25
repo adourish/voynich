@@ -1,10 +1,14 @@
 # What other models say
 
-Most of this project was done by one company's models. To get an independent view, we ran a brainstorm across **eight
-models**: five from the company that did the main work (its two main lines, in older and newer versions), and three from
-three other companies. We keep them unnamed here, the same way we don't name the models that did the main work.
+Most of this project was done by Anthropic's models. To get a wider view, we keep an ongoing brainstorm running across
+**eight AI models**:
 
-Two rounds:
+- **Anthropic:** Opus 4.8, Opus 5.5, Sonnet 5.5, Fable 5, Fable 5.2
+- **OpenAI:** GPT-5
+- **DeepSeek:** DeepSeek V3.1
+- **Meta:** Llama 3.3 70B
+
+So far, two rounds:
 
 1. One outside model read our public [SUMMARY.md](SUMMARY.md) and gave a plain critique.
 2. All eight models each proposed new tests, then critiqued the whole pool of ideas without being told whose was whose.
