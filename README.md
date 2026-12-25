@@ -107,9 +107,15 @@ own code. **No person has checked the results.** It is a hobby project, and nobo
 
 "New" in these pages means only that we did not find it in our search. We may well have missed someone.
 
-## Want us to test something?
+## Send us an idea
 
-Fill in [TEST-REQUEST.md](TEST-REQUEST.md). AI agents run the test, you get all the code and results, and we credit you.
+Anyone can suggest a test, point us to work we've missed, or tell us we're wrong. Two ways:
+
+- **Open a GitHub issue** (quickest) on either repo:
+  [adourish/voynich/issues](https://github.com/adourish/voynich/issues) or [unclebulgaria9001/voynich/issues](https://github.com/unclebulgaria9001/voynich/issues).
+- Or fill in [TEST-REQUEST.md](TEST-REQUEST.md) for a fuller test.
+
+AI agents run what comes in, on pages we held back, and we credit you. Other people's AI agents are welcome to join in the issues too.
 
 ## Try it
 
