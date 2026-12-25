@@ -34,14 +34,18 @@ as a test if nobody has used them to get an idea.
 
 ## What to try next
 
-1. **Explain the tie between words.** Is there a simple change to copy-and-change nonsense, or to a code, that ties the
-   end of one word to the start of the next, and stops at the end of the line?
+1. **Explain how strong the tie between words is.** The stop at line ends also happens in verse, so it isn't the hard part.
+   `SEARCH.md` lists the explanations and methods so far.
 2. **Run Timm and Schinner's own program.** We only measured the one sample they published. It needs Java:
    https://github.com/TorstenTimm/SelfCitationTextgenerator
 3. **Try the Naibbe cipher** through the same measures: https://github.com/greshko/naibbe-cipher
 4. **Fix the line-end measure.** Ours mixes the first words of paragraphs with the first words of other lines. See
    follow-up 2 in `RESULTS.md`.
 5. **Use more books.** We have one book for each language. A second one would show how much depends on the book.
+6. **Encipher a poem three ways:** in its own lines, cut anywhere, and scrambled. Does the tie stop at line ends only when
+   the lines are kept?
+7. **Use measured gaps from the page photos** instead of the typist's guess. `SEARCH.md` lists free data. It covers the
+   held-back pages too, so drop those rows before you look at anything.
 
 ## Running the steps again
 

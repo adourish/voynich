@@ -11,6 +11,19 @@ The held-back leaves were not opened, counted or printed.
 - Is decoding worth trying now? **No.** The plan's entry test for decoding was not met, and the follow-ups did
   not change that.
 
+## Corrected after a deeper search (24 December 2026)
+
+A search of forums, blogs and drafts (`SEARCH.md`) showed that some of what we wrote was wrong or out of date.
+
+- **The stop at line ends is not a hint against a message.** Jäger (a draft, 8 December 2026) measured medieval verse in
+  its own lines, and the tie stops at the line end there too. We had only compared with prose cut into lines.
+  So hint 1 is withdrawn. It rules out text that runs on from line to line, and nothing more.
+- Several people now say they can make both the tie and the stop, one of them with a cipher that can be read back. By
+  their own numbers, none fits everything. We have not checked them.
+- Two of the things we called new were partly done by others. See "What is new".
+
+The tables below are unchanged.
+
 ## What changed from the first version, and why
 
 Three follow-up checks were written into the plan before they were run. They are
@@ -20,7 +33,7 @@ follow-ups, not clean tests, because the ideas came from looking at the first re
 |---|---|---|
 | 1. A cipher whose lines end at the end of a word | The leak across line ends shrinks to about a fifth, but the book is still just outside this maker's range. | Hint 1 below is much weaker. By the mark we set, it has not gone. |
 | 2. Step 5 again, unsure spaces ignored, fairer line-end figure, all 15 makers fitted again | Nothing passed, in Currier A or B. | The near-miss in step 5 did not turn into a pass. |
-| 3. Timm and Schinner's own program | Not run: it needs Java, which was not installed. We measured the sample text the authors publish instead. | Their program gets the letters right, which our stand-in did not. It makes no join between words at all. |
+| 3. Timm and Schinner's own program | Not run: it needs Java, which was not installed. We measured the sample text the authors publish instead. | Their program gets the letters right, which our stand-in did not. It makes almost no join between words. |
 
 Three things in the first version were wrong or too strong:
 
@@ -32,7 +45,7 @@ Three things in the first version were wrong or too strong:
   and report the corrected value beside it.
 
 The lean moved a little: from about 6 in 10 for "no running message" to a bit over 5 in 10. That is hardly a
-lean at all.
+lean at all. With hint 1 withdrawn, we no longer lean either way.
 
 ## How sure
 
@@ -40,23 +53,20 @@ lean at all.
 |---|---|---|
 | It is not a plain language, written letter for letter | Very sure, about 19 in 20 | Its letters are far easier to guess than in any of five old books, and its words join in a way none of those five do. Others found the same. |
 | Cipher or nonsense | Cannot tell | Our tools failed their own entry test (step 2). They cannot spot nonsense made by a method they have not seen. |
-| If we must lean | Barely, to "no running message": a bit over 5 in 10 | Three hints, below. The first is now weak. |
+| If we must lean | We don't | Two weak hints are left, below, and each has a way out. |
 | The spaces are a simple pen habit | Not shown, twice | No text maker passed, in step 5 or in the follow-up. |
 
-The three hints that lean away from a running message:
+The hints we had against a running message:
 
-1. Nothing carries over a line end. A made-up cipher with a real message leaks a link from one line to the
-   next; the book does not. Follow-up 1 tested the way out: if the scribe ends each line at the end of a word,
-   the leak shrinks to about a fifth. What is left is small, and the book's own value is only about one and a
-   half of its noise away. So this hint is now weak. It also depends on the language: the second agent found
-   Italian still leaks.
+1. Withdrawn. Nothing carries over a line end, and our made-up cipher of running prose did leak there. But verse in its
+   own lines does not leak either, so a message in closed lines would look the same.
 2. Words that are near copies of the words just before them. Only copy-and-change nonsense made these; no
    cipher of ours did. Way out: our ciphers are simple, and the hand-made Naibbe cipher is reported to make
    them too. And the authors' own program makes about twice too many.
 3. Word order is weak: a quarter to a half of what the Latin book shows. Way out: it is not zero.
 
-Against nonsense: the one published nonsense program we could measure has no join between words at all
-(0.01 against the book's 0.25). The join is the thing nobody's method explains, ours included.
+Against nonsense: the one published nonsense program we could measure has almost no join between
+words (0.01 against the book's 0.25). Newer methods by others are said to make one. None is said to fit everything.
 
 ## The picture
 
@@ -362,7 +372,7 @@ the language texts avoid doing so (0.1% against 0.6% by chance).
 
 ## What is new, and what others already found
 
-"New" means only: we found nobody who did it in our search (`KNOWN.md`). The forums were not searched in depth.
+"New" means only: we found nobody who did it in our search (`KNOWN.md`). See also `SEARCH.md`.
 
 Already known, and repeated here on pages we chose:
 
@@ -376,14 +386,14 @@ Already known, and repeated here on pages we chose:
 
 New here, as far as we found:
 
-- The same space rule tried on a cipher and on nonsense side by side. Result: it does not pass for either.
-- A cipher of running text, written as a stream, leaks a link across line ends (0.00 to 0.61 of the in-line
-  join in B). Its scrambled twin does not (-0.11 to 0.00). The book has -0.07. So the line-end number sees
-  the message, not only the method. The plan had expected the opposite.
-- A random two-sign space rule overshoots the join at least twice over. The book's join is weaker than such a
-  rule gives, while its spaces are easier to predict.
-- The split-words number hangs on the transcriber's unsure spaces, by about half. The published tables show
-  the two copies differ (0.186 and 0.101); we did not find it said that the unsure spaces are the cause.
+- The same space rule tried on a many-signs cipher and on nonsense side by side. It does not pass for either. Others had
+  already tried such rules on nonsense and on plain Latin and Italian.
+- A cipher of running text leaks a link across line ends (0.00 to 0.61 of the in-line join in B), and its scrambled twin
+  does not (-0.11 to 0.00). That running text leaks was already known; the scrambled twin is the part we did not find.
+  It shows whether text runs on over the line, not whether there is a message.
+
+Not new after all: the split-words number hangs partly on the unsure spaces. Others found it falls by about a third; we
+found about half. And our "a random space rule makes the join too strong" depends on the rule.
 
 New in the follow-ups, as far as we found:
 

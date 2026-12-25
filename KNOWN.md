@@ -25,8 +25,8 @@ the line. "arXiv" papers are drafts put online by their authors; most have not b
 
 **What would still be new.** Those studies agree that the open puzzle is the join between words (section 3,
 last three rows). Zhang and Sheng put spaces in by rule, but only in *nonsense* texts. We found no one who tried
-the same rule on a *cipher* and on nonsense side by side. That is step 5 of `PLAN.md`. We may have missed someone:
-the forums were not searched in depth.
+the same rule on a *cipher* and on nonsense side by side. That is step 5 of `PLAN.md`. A later, deeper
+search found that most of this had been done: see `SEARCH.md`.
 
 ## 3. The strongest findings about the text
 
@@ -43,7 +43,7 @@ the forums were not searched in depth.
 | Word choice follows scribe and picture subject together | - | [Sterneck and others 2021](https://arxiv.org/abs/2107.02858): summary |
 | The skin was made 1404 to 1438 (95% sure) | - | [voynich.nu](https://www.voynich.nu/extra/carbon.html): opening |
 | **The last sign of a word is tied to the first sign of the next** | 0.20 bits; up to 0.144 in 29 real texts | Zhang and Sheng; Rozanova and Temerev |
-| **That tie stops at the end of the line.** In every real text it carries on | about 0 | Zhang and Sheng |
+| **That tie stops at the end of the line.** In prose cut into the book's lines it carries on. In verse kept in its own lines it stops too | about 0 | Zhang and Sheng; [Jäger 2026](https://doi.org/10.5281/zenodo.24963905) |
 | **The two signs around a gap nearly tell you if there is a space** | 73% of the uncertainty gone, against 21 to 47% in real texts | Zhang and Sheng |
 
 ## 4. The main ideas, for and against

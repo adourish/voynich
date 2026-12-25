@@ -18,10 +18,14 @@ The full answer, with what failed, is in [RESULTS.md](RESULTS.md).
 
 ## The problem we're stuck on
 
-The last sign of a word is tied to the first sign of the next word. The tie stops at the end of the line. In the
-five ordinary books we measured, the tie is weaker and carries on over the line end. No code or nonsense we tried copies all of it.
+The last sign of a word is tied to the first sign of the next word. The tie stops at the end of the line. In
+Currier B, one of the book's two styles, it's stronger than in any of the five ordinary books we measured.
 
-What could cause it? If you know, or know who has already explained it, please open an issue.
+The stop isn't so strange: a December 2026 draft by Andreas Jäger found that medieval verse, kept in its own lines, does the
+same. The strength of the tie is the harder part. Several people now say their methods make it, but by their own numbers
+none fits everything. [SEARCH.md](SEARCH.md) lists them.
+
+What makes the tie so strong? If you know, or know who has already explained it, please open an issue.
 
 ## Want us to test something?
 
@@ -51,6 +55,7 @@ All 40 tests should pass, in about a minute. To carry on the work, read [CONTRIB
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
+| [SEARCH.md](SEARCH.md) | A deeper search on the tie between words |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
 | [TRIED.csv](TRIED.csv) | Everything tried, failures included |
 | `src/`, `tests/` | The code and its tests |
