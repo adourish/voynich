@@ -377,6 +377,31 @@ Code: `src/followup.py`. Same limits as before: open pages only, no decoding.
 - **What could fool us:** one seed, one setting, and a text made to look like quire 20. Small blocks are noisy,
   which makes "fits" easy. A miss on a measure counts for more than a fit.
 
+> **Note, 24 December 2026, written during the runs.** Follow-up 1 was finished, follow-up 3 was finished and
+> follow-up 2 was about two thirds done when this was seen. *M4f has a flaw.* In the book, the first word of a
+> paragraph is a special kind of word, and a line end before a new paragraph is not counted. The M4f shuffle
+> still swaps those paragraph-first words into ordinary line starts. That pushes the book's M4f down (B: -0.06
+> kept, -0.08 ignored; A: -0.15 and -0.25). The fakes have no paragraphs, so their M4f is not pushed. A shuffle
+> that swaps only among the counted line ends gives the book -0.04 in B and -0.06 to -0.08 in A, each within
+> about one and a half of its own noise from zero. The marks stay as written and are read with M4f. Beside
+> them we report what the book's corrected value would change, clearly marked as found after the fact.
+
 ### The second look
 
 A separate agent, not told the results, checks the main finding of each follow-up with its own code.
+
+### What happened (note added 24 December 2026, after the runs; no mark above was changed)
+
+- **Follow-up 1.** V5a's line-end figure in Currier B: middle 0.05, range 0.005 to 0.16 (V3a: 0.28). The book
+  (-0.06, or -0.04 corrected) is outside. By the mark, hint 1 does not fall away. It is much weaker.
+  Prediction "V5a below V3a": right. Prediction "the book is in V5a's range" (55%): wrong.
+- **Follow-up 2.** No maker held the fairer line-end figure, M6 and M7 together, in B or in A. With the book's
+  corrected line-end value, still none. Predictions: "T3a passes in B" (65%) wrong; "T3a passes in both" (40%)
+  wrong; "a real-message maker passes both" (15%) did not happen; "N3 passes" (5%) did not happen; N1 failed
+  as predicted.
+- **Follow-up 3.** The program was not run (no Java on this laptop, nothing installed). No rebuild. The authors'
+  published sample text was measured in blocks instead. It fails the mark, because its join is near zero
+  (0.008), as predicted. It fits on M1, as predicted. It does not fit on M10 (prediction, 50%: wrong).
+- **Second look.** A separate agent agreed on all three with its own code (`check2/`). It added that Italian
+  plain text still leaks across line ends cut at word ends. Details in `RESULTS.md`.
+- **Step 6.** Not earned. The rule in step 5 stands, and no real-message maker passed the follow-up either.

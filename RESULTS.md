@@ -1,14 +1,38 @@
 # Results
 
-Steps 1 to 5 of `PLAN.md`, done on 24 December 2026. No decoding was tried.
+Steps 1 to 5 of `PLAN.md`, then three follow-up checks, all on 24 December 2026. No decoding was tried.
 The held-back leaves were not opened, counted or printed.
 
 ## The plain answer
 
-- **Language, cipher or nonsense?** We cannot tell cipher from nonsense. It does not look like a plain language.
-- **Are the spaces real?** The idea that a simple pen habit put them in did not pass our test. But it failed
-  narrowly, so "not shown" is fairer than "wrong".
-- **Is decoding worth trying now?** No. The plan's own entry test for decoding was not met.
+- Language, cipher or nonsense? We cannot tell cipher from nonsense. It does not look like a plain language.
+- Are the spaces real? The idea that a simple pen habit put them in did not pass, in the first test or in the
+  follow-up. No text maker we built matches the book's spaces.
+- Is decoding worth trying now? **No.** The plan's entry test for decoding was not met, and the follow-ups did
+  not change that.
+
+## What changed from the first version, and why
+
+You said yes to three follow-up checks. They were written into the plan before they were run. They are
+follow-ups, not clean tests, because the ideas came from looking at the first results.
+
+| Check | Answer | What it changes |
+|---|---|---|
+| 1. A cipher whose lines end at the end of a word | The leak across line ends shrinks to about a fifth, but the book is still just outside this maker's range. | Hint 1 below is much weaker. By the mark we set, it has not gone. |
+| 2. Step 5 again, unsure spaces ignored, fairer line-end figure, all 15 makers fitted again | Nothing passed, in Currier A or B. | The near-miss in step 5 did not turn into a pass. |
+| 3. Timm and Schinner's own program | Not run: it needs Java, which is not on this laptop. We measured the sample text the authors publish instead. | Their program gets the letters right, which our stand-in did not. It makes no join between words at all. |
+
+Three things in the first version were wrong or too strong:
+
+- "Copy-and-change nonsense cannot make letters as easy to guess as the book's." True of our stand-in only.
+  The authors' own sample scores 2.0, the same as the book.
+- "With unsure spaces ignored, one maker holds all three numbers in Currier B." After fitting again, that holds
+  only with the old line-end figure, not with the fairer one.
+- The fairer line-end figure we wrote into the plan has a flaw of its own (see follow-up 2). We kept the mark
+  and report the corrected value beside it.
+
+The lean moved a little: from about 6 in 10 for "no running message" to a bit over 5 in 10. That is hardly a
+lean at all.
 
 ## How sure
 
@@ -16,17 +40,23 @@ The held-back leaves were not opened, counted or printed.
 |---|---|---|
 | It is not a plain language, written letter for letter | Very sure, about 19 in 20 | Its letters are far easier to guess than in any of five old books, and its words join in a way none of them do. Others found the same. |
 | Cipher or nonsense | Cannot tell | Our tools failed their own entry test (step 2). They cannot spot nonsense made by a method they have not seen. |
-| If we must lean | Slightly to "no running message", about 6 in 10 | Three hints, below. Each has a way out. |
-| The spaces are a simple pen habit | Not shown | No text maker passed. One came close. |
+| If we must lean | Barely, to "no running message": a bit over 5 in 10 | Three hints, below. The first is now weak. |
+| The spaces are a simple pen habit | Not shown, twice | No text maker passed, in step 5 or in the follow-up. |
 
 The three hints that lean away from a running message:
 
-1. Nothing carries over a line end. Our made-up cipher with a real message in it leaked a link from one line to
-   the next. The same cipher with the message scrambled did not, and nor does the book.
-   Way out: a scribe who ended every line at the end of a word. We did not test that.
-2. Words that are near copies of the words just before them. Only our copy-and-change nonsense made these.
-   No cipher did. Way out: our ciphers are simple; the hand-made Naibbe cipher is reported to make them too.
+1. Nothing carries over a line end. A made-up cipher with a real message leaks a link from one line to the
+   next; the book does not. Follow-up 1 tested the way out: if the scribe ends each line at the end of a word,
+   the leak shrinks to about a fifth. What is left is small, and the book's own value is only about one and a
+   half of its noise away. So this hint is now weak. It also depends on the language: the second agent found
+   Italian still leaks.
+2. Words that are near copies of the words just before them. Only copy-and-change nonsense made these; no
+   cipher of ours did. Way out: our ciphers are simple, and the hand-made Naibbe cipher is reported to make
+   them too. And the authors' own program makes about twice too many.
 3. Word order is weak: a quarter to a half of what the Latin book shows. Way out: it is not zero.
+
+Against nonsense: the one published nonsense program we could measure has no join between words at all
+(0.01 against the book's 0.25). The join is the thing nobody's method explains, ours included.
 
 ## The picture
 
@@ -40,6 +70,8 @@ How to read it:
   above every language, cipher and nonsense text with ordinary spaces. The Currier A pages only just do.
 - The hollow marks are our fakes with spaces put in by a pen habit. They reach the book's height or go past it.
   But they miss on other counts (step 5).
+- The square with a white edge, bottom left, is the sample text from the published copy-and-change program.
+  It is right under the book: the same letters, but no join.
 
 ## Step by step
 
@@ -150,13 +182,14 @@ four things you should know.
    - The M4 miss in A is the artefact from step 3.
    - The M6 miss in B hangs on the transcriber's unsure spaces. Without them the book's M6 in B drops from
      0.169 to 0.074, and T3a then holds all three in B. We looked at this after seeing the result, so it
-     is a lead, not a pass.
+     is a lead, not a pass. (Follow-up 2 tested this lead. It did not hold up.)
 2. T3a has no message in it. It is common sign groups in random order, spaced by habit. So the closest fit is
    a kind of nonsense, not a cipher. But it makes no near copies (M10), and its letters are a little too hard
    to guess.
-3. No maker fitted even the numbers it was allowed to fit. Ciphers could not make near copies. Copy-and-change
-   nonsense could not make letters as easy to guess as the book's (3.0 against 2.0). Both families are poor
-   stand-ins, so a fail here says as much about our makers as about the book.
+3. No maker fitted even the numbers it was allowed to fit. Ciphers could not make near copies. Our
+   copy-and-change stand-in could not make letters as easy to guess as the book's (3.0 against 2.0). Both
+   families are poor stand-ins, so a fail here says as much about our makers as about the book.
+   (Follow-up 3: the authors' own program does get the letters right. The weakness was our stand-in.)
 4. A random two-sign rule makes the join far too strong: 0.5 to 1.8, against the book's 0.13 to 0.25. The rule
    learned from the book lands near the book in B, where it is partly built in, but too high in A (0.18 to 0.83
    against 0.13). And every rule-made text has spaces that are less predictable than the book's (M5 0.2 to 0.7
@@ -174,7 +207,129 @@ How the plan's predictions did:
 Most ranges are wide. By the plan's own rule (more than three times the gap between A and B) the M6 and M7
 ranges are "weak" for nearly every maker, so an "in" on those two is weak support.
 
-## What the second agent found
+## The three follow-ups
+
+Settings, marks and predictions are in `PLAN.md` under "Follow-ups to step 5", committed before any run.
+Code: `src/followup.py`. Tables: `results/followup_ranges.csv`, `results/followup_texts.csv`,
+`results/followup_settings.csv`, `results/followup_sample.csv`.
+
+### Follow-up 1. A cipher whose lines end at the end of a word
+
+New maker V5: the cipher stream of step 5, but a line may end only where a plain-text word ends. T5 is its
+twin with the letters scrambled. Same 500 settings as V3, so only the line cut differs.
+
+The line-end link as a share of the join, Currier B:
+
+| Text | Middle value | Middle 95% of 100 texts |
+|---|---|---|
+| V3a: lines end after any letter | 0.28 | 0.16 to 0.47 |
+| V5a: lines end at a word end | 0.05 | 0.005 to 0.16 |
+| T5a: the same, message scrambled | 0.00 | -0.04 to 0.03 |
+| The book, as the plan's figure reads it | -0.06 | |
+| The book, corrected (see follow-up 2) | -0.04, give or take 0.03 | |
+
+- Mark: hint 1 falls away if the book is inside V5a's range in B. It is not, by either reading. So by the
+  mark, hint 1 stands.
+- In plain words: most of the leak was the line cut, not the message. What is left is small. Hint 1 is weak.
+- Currier A says the same: V5a -0.02 to 0.16, the book -0.06, give or take 0.09.
+- Predictions: "V5a leaks less than V3a" was right. "The book is in V5a's range" (55%) was wrong.
+
+### Follow-up 2. Step 5 again, unsure spaces ignored, fairer line-end figure
+
+All eleven makers of step 5 searched again from the start against the book with unsure spaces ignored, plus
+the four new ones. 6,500 settings and 1,500 texts for each of A and B, follow-up 1 included.
+A maker passes if the fairer line-end figure, M6 and M7 are all in range, in B and again in A.
+
+| Maker | B: line end | B: M6 | B: M7 | A: line end | A: M6 | A: M7 | Passes |
+|---|---|---|---|---|---|---|---|
+| V1 | out | out | in | out | out | out | no |
+| V2 | out | out | out | out | out | out | no |
+| V3a | out | in | in | out | in | in | no |
+| V3b | out | in | out | out | out | out | no |
+| V4a | out | out | in | out | out | in | no |
+| V4b | out | in | out | out | out | out | no |
+| V5a | out | out | in | out | in | out | no |
+| V5b | out | in | out | out | out | out | no |
+| T3a | out | in | in | out | out | in | no |
+| T3b | out | out | out | out | out | out | no |
+| T5a | out | out | in | out | out | in | no |
+| T5b | out | out | in | out | out | in | no |
+| N1 | none | out | out | none | out | out | no |
+| N3a | out | out | in | out | out | in | no |
+| N3b | out | out | in | out | out | out | no |
+
+Nothing passed. The plan said beforehand what that means: the near-miss in step 5 was luck.
+
+Three things you should know:
+
+1. The fairer line-end figure has a flaw, seen while the runs were going. In the book, the first word of a
+   paragraph is a special kind of word, and our shuffle moved such words into ordinary line starts. That pushed
+   the book's figure down (B -0.08, A -0.25). The fakes have no paragraphs, so they were not pushed. A shuffle
+   that swaps only among the counted line ends gives the book -0.05 in B and -0.08 in A, both within about one
+   and a half of their own noise from zero.
+2. With that corrected value, still nothing passes. The closest are makers with no message in them: T3a, T5a
+   and N3a each hold two of three in one or both languages.
+3. T3a in Currier B depends on which line-end figure is used: in range with the old one, out with the fairer
+   one, out by a hair with the corrected one. All three differences are smaller than the book's own noise.
+   So this test cannot settle T3a in B either way. In Currier A it misses M6 whichever is used.
+
+Predictions: "T3a passes in B" (65%) was wrong. "Some real-message maker passes in A and B" (15%) and "N3
+passes" (5%) did not happen, as expected. N1 failed, as predicted.
+
+### Follow-up 3. Timm and Schinner's own program
+
+- The program was not run. It is Java, Java is not on this laptop, and we installed nothing and ran no
+  prebuilt file. Address, version and licence are in `SOURCES.md`.
+- We did not rebuild it. The source is large, with big built-in tables, and we have only outlines of the
+  method. A partial rebuild would be one more stand-in of ours.
+- Instead we measured the one text the authors publish as their program's output (10,832 words, one seed,
+  started from one open-page line). It is their output, not ours. It is one text, so there is no range of 100.
+  We cut it into four blocks and the book's Currier B pages into six blocks of the same size.
+
+| Measure | Sample (middle of 4 blocks) | Book, Currier B (6 blocks) | Fits |
+|---|---|---|---|
+| M1 letters | 1.98 | 1.77 to 2.07 | yes |
+| M3 join | 0.008 | 0.225 to 0.283 | no |
+| Line end | not meaningful: there is no join to take a share of | -0.31 to 0.14 | no |
+| M5 space rule | 0.67 | 0.76 to 0.81 | no |
+| M6 split words | 0.024 | 0.045 to 0.122 | no |
+| M7 endings | 0.013 | 0.004 to 0.027 | yes |
+| M8 words seen once | 59% | 67% to 72% | no |
+| M10 near copies | 0.106 | 0.046 to 0.062 | no |
+
+- Mark: fit on line end, M6 and M7. It fits on M7 only. It fails, as predicted.
+- What it shows: copy-and-change, done the authors' way, makes letters as easy to guess as the book's and
+  spaces that are nearly as rule-bound. Our stand-in did neither (3.8 and 0.06). So step 5 was unfair to
+  copy-and-change on those two counts.
+- What it does not do: it makes no join between words, it makes about twice too many near copies, and too few
+  one-off words. With unsure spaces ignored it does fit M6 (book 0.015 to 0.039).
+- Predictions: "fails the mark because the join is near zero" and "fits on M1" were right. "Fits on M10" was
+  wrong.
+- Limits: one seed, one setting, a text made to look like one part of the book.
+
+### What the second look at the follow-ups found
+
+A separate agent, not told these results, answered the same three questions with its own code (`check2/`,
+560 fakes).
+
+It agreed on all three:
+
+- Line ends at word ends remove most of the leak, with no overlap between the two kinds of cipher. The book
+  sits just below its Latin range and fits once the book's own noise is allowed for.
+- With unsure spaces ignored, none of its five kinds of fake holds the book on all three numbers, in A or B.
+- The sample matches the book on letters, endings and the line-end link, and clearly not on the join, the
+  space rule, split words, words seen once and near copies.
+
+Where it differed or went further:
+
+| Point | What it said | Where that leaves us |
+|---|---|---|
+| Language | With Italian as the plain text, lines ending at word ends still leak (0.05 to 0.13 of the join). The last letter of an Italian word and the first of the next go together. | We did not split our V5 texts by language. So "the leak goes away" holds for Latin-like text, not for every language. Hint 1 keeps a little weight for Italian-like plain text. Not settled. |
+| "Share of the join" | Not a like-for-like number: every cipher fake has a join 2 to 5 times the book's. | Agreed. In plain bits, V5a's leak is about 0.025 and the book's is -0.01, give or take 0.007. That gap looks bigger than the share does. It is why we call hint 1 weak, not gone. |
+| The book's line-end value | -0.04 of the join in B, with a shuffle like our corrected one. | Same as our corrected value. It did not use the flawed figure. |
+| Endings | The book's M7 is at or below the bottom of every kind of fake it made. | Ours are in range for many makers, but with wide ranges. Its makers are simpler than ours. Not settled. |
+
+## What the second agent found (steps 1 to 5)
 
 A second agent, not told our results, repeated nine measures with its own code and then tried to break them.
 Its code and output are in `check/`.
@@ -227,11 +382,16 @@ New here, as far as we found:
 - The split-words number hangs on the transcriber's unsure spaces, by about half. The published tables show
   the two copies differ (0.186 and 0.101); we did not find it said that the unsure spaces are the cause.
 
+New in the follow-ups, as far as we found:
+
+- How much of the line-end leak is the line cut: about four fifths, for Latin-like text.
+- The published copy-and-change sample measured on the join numbers beside the book: right letters, no join.
+
 ## What we tried, counted
 
 | What | Count |
 |---|---|
-| Rows in `TRIED.csv` | 48 |
+| Rows in `TRIED.csv` | 90 |
 | Measures built, and tests | 10 and 40 |
 | Control texts measured (step 2, then again cut to A and B pages) | 143, then 142 |
 | Ways of labelling tried in step 2 (3 planned, 10 with one measure dropped, 4 extra) | 17 |
@@ -239,12 +399,16 @@ New here, as far as we found:
 | Hidden-message fakes (step 4) | 120 |
 | Settings tried in step 5 (112 could not make a text) | 9,000 |
 | Texts made and fully measured in step 5 | 2,200 |
-| Second agent: setups and fakes | about 60 and 160 |
+| Settings tried in the follow-ups (178 could not make a text) | 13,000 |
+| Texts made and fully measured in the follow-ups | 3,800 |
+| Second agent: setups and fakes, first look | about 60 and 160 |
+| Second agent: fakes, second look | 560 |
 | Decoding ideas tried | 0 |
 | Times the held-back leaves were loaded in these steps (the log's 7 entries are from the setup) | 0 |
 
 `src/sanity_check.py` was not run in these steps, because it counts the whole book, held-back leaves included.
 The step 5 run for Currier A went on beside the run for Currier B, as a second small process, to save an hour.
+The follow-up runs did the same: never more than two small processes at once.
 
 ## What failed
 
@@ -252,7 +416,11 @@ The step 5 run for Currier A went on beside the run for Currier B, as a second s
 - The M7 match with the published figure.
 - M4 as a measure for Currier A: its shuffle is unfair to short texts.
 - M2 as a measure: it changes sign with the way it is counted.
-- Every text maker in step 5.
+- Every text maker in step 5, and every one again in follow-up 2.
+- The fairer line-end figure written into the plan for the follow-ups: it has a flaw of its own.
+- Running Timm and Schinner's program: not possible here without installing Java.
+- Three follow-up predictions: that the book would be in V5a's range, that T3a would pass in B, and that the
+  published sample would fit on near copies.
 - Two of our own guesses written into the plan on 24 December (that V4 might pass M4; that V3 and N3 would
   reach M4).
 - The fit itself: no maker matched the book on the four numbers it was fitted to.
@@ -279,17 +447,17 @@ The step 5 run for Currier A went on beside the run for Currier B, as a second s
 Not on this evidence.
 
 - The plan allows step 6 (try to read it, ignoring the spaces) only if the cipher stream V3 passed step 5,
-  alone or together with N3. It did not.
-- The one maker that came close has no message in it.
+  alone or together with N3. It did not. A follow-up cannot change that, and we wrote so before running them.
+- In the follow-up no real-message maker passed either. So there is also no new reason to ask for step 6.
+- The makers that come closest have no message in them.
 
-Cheaper things to do first, if you want to go on:
+If you want to go on, these would tell the most:
 
-1. Run step 5 again with unsure spaces ignored and with a line-end shuffle that keeps words in place, both
-   written into the plan before the run. That tests the lead from T3a properly.
-2. Add a cipher maker whose lines end only at the end of a plain-text word. If its line-end link is also zero,
-   hint 1 at the top falls away.
-3. Replace our stand-in nonsense with Timm and Schinner's own program before saying anything about what
-   copy-and-change can or cannot do.
+1. Run the authors' program itself, with Java, on a machine where installing it is fine. One sample is thin.
+2. Give the published copy-and-change text a join: is there a simple change to their method that makes the
+   end of one word depend on the start of the next? That is the gap in every nonsense method.
+3. Build the line-end figure once more, with paragraph-first words kept apart, and write it into the plan
+   before it is used.
 
 ## Appendix: the full step 5 tables
 

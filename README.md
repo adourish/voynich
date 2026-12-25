@@ -6,10 +6,10 @@ This is a for-fun project. **It does not try to translate the book.** It asks tw
 1. Does the text behave most like a real language, a secret code (cipher) of one, or nonsense made by a rule?
 2. Does any decoding idea still work on pages it has never seen?
 
-**Where things stand (24 December 2026, evening):** steps 1 to 5 of the plan are done; see `RESULTS.md`.
-In short: it does not look like a plain language; we cannot tell cipher from nonsense; the idea that a simple pen
-habit put the spaces in did not pass, though one text maker came close. No decoding was tried and the held-back
-pages are unopened. Step 6 was not earned.
+**Where things stand (24 December 2026, late evening):** steps 1 to 5 of the plan and three follow-up checks
+are done; see `RESULTS.md`. In short: it does not look like a plain language; we cannot tell cipher from
+nonsense; the idea that a simple pen habit put the spaces in did not pass, in the first test or in the
+follow-up. No decoding was tried and the held-back pages are unopened. Step 6 was not earned.
 
 Three research groups published large tests of question 1 in August to November 2026, so we do not repeat
 them. We go after a gap they left: **are the "words" really words, or did a habit of the pen put the spaces in?**
@@ -21,6 +21,8 @@ them. We go after a gap they left: **are the "words" really words, or did a habi
 | `KNOWN.md` | What is already known, with links |
 | `SOURCES.md` | Where each file came from, its terms of use, and checksums |
 | `TRIED.csv` | A list of everything tried, including failures |
+| `src/followup.py` | The three follow-up checks |
+| `check2/` | The second agent's own code and output for the follow-ups |
 | `RESULTS.md`, `results/` | The answer, the picture and the tables of numbers |
 | `check/` | The second agent's own code and output |
 | `data/holdout.json` | The pages kept back for the last test |

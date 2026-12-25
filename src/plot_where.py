@@ -7,6 +7,8 @@ about the start of the next (M3). Currier B pages; every text is cut to the same
 Colours are cyan, yellow and magenta on a dark ground, and each kind has its own shape, so the
 picture does not depend on telling red from green.
 """
+import json
+
 import matplotlib
 
 matplotlib.use("Agg")
@@ -58,10 +60,17 @@ def run():
     def say(text, xy, colour, **more):
         ax.text(xy[0], xy[1], text, color=colour, fontsize=10.5, linespacing=1.25, **more)
 
+    sample = json.loads((RESULTS / "followup_sample_whole.json").read_text(encoding="utf-8"))
+    ax.scatter(sample["M1"], sample["M3"], s=150, marker="s", facecolors=MAGENTA, edgecolors=WHITE,
+               linewidths=1.6, zorder=4)
+    ax.annotate("Nonsense, the\npublished\nprogram", (sample["M1"], sample["M3"]),
+                xytext=(0.95, -0.068), color=MAGENTA, fontsize=10.5, linespacing=1.25,
+                arrowprops=dict(arrowstyle="-", color=MAGENTA, linewidth=1, shrinkB=7))
+
     say("Real languages\n(5 old books)", (3.42, 0.2), CYAN)
-    say("Ciphers, one letter\nto several signs", (2.15, -0.045), YELLOW)
+    say("Ciphers, one letter\nto several signs", (2.2, -0.058), YELLOW)
     say("Ciphers, several\nsigns to choose from", (3.82, 0.135), YELLOW)
-    say("Nonsense,\ncopy-and-change", (3.62, -0.045), MAGENTA)
+    say("Nonsense, our own\ncopy-and-change", (3.75, -0.058), MAGENTA)
     say("Nonsense,\ntable and card", (0.95, 0.06), MAGENTA)
     say("Cipher with spaces\nput in by a pen habit\n(hollow, 100 texts)", (2.6, 0.55), YELLOW)
     say("Nonsense with spaces\nput in by a pen habit\n(hollow, 100 texts)", (3.42, 0.31), MAGENTA)
@@ -77,7 +86,7 @@ def run():
         side.set_color(GREY)
     ax.grid(color=GREY, alpha=0.18, linewidth=0.6)
     ax.set_xlim(0.9, 5.0)
-    ax.set_ylim(-0.07, 0.75)
+    ax.set_ylim(-0.085, 0.75)
     fig.text(0.02, 0.012, "Shapes: circle = language, triangle = cipher, square = nonsense, star = the manuscript.",
              color=GREY, fontsize=8.5)
     fig.tight_layout(rect=(0, 0.03, 1, 1))
