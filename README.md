@@ -18,12 +18,15 @@ The full answer, with what failed, is in [RESULTS.md](RESULTS.md).
 
 ## The problem we're stuck on
 
-The last sign of a word is tied to the first sign of the next word. The tie stops at the end of the line. In
+The last sign of a word is tied to the first sign of the next word. The tie stops, or nearly stops, at the end of the line. In
 Currier B, one of the book's two styles, it's stronger than in any of the five ordinary books we measured.
 
 The stop isn't so strange: a December 2026 draft by Andreas Jäger found that medieval verse, kept in its own lines, does the
 same. The strength of the tie is the harder part. Several people now say their methods make it, but by their own numbers
 none fits everything. [SEARCH.md](SEARCH.md) lists them.
+
+We took the tie apart in [TIE.md](TIE.md). It looks like at least two habits. One pair, a word ending in `y` and then a word
+starting with `q`, makes nearly half of it in Currier B. It depends on what stands next to what on the page.
 
 What makes the tie so strong? If you know, or know who has already explained it, please open an issue.
 
@@ -56,6 +59,7 @@ All 40 tests should pass, in about a minute. To carry on the work, read [CONTRIB
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
 | [SEARCH.md](SEARCH.md) | A deeper search on the tie between words |
+| [TIE.md](TIE.md) | What makes the tie between words |
 | [IMAGES.md](IMAGES.md) | Are the drawings a key, and do they turn up in other books? |
 | [second-look/](second-look/README.md) | A separate look at the tie, done without seeing our results |
 | [counts/](counts/README.md) | A trial: can the petals and leaves be counted? |
