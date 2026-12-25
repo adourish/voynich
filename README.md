@@ -30,6 +30,12 @@ starting with `q`, makes nearly half of it in Currier B. It depends on what stan
 
 What makes the tie so strong? If you know, or know who has already explained it, please open an issue.
 
+## See it all on a map
+
+[graph/overview.png](graph/overview.png) shows the main ideas, and what counts for and against each. The full map links 434 things: questions,
+ideas, findings, tests, sources and look-alike books, failures included. To use it, download the project and open
+`graph/index.html` in a browser. [graph/README.md](graph/README.md) explains how to read it and add to it.
+
 ## Want us to test something?
 
 Fill in [TEST-REQUEST.md](TEST-REQUEST.md). AI agents run the test, you get all the code and results, and we credit you.
@@ -48,7 +54,7 @@ You need Python 3.11 or later.
     pip install -r requirements.txt
     python -m unittest discover -s tests
 
-All 40 tests should pass, in about a minute. To carry on the work, read [CONTRIBUTING.md](CONTRIBUTING.md).
+All the tests should pass, in about a minute. To carry on the work, read [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## What's here
 
@@ -59,6 +65,7 @@ All 40 tests should pass, in about a minute. To carry on the work, read [CONTRIB
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
 | [SEARCH.md](SEARCH.md) | A deeper search on the tie between words |
+| [graph/](graph/README.md) | A map of everything, linked together |
 | [TIE.md](TIE.md) | What makes the tie between words |
 | [IMAGES.md](IMAGES.md) | Are the drawings a key, and do they turn up in other books? |
 | [second-look/](second-look/README.md) | A separate look at the tie, done without seeing our results |

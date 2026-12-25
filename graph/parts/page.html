@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" data-size="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<title>A map of what we know about the Voynich manuscript</title>
+<meta name="description" content="Questions, ideas, findings, tests and sources about the Voynich manuscript, and how they link. Not solved.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2 22 12 12 22 2 12Z' fill='teal'/%3E%3C/svg%3E">
+<style>
+/*{{FONTS}}*/
+/*{{STYLEGUIDE}}*/
+/*{{CSS}}*/
+</style>
+</head>
+<body class="sg-page">
+<a class="skip" href="#main">Skip to the main part</a>
+<div class="sg-desk" id="desk">
+  <nav class="sg-column" id="column" aria-label="Places"></nav>
+  <aside class="sg-pane" id="pane" aria-label="List of everything">
+    <div class="panehead">
+      <h2 id="listtitle" tabindex="-1">Everything on the map</h2>
+      <div class="searchrow">
+        <label class="sg-vh" for="search">Search the map</label>
+        <input class="sg-search" id="search" type="search" placeholder="Search" autocomplete="off" spellcheck="false">
+        <button class="sg-btn" id="openfilters" type="button" data-icon="filter" aria-expanded="false" aria-controls="filters"><span>Filters</span></button>
+      </div>
+      <p class="showing" id="showing" role="status"></p>
+      <div class="sg-chips" id="chosen"></div>
+    </div>
+    <div id="shade" hidden></div>
+    <section id="filters" aria-label="Filters" hidden></section>
+    <button class="sg-btn" id="writeout" type="button" aria-pressed="false">Write it all out</button>
+    <div id="list"></div>
+  </aside>
+  <main id="main" tabindex="-1">
+    <noscript><p class="wrap">This page needs JavaScript. The same content is in the file graph.json, and README.md explains how to read it.</p></noscript>
+    <section id="v-start" hidden></section>
+    <section id="v-item" hidden></section>
+    <section id="v-whole" hidden></section>
+    <section id="v-settings" hidden></section>
+  </main>
+</div>
+<nav class="sg-bottombar" id="bottombar" aria-label="Places"></nav>
+<script type="application/json" id="data">/*{{DATA}}*/</script>
+<script>
+/*{{ICONS}}*/
+/*{{JS}}*/
+</script>
+</body>
+</html>
