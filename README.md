@@ -14,6 +14,7 @@ text it is. It does not try to translate it.
 - We built many kinds of text to compare it with: codes, nonsense, numbers, recipes, shortened Latin, word symbols, a
   repeating key, and a cipher with many spellings per letter. None matches the manuscript on everything at once.
 - We have not tried to read it.
+- Models from three other companies reviewed the work and suggested new tests; see [CROSS-MODEL.md](CROSS-MODEL.md).
 
 The one thing none of our makers can copy is the way neighbouring words lean on each other. That is the open problem,
 below. The short list of every idea and where it stands is in [SUMMARY.md](SUMMARY.md); the long version, with the
@@ -183,6 +184,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [VERBOSE.md](VERBOSE.md) | A cipher with many, changing spellings per letter |
 | [IMAGES.md](IMAGES.md) | Are the drawings a key, and do they turn up in other books? |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
+| [CROSS-MODEL.md](CROSS-MODEL.md) | What models from other companies say: a critique and new tests |
 | [graph/](graph/README.md) | A map of everything, linked both ways |
 | [second-look/](second-look/README.md) | A separate look at the tie, done without seeing our results |
 | [counts/](counts/README.md) | A trial: can the petals and leaves be counted? |

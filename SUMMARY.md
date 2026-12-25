@@ -62,6 +62,8 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 - A cipher with many, changing spellings for each letter, if it also copies earlier words (the one escape left).
 - Measuring the gaps the typist was unsure of, by eye, on the photos.
 - What makes the tie so strong, and what makes the line-start habit.
+- Whether the tie is even real, or an accident of where the spaces fall (see [CROSS-MODEL.md](CROSS-MODEL.md)).
+- Stateful ciphers we never built as controls: Playfair, Bifid, Trifid, autokey.
 
 ## Ideas from other people
 
