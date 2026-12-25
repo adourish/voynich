@@ -1,15 +1,15 @@
 # What other models say
 
-Most of this project was done by one company's models. To get an independent view, we ran a brainstorm across **six
-models**: three from the company that did the main work, and three from three other companies. We keep them unnamed here,
-the same way we don't name the models that did the main work.
+Most of this project was done by one company's models. To get an independent view, we ran a brainstorm across **eight
+models**: five from the company that did the main work (its two main lines, in older and newer versions), and three from
+three other companies. We keep them unnamed here, the same way we don't name the models that did the main work.
 
 Two rounds:
 
 1. One outside model read our public [SUMMARY.md](SUMMARY.md) and gave a plain critique.
-2. All six models each proposed new tests, then each critiqued the whole pool of ideas without being told whose was whose.
+2. All eight models each proposed new tests, then critiqued the whole pool of ideas without being told whose was whose.
 
-**This is AI, and no person has checked it.** It cost about 30 cents of API credit. None of it decodes anything; it only
+**This is AI, and no person has checked it.** It cost under a dollar of API credit. None of it decodes anything; it only
 suggests how to tell what kind of text this is.
 
 ## What they pushed back on
@@ -39,23 +39,29 @@ copies itself (self-copying nonsense, or a cipher with many spellings).
    - They don't (the line just breaks): fixed content, so language or a cipher. Run it on a real manuscript too, since
      scribes do abbreviate at line ends.
 
-3. **Does the writing system follow the hand or the subject?**
-   Fit the sign rules and the tie on one scribe's pages, test on another's.
-   - Travels across scribes: one shared system (language or cipher).
-   - Each scribe has their own: a personal habit, which points to nonsense.
+3. **Does meaning follow the subject, or just the page order?** *(new, and a top pick for the newer models)*
+   For every pair of pages, measure how much their word lists overlap, then see what predicts it: sharing a picture
+   section (plants, stars, bathing figures) or sitting close together in the book. (A partial Mantel test holds one fixed
+   while it checks the other.)
+   - Section still predicts the overlap once nearness is held fixed: pages share words because they share a subject, so
+     meaning.
+   - Nearness does all the work: words come from copying nearby pages, so filler.
 
-4. **Is the word list built from a tight template?**
-   Build the smallest machine that spells exactly the set of words, against real languages and our nonsense makers.
-   - Very simple: a template (generator or cipher). As rich as a language: language.
+4. **Does merging signs bring back hidden repeats?** *(the one direct test of a many-spellings cipher)*
+   Search for a way to fold the signs into fewer classes that most raises the count of repeated word-runs, fitted on half
+   the pages and checked on the other half.
+   - A big jump above a shuffled baseline: phrases the cipher split come back together, so a cipher with many spellings.
+   - No jump: no hidden repeats of that kind.
 
 5. **How far does memory reach?**
-   Measure how much one word tells you about a word far ahead, within a section.
+   Measure how much one word tells you about a word far ahead (starting two words apart, to keep the tie out), within a
+   section.
    - A slow, long fall-off: real content (language, or a cipher of one).
    - A sharp drop after a line or two, then flat: local copying.
 
-Also raised: labels have no line above them to copy, so they are a natural check on the copying idea; merging signs to see
-if hidden repeats come back, which targets the many-spellings cipher; and testing whether the text has a direction
-(predicting signs forwards vs backwards).
+Also raised: whether the word-boundary pattern carries from one scribe to another (done within one dialect, since scribe
+and topic overlap); the label tests, since labels have no line above to copy; whether the word list is built from a tight
+template; and whether the A/B split is a sharp two-way break or a smooth drift.
 
 ## What this changes for us
 
@@ -63,4 +69,4 @@ if hidden repeats come back, which targets the many-spellings cipher; and testin
 - **Say the scope.** Where we say "ruled out", add "as we split the text up".
 - **Run the stacking test first** (test 1): it is cheap, needs only data we have, and could catch self-copying outright.
 
-The six models' full ideas and their critiques of each other are kept in the project's notes.
+The eight models' full ideas and their critiques of each other are kept in the project's notes.

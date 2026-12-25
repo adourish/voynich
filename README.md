@@ -39,8 +39,9 @@ The full list with the numbers is in [SUMMARY.md](SUMMARY.md); the long version,
 
 ## What the models say
 
-Most of this was done by one company's models. We ran a brainstorm across **six models** — three from that company and
-three from three others — each proposing tests, then critiquing the others blind. Their unanimous top pick: check whether
+Most of this was done by one company's models. We ran a brainstorm across **eight models** — five from that company (its
+two model lines, older and newer) and three from three other companies — each proposing tests, then critiquing the others
+blind. Their unanimous top pick: check whether
 repeated bits of text sit **stacked on top of each other** on the page, which would catch copying-by-eye outright. Their
 main caution: all our results depend on one way of reading the script. See [CROSS-MODEL.md](CROSS-MODEL.md).
 
