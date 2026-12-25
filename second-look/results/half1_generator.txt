@@ -1,0 +1,8 @@
+=== Currier A ===
+  real         boundMI=0.136 crossline=-0.017 d2=0.011 lastlast=0.012 withinword=1.372 H1=3.95 Hcond=2.67 meanlen=4.16 types=1786 attested=1.00
+  one-sign     boundMI=0.167 crossline=-0.009 d2=0.003 lastlast=0.005 withinword=1.370 H1=3.96 Hcond=2.69 meanlen=4.16 types=1915 attested=0.61
+  word-salad   boundMI=-0.001 crossline=-0.007 d2=-0.000 lastlast=0.004 withinword=1.417 H1=3.94 Hcond=2.69 meanlen=4.19 types=1267 attested=1.00
+=== Currier B ===
+  real         boundMI=0.248 crossline=0.056 d2=0.014 lastlast=0.015 withinword=1.641 H1=3.84 Hcond=2.28 meanlen=4.66 types=2641 attested=1.00
+  one-sign     boundMI=0.264 crossline=0.006 d2=-0.002 lastlast=0.015 withinword=1.637 H1=3.84 Hcond=2.30 meanlen=4.65 types=3308 attested=0.70
+  word-salad   boundMI=0.004 crossline=-0.006 d2=-0.004 lastlast=-0.002 withinword=1.636 H1=3.83 Hcond=2.36 meanlen=4.67 types=1874 attested=1.00

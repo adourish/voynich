@@ -1,0 +1,15 @@
+=== A) distance falloff ===
+  Currier A d=1: n= 3669 edge excess=0.1425 (+-0.0043)  wholeword->word gain +2.125
+  Currier A d=2: n= 2900 edge excess=0.0137 (+-0.0054)  wholeword->word gain +2.180
+  Currier A d=3: n= 2217 edge excess=0.0032 (+-0.0063)  wholeword->word gain +2.310
+  Currier B d=1: n= 8709 edge excess=0.2502 (+-0.0018)  wholeword->word gain +1.104
+  Currier B d=2: n= 7610 edge excess=0.0124 (+-0.0018)  wholeword->word gain +1.022
+  Currier B d=3: n= 6532 edge excess=-0.0009 (+-0.0021)  wholeword->word gain +1.122
+=== B) spelling-flex conditionals ===
+  Currier A w2 side: CMI(prev-last ; FIRST | rest) ~ -0.2475 bits; CMI(prev-last ; REST | first) ~ +0.0483
+  Currier A w1 side: CMI(next-first ; LAST | rest) ~ -0.3054 bits; CMI(next-first ; REST | last) ~ +0.1554
+  Currier B w2 side: CMI(prev-last ; FIRST | rest) ~ -0.2530 bits; CMI(prev-last ; REST | first) ~ -0.1245
+  Currier B w1 side: CMI(next-first ; LAST | rest) ~ -0.3379 bits; CMI(next-first ; REST | last) ~ -0.2059
+=== C) within-word bigram^lambda model of the boundary ===
+  Currier A: no-ctx 3.4675; bigram^lam 3.4417 (gain +0.0258); full table 3.4366 (gain +0.0309); share explained 83% (last lam=0.2)
+  Currier B: no-ctx 3.1319; bigram^lam 3.1046 (gain +0.0273); full table 2.9631 (gain +0.1688); share explained 16% (last lam=0.1)

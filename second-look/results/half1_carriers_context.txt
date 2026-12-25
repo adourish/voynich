@@ -1,0 +1,60 @@
+=== Currier A: 3669 adjacent pairs ===
+total MI=0.2100 over 199 non-empty cells; top cells:
+  'r'     ->'a'      n=   75 obs/exp= 2.62 contrib=+0.0284 cum=13.5%
+  'y'     ->'q'      n=  164 obs/exp= 1.55 contrib=+0.0283 cum=27.0%
+  'y'     ->'k'      n=   96 obs/exp= 2.03 contrib=+0.0267 cum=39.7%
+  'l'     ->'d'      n=  148 obs/exp= 1.54 contrib=+0.0251 cum=51.7%
+  'o'     ->'l'      n=   25 obs/exp=11.49 contrib=+0.0240 cum=63.1%
+  'y'     ->'ch'     n=  182 obs/exp= 0.75 contrib=-0.0204 cum=53.4%
+  'l'     ->'ch'     n=  200 obs/exp= 1.21 contrib=+0.0148 cum=60.4%
+  'y'     ->'d'      n=  173 obs/exp= 1.23 contrib=+0.0143 cum=67.2%
+  'r'     ->'sh'     n=   94 obs/exp= 1.46 contrib=+0.0140 cum=73.9%
+  'o'     ->'k'      n=   29 obs/exp= 3.27 contrib=+0.0135 cum=80.3%
+  'y'     ->'sh'     n=   63 obs/exp= 0.60 contrib=-0.0125 cum=74.3%
+  'r'     ->'d'      n=   44 obs/exp= 0.51 contrib=-0.0117 cum=68.8%
+  'r'     ->'ch'     n=  176 obs/exp= 1.18 contrib=+0.0115 cum=74.2%
+  'o'     ->'r'      n=   13 obs/exp= 8.41 contrib=+0.0109 cum=79.4%
+  'r'     ->'o'      n=  145 obs/exp= 1.21 contrib=+0.0107 cum=84.5%
+  cells to reach 80% of MI: 10
+predict FIRST sign of next word (held-out bits/sign):
+  no context        3.5973
+  last sign          3.5106  gain +0.0868
+  last 2 signs       3.5253  gain +0.0720
+  first sign of prev 3.6112  gain -0.0139
+  whole prev word    3.5365  gain +0.0609
+predict SECOND sign of next word:
+  none 3.4192; last sign gain +0.0390; (last sign) beyond first-of-next -0.2005
+predict LAST sign of next word:
+  none 2.7884; last sign of prev gain -0.0228
+reverse direction: predict LAST sign of PREVIOUS word:
+  none 2.7271; first sign of next gain +0.0789; whole next word gain +0.0544
+=== Currier B: 8709 adjacent pairs ===
+total MI=0.2759 over 197 non-empty cells; top cells:
+  'y'     ->'q'      n= 1377 obs/exp= 1.64 contrib=+0.1130 cum=41.0%
+  'r'     ->'a'      n=  278 obs/exp= 3.81 contrib=+0.0616 cum=63.3%
+  'n'     ->'ch'     n=  397 obs/exp= 1.69 contrib=+0.0344 cum=75.7%
+  'y'     ->'ch'     n=  485 obs/exp= 0.69 contrib=-0.0293 cum=65.1%
+  'n'     ->'o'      n=  462 obs/exp= 1.43 contrib=+0.0274 cum=75.1%
+  's'     ->'a'      n=   73 obs/exp= 6.32 contrib=+0.0223 cum=83.2%
+  'y'     ->'sh'     n=  273 obs/exp= 0.63 contrib=-0.0210 cum=75.6%
+  'y'     ->'o'      n=  824 obs/exp= 0.86 contrib=-0.0206 cum=68.1%
+  'y'     ->'l'      n=  370 obs/exp= 1.36 contrib=+0.0188 cum=74.9%
+  'l'     ->'k'      n=  108 obs/exp= 2.81 contrib=+0.0185 cum=81.6%
+  'o'     ->'l'      n=   64 obs/exp= 5.17 contrib=+0.0174 cum=87.9%
+  'n'     ->'q'      n=   92 obs/exp= 0.33 contrib=-0.0171 cum=81.7%
+  'n'     ->'sh'     n=  229 obs/exp= 1.57 contrib=+0.0170 cum=87.9%
+  'r'     ->'o'      n=  341 obs/exp= 1.31 contrib=+0.0151 cum=93.4%
+  'l'     ->'q'      n=  126 obs/exp= 0.49 contrib=-0.0147 cum=88.0%
+  cells to reach 80% of MI: 6
+predict FIRST sign of next word (held-out bits/sign):
+  no context        3.2243
+  last sign          3.0058  gain +0.2185
+  last 2 signs       3.0071  gain +0.2172
+  first sign of prev 3.1967  gain +0.0276
+  whole prev word    3.0782  gain +0.1461
+predict SECOND sign of next word:
+  none 3.4068; last sign gain +0.1566; (last sign) beyond first-of-next -0.0983
+predict LAST sign of next word:
+  none 2.2848; last sign of prev gain -0.0061
+reverse direction: predict LAST sign of PREVIOUS word:
+  none 2.2239; first sign of next gain +0.2072; whole next word gain +0.1529

@@ -1,0 +1,16 @@
+=== Currier A ===
+  shuffle-within-line null: obs MI=0.2100 null=0.0807+-0.0046 excess=0.1294
+  shuffle-within-page null: obs MI=0.2100 null=0.0756+-0.0050 excess=0.1344
+  Currier A: KL(first@linestart || first@mid)=0.612 bits; KL(last@lineend || last@mid)=0.378 bits
+    first@start  n=  633  o:18% y:17% d:13% q:12% t:9% s:8%
+    first@mid    n= 3864  ch:21% o:17% d:13% sh:9% q:9% y:5%
+    last@end     n=  633  y:32% n:20% l:12% m:11% r:9% s:6%
+    last@mid     n= 3864  y:31% l:20% r:18% n:14% o:6% s:5%
+=== Currier B ===
+  shuffle-within-line null: obs MI=0.2759 null=0.0358+-0.0024 excess=0.2400
+  shuffle-within-page null: obs MI=0.2759 null=0.0299+-0.0022 excess=0.2460
+  Currier B: KL(first@linestart || first@mid)=1.399 bits; KL(last@lineend || last@mid)=0.695 bits
+    first@start  n= 1046  d:16% q:14% y:13% p:12% s:12% o:11%
+    first@mid    n= 8779  o:23% q:20% ch:16% sh:10% l:6% a:6%
+    last@end     n= 1046  y:44% m:15% l:14% n:12% r:8% s:2%
+    last@mid     n= 8779  y:48% n:16% l:15% r:13% o:2% s:2%

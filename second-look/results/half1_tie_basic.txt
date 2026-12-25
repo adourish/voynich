@@ -1,0 +1,16 @@
+--- Currier A: 633 lines ---
+within-line all gaps: n=3864 MI=0.2013 chance=0.0656+-0.0047 excess=0.1357 boot95=[0.2060,0.2755]
+  gap '.': n=3358 MI=0.1707 chance=0.0675+-0.0045 excess=0.1033
+  gap ',': n=311 MI=0.8523 chance=0.4082+-0.0334 excess=0.4441
+  gap '-': n=195 MI=0.4426 chance=0.3974+-0.0397 excess=0.0453
+across line break: n=547 MI=0.1762 chance=0.1820+-0.0175 excess=-0.0058 boot95=[0.2034,0.3090]
+position-preserving null (within): 0.0654+-0.0045
+within, subsampled to across size: n=547 MI=0.3203 chance=0.2294+-0.0185 excess=0.0910
+--- Currier B: 1046 lines ---
+within-line all gaps: n=8779 MI=0.2732 chance=0.0254+-0.0017 excess=0.2477 boot95=[0.2495,0.3239]
+  gap '.': n=8020 MI=0.2300 chance=0.0239+-0.0018 excess=0.2061
+  gap ',': n=689 MI=0.7972 chance=0.2112+-0.0176 excess=0.5860
+  gap '-': n=70 MI=0.6046 chance=0.5898+-0.0778 excess=0.0149
+across line break: n=837 MI=0.1427 chance=0.1113+-0.0117 excess=0.0314 boot95=[0.1526,0.2449]
+position-preserving null (within): 0.0258+-0.0016
+within, subsampled to across size: n=837 MI=0.3827 chance=0.1212+-0.0113 excess=0.2615

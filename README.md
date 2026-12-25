@@ -56,6 +56,9 @@ All 40 tests should pass, in about a minute. To carry on the work, read [CONTRIB
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
 | [SEARCH.md](SEARCH.md) | A deeper search on the tie between words |
+| [IMAGES.md](IMAGES.md) | Are the drawings a key, and do they turn up in other books? |
+| [second-look/](second-look/README.md) | A separate look at the tie, done without seeing our results |
+| [counts/](counts/README.md) | A trial: can the petals and leaves be counted? |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
 | [TRIED.csv](TRIED.csv) | Everything tried, failures included |
 | `src/`, `tests/` | The code and its tests |

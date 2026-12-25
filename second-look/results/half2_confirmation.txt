@@ -1,0 +1,62 @@
+
+########## Currier A: 584 lines ##########
+[PASS] C1 A dot tie: excess=0.0956 (+-0.0038), predicted (0.06, 0.16), MI boot95=[0.164,0.218], n=3652
+[PASS] C2 A no cross-line tie: excess=0.0423 (+-0.0198), n=491
+[PASS] C3 A gradient: withinword=1.392 comma=0.422 (+-0.027) dot=0.096 drawing=0.029 (+-0.043, n=181)
+[PASS] C4 A edge-local: gain last=+0.0833 last2=+0.0908 whole=+0.0732; last->last excess=0.0192; mediation extra=-0.1843
+[PASS] C5 A strict adjacency: d1=0.1391 d2=0.0088 ratio=0.06
+[FAIL] C6 A few carriers: cells for 80%=18; obs/exp r->a:2.52 y->q:1.42 y->k:1.93 o->l:9.21 y->ch:0.77 y->sh:0.78
+[PASS] C7 A pattern mirror: withinword~dot r=0.605 (39), comma~dot r=0.693 (33)
+[PASS] C8 A not composition: raw=0.1391 line-null excess=0.1238 page-null excess=0.1276
+-- C9 A family tests (want p<0.05 in B, <0.2 in A):
+  C9 A prefix [w2]: tokens in usable families=2173, stratified MI=0.4773 null=0.3894+-0.0103 p~0.005
+  C9 A final-sign [w1]: tokens in usable families=1632, stratified MI=0.4323 null=0.3865+-0.0131 p~0.005
+[PASS] C10 A q-profile: P(prev=y|q-)=0.45 P(prev=y|ch/sh-)=0.24 P(prev=n|q-)=0.16
+[PASS] C11 A cross-half transfer: gain=0.0590 bits/pair (need >= 0.04)
+[PASS] C12 A line edges special: KL first=0.691 last=0.513; m at end 12.7% vs mid 2.0%
+-- C13 A battery (real vs one-sign):
+  real         boundMI=0.130 crossline=0.018 d2=0.003 lastlast=0.019 withinword=1.393 H1=3.95 Hcond=2.63 meanlen=4.20 types=1838 attested=1.00
+  one-sign     boundMI=0.163 crossline=-0.001 d2=0.004 lastlast=0.009 withinword=1.397 H1=3.96 Hcond=2.66 meanlen=4.22 types=2052 attested=0.64
+
+########## Currier B: 1197 lines ##########
+[PASS] C1 B dot tie: excess=0.2165 (+-0.0015), predicted (0.15, 0.27), MI boot95=[0.230,0.282], n=9023
+[PASS] C2 B no cross-line tie: excess=-0.0140 (+-0.0090), n=972
+[PASS] C3 B gradient: withinword=1.615 comma=0.567 (+-0.014) dot=0.216 drawing=0.076 (+-0.052, n=131)
+[PASS] C4 B edge-local: gain last=+0.2251 last2=+0.2304 whole=+0.1542; last->last excess=0.0173; mediation extra=-0.0950
+[PASS] C5 B strict adjacency: d1=0.2602 d2=0.0077 ratio=0.03
+[PASS] C6 B few carriers: cells for 80%=3; obs/exp y->q:1.68 r->a:3.25 s->a:5.86 o->l:5.50 n->q:0.39 l->q:0.51 y->ch:0.69 y->sh:0.57
+[PASS] C7 B pattern mirror: withinword~dot r=0.526 (51), comma~dot r=0.700 (48)
+[PASS] C8 B not composition: raw=0.2602 line-null excess=0.2493 page-null excess=0.2569
+-- C9 B family tests (want p<0.05 in B, <0.2 in A):
+  C9 B prefix [w2]: tokens in usable families=6769, stratified MI=0.3318 null=0.2052+-0.0045 p~0.005
+  C9 B final-sign [w1]: tokens in usable families=3552, stratified MI=0.3633 null=0.2642+-0.0075 p~0.005
+[PASS] C10 B q-profile: P(prev=y|q-)=0.77 P(prev=y|ch/sh-)=0.29 P(prev=n|q-)=0.07
+[PASS] C11 B cross-half transfer: gain=0.1867 bits/pair (need >= 0.12)
+[PASS] C12 B line edges special: KL first=1.304 last=0.866; m at end 20.1% vs mid 0.6%
+-- C13 B battery (real vs one-sign):
+  real         boundMI=0.257 crossline=-0.004 d2=0.008 lastlast=0.017 withinword=1.615 H1=3.86 Hcond=2.35 meanlen=4.61 types=2985 attested=1.00
+  one-sign     boundMI=0.264 crossline=-0.012 d2=0.002 lastlast=0.009 withinword=1.605 H1=3.86 Hcond=2.38 meanlen=4.60 types=3863 attested=0.69
+
+=== summary ===
+PASS C1 A dot tie
+PASS C2 A no cross-line tie
+PASS C3 A gradient
+PASS C4 A edge-local
+PASS C5 A strict adjacency
+FAIL C6 A few carriers
+PASS C7 A pattern mirror
+PASS C8 A not composition
+PASS C10 A q-profile
+PASS C11 A cross-half transfer
+PASS C12 A line edges special
+PASS C1 B dot tie
+PASS C2 B no cross-line tie
+PASS C3 B gradient
+PASS C4 B edge-local
+PASS C5 B strict adjacency
+PASS C6 B few carriers
+PASS C7 B pattern mirror
+PASS C8 B not composition
+PASS C10 B q-profile
+PASS C11 B cross-half transfer
+PASS C12 B line edges special

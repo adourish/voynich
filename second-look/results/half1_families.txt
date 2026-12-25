@@ -1,0 +1,22 @@
+=== Currier A (3669 pairs) ===
+  A) predict w2 FIRST | rest-of-w2: 2.8139 -> add prev-last: 2.8046 (gain +0.0093)
+     predict w2 REST | first: 8.6054 -> add prev-last: 9.8021 (gain -1.1967)
+     predict w1 LAST | rest-of-w1: 2.0824 -> add next-first: 2.0514 (gain +0.0310)
+     predict w1 REST | last: 9.6996 -> add next-first: 11.0649 (gain -1.3653)
+  B) Currier A prefix families [w2]: tokens in usable families=1994, stratified MI=0.4814 null=0.3971+-0.0116 p~0.005
+  B) Currier A final-sign families [w1]: tokens in usable families=1378, stratified MI=0.5105 null=0.4503+-0.0147 p~0.005
+  C) Currier A prev-last profile by next-initial (%, rows sum over shown keys):
+    q-      n=  346  y:47.4 n:13.3 r: 9.2 l:19.7 s: 1.2 o: 3.8 m: 2.6
+    o-      n=  638  y:27.0 n:15.7 r:22.7 l:18.2 s: 6.7 o: 3.0 m: 2.4
+    ch/sh-  n= 1134  y:21.6 n:15.4 r:23.8 l:24.2 s: 5.9 o: 3.1 m: 2.6
+=== Currier B (8709 pairs) ===
+  A) predict w2 FIRST | rest-of-w2: 1.9956 -> add prev-last: 1.9595 (gain +0.0361)
+     predict w2 REST | first: 7.9584 -> add prev-last: 9.1341 (gain -1.1756)
+     predict w1 LAST | rest-of-w1: 1.3152 -> add next-first: 1.2553 (gain +0.0600)
+     predict w1 REST | last: 9.0335 -> add next-first: 10.4362 (gain -1.4027)
+  B) Currier B prefix families [w2]: tokens in usable families=5961, stratified MI=0.3041 null=0.1857+-0.0045 p~0.005
+  B) Currier B final-sign families [w1]: tokens in usable families=2952, stratified MI=0.3468 null=0.2443+-0.0076 p~0.005
+  C) Currier B prev-last profile by next-initial (%, rows sum over shown keys):
+    q-      n= 1731  y:79.5 n: 5.3 r: 3.6 l: 7.3 s: 0.6 o: 1.0 m: 0.2
+    o-      n= 1976  y:41.7 n:23.4 r:17.3 l:12.1 s: 2.2 o: 0.5 m: 0.5
+    ch/sh-  n= 2335  y:32.5 n:26.8 r:15.7 l:20.1 s: 1.5 o: 0.6 m: 0.7

@@ -47,6 +47,11 @@ as a test if nobody has used them to get an idea.
 7. **Use measured gaps from the page photos** instead of the typist's guess. `SEARCH.md` lists free data. It covers the
    held-back pages too, so drop those rows before you look at anything.
 
+8. **Count the leaves and petals** on the open plant pages, then compare the counts with the text. The rules and a ten-page
+   trial are in `counts/`, and the four comparisons to make are in `IMAGES.md`.
+9. **Try numbers.** Make texts out of data, such as Roman numeral amounts, a running count, a calendar table and a code
+   where numbers stand for words. Do any land near the book? We haven't tested this.
+
 ## Running the steps again
 
 | Command | What it does |
