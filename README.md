@@ -54,8 +54,11 @@ hard documents were actually deciphered and asked which methods could help; they
 narrow, pre-registered crib attempt, and ruled out the neural cognate method — see [ROUND5.md](ROUND5.md). We then built the
 first of those, the grid test (Kober's Linear B method aimed at the tie): most of the tie is a single-sign boundary rule,
 but a real, smaller word-level part exists (about a quarter to a third), and it is local and resets at line ends — not the
-long-range grammar a language would show (see [GRID.md](GRID.md)). The brainstorm stays open, so new ideas from people and
-other agents can still come in.
+long-range grammar a language would show (see [GRID.md](GRID.md)). We also tried the crib route round 5 suggested, by first
+asking whether the picture labels behave like names at all: they do not. A label word turns up in its own picture-section's
+text no more than in a random section's, so labels do not name their topic; the only signal is a faint same-page reuse of
+words, which is the same local copying again — so the crib route is not supported (see [LABELREF.md](LABELREF.md)). The
+brainstorm stays open, so new ideas from people and other agents can still come in.
 
 
 ## What we have ruled out
@@ -161,6 +164,13 @@ adds a real but smaller part (about a quarter to a third), which is local and re
 
 ![The tie split into its boundary-sign and word-level parts](results/grid.png)
 
+### Do the labels behave like names?
+Round 5's crib gate. A label word turns up in its own picture-section's text no more than in a random section's, so labels
+do not name their topic; there is only a small same-page reuse of words (local copying). The crib route is not supported.
+See [LABELREF.md](LABELREF.md).
+
+![Labels do not name their section; only a small same-page lift](results/labelref.png)
+
 ## How far to trust this
 
 AI agents planned the work, wrote the code and wrote these pages. A second AI agent repeated the main numbers with its
@@ -227,6 +237,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [NEARCOPY.md](NEARCOPY.md) | The near-copy test: are words one-sign twins of the line above, more than chance? |
 | [GEOMETRY.md](GEOMETRY.md) | The geometry test: where a word's look-alike sits, against a slot-grammar null |
 | [GRID.md](GRID.md) | The grid test (Kober/Linear B): is the tie grammar, or just the boundary sign? |
+| [LABELREF.md](LABELREF.md) | The label-reference test: do the picture labels behave like names? |
 | [IMAGES.md](IMAGES.md) | Are the drawings a key, and do they turn up in other books? |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
 | [community/](community/README.md) | More ideas and findings people sent us, one to a file, with credit |

@@ -1,0 +1,138 @@
+{
+  "settings": {
+    "shuffles": 2000,
+    "seed": 20261225,
+    "label_kinds": "L",
+    "context_kinds": [
+      "P",
+      "C",
+      "R"
+    ],
+    "match": "exact EVA word, and within one sign"
+  },
+  "groups": [
+    {
+      "group": "all open pages",
+      "section": {
+        "label_tokens": 802,
+        "exact": {
+          "observed": 0.3217,
+          "null_mean": 0.3299,
+          "above_null": -0.0082,
+          "ratio": 0.98,
+          "z": -0.82,
+          "p": 0.808095952023988
+        },
+        "near": {
+          "observed": 0.7057,
+          "null_mean": 0.7097,
+          "above_null": -0.0039,
+          "ratio": 0.99,
+          "z": -0.44,
+          "p": 0.6796601699150425
+        }
+      },
+      "page": {
+        "label_tokens": 799,
+        "exact": {
+          "observed": 0.1477,
+          "null_mean": 0.1248,
+          "above_null": 0.0229,
+          "ratio": 1.18,
+          "z": 2.75,
+          "p": 0.0034982508745627187
+        },
+        "near": {
+          "observed": 0.4906,
+          "null_mean": 0.4423,
+          "above_null": 0.0483,
+          "ratio": 1.11,
+          "z": 4.36,
+          "p": 0.0004997501249375312
+        }
+      }
+    },
+    {
+      "group": "Currier B",
+      "section": {
+        "label_tokens": 325,
+        "exact": {
+          "observed": 0.4123,
+          "null_mean": 0.4217,
+          "above_null": -0.0093,
+          "ratio": 0.98,
+          "z": -0.68,
+          "p": 0.7841079460269865
+        },
+        "near": {
+          "observed": 0.7692,
+          "null_mean": 0.7741,
+          "above_null": -0.0049,
+          "ratio": 0.99,
+          "z": -0.43,
+          "p": 0.7091454272863568
+        }
+      },
+      "page": {
+        "label_tokens": 325,
+        "exact": {
+          "observed": 0.2246,
+          "null_mean": 0.2023,
+          "above_null": 0.0223,
+          "ratio": 1.11,
+          "z": 1.49,
+          "p": 0.07946026986506746
+        },
+        "near": {
+          "observed": 0.6646,
+          "null_mean": 0.6034,
+          "above_null": 0.0612,
+          "ratio": 1.1,
+          "z": 4.47,
+          "p": 0.0004997501249375312
+        }
+      }
+    },
+    {
+      "group": "Currier A",
+      "section": {
+        "label_tokens": 148,
+        "exact": {
+          "observed": 0.1689,
+          "null_mean": 0.17,
+          "above_null": -0.0011,
+          "ratio": 0.99,
+          "z": -0.05,
+          "p": 0.5727136431784108
+        },
+        "near": {
+          "observed": 0.5405,
+          "null_mean": 0.5021,
+          "above_null": 0.0385,
+          "ratio": 1.08,
+          "z": 1.73,
+          "p": 0.0544727636181909
+        }
+      },
+      "page": {
+        "label_tokens": 148,
+        "exact": {
+          "observed": 0.0541,
+          "null_mean": 0.0587,
+          "above_null": -0.0046,
+          "ratio": 0.92,
+          "z": -0.33,
+          "p": 0.7141429285357321
+        },
+        "near": {
+          "observed": 0.3311,
+          "null_mean": 0.2922,
+          "above_null": 0.0389,
+          "ratio": 1.13,
+          "z": 1.65,
+          "p": 0.059470264867566215
+        }
+      }
+    }
+  ]
+}

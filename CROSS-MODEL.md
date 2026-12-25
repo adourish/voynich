@@ -28,7 +28,10 @@ So far, five rounds:
    turned the methods into tests, not a decode: port Kober's grid or a verbose-cipher solver aimed at our slots and tie, try
    the zodiac labels as a crib with a held-out-text gate, and rule out the MIT cognate method. See [ROUND5.md](ROUND5.md).
    The first of these, the grid test, has now been run: most of the tie is a single-sign boundary rule, with a real but
-   smaller word-level part (about a quarter to a third) that is local and resets at line ends. See [GRID.md](GRID.md).
+   smaller word-level part (about a quarter to a third) that is local and resets at line ends. See [GRID.md](GRID.md). The
+   crib route has been checked too, by first asking whether the picture labels behave like names: they do not. A label word
+   turns up in its own picture-section's text no more than in a random section's, so the crib attempt is not supported. See
+   [LABELREF.md](LABELREF.md).
 
 **Where we are:** the top test — stacked repeats — has been run (a modest yes, strongest in Currier A; see
 [STACK.md](STACK.md)), and so has round 3's pick, the near-copy test, which came back weak (see [NEARCOPY.md](NEARCOPY.md)).

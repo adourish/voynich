@@ -66,7 +66,11 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
   see [NEARCOPY.md](NEARCOPY.md). The geometry test then checked *where* a word's look-alike sits, against a tougher
   slot-grammar null: look-alike words do sit aligned one line up a little more than chance (about 1.1 to 1.3 times) and the
   excess fades with distance — a light layer of copying from nearby lines, in both hands, a touch sharper in Currier A, on
-  top of a very repetitive word-stock; see [GEOMETRY.md](GEOMETRY.md).
+  top of a very repetitive word-stock; see [GEOMETRY.md](GEOMETRY.md). The grid test (Kober's Linear B method aimed at the
+  tie) then found that most of the tie is a single-sign boundary rule, with a real but smaller word-level part that is local
+  and resets at line ends — not long-range grammar; see [GRID.md](GRID.md). And the label-reference test checked the crib
+  route: the picture labels do not behave like names (a label word is in its own section's text no more than chance), so a
+  crib is not supported; see [LABELREF.md](LABELREF.md).
 - Why Currier A lines up on the page more than Currier B, while B has the stronger word-to-word tie (new, from STACK.md).
 - Measuring the gaps the typist was unsure of, by eye, on the photos.
 - What makes the tie so strong, and what makes the line-start habit.
