@@ -1,73 +1,66 @@
-# What models from other companies say
+# What other models say
 
-All the rest of this project was done by models from one company. To get an independent voice, we asked several top
-models from **three other companies** to look at the work. We kept them unnamed here, the same way we don't name the
-models that did the main work. Two rounds:
+Most of this project was done by one company's models. To get an independent view, we ran a brainstorm across **six
+models**: three from the company that did the main work, and three from three other companies. We keep them unnamed here,
+the same way we don't name the models that did the main work.
 
-1. One model read our public [SUMMARY.md](SUMMARY.md) and gave a plain critique and a list of tests to try.
-2. Three models (one from each of the three other companies) each proposed new tests, then each critiqued the others'
-   ideas without being told whose was whose.
+Two rounds:
+
+1. One outside model read our public [SUMMARY.md](SUMMARY.md) and gave a plain critique.
+2. All six models each proposed new tests, then each critiqued the whole pool of ideas without being told whose was whose.
 
 **This is AI, and no person has checked it.** It cost about 30 cents of API credit. None of it decodes anything; it only
 suggests how to tell what kind of text this is.
 
 ## What they pushed back on
 
-Fair challenges to how sure we are:
+- **It all rests on one transliteration.** Our split into letters and words comes from one reading of the script, so
+  "not a language, about 19 in 20" really means "not a language *as we split it up*." Repeat the main tests on other
+  transliterations and other ways of grouping the signs.
+- **"No repeating key" is narrower than it sounds.** It leaves the stateful ciphers we never built: digraphic (Playfair),
+  fractionation (Bifid, Trifid), autokey or running-key, or a key that resets at each line.
+- **The tie may not be special** — it could be ordinary within-word patterns plus where the spaces fall.
+- **Running text and labels are mixed**, and should be measured apart.
 
-- **It all rests on one transliteration.** Our split into letters and words comes from one reading of the script. So
-  "not a language, about 19 in 20" really means "not a language *as we split it up*." We should repeat the main tests on
-  other transliterations and other ways of grouping the signs.
-- **"No repeating key" is narrower than it sounds.** It rules out a simple repeating key, not the stateful cipher
-  families we never built: digraphic (Playfair), fractionation (Bifid, Trifid), autokey or running-key, or a key that
-  resets at each line. Our own line-start habit is exactly what a key that resets each line would look like.
-- **The tie may not be special.** It could be ordinary within-word sign patterns plus where the spaces happen to fall,
-  rather than a real link across words. We should test that head on before leaning on it.
-- **Running text and labels are mixed.** Labels and text around the drawings have different statistics; they should be
-  measured apart from the running text.
+## The tests they voted for, best first
 
-## The tests they suggested, best first
+The models ranked the whole pool. The top ones nearly all attack the one thing still open: whether the book is a text that
+copies itself (self-copying nonsense, or a cipher with many spellings).
 
-Ranked by how the models voted and by how new they are to us. For each: what to compute, and what each outcome would
-argue for.
+1. **Are repeated bits stacked on top of each other?** *(every model's top pick)*
+   Find repeated runs of signs on a page and check whether the copies sit directly above or below each other more than
+   chance.
+   - Stacked in columns: copying by eye from the line above. Strong against both language and cipher.
+   - Not stacked: weakens the self-copying idea a lot. Uses only positions already in the data.
 
-1. **Does the text have a direction?** *(new, top vote)*
-   Train a sign-prediction model forwards and backwards and compare how well each predicts. A real language reads better
-   one way than the other (prefixes and suffixes differ). A simple nonsense generator is reversible, so both directions
-   score the same.
-   - Forward much better than backward: language, or a cipher of one.
-   - Both the same: points to a machine-made text, against language.
+2. **Are words shrunk to fit the space left on the line?** *(the one test where cipher and nonsense disagree)*
+   See whether the last words on a line get shorter as the line fills up.
+   - They shrink to fit: a writer free to pick any word, so nonsense.
+   - They don't (the line just breaks): fixed content, so language or a cipher. Run it on a real manuscript too, since
+     scribes do abbreviate at line ends.
 
-2. **Is the tie real, or an accident of the spaces?** *(overlaps the outside review; attacks our open problem)*
-   Take the spaces out, put them back at random to match the word lengths, and see if the real word-to-word link beats
-   that. Also check whether the tie survives after allowing for ordinary within-word patterns.
-   - Real link beats the random version: the tie is real and the boundaries carry something.
-   - It does not: much of the tie is an artefact, which weakens our headline problem.
+3. **Does the writing system follow the hand or the subject?**
+   Fit the sign rules and the tie on one scribe's pages, test on another's.
+   - Travels across scribes: one shared system (language or cipher).
+   - Each scribe has their own: a personal habit, which points to nonsense.
 
-3. **Is the word list built from a tight template?** *(new)*
-   Build the smallest machine that spells exactly the set of words, and measure how simple it is, against real languages
-   and against our nonsense makers.
-   - Very simple, few branches: a tight template, which fits a generator or a cipher, not organic word-building.
-   - As rich as a real language's: fits language.
+4. **Is the word list built from a tight template?**
+   Build the smallest machine that spells exactly the set of words, against real languages and our nonsense makers.
+   - Very simple: a template (generator or cipher). As rich as a language: language.
 
-4. **Do common words clump, the way meaning makes them?** *(new)*
-   For each common word, measure how bunched its appearances are, against a shuffle that keeps the same counts.
-   - Clumped more than the shuffle: fits meaning (language, or a cipher of one).
-   - Spread out like random: against a meaningful text.
+5. **How far does memory reach?**
+   Measure how much one word tells you about a word far ahead, within a section.
+   - A slow, long fall-off: real content (language, or a cipher of one).
+   - A sharp drop after a line or two, then flat: local copying.
 
-5. **Which sign pairs are banned only at line breaks?** *(extends our line-start work)*
-   Compare sign pairs within a line, across words in a line, and across a line break, and find pairs blocked only at the
-   break.
-   - A sharp ban on certain pairs only at the break: a layout rule or a cipher tied to the page.
-   - A soft, general drop: more like ordinary writing.
+Also raised: labels have no line above them to copy, so they are a natural check on the copying idea; merging signs to see
+if hidden repeats come back, which targets the many-spellings cipher; and testing whether the text has a direction
+(predicting signs forwards vs backwards).
 
 ## What this changes for us
 
-- **Fill the cipher gap.** Add Playfair, Bifid, Trifid and autokey as made-up controls. These make links across words and
-  odd line starts on their own, and we never built them, so "none of our controls fits everything" may just mean we
-  never tried the right family.
-- **Say the scope.** Where we say "ruled out", add "as we split the text up". That is the honest limit.
-- **Run tests 1 and 2 first:** they go straight at whether the text has direction and whether the tie is real, which are
-  the heart of the open problem.
+- **Fill the cipher gap.** Add Playfair, Bifid, Trifid and autokey as made-up controls.
+- **Say the scope.** Where we say "ruled out", add "as we split the text up".
+- **Run the stacking test first** (test 1): it is cheap, needs only data we have, and could catch self-copying outright.
 
-The full ideas and the models' critiques of each other are kept with the project notes.
+The six models' full ideas and their critiques of each other are kept in the project's notes.
