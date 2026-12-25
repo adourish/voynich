@@ -1,34 +1,65 @@
-# Voynich side project
+# Voynich: code, nonsense or language?
 
-The Voynich manuscript (Yale, Beinecke MS 408) is a book from the early 1400s in a script nobody can read.
-This is a for-fun project. **It does not try to translate the book.** It asks two smaller questions:
+The Voynich manuscript is a book from the early 1400s in a script nobody can read. This project asks what kind of
+text it is. It doesn't try to translate it.
 
-1. Does the text behave most like a real language, a secret code (cipher) of one, or nonsense made by a rule?
-2. Does any decoding idea still work on pages it has never seen?
+**This is not a solution.** We are stuck on one problem, and we'd like help.
 
-**Where things stand (24 December 2026, late evening):** steps 1 to 5 of the plan and three follow-up checks
-are done; see `RESULTS.md`. In short: it does not look like a plain language; we cannot tell cipher from
-nonsense; the idea that a simple pen habit put the spaces in did not pass, in the first test or in the
-follow-up. No decoding was tried and the held-back pages are unopened. Step 6 was not earned.
+![Where the manuscript lands](results/where-it-lands.png)
 
-Three research groups published large tests of question 1 in August to November 2026, so we do not repeat
-them. We go after a gap they left: **are the "words" really words, or did a habit of the pen put the spaces in?**
+## Where we are (24 December 2026)
+
+- It doesn't look like a plain language. Others found that before us.
+- We can't tell a code from nonsense.
+- We tried 15 kinds of made-up text to copy the way the words join. None matched.
+- We haven't tried to read it.
+
+The full answer, with what failed, is in [RESULTS.md](RESULTS.md).
+
+## The problem we're stuck on
+
+The last sign of a word is tied to the first sign of the next word. The tie stops at the end of the line. In the
+real books we measured, the tie is weaker and carries on over the line end. No code or nonsense we tried copies all of it.
+
+What could cause it? If you know, or know who has already explained it, please open an issue.
+
+## How far to trust this
+
+AI agents planned the work, wrote the code and wrote these pages. A second AI agent repeated the main numbers with its
+own code. **No person has checked the results.** It's a hobby project, and nobody here is a Voynich expert.
+
+"New" in these pages means only that we didn't find it in our search. We may well have missed someone.
+
+## Try it
+
+You need Python 3.11 or later.
+
+    pip install -r requirements.txt
+    python -m unittest discover -s tests
+
+All 40 tests should pass, in about a minute. To carry on the work, read [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## What's here
 
 | File | What it is |
 |---|---|
-| `HANDOFF.md` | Start here if you are doing the work |
-| `PLAN.md` | The steps, with predictions and pass marks written before any result |
-| `KNOWN.md` | What is already known, with links |
-| `SOURCES.md` | Where each file came from, its terms of use, and checksums |
-| `TRIED.csv` | A list of everything tried, including failures |
-| `src/followup.py` | The three follow-up checks |
-| `check2/` | The second agent's own code and output for the follow-ups |
-| `RESULTS.md`, `results/` | The answer, the picture and the tables of numbers |
-| `check/` | The second agent's own code and output |
-| `data/holdout.json` | The pages kept back for the last test |
-| `src/`, `tests/` | The loader, the control-text maker, the measures, one script per step, and their tests |
+| [RESULTS.md](RESULTS.md) | The answer, the tables, and what failed |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
+| [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
+| [KNOWN.md](KNOWN.md) | What others have found, with links |
+| [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
+| [TRIED.csv](TRIED.csv) | Everything tried, failures included |
+| `src/`, `tests/` | The code and its tests |
+| `check/`, `check2/` | The second agent's own code and output |
+| `data/` | The manuscript text, the comparison books and the made-up texts |
+| [HANDOFF.md](HANDOFF.md) | The first working notes, kept for the record |
 
-Quick check that it works (Python 3.11 with numpy; matplotlib for the picture):
+## Thanks
 
-    python -m unittest discover -s tests
-    python src/sanity_check.py
+The manuscript text is the Zandbergen-Landini transliteration, with Takahashi's as a second copy, both from
+[voynich.nu](https://www.voynich.nu/). The sample of copy-and-change nonsense is by Torsten Timm and Andreas Schinner.
+
+## Licence
+
+Our code and writing: MIT, see [LICENSE](LICENSE). The texts in `data/` keep their own terms, listed in
+[SOURCES.md](SOURCES.md).

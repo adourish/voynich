@@ -1,10 +1,12 @@
 """Extra: why is the word-order tie below its in-line shuffle baseline?
 Word MI with rare words merged (less small-sample bias), and neighbour repeats."""
+from pathlib import Path
 import sys
 
 import numpy as np
 
-sys.path.insert(0, r"C:\projects\voynich\check")
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "check"))
 from core import Text, control_lines, mi, ms_lines, subset, H_of  # noqa: E402
 
 ms = ms_lines()

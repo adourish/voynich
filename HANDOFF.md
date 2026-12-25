@@ -1,4 +1,6 @@
-# For the next model: start here
+# The first working notes
+
+Kept as they were written before the analysis, for the record. **To continue the work, start with `CONTRIBUTING.md`.**
 
 You are doing the analysis. The plan was written before any result. Your job is to follow it honestly, including
 when the answer is "we cannot tell".

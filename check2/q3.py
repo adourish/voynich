@@ -1,14 +1,16 @@
 """Question 3: the published sample of a copy-and-change generator vs Currier B blocks of matched size."""
+from pathlib import Path
 import json, math
 from collections import Counter
 import numpy as np
 from common import *
+ROOT = Path(__file__).resolve().parent.parent
 
 def ent(c):
     n = sum(c.values()); return -sum(v / n * math.log2(v / n) for v in c.values() if v)
 
 def read_sample():
-    lines = [l.split() for l in open("C:/projects/voynich/data/timm_schinner/generated_text.txt", encoding="utf-8")
+    lines = [l.split() for l in open(ROOT / "data/timm_schinner/generated_text.txt", encoding="utf-8")
              if l.strip() and not l.startswith("#")]
     pages = []
     for i in range(0, len(lines), 29):
@@ -110,4 +112,4 @@ for name, T in (("sample", S), ("B", B)):
         r = all_numbers(bl, i); r["words"] = sum(len(l.words) for pg in bl for l in pg); rows.append(r)
         print(name, i, {k: round(v, 4) for k, v in r.items()}, flush=True)
     res[name] = rows
-json.dump(res, open("C:/projects/voynich/check2/q3.json", "w"), indent=1)
+json.dump(res, open(ROOT / "check2/q3.json", "w"), indent=1)

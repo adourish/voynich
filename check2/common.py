@@ -5,12 +5,14 @@ A text is a list of pages; a page is a list of Line tuples:
 words: list of tuples of sign ids; brk: list of bool, one per gap (True = drawing gap,
 words either side are not neighbours); par: True if the line starts a paragraph.
 """
+from pathlib import Path
 import sys
 from collections import Counter, namedtuple
 
 import numpy as np
 
-sys.path.insert(0, "C:/projects/voynich/src")
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "src"))
 from loader import load, glyphs  # noqa: E402
 
 Line = namedtuple("Line", "words brk par")

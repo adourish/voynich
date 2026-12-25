@@ -1,4 +1,5 @@
 """Question 2: with unsure spaces ignored, which fake kinds match on LINE-END share, SPLIT WORDS and ENDINGS."""
+from pathlib import Path
 import json, sys
 import numpy as np
 from common import *
@@ -37,4 +38,5 @@ for kind in "abcde":
         msg.append("%s %.3f..%.3f (95%% %.3f..%.3f)" % (k, v.min(), v.max(), *np.percentile(v, [2.5, 97.5])))
     print(kind, " | ".join(msg), flush=True)
 out["fakes"] = res
-json.dump(out, open(f"C:/projects/voynich/check2/q2_{lang}.json", "w"), indent=1, default=float)
+ROOT = Path(__file__).resolve().parent.parent
+json.dump(out, open(ROOT / f"check2/q2_{lang}.json", "w"), indent=1, default=float)

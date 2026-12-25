@@ -1,10 +1,12 @@
 """Part 2: try to break the numbers.  Usage: python part2.py a|b|c|d|e"""
+from pathlib import Path
 import sys
 import time
 
 import numpy as np
 
-sys.path.insert(0, r"C:\projects\voynich\check")
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "check"))
 from core import (IT, Text, control_lines, fmt, measure, mi, ms_lines, subset,  # noqa: E402
                   m_join, m_le, m_word_mi, m_endings, m_split, m_hapax, m_near, H_of)
 

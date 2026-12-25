@@ -5,6 +5,7 @@ neighbours.  Shuffles permute the token array inside groups (line, page, whole
 text); the neighbour structure never moves, so drawing gaps, line ends and
 paragraph starts stay where they were.
 """
+from pathlib import Path
 import math
 import re
 import sys
@@ -12,7 +13,8 @@ from collections import Counter
 
 import numpy as np
 
-sys.path.insert(0, r"C:\projects\voynich\src")
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "src"))
 from loader import load, glyphs, IT  # noqa: E402
 
 LN2 = math.log(2)

@@ -45,7 +45,7 @@ part of the same book is kept as `.train.txt`.
 | Licence | MIT, copyright 2019 Torsten Timm; a copy is kept beside the files |
 | Kept here | `data/timm_schinner/`: `generated_text.txt` (a text their program made, with its settings in the first lines), `conf.properties` and `PROPERTIES.md` (their settings and what they mean), `LICENSE` |
 | Not downloaded | the Java source, the prebuilt `text-generator.jar`, the graphs |
-| Run? | **No.** It needs Java, which is not on this laptop. Nothing was installed and no prebuilt file was run. Only the sample text was read and measured. |
+| Run? | **No.** It needs Java, which was not installed. Nothing was installed and no prebuilt file was run. Only the sample text was read and measured. |
 
 | File | Bytes | SHA-256 |
 |---|---|---|

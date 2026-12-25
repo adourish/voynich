@@ -359,7 +359,7 @@ Code: `src/followup.py`. Same limits as before: open pages only, no decoding.
 
 - **What we found before any run:** the authors publish their program at
   https://github.com/TorstenTimm/SelfCitationTextgenerator (MIT licence; commit `a6ede22` of 29 November
-  2019). It is Java source and a prebuilt Java file. Java is not on this laptop, and we were told to install
+  2019). It is Java source and a prebuilt Java file. Java was not installed, and we were told to install
   nothing and run no prebuilt files. So **the program itself was not run.**
 - **Rebuild:** not done. The source is about 400,000 characters with large built-in tables, and we have only
   outlines of the method, not the full paper. A partial rebuild would be one more stand-in of ours.
@@ -399,7 +399,7 @@ A separate agent, not told the results, checks the main finding of each follow-u
   corrected line-end value, still none. Predictions: "T3a passes in B" (65%) wrong; "T3a passes in both" (40%)
   wrong; "a real-message maker passes both" (15%) did not happen; "N3 passes" (5%) did not happen; N1 failed
   as predicted.
-- **Follow-up 3.** The program was not run (no Java on this laptop, nothing installed). No rebuild. The authors'
+- **Follow-up 3.** The program was not run (no Java, nothing installed). No rebuild. The authors'
   published sample text was measured in blocks instead. It fails the mark, because its join is near zero
   (0.008), as predicted. It fits on M1, as predicted. It does not fit on M10 (prediction, 50%: wrong).
 - **Second look.** A separate agent agreed on all three with its own code (`check2/`). It added that Italian

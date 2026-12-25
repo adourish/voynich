@@ -1,4 +1,5 @@
 """Question 1: line-end link of a many-signs-per-letter cipher, lines ending anywhere vs at word ends."""
+from pathlib import Path
 import json, sys, time
 import numpy as np
 from common import *
@@ -42,4 +43,5 @@ for book in ["latin_1484_travel", "italian_1350s_chronicle"]:
         print(book, kind, "line %.4f..%.4f mean %.4f | share %.3f..%.3f | join mean %.3f" % (
             min(L), max(L), np.mean(L), min(S), max(S), np.mean([r["join"] for r in rows])), flush=True)
 out["fakes"] = res
-json.dump(out, open(f"C:/projects/voynich/check2/q1_{commas}.json", "w"), indent=1, default=float)
+ROOT = Path(__file__).resolve().parent.parent
+json.dump(out, open(ROOT / f"check2/q1_{commas}.json", "w"), indent=1, default=float)

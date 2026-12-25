@@ -13,14 +13,14 @@ The held-back leaves were not opened, counted or printed.
 
 ## What changed from the first version, and why
 
-You said yes to three follow-up checks. They were written into the plan before they were run. They are
+Three follow-up checks were written into the plan before they were run. They are
 follow-ups, not clean tests, because the ideas came from looking at the first results.
 
 | Check | Answer | What it changes |
 |---|---|---|
 | 1. A cipher whose lines end at the end of a word | The leak across line ends shrinks to about a fifth, but the book is still just outside this maker's range. | Hint 1 below is much weaker. By the mark we set, it has not gone. |
 | 2. Step 5 again, unsure spaces ignored, fairer line-end figure, all 15 makers fitted again | Nothing passed, in Currier A or B. | The near-miss in step 5 did not turn into a pass. |
-| 3. Timm and Schinner's own program | Not run: it needs Java, which is not on this laptop. We measured the sample text the authors publish instead. | Their program gets the letters right, which our stand-in did not. It makes no join between words at all. |
+| 3. Timm and Schinner's own program | Not run: it needs Java, which was not installed. We measured the sample text the authors publish instead. | Their program gets the letters right, which our stand-in did not. It makes no join between words at all. |
 
 Three things in the first version were wrong or too strong:
 
@@ -278,7 +278,7 @@ passes" (5%) did not happen, as expected. N1 failed, as predicted.
 
 ### Follow-up 3. Timm and Schinner's own program
 
-- The program was not run. It is Java, Java is not on this laptop, and we installed nothing and ran no
+- The program was not run. It is Java, Java was not installed, and we installed nothing and ran no
   prebuilt file. Address, version and licence are in `SOURCES.md`.
 - We did not rebuild it. The source is large, with big built-in tables, and we have only outlines of the
   method. A partial rebuild would be one more stand-in of ours.

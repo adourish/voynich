@@ -2,6 +2,7 @@
 
 Usage: python part3.py <stream: cipher|copy> <table: learned|random> <cut: unit|any> [n_fakes]
 """
+from pathlib import Path
 import random
 import sys
 import time
@@ -9,8 +10,9 @@ from collections import Counter
 
 import numpy as np
 
-sys.path.insert(0, r"C:\projects\voynich\check")
-sys.path.insert(0, r"C:\projects\voynich\src")
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "check"))
+sys.path.insert(0, str(ROOT / "src"))
 from core import Text, ms_lines, subset, glyphs, m_join, m_le, m_split, m_endings, m_space  # noqa: E402
 import controls as C  # noqa: E402
 from loader import layout  # noqa: E402

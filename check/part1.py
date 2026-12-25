@@ -1,8 +1,10 @@
 """Part 1: manuscript A, B, all; and controls cut to the same pages."""
+from pathlib import Path
 import sys
 import time
 
-sys.path.insert(0, r"C:\projects\voynich\check")
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "check"))
 from core import ms_lines, control_lines, measure, fmt, subset  # noqa: E402
 
 which = sys.argv[1] if len(sys.argv) > 1 else "ms"
