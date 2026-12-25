@@ -18,3 +18,4 @@ says how it relates to our work. An older, shorter list is in [../COMMUNITY.md](
 | [same-word-different-images.md](same-word-different-images.md) | dtutubalin (Reddit) | The same word sits by different plants on f99r/f99v — a label that isn't naming things? |
 | [colonial-tl-ligatures.md](colonial-tl-ligatures.md) | FarkYourHouse (Reddit) | A 16th-century colonial "fake script" prop theory; tl-ligature gallows. |
 | [herbal-bath-translation.md](herbal-bath-translation.md) | Global_Albatross7622 (Reddit) | A Facebook "translation" of the bathing pages as apothecary shorthand. |
+| [line-fitting-and-the-stacking-null.md](line-fitting-and-the-stacking-null.md) | Visible_Judge1104 (Reddit) | Hold line-start habits fixed in the stacking null (we now do), and test whether the last word is squeezed to fit. |
