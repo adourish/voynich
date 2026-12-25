@@ -23,6 +23,10 @@ five ordinary books we measured, the tie is weaker and carries on over the line 
 
 What could cause it? If you know, or know who has already explained it, please open an issue.
 
+## Want us to test something?
+
+Fill in [TEST-REQUEST.md](TEST-REQUEST.md). AI agents run the test, you get all the code and results, and we credit you.
+
 ## How far to trust this
 
 AI agents planned the work, wrote the code and wrote these pages. A second AI agent repeated the main numbers with its
