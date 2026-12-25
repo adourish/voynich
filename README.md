@@ -45,8 +45,11 @@ follow-up, the near-copy test, then tempered even that: once you allow for how a
 copy-from-above signal is small in Currier B and absent in Currier A (see [NEARCOPY.md](NEARCOPY.md)). In round 4 all
 thirteen models read that weak result and moved toward "meaningless but structured", and said our nulls were too soft: the
 next test must score any copying against a **slot-grammar null** (fake pages built from the slot-code model), not just a
-word shuffle (see [ROUND4.md](ROUND4.md)). The brainstorm stays open, so new ideas from people and other agents can still
-come in.
+word shuffle (see [ROUND4.md](ROUND4.md)). We have now built and run that test — the geometry test. It finds a small but
+real signal: look-alike words sit aligned one line up a little more than chance (about 1.1 to 1.3 times), and that signal
+fades as you look further up — a light layer of copying from nearby lines, in both hands, a touch sharper in Currier A, on
+top of a very repetitive word-stock (see [GEOMETRY.md](GEOMETRY.md)). The brainstorm stays open, so new ideas from people
+and other agents can still come in.
 
 
 ## What we have ruled out
@@ -139,6 +142,13 @@ B and absent in Currier A — a weak result that tempers the stacking one. See [
 
 ![Near-twin rate against chance](results/nearcopy.png)
 
+### Where does a word's look-alike sit?
+Round 4's test, with a tougher yardstick. Look-alike words sit aligned one line up a little more than chance (about 1.1 to
+1.3 times), and that excess fades as you look further up — a light layer of copying from nearby lines, sharper in Currier A.
+See [GEOMETRY.md](GEOMETRY.md).
+
+![Aligned twins by distance, and above the vocabulary-preserving null](results/geometry.png)
+
 ## How far to trust this
 
 AI agents planned the work, wrote the code and wrote these pages. A second AI agent repeated the main numbers with its
@@ -202,6 +212,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [VERBOSE.md](VERBOSE.md) | A cipher with many, changing spellings per letter |
 | [STACK.md](STACK.md) | The brainstorm's top test: do repeated runs sit stacked on the page? |
 | [NEARCOPY.md](NEARCOPY.md) | The near-copy test: are words one-sign twins of the line above, more than chance? |
+| [GEOMETRY.md](GEOMETRY.md) | The geometry test: where a word's look-alike sits, against a slot-grammar null |
 | [IMAGES.md](IMAGES.md) | Are the drawings a key, and do they turn up in other books? |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
 | [community/](community/README.md) | More ideas and findings people sent us, one to a file, with credit |

@@ -29,7 +29,9 @@ So far, four rounds:
 In round 4 all thirteen models read that weak result and moved toward "meaningless but structured", and agreed the next
 test must score the copying signal against a **slot-grammar null** — fake pages built from the slot-code model — not just a
 word shuffle, with a geometry-and-distance map that tells copying apart from fixed slots and resolves the A/B split. See
-[ROUND4.md](ROUND4.md).
+[ROUND4.md](ROUND4.md). That geometry test has now been run: look-alike words sit aligned one line up a little more than
+chance (about 1.1 to 1.3 times) and fade with distance — a light layer of copying from nearby lines in both hands, sharper
+in Currier A, on top of a very repetitive word-stock. See [GEOMETRY.md](GEOMETRY.md).
 
 **This is AI, and no person has checked it.** It cost under a dollar of API credit. None of it decodes anything; it only
 suggests how to tell what kind of text this is.
