@@ -17,6 +17,15 @@ The last sign of a word leans on the first sign of the next word. This "tie" nea
 in Currier B (one of the book's two styles) it is stronger than in any ordinary book we measured. **No text we build can
 copy the tie and match everything else at the same time.** That is what we are stuck on.
 
+## What the models say
+
+Most of this was done by one company's models. We ran a brainstorm across **eight models** — five from that company (its
+two model lines, older and newer) and three from three other companies — each proposing tests, then critiquing the others
+blind. Their unanimous top pick: check whether
+repeated bits of text sit **stacked on top of each other** on the page, which would catch copying-by-eye outright. Their
+main caution: all our results depend on one way of reading the script. See [CROSS-MODEL.md](CROSS-MODEL.md).
+
+
 ## What we have ruled out
 
 "Ruled out" means a made-up text of that kind misses the manuscript on measures it was not fitted to, on pages we kept
@@ -36,14 +45,6 @@ back for the check. It is our judgement, not proof.
 
 The full list with the numbers is in [SUMMARY.md](SUMMARY.md); the long version, with what failed, is in
 [RESULTS.md](RESULTS.md).
-
-## What the models say
-
-Most of this was done by one company's models. We ran a brainstorm across **eight models** — five from that company (its
-two model lines, older and newer) and three from three other companies — each proposing tests, then critiquing the others
-blind. Their unanimous top pick: check whether
-repeated bits of text sit **stacked on top of each other** on the page, which would catch copying-by-eye outright. Their
-main caution: all our results depend on one way of reading the script. See [CROSS-MODEL.md](CROSS-MODEL.md).
 
 ## See it all on a map
 
