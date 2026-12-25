@@ -1,0 +1,202 @@
+{
+ "A": {
+  "along the line": {
+   "pairs": 2842,
+   "tie": 0.21667227293868851,
+   "above the deals": 0.13303672656069043,
+   "in spreads": 23.889772341625864,
+   "chance": 0.0001999600079984003
+  },
+  "words right to left": {
+   "pairs": 2842,
+   "tie": 0.08665695357858638,
+   "above the deals": -0.0003628598652954673,
+   "in spreads": -0.06565169724467435,
+   "chance": 0.5172965406918616
+  },
+  "down a column, from left: words": {
+   "pairs": 1735,
+   "tie": 1.8811276368834768,
+   "above the deals": -0.006360066236886341,
+   "in spreads": -0.26974911632376747,
+   "chance": 0.6042791441711658
+  },
+  "down a column, from left: signs": {
+   "pairs": 1735,
+   "tie": 0.09889343169623199,
+   "above the deals": -0.006760243813343225,
+   "in spreads": -0.9434104126242919,
+   "chance": 0.8308338332333534
+  },
+  "down a column, from right: words": {
+   "pairs": 1735,
+   "tie": 1.9433697777321512,
+   "above the deals": 0.04117433860873154,
+   "in spreads": 1.7309365846815798,
+   "chance": 0.04339132173565287
+  },
+  "down a column, from right: signs": {
+   "pairs": 1735,
+   "tie": 0.09084705081677491,
+   "above the deals": -0.011006723213205685,
+   "in spreads": -1.5112891668491693,
+   "chance": 0.9398120375924816
+  },
+  "next line": {
+   "pairs": 314,
+   "tie": 0.22006891747563628,
+   "above the deals": -0.01163687441599634,
+   "in spreads": -0.4858452710786514,
+   "chance": 0.6750649870025994
+  },
+  "every other line": {
+   "pairs": 238,
+   "tie": 0.31415193248308704,
+   "above the deals": -0.007857015200207429,
+   "in spreads": -0.23525029376868328,
+   "chance": 0.5796840631873625
+  },
+  "back and forth": {
+   "pairs": 314,
+   "tie": 0.38059903657959193,
+   "above the deals": 0.049299156598974325,
+   "in spreads": 1.7655206255448694,
+   "chance": 0.04439112177564487
+  },
+  "bottom to top": {
+   "pairs": 314,
+   "tie": 0.281815305809074,
+   "above the deals": 0.02453195716719292,
+   "in spreads": 0.9488472564349496,
+   "chance": 0.16456708658268346
+  },
+  "first words read down: signs": {
+   "pairs": 314,
+   "tie": 0.22000590192860336,
+   "above the deals": -0.005632886595024672,
+   "in spreads": -0.2444857654929645,
+   "chance": 0.5772845430913818
+  },
+  "first words read down: words": {
+   "pairs": 314,
+   "tie": 1.5704318462236255,
+   "above the deals": -0.125048978784978,
+   "in spreads": -2.1689072528112736,
+   "chance": 0.9882023595280944
+  },
+  "first signs read down": {
+   "pairs": 314,
+   "tie": 0.4705734776989612,
+   "above the deals": 0.20430062172478902,
+   "in spreads": 6.897903014145782,
+   "chance": 0.0001999600079984003
+  },
+  "last signs read down": {
+   "pairs": 314,
+   "tie": 0.2553631131644929,
+   "above the deals": 0.023742114817281224,
+   "in spreads": 1.0335848939391679,
+   "chance": 0.15076984603079385
+  }
+ },
+ "B": {
+  "along the line": {
+   "pairs": 8308,
+   "tie": 0.27859875359636455,
+   "above the deals": 0.24783477768727932,
+   "in spreads": 114.32462611495657,
+   "chance": 0.0001999600079984003
+  },
+  "words right to left": {
+   "pairs": 8308,
+   "tie": 0.04429410322024552,
+   "above the deals": 0.011364231615228544,
+   "in spreads": 5.2373799239968335,
+   "chance": 0.0001999600079984003
+  },
+  "down a column, from left: words": {
+   "pairs": 5221,
+   "tie": 1.356252349018792,
+   "above the deals": -0.0009821657595001643,
+   "in spreads": -0.08876590778891458,
+   "chance": 0.5366926614677064
+  },
+  "down a column, from left: signs": {
+   "pairs": 5221,
+   "tie": 0.03984785126168244,
+   "above the deals": 0.00016438603239628258,
+   "in spreads": 0.05701510892315325,
+   "chance": 0.46890621875624877
+  },
+  "down a column, from right: words": {
+   "pairs": 5221,
+   "tie": 1.3642061744660818,
+   "above the deals": 0.002162449623193341,
+   "in spreads": 0.1883270630805826,
+   "chance": 0.4241151769646071
+  },
+  "down a column, from right: signs": {
+   "pairs": 5221,
+   "tie": 0.03660247108610548,
+   "above the deals": -0.003946372674185759,
+   "in spreads": -1.3754514115395375,
+   "chance": 0.9216156768646271
+  },
+  "next line": {
+   "pairs": 594,
+   "tie": 0.13819987822613022,
+   "above the deals": -0.004762228700902704,
+   "in spreads": -0.32078692711629697,
+   "chance": 0.614877024595081
+  },
+  "every other line": {
+   "pairs": 425,
+   "tie": 0.16953458389614706,
+   "above the deals": -0.01191948628467776,
+   "in spreads": -0.5790614507197125,
+   "chance": 0.7140571885622875
+  },
+  "back and forth": {
+   "pairs": 594,
+   "tie": 0.17002269312689844,
+   "above the deals": 0.014146260041789122,
+   "in spreads": 0.9941276642360635,
+   "chance": 0.15956808638272346
+  },
+  "bottom to top": {
+   "pairs": 594,
+   "tie": 0.14355107594428063,
+   "above the deals": 0.009739448300346648,
+   "in spreads": 0.719285534266957,
+   "chance": 0.22955408918216358
+  },
+  "first words read down: signs": {
+   "pairs": 594,
+   "tie": 0.09956640051591226,
+   "above the deals": -0.016517510173076178,
+   "in spreads": -1.2650616712176592,
+   "chance": 0.9048190361927615
+  },
+  "first words read down: words": {
+   "pairs": 594,
+   "tie": 1.6018452859849486,
+   "above the deals": 0.03343939816653485,
+   "in spreads": 0.8670336264623196,
+   "chance": 0.1983603279344131
+  },
+  "first signs read down": {
+   "pairs": 594,
+   "tie": 0.272334070217485,
+   "above the deals": 0.07813310992920558,
+   "in spreads": 4.413826792609732,
+   "chance": 0.0003999200159968006
+  },
+  "last signs read down": {
+   "pairs": 594,
+   "tie": 0.10881111106161523,
+   "above the deals": 0.0023774093470686763,
+   "in spreads": 0.19724535524905257,
+   "chance": 0.41111777644471104
+  }
+ }
+}

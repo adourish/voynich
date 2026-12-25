@@ -1,0 +1,595 @@
+pages,name,group,kind,variant,seed,distance,hits,missed
+A,latin_1484_travel.plain,language,,,,2.70670,2,M1 M2 M3 M4 M5 M6 M7 M10
+A,latin_1484_travel.verbose.1,cipher,,,,2.70593,4,M2 M3 M4 M5 M6 M10
+A,latin_1484_travel.verbose.2,cipher,,,,2.69306,4,M2 M3 M4 M5 M6 M10
+A,latin_1484_travel.verbose.3,cipher,,,,2.72472,3,M2 M3 M4 M5 M6 M9 M10
+A,latin_1484_travel.homophonic.1,cipher,,,,2.90703,2,M1 M3 M5 M6 M7 M8 M9 M10
+A,italian_1350s_chronicle.plain,language,,,,3.63124,2,M1 M2 M4 M5 M6 M7 M9 M10
+A,italian_1350s_chronicle.verbose.1,cipher,,,,3.58434,2,M1 M2 M3 M4 M5 M6 M9 M10
+A,italian_1350s_chronicle.verbose.2,cipher,,,,3.55327,3,M2 M3 M4 M5 M6 M9 M10
+A,italian_1350s_chronicle.verbose.3,cipher,,,,3.59205,2,M2 M3 M4 M5 M6 M7 M9 M10
+A,italian_1350s_chronicle.homophonic.1,cipher,,,,2.91808,3,M1 M5 M6 M7 M8 M9 M10
+A,german_1464_building.plain,language,,,,2.83403,1,M1 M2 M4 M5 M6 M7 M8 M9 M10
+A,german_1464_building.verbose.1,cipher,,,,2.86189,1,M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,german_1464_building.verbose.2,cipher,,,,2.85093,1,M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,german_1464_building.verbose.3,cipher,,,,2.81632,1,M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,german_1464_building.homophonic.1,cipher,,,,2.82905,1,M1 M2 M4 M5 M6 M7 M8 M9 M10
+A,hebrew_1204_philosophy.plain,language,,,,2.74239,4,M1 M2 M3 M4 M5 M6
+A,hebrew_1204_philosophy.verbose.1,cipher,,,,2.74372,3,M1 M2 M3 M4 M5 M6 M10
+A,hebrew_1204_philosophy.verbose.2,cipher,,,,2.75149,3,M1 M2 M3 M4 M5 M6 M10
+A,hebrew_1204_philosophy.verbose.3,cipher,,,,2.77912,3,M2 M3 M4 M5 M6 M9 M10
+A,hebrew_1204_philosophy.homophonic.1,cipher,,,,2.86743,3,M1 M4 M5 M6 M8 M9 M10
+A,finnish_1849_verse.plain,language,,,,2.74568,3,M1 M2 M3 M5 M6 M9 M10
+A,finnish_1849_verse.verbose.1,cipher,,,,2.76875,2,M1 M2 M3 M4 M5 M6 M9 M10
+A,finnish_1849_verse.verbose.2,cipher,,,,2.75147,2,M1 M2 M3 M4 M5 M6 M9 M10
+A,finnish_1849_verse.verbose.3,cipher,,,,2.74696,3,M1 M2 M3 M5 M6 M9 M10
+A,finnish_1849_verse.homophonic.1,cipher,,,,2.93643,2,M1 M3 M4 M5 M6 M8 M9 M10
+A,latin_1753_catalogue.plain,language,,,,3.94158,0,M1 M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,self_copy.1,nonsense,,,,3.09436,3,M1 M3 M4 M5 M6 M9 M10
+A,table_grille.1,nonsense,,,,3.17320,2,M2 M3 M4 M5 M6 M8 M9 M10
+A,self_copy.2,nonsense,,,,3.35892,3,M1 M3 M4 M5 M6 M9 M10
+A,table_grille.2,nonsense,,,,3.66778,2,M2 M3 M4 M5 M6 M8 M9 M10
+A,self_copy.3,nonsense,,,,3.09792,3,M1 M3 M4 M5 M6 M9 M10
+A,table_grille.3,nonsense,,,,3.11426,2,M2 M3 M4 M5 M6 M8 M9 M10
+A,published_copy_sample,nonsense,,,,2.38059,5,M3 M4 M6 M8 M9
+A,roman small.plain.1,numbers,roman small,plain,1,2.75480,3,M1 M3 M4 M5 M6 M8 M10
+A,roman small.plain.2,numbers,roman small,plain,2,3.03400,3,M1 M3 M4 M5 M6 M8 M10
+A,roman small.plain.3,numbers,roman small,plain,3,2.90648,3,M1 M3 M4 M5 M6 M8 M10
+A,roman small.check.1,numbers,roman small,check,1,3.48069,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+A,roman small.check.2,numbers,roman small,check,2,3.48012,2,M1 M2 M3 M4 M5 M6 M8 M10
+A,roman small.check.3,numbers,roman small,check,3,3.48009,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+A,roman small.check+line.1,numbers,roman small,check+line,1,3.45266,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+A,roman small.check+line.2,numbers,roman small,check+line,2,3.44784,2,M1 M2 M3 M4 M5 M6 M8 M10
+A,roman small.check+line.3,numbers,roman small,check+line,3,3.43983,2,M1 M2 M3 M4 M5 M6 M8 M10
+A,roman small.carry.1,numbers,roman small,carry,1,3.77002,2,M1 M2 M3 M4 M6 M7 M8 M10
+A,roman small.carry.2,numbers,roman small,carry,2,3.82121,2,M1 M2 M3 M4 M6 M7 M8 M10
+A,roman small.carry.3,numbers,roman small,carry,3,3.78150,2,M1 M2 M3 M4 M6 M7 M8 M10
+A,roman small.carry+line.1,numbers,roman small,carry+line,1,3.81901,2,M1 M2 M3 M4 M6 M7 M8 M10
+A,roman small.carry+line.2,numbers,roman small,carry+line,2,4.09546,3,M1 M2 M3 M6 M7 M8 M10
+A,roman small.carry+line.3,numbers,roman small,carry+line,3,3.58999,3,M1 M2 M3 M6 M7 M8 M10
+A,roman large.plain.1,numbers,roman large,plain,1,2.84678,3,M1 M3 M4 M5 M6 M9 M10
+A,roman large.plain.2,numbers,roman large,plain,2,2.84701,3,M1 M3 M4 M5 M6 M9 M10
+A,roman large.plain.3,numbers,roman large,plain,3,2.86602,3,M1 M3 M4 M5 M6 M9 M10
+A,roman large.check.1,numbers,roman large,check,1,3.69488,2,M1 M3 M4 M5 M6 M8 M9 M10
+A,roman large.check.2,numbers,roman large,check,2,3.75132,2,M1 M3 M4 M5 M6 M8 M9 M10
+A,roman large.check.3,numbers,roman large,check,3,3.69188,2,M1 M3 M4 M5 M6 M8 M9 M10
+A,roman large.check+line.1,numbers,roman large,check+line,1,3.66375,2,M1 M3 M4 M5 M6 M8 M9 M10
+A,roman large.check+line.2,numbers,roman large,check+line,2,3.72199,2,M1 M3 M4 M5 M6 M8 M9 M10
+A,roman large.check+line.3,numbers,roman large,check+line,3,3.66074,2,M1 M3 M4 M5 M6 M8 M9 M10
+A,roman large.carry.1,numbers,roman large,carry,1,6.61678,1,M1 M2 M3 M4 M5 M6 M7 M8 M10
+A,roman large.carry.2,numbers,roman large,carry,2,6.29253,1,M1 M2 M3 M4 M5 M6 M7 M8 M10
+A,roman large.carry.3,numbers,roman large,carry,3,6.32305,1,M1 M2 M3 M4 M5 M6 M7 M8 M10
+A,roman large.carry+line.1,numbers,roman large,carry+line,1,6.09987,2,M1 M3 M4 M5 M6 M7 M8 M10
+A,roman large.carry+line.2,numbers,roman large,carry+line,2,5.63021,1,M1 M2 M3 M4 M5 M6 M7 M8 M10
+A,roman large.carry+line.3,numbers,roman large,carry+line,3,5.78711,2,M1 M3 M4 M5 M6 M7 M8 M10
+A,count ones.plain.1,numbers,count ones,plain,1,3.91401,1,M1 M3 M4 M5 M6 M7 M8 M9 M10
+A,count ones.plain.2,numbers,count ones,plain,2,3.91439,1,M1 M3 M4 M5 M6 M7 M8 M9 M10
+A,count ones.plain.3,numbers,count ones,plain,3,3.91557,1,M1 M3 M4 M5 M6 M7 M8 M9 M10
+A,count ones.line.1,numbers,count ones,line,1,11.03634,3,M1 M2 M3 M5 M6 M8 M9
+A,count ones.line.2,numbers,count ones,line,2,11.03830,3,M1 M2 M3 M5 M6 M8 M9
+A,count ones.line.3,numbers,count ones,line,3,11.03985,3,M1 M2 M3 M5 M6 M8 M9
+A,count ones.check.1,numbers,count ones,check,1,4.44850,1,M1 M3 M4 M5 M6 M7 M8 M9 M10
+A,count ones.check.2,numbers,count ones,check,2,4.44899,1,M1 M3 M4 M5 M6 M7 M8 M9 M10
+A,count ones.check.3,numbers,count ones,check,3,4.44880,1,M1 M3 M4 M5 M6 M7 M8 M9 M10
+A,count ones.check+line.1,numbers,count ones,check+line,1,7.25093,2,M1 M2 M3 M4 M5 M6 M8 M9
+A,count ones.check+line.2,numbers,count ones,check+line,2,7.25190,2,M1 M2 M3 M4 M5 M6 M8 M9
+A,count ones.check+line.3,numbers,count ones,check+line,3,7.24629,2,M1 M2 M3 M4 M5 M6 M8 M9
+A,count ones.carry.1,numbers,count ones,carry,1,4.22894,1,M1 M2 M3 M4 M6 M7 M8 M9 M10
+A,count ones.carry.2,numbers,count ones,carry,2,4.24317,1,M1 M2 M3 M4 M6 M7 M8 M9 M10
+A,count ones.carry.3,numbers,count ones,carry,3,4.22037,1,M1 M2 M3 M4 M6 M7 M8 M9 M10
+A,count ones.carry+line.1,numbers,count ones,carry+line,1,9.47250,3,M1 M2 M3 M5 M6 M8 M9
+A,count ones.carry+line.2,numbers,count ones,carry+line,2,9.46921,3,M1 M2 M3 M5 M6 M8 M9
+A,count ones.carry+line.3,numbers,count ones,carry+line,3,9.47362,3,M1 M2 M3 M5 M6 M8 M9
+A,count uneven.plain.1,numbers,count uneven,plain,1,3.23433,2,M1 M3 M4 M5 M6 M8 M9 M10
+A,count uneven.plain.2,numbers,count uneven,plain,2,3.22156,2,M1 M3 M4 M5 M6 M8 M9 M10
+A,count uneven.plain.3,numbers,count uneven,plain,3,3.21971,2,M1 M3 M4 M5 M6 M8 M9 M10
+A,count uneven.line.1,numbers,count uneven,line,1,3.06607,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+A,count uneven.line.2,numbers,count uneven,line,2,3.02173,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+A,count uneven.line.3,numbers,count uneven,line,3,3.04106,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+A,count uneven.check.1,numbers,count uneven,check,1,3.73203,3,M1 M3 M4 M5 M6 M8 M9
+A,count uneven.check.2,numbers,count uneven,check,2,3.80640,3,M1 M3 M4 M5 M6 M8 M9
+A,count uneven.check.3,numbers,count uneven,check,3,3.78223,3,M1 M3 M4 M5 M6 M8 M9
+A,count uneven.check+line.1,numbers,count uneven,check+line,1,3.69174,3,M1 M2 M3 M4 M5 M6 M9
+A,count uneven.check+line.2,numbers,count uneven,check+line,2,3.70569,3,M1 M2 M3 M4 M5 M6 M9
+A,count uneven.check+line.3,numbers,count uneven,check+line,3,3.64273,3,M1 M2 M3 M4 M5 M6 M9
+A,count uneven.carry.1,numbers,count uneven,carry,1,6.50232,1,M1 M2 M3 M4 M6 M7 M8 M9 M10
+A,count uneven.carry.2,numbers,count uneven,carry,2,6.68518,1,M1 M2 M3 M4 M6 M7 M8 M9 M10
+A,count uneven.carry.3,numbers,count uneven,carry,3,5.94080,1,M1 M2 M3 M4 M6 M7 M8 M9 M10
+A,count uneven.carry+line.1,numbers,count uneven,carry+line,1,4.63109,3,M1 M3 M4 M6 M7 M8 M9
+A,count uneven.carry+line.2,numbers,count uneven,carry+line,2,4.16257,3,M1 M3 M4 M6 M7 M8 M9
+A,count uneven.carry+line.3,numbers,count uneven,carry+line,3,4.31020,3,M1 M3 M4 M6 M7 M8 M9
+A,sorted wide.plain.1,numbers,sorted wide,plain,1,7.20267,2,M1 M2 M4 M5 M6 M8 M9 M10
+A,sorted wide.plain.2,numbers,sorted wide,plain,2,7.48514,3,M1 M2 M4 M5 M6 M8 M9
+A,sorted wide.plain.3,numbers,sorted wide,plain,3,7.38696,3,M1 M2 M4 M5 M6 M8 M9
+A,sorted wide.line.1,numbers,sorted wide,line,1,6.23860,3,M1 M2 M3 M5 M6 M8 M10
+A,sorted wide.line.2,numbers,sorted wide,line,2,6.30272,3,M1 M2 M3 M5 M6 M8 M10
+A,sorted wide.line.3,numbers,sorted wide,line,3,6.17290,3,M1 M2 M3 M5 M6 M8 M10
+A,sorted wide.check.1,numbers,sorted wide,check,1,3.77612,2,M1 M2 M3 M4 M5 M6 M9 M10
+A,sorted wide.check.2,numbers,sorted wide,check,2,3.73052,2,M1 M2 M3 M4 M5 M6 M9 M10
+A,sorted wide.check.3,numbers,sorted wide,check,3,3.77014,2,M1 M2 M3 M4 M5 M6 M9 M10
+A,sorted wide.check+line.1,numbers,sorted wide,check+line,1,3.61003,2,M1 M2 M3 M4 M5 M6 M9 M10
+A,sorted wide.check+line.2,numbers,sorted wide,check+line,2,3.50670,2,M1 M2 M3 M4 M5 M6 M9 M10
+A,sorted wide.check+line.3,numbers,sorted wide,check+line,3,3.53359,2,M1 M2 M3 M4 M5 M6 M9 M10
+A,sorted wide.carry.1,numbers,sorted wide,carry,1,9.04507,2,M1 M2 M3 M4 M6 M8 M9 M10
+A,sorted wide.carry.2,numbers,sorted wide,carry,2,9.35572,2,M1 M2 M3 M4 M6 M8 M9 M10
+A,sorted wide.carry.3,numbers,sorted wide,carry,3,8.94496,1,M1 M2 M3 M4 M6 M7 M8 M9 M10
+A,sorted wide.carry+line.1,numbers,sorted wide,carry+line,1,7.33933,5,M1 M2 M6 M8 M10
+A,sorted wide.carry+line.2,numbers,sorted wide,carry+line,2,7.39697,3,M1 M2 M3 M4 M6 M8 M10
+A,sorted wide.carry+line.3,numbers,sorted wide,carry+line,3,7.20881,4,M1 M2 M3 M6 M8 M10
+A,sorted narrow.plain.1,numbers,sorted narrow,plain,1,10.52856,1,M1 M2 M4 M5 M6 M7 M8 M9 M10
+A,sorted narrow.plain.2,numbers,sorted narrow,plain,2,10.39642,2,M1 M2 M4 M5 M6 M7 M8 M9
+A,sorted narrow.plain.3,numbers,sorted narrow,plain,3,10.66006,2,M1 M2 M4 M5 M6 M7 M8 M9
+A,sorted narrow.line.1,numbers,sorted narrow,line,1,8.62616,3,M1 M2 M3 M5 M6 M8 M10
+A,sorted narrow.line.2,numbers,sorted narrow,line,2,8.84992,3,M1 M2 M3 M5 M6 M8 M10
+A,sorted narrow.line.3,numbers,sorted narrow,line,3,8.73620,2,M1 M2 M3 M4 M5 M6 M8 M10
+A,sorted narrow.check.1,numbers,sorted narrow,check,1,3.89000,0,M1 M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,sorted narrow.check.2,numbers,sorted narrow,check,2,3.84268,0,M1 M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,sorted narrow.check.3,numbers,sorted narrow,check,3,3.89026,0,M1 M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,sorted narrow.check+line.1,numbers,sorted narrow,check+line,1,3.58294,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+A,sorted narrow.check+line.2,numbers,sorted narrow,check+line,2,3.55991,2,M1 M2 M3 M4 M5 M6 M8 M9
+A,sorted narrow.check+line.3,numbers,sorted narrow,check+line,3,3.59295,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+A,sorted narrow.carry.1,numbers,sorted narrow,carry,1,9.10003,3,M1 M2 M4 M6 M8 M9 M10
+A,sorted narrow.carry.2,numbers,sorted narrow,carry,2,8.97693,3,M1 M2 M4 M6 M8 M9 M10
+A,sorted narrow.carry.3,numbers,sorted narrow,carry,3,8.65178,3,M1 M2 M4 M6 M8 M9 M10
+A,sorted narrow.carry+line.1,numbers,sorted narrow,carry+line,1,7.22240,4,M1 M2 M3 M6 M8 M10
+A,sorted narrow.carry+line.2,numbers,sorted narrow,carry+line,2,7.13291,4,M1 M2 M3 M6 M8 M10
+A,sorted narrow.carry+line.3,numbers,sorted narrow,carry+line,3,6.99261,3,M1 M2 M3 M4 M6 M8 M10
+A,table slow.plain.1,numbers,table slow,plain,1,2.69001,2,M1 M2 M3 M4 M5 M6 M8 M9
+A,table slow.plain.2,numbers,table slow,plain,2,3.04685,2,M1 M2 M3 M4 M5 M6 M8 M9
+A,table slow.plain.3,numbers,table slow,plain,3,2.82207,2,M1 M2 M3 M4 M5 M6 M8 M9
+A,table slow.line.1,numbers,table slow,line,1,2.87034,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+A,table slow.line.2,numbers,table slow,line,2,3.42762,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+A,table slow.line.3,numbers,table slow,line,3,3.35927,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+A,table slow.check.1,numbers,table slow,check,1,3.82936,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+A,table slow.check.2,numbers,table slow,check,2,3.95546,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+A,table slow.check.3,numbers,table slow,check,3,4.02470,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+A,table slow.check+line.1,numbers,table slow,check+line,1,3.89984,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+A,table slow.check+line.2,numbers,table slow,check+line,2,3.86538,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+A,table slow.check+line.3,numbers,table slow,check+line,3,3.84989,2,M1 M2 M3 M4 M5 M6 M8 M9
+A,table slow.carry.1,numbers,table slow,carry,1,3.82783,1,M1 M2 M3 M4 M6 M7 M8 M9 M10
+A,table slow.carry.2,numbers,table slow,carry,2,3.25485,1,M1 M2 M3 M4 M6 M7 M8 M9 M10
+A,table slow.carry.3,numbers,table slow,carry,3,3.20533,1,M1 M2 M3 M4 M6 M7 M8 M9 M10
+A,table slow.carry+line.1,numbers,table slow,carry+line,1,2.94695,1,M1 M2 M3 M4 M6 M7 M8 M9 M10
+A,table slow.carry+line.2,numbers,table slow,carry+line,2,3.29886,1,M1 M2 M3 M4 M6 M7 M8 M9 M10
+A,table slow.carry+line.3,numbers,table slow,carry+line,3,3.02642,1,M1 M2 M3 M4 M6 M7 M8 M9 M10
+A,table fast.plain.1,numbers,table fast,plain,1,2.53423,3,M1 M3 M4 M5 M6 M8 M10
+A,table fast.plain.2,numbers,table fast,plain,2,3.00306,2,M1 M3 M4 M5 M6 M8 M9 M10
+A,table fast.plain.3,numbers,table fast,plain,3,2.48307,3,M1 M3 M4 M5 M6 M8 M10
+A,table fast.line.1,numbers,table fast,line,1,3.26705,3,M1 M3 M4 M5 M6 M8 M10
+A,table fast.line.2,numbers,table fast,line,2,3.10901,3,M1 M3 M4 M5 M6 M8 M10
+A,table fast.line.3,numbers,table fast,line,3,2.73255,2,M1 M3 M4 M5 M6 M8 M9 M10
+A,table fast.check.1,numbers,table fast,check,1,3.86493,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+A,table fast.check.2,numbers,table fast,check,2,3.91796,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+A,table fast.check.3,numbers,table fast,check,3,3.88641,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+A,table fast.check+line.1,numbers,table fast,check+line,1,3.88009,2,M1 M2 M3 M4 M5 M6 M8 M10
+A,table fast.check+line.2,numbers,table fast,check+line,2,3.83389,2,M1 M2 M3 M4 M5 M6 M8 M10
+A,table fast.check+line.3,numbers,table fast,check+line,3,3.86074,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+A,table fast.carry.1,numbers,table fast,carry,1,3.28452,1,M1 M2 M3 M4 M6 M7 M8 M9 M10
+A,table fast.carry.2,numbers,table fast,carry,2,3.37727,1,M1 M2 M3 M4 M6 M7 M8 M9 M10
+A,table fast.carry.3,numbers,table fast,carry,3,3.19418,1,M1 M2 M3 M4 M6 M7 M8 M9 M10
+A,table fast.carry+line.1,numbers,table fast,carry+line,1,3.93312,1,M1 M2 M3 M4 M6 M7 M8 M9 M10
+A,table fast.carry+line.2,numbers,table fast,carry+line,2,3.30288,1,M1 M2 M3 M4 M6 M7 M8 M9 M10
+A,table fast.carry+line.3,numbers,table fast,carry+line,3,3.22802,1,M1 M2 M3 M4 M6 M7 M8 M9 M10
+A,accounts money.plain.1,numbers,accounts money,plain,1,8.62337,0,M1 M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,accounts money.plain.2,numbers,accounts money,plain,2,8.72728,0,M1 M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,accounts money.plain.3,numbers,accounts money,plain,3,8.59886,1,M1 M2 M3 M4 M5 M6 M7 M8 M9
+A,accounts money.line.1,numbers,accounts money,line,1,8.41254,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+A,accounts money.line.2,numbers,accounts money,line,2,8.43948,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+A,accounts money.line.3,numbers,accounts money,line,3,8.34333,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+A,accounts money.check.1,numbers,accounts money,check,1,7.77953,0,M1 M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,accounts money.check.2,numbers,accounts money,check,2,7.78636,0,M1 M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,accounts money.check.3,numbers,accounts money,check,3,7.77301,0,M1 M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,accounts money.check+line.1,numbers,accounts money,check+line,1,7.77499,0,M1 M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,accounts money.check+line.2,numbers,accounts money,check+line,2,7.81640,0,M1 M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,accounts money.check+line.3,numbers,accounts money,check+line,3,7.74651,0,M1 M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,accounts money.carry.1,numbers,accounts money,carry,1,8.16450,0,M1 M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,accounts money.carry.2,numbers,accounts money,carry,2,8.15448,0,M1 M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,accounts money.carry.3,numbers,accounts money,carry,3,8.02604,0,M1 M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,accounts money.carry+line.1,numbers,accounts money,carry+line,1,7.83697,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+A,accounts money.carry+line.2,numbers,accounts money,carry+line,2,7.85993,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+A,accounts money.carry+line.3,numbers,accounts money,carry+line,3,7.81590,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+A,accounts weights.plain.1,numbers,accounts weights,plain,1,7.10335,0,M1 M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,accounts weights.plain.2,numbers,accounts weights,plain,2,6.99172,1,M1 M2 M3 M4 M5 M6 M7 M8 M10
+A,accounts weights.plain.3,numbers,accounts weights,plain,3,7.01977,0,M1 M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,accounts weights.line.1,numbers,accounts weights,line,1,7.18381,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+A,accounts weights.line.2,numbers,accounts weights,line,2,7.07547,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+A,accounts weights.line.3,numbers,accounts weights,line,3,7.06965,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+A,accounts weights.check.1,numbers,accounts weights,check,1,5.61163,1,M1 M2 M3 M4 M5 M6 M7 M8 M9
+A,accounts weights.check.2,numbers,accounts weights,check,2,5.66017,0,M1 M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,accounts weights.check.3,numbers,accounts weights,check,3,5.62150,1,M1 M2 M3 M4 M5 M6 M7 M8 M9
+A,accounts weights.check+line.1,numbers,accounts weights,check+line,1,5.47084,2,M1 M2 M3 M5 M6 M7 M8 M9
+A,accounts weights.check+line.2,numbers,accounts weights,check+line,2,5.51048,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+A,accounts weights.check+line.3,numbers,accounts weights,check+line,3,5.48532,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+A,accounts weights.carry.1,numbers,accounts weights,carry,1,6.75326,0,M1 M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,accounts weights.carry.2,numbers,accounts weights,carry,2,6.62229,0,M1 M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,accounts weights.carry.3,numbers,accounts weights,carry,3,6.65333,0,M1 M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,accounts weights.carry+line.1,numbers,accounts weights,carry+line,1,6.81750,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+A,accounts weights.carry+line.2,numbers,accounts weights,carry+line,2,6.66337,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+A,accounts weights.carry+line.3,numbers,accounts weights,carry+line,3,6.68943,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+A,code order.plain.1,numbers,code order,plain,1,2.80120,2,M1 M2 M3 M4 M5 M6 M9 M10
+A,code order.plain.2,numbers,code order,plain,2,2.80705,3,M1 M2 M3 M4 M5 M6 M10
+A,code order.plain.3,numbers,code order,plain,3,2.79204,2,M1 M2 M3 M4 M5 M6 M9 M10
+A,code order.check.1,numbers,code order,check,1,3.55609,3,M1 M2 M3 M4 M5 M6 M9
+A,code order.check.2,numbers,code order,check,2,3.55629,3,M1 M2 M3 M4 M5 M6 M9
+A,code order.check.3,numbers,code order,check,3,3.55581,3,M1 M2 M3 M4 M5 M6 M9
+A,code order.check+line.1,numbers,code order,check+line,1,3.51998,3,M1 M2 M3 M4 M5 M6 M9
+A,code order.check+line.2,numbers,code order,check+line,2,3.52019,3,M1 M2 M3 M4 M5 M6 M9
+A,code order.check+line.3,numbers,code order,check+line,3,3.52039,3,M1 M2 M3 M4 M5 M6 M9
+A,code order.carry.1,numbers,code order,carry,1,5.76865,2,M1 M2 M3 M4 M6 M7 M8 M10
+A,code order.carry.2,numbers,code order,carry,2,5.72761,2,M1 M2 M3 M4 M6 M7 M8 M10
+A,code order.carry.3,numbers,code order,carry,3,5.73574,2,M1 M2 M3 M4 M6 M7 M8 M10
+A,code order.carry+line.1,numbers,code order,carry+line,1,4.61891,2,M1 M2 M3 M4 M6 M7 M8 M10
+A,code order.carry+line.2,numbers,code order,carry+line,2,4.61510,2,M1 M2 M3 M4 M6 M7 M8 M10
+A,code order.carry+line.3,numbers,code order,carry+line,3,4.65633,2,M1 M2 M3 M4 M6 M7 M8 M10
+A,code chance.plain.1,numbers,code chance,plain,1,2.78210,3,M1 M2 M3 M4 M5 M6 M10
+A,code chance.plain.2,numbers,code chance,plain,2,2.84363,3,M1 M2 M3 M4 M5 M6 M10
+A,code chance.plain.3,numbers,code chance,plain,3,2.75006,3,M1 M2 M3 M4 M5 M6 M10
+A,code chance.check.1,numbers,code chance,check,1,3.59198,2,M1 M2 M3 M4 M5 M6 M9 M10
+A,code chance.check.2,numbers,code chance,check,2,4.00673,3,M1 M2 M3 M4 M5 M6 M9
+A,code chance.check.3,numbers,code chance,check,3,3.60393,3,M1 M2 M3 M4 M5 M6 M9
+A,code chance.check+line.1,numbers,code chance,check+line,1,3.55617,3,M1 M2 M3 M4 M5 M6 M9
+A,code chance.check+line.2,numbers,code chance,check+line,2,3.97832,3,M1 M2 M3 M4 M5 M6 M9
+A,code chance.check+line.3,numbers,code chance,check+line,3,3.56690,3,M1 M2 M3 M4 M5 M6 M9
+A,code chance.carry.1,numbers,code chance,carry,1,5.00696,2,M1 M2 M3 M4 M6 M7 M8 M10
+A,code chance.carry.2,numbers,code chance,carry,2,5.02255,2,M1 M2 M3 M4 M6 M7 M8 M10
+A,code chance.carry.3,numbers,code chance,carry,3,5.60511,2,M1 M2 M3 M4 M6 M7 M8 M10
+A,code chance.carry+line.1,numbers,code chance,carry+line,1,4.64232,2,M1 M2 M3 M4 M6 M7 M8 M10
+A,code chance.carry+line.2,numbers,code chance,carry+line,2,4.51653,1,M1 M2 M3 M4 M6 M7 M8 M9 M10
+A,code chance.carry+line.3,numbers,code chance,carry+line,3,4.70576,2,M1 M2 M3 M4 M6 M7 M8 M10
+A,base amounts.plain.1,numbers,base amounts,plain,1,2.86849,4,M1 M3 M4 M5 M6 M10
+A,base amounts.plain.2,numbers,base amounts,plain,2,2.78616,3,M1 M3 M4 M5 M6 M9 M10
+A,base amounts.plain.3,numbers,base amounts,plain,3,2.91555,4,M1 M3 M4 M5 M6 M10
+A,base amounts.check.1,numbers,base amounts,check,1,9.51986,2,M1 M2 M3 M4 M5 M6 M9 M10
+A,base amounts.check.2,numbers,base amounts,check,2,9.52645,3,M1 M2 M3 M4 M5 M6 M10
+A,base amounts.check.3,numbers,base amounts,check,3,9.49470,3,M1 M2 M3 M4 M5 M6 M10
+A,base amounts.check+line.1,numbers,base amounts,check+line,1,9.52192,3,M1 M2 M3 M5 M6 M9 M10
+A,base amounts.check+line.2,numbers,base amounts,check+line,2,9.51479,3,M1 M2 M3 M5 M6 M9 M10
+A,base amounts.check+line.3,numbers,base amounts,check+line,3,9.48268,4,M1 M2 M3 M5 M6 M10
+A,base amounts.carry.1,numbers,base amounts,carry,1,2.86890,4,M1 M3 M4 M5 M6 M10
+A,base amounts.carry.2,numbers,base amounts,carry,2,2.77075,3,M1 M3 M4 M5 M6 M9 M10
+A,base amounts.carry.3,numbers,base amounts,carry,3,2.91305,3,M1 M3 M4 M5 M6 M9 M10
+A,base amounts.carry+line.1,numbers,base amounts,carry+line,1,2.86449,4,M1 M3 M4 M5 M6 M10
+A,base amounts.carry+line.2,numbers,base amounts,carry+line,2,2.79745,3,M1 M3 M4 M5 M6 M9 M10
+A,base amounts.carry+line.3,numbers,base amounts,carry+line,3,2.89785,4,M1 M3 M4 M5 M6 M10
+A,base code.plain.1,numbers,base code,plain,1,2.74989,4,M1 M2 M3 M5 M6 M10
+A,base code.plain.2,numbers,base code,plain,2,2.75541,3,M1 M2 M3 M4 M5 M6 M10
+A,base code.plain.3,numbers,base code,plain,3,2.80130,4,M1 M2 M3 M5 M6 M10
+A,base code.check.1,numbers,base code,check,1,9.53377,3,M1 M2 M3 M4 M5 M6 M9
+A,base code.check.2,numbers,base code,check,2,9.53488,3,M1 M2 M3 M4 M5 M6 M9
+A,base code.check.3,numbers,base code,check,3,9.53421,3,M1 M2 M3 M4 M5 M6 M9
+A,base code.check+line.1,numbers,base code,check+line,1,9.52312,4,M1 M2 M3 M5 M6 M9
+A,base code.check+line.2,numbers,base code,check+line,2,9.52383,4,M1 M2 M3 M5 M6 M9
+A,base code.check+line.3,numbers,base code,check+line,3,9.52360,4,M1 M2 M3 M5 M6 M9
+A,base code.carry.1,numbers,base code,carry,1,2.81433,4,M1 M2 M3 M5 M6 M10
+A,base code.carry.2,numbers,base code,carry,2,2.79550,4,M1 M2 M3 M5 M6 M10
+A,base code.carry.3,numbers,base code,carry,3,2.75469,3,M1 M2 M3 M4 M5 M6 M10
+A,base code.carry+line.1,numbers,base code,carry+line,1,2.76478,4,M1 M2 M3 M5 M6 M10
+A,base code.carry+line.2,numbers,base code,carry+line,2,2.74617,3,M1 M2 M3 M4 M5 M6 M10
+A,base code.carry+line.3,numbers,base code,carry+line,3,2.76916,3,M1 M2 M3 M4 M5 M6 M10
+A,multi amounts.plain.1,numbers,multi amounts,plain,1,2.58012,4,M3 M4 M5 M6 M9 M10
+A,multi amounts.plain.2,numbers,multi amounts,plain,2,2.88877,4,M1 M3 M4 M5 M6 M10
+A,multi amounts.plain.3,numbers,multi amounts,plain,3,2.85411,5,M3 M4 M5 M6 M10
+A,multi amounts.check.1,numbers,multi amounts,check,1,7.68293,4,M2 M3 M4 M5 M6 M10
+A,multi amounts.check.2,numbers,multi amounts,check,2,7.05049,2,M1 M2 M3 M4 M5 M6 M9 M10
+A,multi amounts.check.3,numbers,multi amounts,check,3,7.25097,3,M2 M3 M4 M5 M6 M9 M10
+A,multi amounts.check+line.1,numbers,multi amounts,check+line,1,7.66591,4,M2 M3 M4 M5 M6 M10
+A,multi amounts.check+line.2,numbers,multi amounts,check+line,2,7.02952,4,M1 M2 M3 M5 M6 M10
+A,multi amounts.check+line.3,numbers,multi amounts,check+line,3,7.23106,3,M2 M3 M4 M5 M6 M9 M10
+A,multi amounts.carry.1,numbers,multi amounts,carry,1,3.35465,4,M3 M4 M5 M6 M8 M10
+A,multi amounts.carry.2,numbers,multi amounts,carry,2,3.12691,3,M1 M3 M4 M5 M6 M8 M10
+A,multi amounts.carry.3,numbers,multi amounts,carry,3,2.81062,4,M3 M4 M5 M6 M8 M10
+A,multi amounts.carry+line.1,numbers,multi amounts,carry+line,1,3.35292,4,M3 M4 M5 M6 M8 M10
+A,multi amounts.carry+line.2,numbers,multi amounts,carry+line,2,3.02155,3,M1 M3 M4 M5 M6 M9 M10
+A,multi amounts.carry+line.3,numbers,multi amounts,carry+line,3,2.94436,5,M3 M5 M6 M8 M10
+A,multi code.plain.1,numbers,multi code,plain,1,2.93304,4,M2 M3 M4 M5 M6 M10
+A,multi code.plain.2,numbers,multi code,plain,2,2.80013,3,M1 M2 M3 M4 M5 M6 M10
+A,multi code.plain.3,numbers,multi code,plain,3,2.84495,4,M2 M3 M4 M5 M6 M10
+A,multi code.check.1,numbers,multi code,check,1,7.52970,4,M2 M3 M4 M5 M6 M9
+A,multi code.check.2,numbers,multi code,check,2,7.06202,3,M1 M2 M3 M4 M5 M6 M9
+A,multi code.check.3,numbers,multi code,check,3,7.11471,4,M2 M3 M4 M5 M6 M9
+A,multi code.check+line.1,numbers,multi code,check+line,1,7.51460,4,M2 M3 M4 M5 M6 M9
+A,multi code.check+line.2,numbers,multi code,check+line,2,7.04716,4,M1 M2 M3 M5 M6 M9
+A,multi code.check+line.3,numbers,multi code,check+line,3,7.09916,4,M2 M3 M4 M5 M6 M9
+A,multi code.carry.1,numbers,multi code,carry,1,5.57467,1,M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,multi code.carry.2,numbers,multi code,carry,2,3.95498,3,M1 M2 M4 M5 M6 M9 M10
+A,multi code.carry.3,numbers,multi code,carry,3,3.46403,3,M2 M4 M5 M6 M7 M8 M10
+A,multi code.carry+line.1,numbers,multi code,carry+line,1,4.91041,1,M2 M3 M4 M5 M6 M7 M8 M9 M10
+A,multi code.carry+line.2,numbers,multi code,carry+line,2,3.71774,3,M1 M2 M4 M5 M6 M9 M10
+A,multi code.carry+line.3,numbers,multi code,carry+line,3,3.28232,3,M2 M5 M6 M7 M8 M9 M10
+B,latin_1484_travel.plain,language,,,,1.72141,3,M1 M2 M3 M5 M6 M7 M10
+B,latin_1484_travel.verbose.1,cipher,,,,1.78266,4,M1 M2 M3 M5 M6 M10
+B,latin_1484_travel.verbose.2,cipher,,,,1.71247,4,M2 M3 M4 M5 M6 M10
+B,latin_1484_travel.verbose.3,cipher,,,,1.69088,5,M2 M3 M5 M6 M10
+B,latin_1484_travel.homophonic.1,cipher,,,,2.04980,3,M1 M3 M5 M6 M8 M9 M10
+B,italian_1350s_chronicle.plain,language,,,,2.20852,2,M1 M2 M3 M5 M6 M7 M9 M10
+B,italian_1350s_chronicle.verbose.1,cipher,,,,2.26125,3,M1 M2 M3 M5 M6 M9 M10
+B,italian_1350s_chronicle.verbose.2,cipher,,,,2.31444,2,M1 M2 M3 M4 M5 M6 M9 M10
+B,italian_1350s_chronicle.verbose.3,cipher,,,,2.27983,2,M1 M2 M3 M5 M6 M7 M9 M10
+B,italian_1350s_chronicle.homophonic.1,cipher,,,,1.79538,2,M1 M3 M5 M6 M7 M8 M9 M10
+B,german_1464_building.plain,language,,,,1.63238,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,german_1464_building.verbose.1,cipher,,,,1.77198,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,german_1464_building.verbose.2,cipher,,,,1.73784,2,M1 M2 M3 M5 M6 M8 M9 M10
+B,german_1464_building.verbose.3,cipher,,,,1.79648,2,M2 M3 M5 M6 M7 M8 M9 M10
+B,german_1464_building.homophonic.1,cipher,,,,1.70750,2,M1 M3 M5 M6 M7 M8 M9 M10
+B,hebrew_1204_philosophy.plain,language,,,,1.63913,4,M1 M2 M3 M5 M6 M9
+B,hebrew_1204_philosophy.verbose.1,cipher,,,,1.70206,3,M1 M2 M3 M5 M6 M9 M10
+B,hebrew_1204_philosophy.verbose.2,cipher,,,,1.69968,4,M1 M2 M3 M5 M6 M9
+B,hebrew_1204_philosophy.verbose.3,cipher,,,,1.67980,5,M2 M3 M5 M6 M10
+B,hebrew_1204_philosophy.homophonic.1,cipher,,,,1.91118,3,M1 M3 M5 M6 M8 M9 M10
+B,finnish_1849_verse.plain,language,,,,1.81510,3,M1 M2 M3 M5 M6 M9 M10
+B,finnish_1849_verse.verbose.1,cipher,,,,1.85704,3,M1 M2 M3 M5 M6 M9 M10
+B,finnish_1849_verse.verbose.2,cipher,,,,1.86524,3,M1 M2 M3 M5 M6 M9 M10
+B,finnish_1849_verse.verbose.3,cipher,,,,1.82905,3,M1 M2 M3 M5 M6 M9 M10
+B,finnish_1849_verse.homophonic.1,cipher,,,,2.08476,2,M1 M3 M4 M5 M6 M8 M9 M10
+B,latin_1753_catalogue.plain,language,,,,2.74800,2,M1 M2 M3 M5 M6 M7 M8 M9
+B,self_copy.1,nonsense,,,,3.02182,3,M1 M3 M4 M5 M6 M9 M10
+B,table_grille.1,nonsense,,,,2.58888,2,M2 M3 M4 M5 M6 M8 M9 M10
+B,self_copy.2,nonsense,,,,2.32976,3,M1 M3 M4 M5 M6 M9 M10
+B,table_grille.2,nonsense,,,,2.69692,3,M2 M3 M5 M6 M8 M9 M10
+B,self_copy.3,nonsense,,,,2.31402,3,M1 M3 M4 M5 M6 M9 M10
+B,table_grille.3,nonsense,,,,2.49145,3,M2 M3 M5 M6 M8 M9 M10
+B,published_copy_sample,nonsense,,,,1.51476,5,M3 M5 M6 M8 M10
+B,roman small.plain.1,numbers,roman small,plain,1,1.93825,4,M1 M3 M4 M6 M8 M10
+B,roman small.plain.2,numbers,roman small,plain,2,1.94975,4,M1 M3 M4 M6 M8 M10
+B,roman small.plain.3,numbers,roman small,plain,3,1.98559,4,M1 M3 M4 M6 M8 M10
+B,roman small.check.1,numbers,roman small,check,1,2.14474,3,M1 M2 M3 M5 M6 M8 M10
+B,roman small.check.2,numbers,roman small,check,2,2.20488,3,M1 M2 M3 M5 M6 M8 M10
+B,roman small.check.3,numbers,roman small,check,3,2.18745,3,M1 M2 M3 M5 M6 M8 M10
+B,roman small.check+line.1,numbers,roman small,check+line,1,2.14523,3,M1 M2 M3 M5 M6 M8 M10
+B,roman small.check+line.2,numbers,roman small,check+line,2,2.20468,3,M1 M2 M3 M5 M6 M8 M10
+B,roman small.check+line.3,numbers,roman small,check+line,3,2.18536,3,M1 M2 M3 M5 M6 M8 M10
+B,roman small.carry.1,numbers,roman small,carry,1,1.92184,3,M1 M2 M3 M6 M7 M8 M10
+B,roman small.carry.2,numbers,roman small,carry,2,1.84798,3,M1 M2 M3 M6 M7 M8 M10
+B,roman small.carry.3,numbers,roman small,carry,3,2.03098,3,M1 M2 M3 M6 M7 M8 M10
+B,roman small.carry+line.1,numbers,roman small,carry+line,1,1.71572,4,M1 M2 M3 M6 M8 M10
+B,roman small.carry+line.2,numbers,roman small,carry+line,2,1.72588,3,M1 M2 M3 M6 M7 M8 M10
+B,roman small.carry+line.3,numbers,roman small,carry+line,3,1.75861,4,M1 M2 M3 M6 M8 M10
+B,roman large.plain.1,numbers,roman large,plain,1,1.89280,3,M1 M3 M4 M5 M6 M9 M10
+B,roman large.plain.2,numbers,roman large,plain,2,1.88452,3,M1 M3 M4 M5 M6 M9 M10
+B,roman large.plain.3,numbers,roman large,plain,3,1.88521,3,M1 M3 M4 M5 M6 M9 M10
+B,roman large.check.1,numbers,roman large,check,1,2.39786,4,M1 M3 M5 M6 M9 M10
+B,roman large.check.2,numbers,roman large,check,2,2.48586,4,M1 M3 M5 M6 M9 M10
+B,roman large.check.3,numbers,roman large,check,3,2.45407,4,M1 M3 M5 M6 M9 M10
+B,roman large.check+line.1,numbers,roman large,check+line,1,2.39450,4,M1 M3 M5 M6 M9 M10
+B,roman large.check+line.2,numbers,roman large,check+line,2,2.48096,4,M1 M3 M5 M6 M9 M10
+B,roman large.check+line.3,numbers,roman large,check+line,3,2.44882,4,M1 M3 M5 M6 M9 M10
+B,roman large.carry.1,numbers,roman large,carry,1,4.91151,3,M2 M3 M5 M6 M7 M8 M10
+B,roman large.carry.2,numbers,roman large,carry,2,4.73531,3,M2 M3 M5 M6 M7 M8 M10
+B,roman large.carry.3,numbers,roman large,carry,3,4.65340,3,M2 M3 M5 M6 M7 M8 M10
+B,roman large.carry+line.1,numbers,roman large,carry+line,1,4.63518,3,M2 M3 M5 M6 M7 M8 M10
+B,roman large.carry+line.2,numbers,roman large,carry+line,2,4.39904,3,M2 M3 M5 M6 M7 M8 M10
+B,roman large.carry+line.3,numbers,roman large,carry+line,3,4.43775,3,M2 M3 M5 M6 M7 M8 M10
+B,count ones.plain.1,numbers,count ones,plain,1,3.49050,2,M1 M3 M4 M5 M6 M8 M9 M10
+B,count ones.plain.2,numbers,count ones,plain,2,3.49016,2,M1 M3 M4 M5 M6 M8 M9 M10
+B,count ones.plain.3,numbers,count ones,plain,3,3.48988,2,M1 M3 M4 M5 M6 M8 M9 M10
+B,count ones.line.1,numbers,count ones,line,1,7.10265,4,M1 M2 M5 M6 M8 M9
+B,count ones.line.2,numbers,count ones,line,2,7.10025,4,M1 M2 M5 M6 M8 M9
+B,count ones.line.3,numbers,count ones,line,3,7.09927,4,M1 M2 M5 M6 M8 M9
+B,count ones.check.1,numbers,count ones,check,1,3.62255,3,M1 M3 M5 M6 M8 M9 M10
+B,count ones.check.2,numbers,count ones,check,2,3.62293,3,M1 M3 M5 M6 M8 M9 M10
+B,count ones.check.3,numbers,count ones,check,3,3.62275,3,M1 M3 M5 M6 M8 M9 M10
+B,count ones.check+line.1,numbers,count ones,check+line,1,5.60916,2,M1 M2 M3 M5 M6 M8 M9 M10
+B,count ones.check+line.2,numbers,count ones,check+line,2,5.60383,2,M1 M2 M3 M5 M6 M8 M9 M10
+B,count ones.check+line.3,numbers,count ones,check+line,3,5.60047,2,M1 M2 M3 M5 M6 M8 M9 M10
+B,count ones.carry.1,numbers,count ones,carry,1,4.26230,3,M2 M3 M5 M7 M8 M9 M10
+B,count ones.carry.2,numbers,count ones,carry,2,4.26029,3,M2 M3 M5 M7 M8 M9 M10
+B,count ones.carry.3,numbers,count ones,carry,3,4.25706,3,M2 M3 M5 M7 M8 M9 M10
+B,count ones.carry+line.1,numbers,count ones,carry+line,1,6.02481,2,M1 M2 M3 M5 M6 M7 M8 M9
+B,count ones.carry+line.2,numbers,count ones,carry+line,2,6.03115,2,M1 M2 M3 M5 M6 M7 M8 M9
+B,count ones.carry+line.3,numbers,count ones,carry+line,3,6.02726,2,M1 M2 M3 M5 M6 M7 M8 M9
+B,count uneven.plain.1,numbers,count uneven,plain,1,2.53187,2,M1 M3 M4 M5 M6 M8 M9 M10
+B,count uneven.plain.2,numbers,count uneven,plain,2,2.50970,2,M1 M3 M4 M5 M6 M8 M9 M10
+B,count uneven.plain.3,numbers,count uneven,plain,3,2.52776,2,M1 M3 M4 M5 M6 M8 M9 M10
+B,count uneven.line.1,numbers,count uneven,line,1,2.25654,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+B,count uneven.line.2,numbers,count uneven,line,2,2.27531,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+B,count uneven.line.3,numbers,count uneven,line,3,2.27774,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+B,count uneven.check.1,numbers,count uneven,check,1,2.52784,3,M1 M3 M5 M6 M8 M9 M10
+B,count uneven.check.2,numbers,count uneven,check,2,2.56149,3,M1 M3 M5 M6 M8 M9 M10
+B,count uneven.check.3,numbers,count uneven,check,3,2.51929,3,M1 M3 M5 M6 M8 M9 M10
+B,count uneven.check+line.1,numbers,count uneven,check+line,1,2.48076,5,M1 M3 M5 M6 M9
+B,count uneven.check+line.2,numbers,count uneven,check+line,2,2.39314,4,M1 M2 M3 M5 M6 M9
+B,count uneven.check+line.3,numbers,count uneven,check+line,3,2.44814,4,M1 M2 M3 M5 M6 M9
+B,count uneven.carry.1,numbers,count uneven,carry,1,5.33850,2,M1 M2 M3 M6 M7 M8 M9 M10
+B,count uneven.carry.2,numbers,count uneven,carry,2,5.66672,2,M1 M2 M3 M6 M7 M8 M9 M10
+B,count uneven.carry.3,numbers,count uneven,carry,3,5.51935,2,M1 M2 M3 M6 M7 M8 M9 M10
+B,count uneven.carry+line.1,numbers,count uneven,carry+line,1,3.62587,4,M3 M5 M6 M7 M8 M9
+B,count uneven.carry+line.2,numbers,count uneven,carry+line,2,3.54802,4,M3 M5 M6 M7 M8 M9
+B,count uneven.carry+line.3,numbers,count uneven,carry+line,3,3.74172,4,M3 M5 M6 M7 M8 M9
+B,sorted wide.plain.1,numbers,sorted wide,plain,1,4.33989,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,sorted wide.plain.2,numbers,sorted wide,plain,2,4.35858,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,sorted wide.plain.3,numbers,sorted wide,plain,3,4.28722,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,sorted wide.line.1,numbers,sorted wide,line,1,3.62403,3,M1 M2 M3 M5 M6 M8 M10
+B,sorted wide.line.2,numbers,sorted wide,line,2,3.70413,3,M1 M2 M3 M5 M6 M8 M10
+B,sorted wide.line.3,numbers,sorted wide,line,3,3.63793,3,M1 M2 M3 M5 M6 M8 M10
+B,sorted wide.check.1,numbers,sorted wide,check,1,2.53706,3,M2 M3 M5 M6 M7 M9 M10
+B,sorted wide.check.2,numbers,sorted wide,check,2,2.44802,2,M1 M2 M3 M5 M6 M7 M9 M10
+B,sorted wide.check.3,numbers,sorted wide,check,3,2.45694,3,M2 M3 M5 M6 M7 M9 M10
+B,sorted wide.check+line.1,numbers,sorted wide,check+line,1,2.32796,5,M2 M3 M5 M6 M9
+B,sorted wide.check+line.2,numbers,sorted wide,check+line,2,2.26553,5,M2 M3 M5 M6 M9
+B,sorted wide.check+line.3,numbers,sorted wide,check+line,3,2.28568,4,M2 M3 M5 M6 M9 M10
+B,sorted wide.carry.1,numbers,sorted wide,carry,1,4.84351,3,M1 M2 M3 M6 M8 M9 M10
+B,sorted wide.carry.2,numbers,sorted wide,carry,2,4.81391,3,M1 M2 M3 M6 M8 M9 M10
+B,sorted wide.carry.3,numbers,sorted wide,carry,3,4.72223,3,M1 M2 M3 M6 M8 M9 M10
+B,sorted wide.carry+line.1,numbers,sorted wide,carry+line,1,3.75597,4,M1 M2 M3 M6 M8 M10
+B,sorted wide.carry+line.2,numbers,sorted wide,carry+line,2,3.74284,4,M1 M2 M3 M6 M8 M10
+B,sorted wide.carry+line.3,numbers,sorted wide,carry+line,3,3.79019,4,M1 M2 M3 M6 M8 M10
+B,sorted narrow.plain.1,numbers,sorted narrow,plain,1,5.96115,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,sorted narrow.plain.2,numbers,sorted narrow,plain,2,5.98897,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,sorted narrow.plain.3,numbers,sorted narrow,plain,3,5.92107,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,sorted narrow.line.1,numbers,sorted narrow,line,1,4.90448,3,M1 M2 M3 M5 M6 M8 M10
+B,sorted narrow.line.2,numbers,sorted narrow,line,2,4.93142,3,M1 M2 M3 M5 M6 M8 M10
+B,sorted narrow.line.3,numbers,sorted narrow,line,3,4.95434,3,M1 M2 M3 M5 M6 M8 M10
+B,sorted narrow.check.1,numbers,sorted narrow,check,1,2.67577,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,sorted narrow.check.2,numbers,sorted narrow,check,2,2.65391,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,sorted narrow.check.3,numbers,sorted narrow,check,3,2.67827,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,sorted narrow.check+line.1,numbers,sorted narrow,check+line,1,2.42801,3,M1 M2 M3 M5 M6 M8 M9
+B,sorted narrow.check+line.2,numbers,sorted narrow,check+line,2,2.37790,3,M1 M2 M3 M5 M6 M8 M9
+B,sorted narrow.check+line.3,numbers,sorted narrow,check+line,3,2.37057,3,M1 M2 M3 M5 M6 M8 M9
+B,sorted narrow.carry.1,numbers,sorted narrow,carry,1,4.68340,2,M1 M2 M3 M6 M7 M8 M9 M10
+B,sorted narrow.carry.2,numbers,sorted narrow,carry,2,4.72648,3,M1 M2 M3 M6 M8 M9 M10
+B,sorted narrow.carry.3,numbers,sorted narrow,carry,3,4.66244,3,M1 M2 M3 M6 M8 M9 M10
+B,sorted narrow.carry+line.1,numbers,sorted narrow,carry+line,1,3.74460,4,M1 M2 M3 M6 M8 M10
+B,sorted narrow.carry+line.2,numbers,sorted narrow,carry+line,2,3.79281,4,M1 M2 M3 M6 M8 M10
+B,sorted narrow.carry+line.3,numbers,sorted narrow,carry+line,3,3.73045,4,M1 M2 M3 M6 M8 M10
+B,table slow.plain.1,numbers,table slow,plain,1,2.02470,2,M1 M2 M3 M4 M5 M6 M8 M9
+B,table slow.plain.2,numbers,table slow,plain,2,2.09997,3,M1 M2 M3 M4 M6 M8 M9
+B,table slow.plain.3,numbers,table slow,plain,3,2.16052,3,M1 M2 M3 M4 M6 M8 M9
+B,table slow.line.1,numbers,table slow,line,1,2.16183,2,M1 M2 M3 M4 M6 M8 M9 M10
+B,table slow.line.2,numbers,table slow,line,2,2.11178,1,M1 M2 M3 M4 M5 M6 M8 M9 M10
+B,table slow.line.3,numbers,table slow,line,3,2.14912,2,M1 M2 M3 M4 M6 M8 M9 M10
+B,table slow.check.1,numbers,table slow,check,1,2.59986,2,M1 M2 M3 M5 M6 M8 M9 M10
+B,table slow.check.2,numbers,table slow,check,2,2.97455,2,M1 M2 M3 M5 M6 M8 M9 M10
+B,table slow.check.3,numbers,table slow,check,3,2.79986,2,M1 M2 M3 M5 M6 M8 M9 M10
+B,table slow.check+line.1,numbers,table slow,check+line,1,2.71636,2,M1 M2 M3 M5 M6 M8 M9 M10
+B,table slow.check+line.2,numbers,table slow,check+line,2,2.68325,2,M1 M2 M3 M5 M6 M8 M9 M10
+B,table slow.check+line.3,numbers,table slow,check+line,3,2.66457,2,M1 M2 M3 M5 M6 M8 M9 M10
+B,table slow.carry.1,numbers,table slow,carry,1,1.71607,2,M1 M2 M3 M6 M7 M8 M9 M10
+B,table slow.carry.2,numbers,table slow,carry,2,1.81252,2,M1 M2 M5 M6 M7 M8 M9 M10
+B,table slow.carry.3,numbers,table slow,carry,3,1.67746,3,M1 M2 M6 M7 M8 M9 M10
+B,table slow.carry+line.1,numbers,table slow,carry+line,1,1.73154,2,M1 M2 M5 M6 M7 M8 M9 M10
+B,table slow.carry+line.2,numbers,table slow,carry+line,2,1.84299,3,M1 M2 M6 M7 M8 M9 M10
+B,table slow.carry+line.3,numbers,table slow,carry+line,3,1.67583,3,M1 M2 M6 M7 M8 M9 M10
+B,table fast.plain.1,numbers,table fast,plain,1,2.04350,3,M1 M3 M4 M6 M8 M9 M10
+B,table fast.plain.2,numbers,table fast,plain,2,1.96955,3,M1 M3 M4 M6 M8 M9 M10
+B,table fast.plain.3,numbers,table fast,plain,3,1.95684,3,M1 M3 M4 M6 M8 M9 M10
+B,table fast.line.1,numbers,table fast,line,1,1.96198,2,M1 M3 M4 M5 M6 M8 M9 M10
+B,table fast.line.2,numbers,table fast,line,2,1.96943,3,M1 M3 M4 M6 M8 M9 M10
+B,table fast.line.3,numbers,table fast,line,3,1.95575,3,M1 M3 M4 M6 M8 M9 M10
+B,table fast.check.1,numbers,table fast,check,1,2.64902,3,M1 M2 M3 M5 M6 M8 M10
+B,table fast.check.2,numbers,table fast,check,2,2.61559,3,M1 M2 M3 M5 M6 M8 M10
+B,table fast.check.3,numbers,table fast,check,3,2.58503,3,M1 M2 M3 M5 M6 M8 M10
+B,table fast.check+line.1,numbers,table fast,check+line,1,2.56342,3,M1 M2 M3 M5 M6 M8 M10
+B,table fast.check+line.2,numbers,table fast,check+line,2,2.64716,3,M1 M2 M3 M5 M6 M8 M10
+B,table fast.check+line.3,numbers,table fast,check+line,3,2.58238,3,M1 M2 M3 M5 M6 M8 M10
+B,table fast.carry.1,numbers,table fast,carry,1,1.69575,2,M1 M2 M4 M6 M7 M8 M9 M10
+B,table fast.carry.2,numbers,table fast,carry,2,1.68091,3,M1 M2 M6 M7 M8 M9 M10
+B,table fast.carry.3,numbers,table fast,carry,3,1.71793,3,M1 M2 M6 M7 M8 M9 M10
+B,table fast.carry+line.1,numbers,table fast,carry+line,1,1.63034,2,M1 M2 M3 M6 M7 M8 M9 M10
+B,table fast.carry+line.2,numbers,table fast,carry+line,2,1.65614,2,M1 M2 M3 M6 M7 M8 M9 M10
+B,table fast.carry+line.3,numbers,table fast,carry+line,3,1.68868,2,M1 M2 M5 M6 M7 M8 M9 M10
+B,accounts money.plain.1,numbers,accounts money,plain,1,6.74849,2,M1 M2 M3 M5 M6 M7 M8 M9
+B,accounts money.plain.2,numbers,accounts money,plain,2,6.77207,2,M1 M2 M3 M5 M6 M7 M8 M9
+B,accounts money.plain.3,numbers,accounts money,plain,3,6.69156,2,M1 M2 M3 M5 M6 M7 M8 M9
+B,accounts money.line.1,numbers,accounts money,line,1,6.57569,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,accounts money.line.2,numbers,accounts money,line,2,6.58433,2,M1 M2 M3 M5 M6 M7 M8 M9
+B,accounts money.line.3,numbers,accounts money,line,3,6.49363,2,M1 M2 M3 M5 M6 M7 M8 M9
+B,accounts money.check.1,numbers,accounts money,check,1,6.97236,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,accounts money.check.2,numbers,accounts money,check,2,6.96571,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,accounts money.check.3,numbers,accounts money,check,3,6.92996,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,accounts money.check+line.1,numbers,accounts money,check+line,1,6.94286,2,M1 M2 M3 M5 M6 M7 M8 M9
+B,accounts money.check+line.2,numbers,accounts money,check+line,2,6.95394,2,M1 M2 M3 M5 M6 M7 M8 M9
+B,accounts money.check+line.3,numbers,accounts money,check+line,3,6.93440,2,M1 M2 M3 M5 M6 M7 M8 M9
+B,accounts money.carry.1,numbers,accounts money,carry,1,6.39370,2,M1 M2 M3 M5 M6 M7 M8 M9
+B,accounts money.carry.2,numbers,accounts money,carry,2,6.41509,2,M1 M2 M3 M5 M6 M7 M8 M9
+B,accounts money.carry.3,numbers,accounts money,carry,3,6.29363,2,M1 M2 M3 M5 M6 M7 M8 M9
+B,accounts money.carry+line.1,numbers,accounts money,carry+line,1,6.21505,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,accounts money.carry+line.2,numbers,accounts money,carry+line,2,6.22381,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,accounts money.carry+line.3,numbers,accounts money,carry+line,3,6.10407,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,accounts weights.plain.1,numbers,accounts weights,plain,1,5.14887,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,accounts weights.plain.2,numbers,accounts weights,plain,2,5.11323,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,accounts weights.plain.3,numbers,accounts weights,plain,3,5.12390,2,M1 M2 M3 M5 M6 M7 M8 M9
+B,accounts weights.line.1,numbers,accounts weights,line,1,5.15071,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,accounts weights.line.2,numbers,accounts weights,line,2,5.12465,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,accounts weights.line.3,numbers,accounts weights,line,3,5.14461,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,accounts weights.check.1,numbers,accounts weights,check,1,4.58860,2,M1 M2 M3 M5 M6 M7 M8 M9
+B,accounts weights.check.2,numbers,accounts weights,check,2,4.66788,2,M1 M2 M3 M5 M6 M7 M8 M9
+B,accounts weights.check.3,numbers,accounts weights,check,3,4.61668,2,M1 M2 M3 M5 M6 M7 M8 M9
+B,accounts weights.check+line.1,numbers,accounts weights,check+line,1,4.51530,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,accounts weights.check+line.2,numbers,accounts weights,check+line,2,4.58191,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,accounts weights.check+line.3,numbers,accounts weights,check+line,3,4.54022,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,accounts weights.carry.1,numbers,accounts weights,carry,1,4.94637,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,accounts weights.carry.2,numbers,accounts weights,carry,2,4.88879,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,accounts weights.carry.3,numbers,accounts weights,carry,3,4.93613,2,M1 M2 M3 M5 M6 M7 M8 M9
+B,accounts weights.carry+line.1,numbers,accounts weights,carry+line,1,4.95547,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,accounts weights.carry+line.2,numbers,accounts weights,carry+line,2,4.88069,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,accounts weights.carry+line.3,numbers,accounts weights,carry+line,3,4.91823,1,M1 M2 M3 M5 M6 M7 M8 M9 M10
+B,code order.plain.1,numbers,code order,plain,1,1.79634,3,M1 M2 M3 M4 M5 M6 M10
+B,code order.plain.2,numbers,code order,plain,2,1.80180,3,M1 M2 M3 M4 M5 M6 M10
+B,code order.plain.3,numbers,code order,plain,3,1.80165,3,M1 M2 M3 M4 M5 M6 M10
+B,code order.check.1,numbers,code order,check,1,2.66704,4,M1 M2 M3 M5 M6 M8
+B,code order.check.2,numbers,code order,check,2,2.66734,4,M1 M2 M3 M5 M6 M8
+B,code order.check.3,numbers,code order,check,3,2.66754,4,M1 M2 M3 M5 M6 M8
+B,code order.check+line.1,numbers,code order,check+line,1,2.66392,4,M1 M2 M3 M5 M6 M8
+B,code order.check+line.2,numbers,code order,check+line,2,2.67314,3,M1 M2 M3 M5 M6 M8 M9
+B,code order.check+line.3,numbers,code order,check+line,3,2.66413,4,M1 M2 M3 M5 M6 M8
+B,code order.carry.1,numbers,code order,carry,1,4.09715,3,M2 M3 M5 M6 M7 M8 M10
+B,code order.carry.2,numbers,code order,carry,2,4.07505,3,M2 M3 M5 M6 M7 M8 M10
+B,code order.carry.3,numbers,code order,carry,3,4.06927,3,M2 M3 M5 M6 M7 M8 M10
+B,code order.carry+line.1,numbers,code order,carry+line,1,3.79914,3,M2 M3 M5 M6 M7 M8 M10
+B,code order.carry+line.2,numbers,code order,carry+line,2,3.79748,3,M2 M3 M5 M6 M7 M8 M10
+B,code order.carry+line.3,numbers,code order,carry+line,3,3.80091,3,M2 M3 M5 M6 M7 M8 M10
+B,code chance.plain.1,numbers,code chance,plain,1,1.78380,3,M1 M2 M3 M4 M5 M6 M10
+B,code chance.plain.2,numbers,code chance,plain,2,1.79580,3,M1 M2 M3 M4 M5 M6 M10
+B,code chance.plain.3,numbers,code chance,plain,3,1.79037,3,M1 M2 M3 M4 M5 M6 M10
+B,code chance.check.1,numbers,code chance,check,1,2.19721,3,M1 M2 M3 M5 M6 M8 M9
+B,code chance.check.2,numbers,code chance,check,2,2.22194,3,M1 M2 M3 M5 M6 M8 M9
+B,code chance.check.3,numbers,code chance,check,3,2.72623,3,M1 M2 M3 M5 M6 M8 M9
+B,code chance.check+line.1,numbers,code chance,check+line,1,2.15524,3,M1 M2 M3 M5 M6 M8 M9
+B,code chance.check+line.2,numbers,code chance,check+line,2,2.19804,4,M1 M2 M3 M5 M6 M8
+B,code chance.check+line.3,numbers,code chance,check+line,3,2.71322,4,M1 M2 M3 M5 M6 M8
+B,code chance.carry.1,numbers,code chance,carry,1,4.48456,3,M2 M3 M5 M6 M7 M8 M10
+B,code chance.carry.2,numbers,code chance,carry,2,4.50569,3,M2 M3 M5 M6 M7 M8 M10
+B,code chance.carry.3,numbers,code chance,carry,3,4.23253,3,M2 M3 M5 M6 M7 M8 M10
+B,code chance.carry+line.1,numbers,code chance,carry+line,1,4.17593,3,M2 M3 M5 M6 M7 M8 M10
+B,code chance.carry+line.2,numbers,code chance,carry+line,2,4.24037,3,M2 M3 M5 M6 M7 M8 M10
+B,code chance.carry+line.3,numbers,code chance,carry+line,3,4.00830,3,M2 M3 M5 M6 M7 M8 M10
+B,base amounts.plain.1,numbers,base amounts,plain,1,2.10065,3,M1 M3 M4 M5 M6 M9 M10
+B,base amounts.plain.2,numbers,base amounts,plain,2,2.08698,4,M1 M3 M4 M5 M6 M10
+B,base amounts.plain.3,numbers,base amounts,plain,3,2.11891,3,M1 M3 M4 M5 M6 M9 M10
+B,base amounts.check.1,numbers,base amounts,check,1,9.08920,5,M1 M3 M5 M6 M10
+B,base amounts.check.2,numbers,base amounts,check,2,9.09655,5,M1 M3 M5 M6 M10
+B,base amounts.check.3,numbers,base amounts,check,3,9.06695,5,M1 M3 M5 M6 M10
+B,base amounts.check+line.1,numbers,base amounts,check+line,1,9.08682,5,M1 M3 M5 M6 M10
+B,base amounts.check+line.2,numbers,base amounts,check+line,2,9.09603,5,M1 M3 M5 M6 M10
+B,base amounts.check+line.3,numbers,base amounts,check+line,3,9.06560,5,M1 M3 M5 M6 M10
+B,base amounts.carry.1,numbers,base amounts,carry,1,2.09659,3,M1 M3 M4 M5 M6 M9 M10
+B,base amounts.carry.2,numbers,base amounts,carry,2,2.08775,4,M1 M3 M4 M5 M6 M10
+B,base amounts.carry.3,numbers,base amounts,carry,3,2.11853,3,M1 M3 M4 M5 M6 M9 M10
+B,base amounts.carry+line.1,numbers,base amounts,carry+line,1,2.09855,3,M1 M3 M4 M5 M6 M9 M10
+B,base amounts.carry+line.2,numbers,base amounts,carry+line,2,2.08372,4,M1 M3 M4 M5 M6 M10
+B,base amounts.carry+line.3,numbers,base amounts,carry+line,3,2.10969,3,M1 M3 M4 M5 M6 M9 M10
+B,base code.plain.1,numbers,base code,plain,1,1.87342,3,M1 M2 M3 M4 M5 M6 M10
+B,base code.plain.2,numbers,base code,plain,2,1.87968,3,M1 M2 M3 M4 M5 M6 M10
+B,base code.plain.3,numbers,base code,plain,3,1.87161,3,M1 M2 M3 M4 M5 M6 M10
+B,base code.check.1,numbers,base code,check,1,9.08082,4,M1 M2 M3 M5 M6 M8
+B,base code.check.2,numbers,base code,check,2,9.08039,4,M1 M2 M3 M5 M6 M8
+B,base code.check.3,numbers,base code,check,3,9.08122,4,M1 M2 M3 M5 M6 M8
+B,base code.check+line.1,numbers,base code,check+line,1,9.08087,4,M1 M2 M3 M5 M6 M8
+B,base code.check+line.2,numbers,base code,check+line,2,9.07957,4,M1 M2 M3 M5 M6 M8
+B,base code.check+line.3,numbers,base code,check+line,3,9.08037,4,M1 M2 M3 M5 M6 M8
+B,base code.carry.1,numbers,base code,carry,1,1.86753,3,M1 M2 M3 M4 M5 M6 M10
+B,base code.carry.2,numbers,base code,carry,2,1.88148,3,M1 M2 M3 M4 M5 M6 M10
+B,base code.carry.3,numbers,base code,carry,3,1.88573,3,M1 M2 M3 M4 M5 M6 M10
+B,base code.carry+line.1,numbers,base code,carry+line,1,1.86963,3,M1 M2 M3 M4 M5 M6 M10
+B,base code.carry+line.2,numbers,base code,carry+line,2,1.85663,3,M1 M2 M3 M4 M5 M6 M10
+B,base code.carry+line.3,numbers,base code,carry+line,3,1.86917,3,M1 M2 M3 M4 M5 M6 M10
+B,multi amounts.plain.1,numbers,multi amounts,plain,1,1.87636,4,M1 M3 M4 M5 M6 M10
+B,multi amounts.plain.2,numbers,multi amounts,plain,2,1.95298,4,M1 M3 M4 M5 M6 M10
+B,multi amounts.plain.3,numbers,multi amounts,plain,3,1.80921,4,M1 M3 M4 M5 M6 M10
+B,multi amounts.check.1,numbers,multi amounts,check,1,7.09966,5,M1 M3 M5 M6 M10
+B,multi amounts.check.2,numbers,multi amounts,check,2,6.35755,5,M1 M3 M5 M6 M10
+B,multi amounts.check.3,numbers,multi amounts,check,3,6.61560,6,M3 M5 M6 M10
+B,multi amounts.check+line.1,numbers,multi amounts,check+line,1,7.09950,4,M1 M3 M5 M6 M9 M10
+B,multi amounts.check+line.2,numbers,multi amounts,check+line,2,6.35538,5,M1 M3 M5 M6 M10
+B,multi amounts.check+line.3,numbers,multi amounts,check+line,3,6.61441,6,M3 M5 M6 M10
+B,multi amounts.carry.1,numbers,multi amounts,carry,1,2.04969,3,M1 M3 M4 M5 M6 M8 M10
+B,multi amounts.carry.2,numbers,multi amounts,carry,2,1.90910,4,M1 M3 M4 M5 M6 M10
+B,multi amounts.carry.3,numbers,multi amounts,carry,3,1.72405,5,M3 M5 M6 M8 M10
+B,multi amounts.carry+line.1,numbers,multi amounts,carry+line,1,2.04612,4,M1 M3 M4 M5 M6 M10
+B,multi amounts.carry+line.2,numbers,multi amounts,carry+line,2,1.89911,4,M1 M3 M4 M5 M6 M10
+B,multi amounts.carry+line.3,numbers,multi amounts,carry+line,3,1.71504,5,M3 M4 M5 M6 M10
+B,multi code.plain.1,numbers,multi code,plain,1,1.87200,3,M1 M2 M3 M4 M5 M6 M10
+B,multi code.plain.2,numbers,multi code,plain,2,1.88260,3,M1 M2 M3 M4 M5 M6 M10
+B,multi code.plain.3,numbers,multi code,plain,3,1.86949,3,M1 M2 M3 M4 M5 M6 M10
+B,multi code.check.1,numbers,multi code,check,1,6.79536,4,M1 M2 M3 M5 M6 M8
+B,multi code.check.2,numbers,multi code,check,2,6.35451,3,M1 M2 M3 M5 M6 M8 M10
+B,multi code.check.3,numbers,multi code,check,3,6.22303,4,M1 M2 M3 M5 M6 M8
+B,multi code.check+line.1,numbers,multi code,check+line,1,6.79369,4,M1 M2 M3 M5 M6 M8
+B,multi code.check+line.2,numbers,multi code,check+line,2,6.35583,3,M1 M2 M3 M5 M6 M8 M9
+B,multi code.check+line.3,numbers,multi code,check+line,3,6.22244,4,M1 M2 M3 M5 M6 M8
+B,multi code.carry.1,numbers,multi code,carry,1,2.46349,3,M2 M3 M5 M6 M7 M8 M10
+B,multi code.carry.2,numbers,multi code,carry,2,1.88184,3,M1 M2 M3 M5 M6 M9 M10
+B,multi code.carry.3,numbers,multi code,carry,3,1.87967,4,M2 M3 M5 M6 M8 M10
+B,multi code.carry+line.1,numbers,multi code,carry+line,1,2.34590,3,M2 M3 M5 M6 M7 M9 M10
+B,multi code.carry+line.2,numbers,multi code,carry+line,2,1.82018,3,M1 M2 M3 M5 M6 M9 M10
+B,multi code.carry+line.3,numbers,multi code,carry+line,3,1.79540,3,M2 M3 M5 M6 M8 M9 M10

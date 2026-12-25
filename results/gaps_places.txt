@@ -1,0 +1,13 @@
+Ten places to check by eye. Word ids are those of the Zandbergen-Landini file (unsure spaces joined).
+Widths measured from: Ryan Allen, Voynich glyph map, ryanallen.com/voynich (CC BY 4.0), snapshot of 22 November 2026
+
+1. f108r.6.w8 and f108r.6.w9; otedy | qotey; measured 0.44; sure space, y then q, that measures as narrow as a gap inside a word: is it really a space?
+2. f112r.15.w3 and f112r.15.w4; otedy | qokeedy; measured 0.48; sure space, y then q, that measures as narrow as a gap inside a word: is it really a space?
+3. f86v6.27.w3 and f86v6.27.w4; dal | kshd; measured 0.36; sure space of group 2 that measures very narrow: one word or two?
+4. f106v.40.w6 and f106v.40.w7; dair | air; measured 0.43; sure space of group 2 that measures very narrow: one word or two?
+5. f103r.12.w4 and f103r.12.w5; oteey | qokeolkeedy; measured 2.50; sure space, y then q, that measures very wide: is the ink of both words all there?
+6. f112v.30.w4, after sign 3; salaiin (l | a); measured 1.51; unsure space that measures as wide as a full space: would you call it sure?
+7. f113v.47.w9, after sign 7; qopchedyldy (y | l); measured 0.21; unsure space that measures as narrow as a gap inside a word: is there a space at all?
+8. f66r.78.w6, after sign 4; cheedy (d | y); measured 1.50; inside a word, yet measures as wide as a full space: missed space, or ink the machine lost?
+9. f23r.7.w10 and f23r.7.w11; daiin | alg; measured 0.50; last gap of a line, squeezed: is the scribe running out of room?
+10. f86v3.31.w4 and f86v3.31.w5; otchedy | qokal; measured -18.81; the map puts these two words on top of each other: has the machine misplaced one?

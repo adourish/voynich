@@ -79,3 +79,50 @@ Check with `python src/checksums.py --check`.
 | `data/compare/latin_1484_travel.train.txt` | 725,960 | `1d291c9736db6cfc601d55abc856b33284d7b324fd127b829ed19b8bcadbc640` |
 | `data/compare/latin_1484_travel.txt` | 254,995 | `09c42139d06905f29be881906776840d9785edfc851ed1d03aa03628ad3fa306` |
 | `data/compare/latin_1753_catalogue.txt` | 131,362 | `c41284e82865ce29abcfa8b1192bf01252f6f45b60245c844d640a6ba3355b1f` |
+
+## The glyph map (follow-up 7, 24 December 2026)
+
+| What | Detail |
+|---|---|
+| Source | Ryan Allen, Voynich glyph map, https://ryanallen.com/voynich/ (download page: https://ryanallen.com/voynich/glyph-map.html) |
+| Snapshot | made 22 November 2026 |
+| Licence | Creative Commons BY 4.0. Credit as its README asks: "Ryan Allen, Voynich glyph map, ryanallen.com/voynich" |
+| SHA-256 of the download | `d0b9bf0b7b12f2a62848a83b0c0127555a6d0f0e4b20728249f2d51c1908b02e` |
+| Its own sources | Transliteration: Zandbergen-Landini ZL 3b (CC0), voynich.nu. Word boxes: the Voynichese project (Apache 2.0), fitted to Yale's images. Images: Beinecke MS 408, Beinecke Rare Book and Manuscript Library, Yale University (no image is in the map). Tracers named in its README: nablator, christopear, Shlomo1, EMZS, powder9 |
+| Where it is | Outside this repository, in `C:\projects\voynich-gaps\open`. The held-back leaves were cut out of it before follow-up 7 began; this project never saw the full download |
+| Kept here | Only `results/gaps_table.csv`: one measured width for each gap between words (page, word ids, width), with the credit in its first line. No ink, box or letter data is copied in |
+| Trust | Most of it is machine-placed. On our open leaves a person checked 385 of 23,029 words. `GAPS.md` says how far the rest can be trusted |
+
+The cut-down copy we worked from (after the held-back leaves were removed):
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| `open/words.tsv` | 2,503,177 | `665b893688e6feaa43169b1e58fe6a199008941a98429a7295910d9b5935a9b1` |
+| `open/letters.tsv` | 8,385,419 | `0aa2dd2e96531e7d682f18d096697221422e6694b98e80ee5ac8bed85a8071f8` |
+| `open/README.txt` | 3,245 | `edba5294908dda8985403a2680e1c75381bd85bbb3cb9dca56cd7491bdf6f4bc` |
+
+## The recipe text (follow-up 8, 24 December 2026)
+
+| What | Detail |
+|---|---|
+| Text | The Forme of Cury, a roll of English cookery compiled about 1390, with an older roll of 1381 printed after it; the printed edition of 1780 |
+| From | Project Gutenberg ebook 8102, https://www.gutenberg.org/ebooks/8102 |
+| Terms | Public domain in the USA. Project Gutenberg's own terms are kept inside the raw file. Do not share the raw file without them |
+| Raw file | `data/raw/pg8102.txt`, 310,681 bytes, SHA-256 `87d1a2819214526a7410c8b864f39a217e9bf93816a26736e01e8df25447c7eb`. Not downloaded by this step: it was handed over as `C:\projects\voynich-gaps\recipe\forme-of-cury-pg8102.txt` and copied unchanged |
+| Cut by | `src/recipes_make.py`. No cleaned copy is kept; the cutter reads the raw file each time |
+
+How it is cut:
+
+- Kept: the recipes of both rolls. Roll 1, the Forme of Cury itself, from the heading "FOR TO MAKE GRONDEN BENES" to
+  the "XPLICIT" that ends the roll: 195 recipes, 11,310 words. Roll 2, "Ancient Cookery", 1381, from that heading to
+  "EXPLICIT DE COQUINA": 91 recipes, 5,300 words.
+- Left out: Gutenberg's header and licence, the editor's preface, the roll's preamble and contents table, the
+  memorandum, the index and glossary, the addenda and the rolls of provisions.
+- Inside the rolls: every editor's note (a paragraph that starts with a note number), every note mark in the text,
+  the Latin "incipit" and "explicit" lines, and each recipe's title and number. Titles are kept apart, not thrown away.
+- In the recipe text "&" becomes "and", capitals become small letters, the letter thorn is kept, and all else that is
+  not a letter is a gap. The edition prints yogh as "z"; that is left as it is.
+- Steps: a recipe is cut where the edition has a stop, comma, colon or semicolon. A piece longer than 12 words is cut
+  again before each "and" that has three or more words in front of it.
+- Known flaws, left alone: the edition's points are partly the editor's; four recipes in roll 2 have no title; "&c."
+  leaves a stray "c"; a few editor's words inside the text may be left.

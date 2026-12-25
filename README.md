@@ -11,7 +11,8 @@ text it is. It doesn't try to translate it.
 
 - It doesn't look like a plain language. Others found that before us.
 - We can't tell a code from nonsense.
-- We tried 15 kinds of made-up text to copy the way the words join. None matched.
+- We made many kinds of text to compare it with: codes, nonsense, numbers, recipes, shortened Latin and word symbols. None
+  matches it on everything.
 - We haven't tried to read it.
 
 The full answer, with what failed, is in [RESULTS.md](RESULTS.md).
@@ -27,6 +28,9 @@ none fits everything. [SEARCH.md](SEARCH.md) lists them.
 
 We took the tie apart in [TIE.md](TIE.md). It looks like at least two habits. One pair, a word ending in `y` and then a word
 starting with `q`, makes nearly half of it in Currier B. It depends on what stands next to what on the page.
+
+Measured on the page photos, the tie is about five times stronger where two words stand close together than where they stand far
+apart. See [GAPS.md](GAPS.md).
 
 What makes the tie so strong? If you know, or know who has already explained it, please open an issue.
 
@@ -67,6 +71,10 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [SEARCH.md](SEARCH.md) | A deeper search on the tie between words |
 | [graph/](graph/README.md) | A map of everything, linked together |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
+| [GAPS.md](GAPS.md) | The real gaps between words, measured from the photos |
+| [NUMBERS.md](NUMBERS.md) | Could it be numbers? |
+| [RECIPES.md](RECIPES.md) | Could it be recipes? |
+| [IDEAS.md](IDEAS.md) | Five more ideas: shortened Latin, word symbols, fillers, pen strokes, reading order |
 | [TIE.md](TIE.md) | What makes the tie between words |
 | [IMAGES.md](IMAGES.md) | Are the drawings a key, and do they turn up in other books? |
 | [second-look/](second-look/README.md) | A separate look at the tie, done without seeing our results |

@@ -1,0 +1,912 @@
+[
+ {
+  "text": "free a1, latin_1484_travel",
+  "result": {
+   "words used": 551,
+   "look-alike pairs": 8602,
+   "partner pairs": 0,
+   "bins": {
+    "same line": {
+     "look-alike pairs seen": 3409.0,
+     "after dealing out": 3662.455,
+     "partner pairs seen": 0.0,
+     "partners after dealing out": 0.0,
+     "look-alike ratio": 0.9307964193416711,
+     "partner ratio": 0.0,
+     "quotient": NaN,
+     "low": NaN,
+     "high": NaN
+    },
+    "1 or 2 lines apart": {
+     "look-alike pairs seen": 14617.0,
+     "after dealing out": 14666.800000000001,
+     "partner pairs seen": 0.0,
+     "partners after dealing out": 0.0,
+     "look-alike ratio": 0.9966045763220334,
+     "partner ratio": 0.0,
+     "quotient": NaN,
+     "low": NaN,
+     "high": NaN
+    },
+    "3 to 5 lines apart": {
+     "look-alike pairs seen": 20134.0,
+     "after dealing out": 20202.82,
+     "partner pairs seen": 0.0,
+     "partners after dealing out": 0.0,
+     "look-alike ratio": 0.9965935448615589,
+     "partner ratio": 0.0,
+     "quotient": NaN,
+     "low": NaN,
+     "high": NaN
+    },
+    "6 or more lines apart": {
+     "look-alike pairs seen": 112034.0,
+     "after dealing out": 116152.48499999999,
+     "partner pairs seen": 0.0,
+     "partners after dealing out": 0.0,
+     "look-alike ratio": 0.9645424288597874,
+     "partner ratio": 0.0,
+     "quotient": NaN,
+     "low": NaN,
+     "high": NaN
+    },
+    "other side of the leaf": {
+     "look-alike pairs seen": 149582.0,
+     "after dealing out": 153366.37999999998,
+     "partner pairs seen": 0.0,
+     "partners after dealing out": 0.0,
+     "look-alike ratio": 0.9753245789592219,
+     "partner ratio": 0.0,
+     "quotient": NaN,
+     "low": NaN,
+     "high": NaN
+    }
+   }
+  }
+ },
+ {
+  "text": "free a2, latin_1484_travel",
+  "result": {
+   "words used": 551,
+   "look-alike pairs": 1382,
+   "partner pairs": 1344,
+   "bins": {
+    "same line": {
+     "look-alike pairs seen": 102.0,
+     "after dealing out": 95.8849999999999,
+     "partner pairs seen": 92.0,
+     "partners after dealing out": 87.63999999999996,
+     "look-alike ratio": 1.0637743129790906,
+     "partner ratio": 1.0497489730716574,
+     "quotient": 1.0133606607552983,
+     "low": 0.8181291459307193,
+     "high": 1.2085921755798772
+    },
+    "1 or 2 lines apart": {
+     "look-alike pairs seen": 386.0,
+     "after dealing out": 382.0649999999999,
+     "partner pairs seen": 385.0,
+     "partners after dealing out": 355.00499999999994,
+     "look-alike ratio": 1.010299294622643,
+     "partner ratio": 1.0844917677215815,
+     "quotient": 0.931587795032497,
+     "low": 0.7768910462269911,
+     "high": 1.0862845438380029
+    },
+    "3 to 5 lines apart": {
+     "look-alike pairs seen": 553.0,
+     "after dealing out": 522.0699999999999,
+     "partner pairs seen": 482.0,
+     "partners after dealing out": 484.60999999999996,
+     "look-alike ratio": 1.0592449288409602,
+     "partner ratio": 0.994614225872351,
+     "quotient": 1.0649806742025263,
+     "low": 0.8906483328107283,
+     "high": 1.2393130155943244
+    },
+    "6 or more lines apart": {
+     "look-alike pairs seen": 3201.0,
+     "after dealing out": 3027.5549999999994,
+     "partner pairs seen": 2745.0,
+     "partners after dealing out": 2797.18,
+     "look-alike ratio": 1.0572888023504117,
+     "partner ratio": 0.9813454979658085,
+     "quotient": 1.0773869188191345,
+     "low": 0.9266568781677549,
+     "high": 1.2281169594705141
+    },
+    "other side of the leaf": {
+     "look-alike pairs seen": 3982.0,
+     "after dealing out": 3993.51,
+     "partner pairs seen": 3687.0,
+     "partners after dealing out": 3696.0049999999997,
+     "look-alike ratio": 0.9971178236689028,
+     "partner ratio": 0.9975635855470976,
+     "quotient": 0.999553149408566,
+     "low": 0.9368307244347585,
+     "high": 1.0622755743823735
+    }
+   }
+  }
+ },
+ {
+  "text": "parts b1, latin_1484_travel",
+  "result": {
+   "words used": 562,
+   "look-alike pairs": 2178,
+   "partner pairs": 2121,
+   "bins": {
+    "same line": {
+     "look-alike pairs seen": 1148.0,
+     "after dealing out": 1101.8950000000002,
+     "partner pairs seen": 448.0,
+     "partners after dealing out": 490.985,
+     "look-alike ratio": 1.04184155477609,
+     "partner ratio": 0.9124515005550068,
+     "quotient": 1.141804856633345,
+     "low": 0.97842179748779,
+     "high": 1.3051879157789
+    },
+    "1 or 2 lines apart": {
+     "look-alike pairs seen": 4855.0,
+     "after dealing out": 4408.650000000001,
+     "partner pairs seen": 1846.0,
+     "partners after dealing out": 1966.7250000000001,
+     "look-alike ratio": 1.10124414503306,
+     "partner ratio": 0.9386162274847779,
+     "quotient": 1.173263483824564,
+     "low": 1.0610718258669563,
+     "high": 1.2854551417821716
+    },
+    "3 to 5 lines apart": {
+     "look-alike pairs seen": 6622.0,
+     "after dealing out": 6068.335,
+     "partner pairs seen": 2542.0,
+     "partners after dealing out": 2710.13,
+     "look-alike ratio": 1.0912383709864402,
+     "partner ratio": 0.93796238556822,
+     "quotient": 1.1634137869242647,
+     "low": 1.0686890175938362,
+     "high": 1.2581385562546932
+    },
+    "6 or more lines apart": {
+     "look-alike pairs seen": 36436.0,
+     "after dealing out": 34871.159999999996,
+     "partner pairs seen": 14641.0,
+     "partners after dealing out": 15553.835,
+     "look-alike ratio": 1.0448749052225392,
+     "partner ratio": 0.9413112586059966,
+     "quotient": 1.1100206182277175,
+     "low": 0.9922198731541928,
+     "high": 1.227821363301242
+    },
+    "other side of the leaf": {
+     "look-alike pairs seen": 46759.0,
+     "after dealing out": 46066.925,
+     "partner pairs seen": 19799.0,
+     "partners after dealing out": 20542.904999999995,
+     "look-alike ratio": 1.0150232514976851,
+     "partner ratio": 0.9637877408282813,
+     "quotient": 1.0531605751961235,
+     "low": 0.9518467309685815,
+     "high": 1.1544744194236656
+    }
+   }
+  }
+ },
+ {
+  "text": "parts b2, latin_1484_travel",
+  "result": {
+   "words used": 562,
+   "look-alike pairs": 1507,
+   "partner pairs": 1470,
+   "bins": {
+    "same line": {
+     "look-alike pairs seen": 890.0,
+     "after dealing out": 928.725,
+     "partner pairs seen": 292.0,
+     "partners after dealing out": 311.75499999999994,
+     "look-alike ratio": 0.9583030498802121,
+     "partner ratio": 0.9366329329120625,
+     "quotient": 1.02313618943632,
+     "low": 0.8709783191561932,
+     "high": 1.1752940597164467
+    },
+    "1 or 2 lines apart": {
+     "look-alike pairs seen": 3946.0,
+     "after dealing out": 3727.7449999999985,
+     "partner pairs seen": 1181.0,
+     "partners after dealing out": 1249.7250000000004,
+     "look-alike ratio": 1.0585488009507091,
+     "partner ratio": 0.9450079017383821,
+     "quotient": 1.1201480950619183,
+     "low": 0.987868570152576,
+     "high": 1.2524276199712605
+    },
+    "3 to 5 lines apart": {
+     "look-alike pairs seen": 5506.0,
+     "after dealing out": 5131.92,
+     "partner pairs seen": 1720.0,
+     "partners after dealing out": 1717.3700000000003,
+     "look-alike ratio": 1.0728927964582455,
+     "partner ratio": 1.0015314114023184,
+     "quotient": 1.0712522685194754,
+     "low": 0.9125563250946672,
+     "high": 1.2299482119442837
+    },
+    "6 or more lines apart": {
+     "look-alike pairs seen": 30236.0,
+     "after dealing out": 29509.145,
+     "partner pairs seen": 9293.0,
+     "partners after dealing out": 9860.765,
+     "look-alike ratio": 1.0246315167721736,
+     "partner ratio": 0.9424218100725451,
+     "quotient": 1.0872323898078082,
+     "low": 0.9550507966282984,
+     "high": 1.219413982987318
+    },
+    "other side of the leaf": {
+     "look-alike pairs seen": 39718.0,
+     "after dealing out": 39000.74999999999,
+     "partner pairs seen": 12734.0,
+     "partners after dealing out": 13034.125000000002,
+     "look-alike ratio": 1.018390671974257,
+     "partner ratio": 0.9769739050377373,
+     "quotient": 1.0423929101104497,
+     "low": 0.9085881072825093,
+     "high": 1.17619771293839
+    }
+   }
+  }
+ },
+ {
+  "text": "free a1, latin_1753_catalogue",
+  "result": {
+   "words used": 607,
+   "look-alike pairs": 10297,
+   "partner pairs": 0,
+   "bins": {
+    "same line": {
+     "look-alike pairs seen": 7301.0,
+     "after dealing out": 6367.47,
+     "partner pairs seen": 0.0,
+     "partners after dealing out": 0.0,
+     "look-alike ratio": 1.1466092498276395,
+     "partner ratio": 0.0,
+     "quotient": NaN,
+     "low": NaN,
+     "high": NaN
+    },
+    "1 or 2 lines apart": {
+     "look-alike pairs seen": 27291.0,
+     "after dealing out": 25549.43,
+     "partner pairs seen": 0.0,
+     "partners after dealing out": 0.0,
+     "look-alike ratio": 1.0681647300937829,
+     "partner ratio": 0.0,
+     "quotient": NaN,
+     "low": NaN,
+     "high": NaN
+    },
+    "3 to 5 lines apart": {
+     "look-alike pairs seen": 36381.0,
+     "after dealing out": 35162.60999999999,
+     "partner pairs seen": 0.0,
+     "partners after dealing out": 0.0,
+     "look-alike ratio": 1.0346501582220435,
+     "partner ratio": 0.0,
+     "quotient": NaN,
+     "low": NaN,
+     "high": NaN
+    },
+    "6 or more lines apart": {
+     "look-alike pairs seen": 197126.0,
+     "after dealing out": 201990.37499999994,
+     "partner pairs seen": 0.0,
+     "partners after dealing out": 0.0,
+     "look-alike ratio": 0.9759177881619362,
+     "partner ratio": 0.0,
+     "quotient": NaN,
+     "low": NaN,
+     "high": NaN
+    },
+    "other side of the leaf": {
+     "look-alike pairs seen": 263374.0,
+     "after dealing out": 266741.355,
+     "partner pairs seen": 0.0,
+     "partners after dealing out": 0.0,
+     "look-alike ratio": 0.9873759545084414,
+     "partner ratio": 0.0,
+     "quotient": NaN,
+     "low": NaN,
+     "high": NaN
+    }
+   }
+  }
+ },
+ {
+  "text": "free a2, latin_1753_catalogue",
+  "result": {
+   "words used": 607,
+   "look-alike pairs": 1548,
+   "partner pairs": 1509,
+   "bins": {
+    "same line": {
+     "look-alike pairs seen": 206.0,
+     "after dealing out": 200.93499999999995,
+     "partner pairs seen": 179.0,
+     "partners after dealing out": 196.64999999999998,
+     "look-alike ratio": 1.025207156543161,
+     "partner ratio": 0.9102466310704298,
+     "quotient": 1.126296018626886,
+     "low": 0.878131056909486,
+     "high": 1.374460980344286
+    },
+    "1 or 2 lines apart": {
+     "look-alike pairs seen": 817.0,
+     "after dealing out": 813.6550000000002,
+     "partner pairs seen": 826.0,
+     "partners after dealing out": 788.5800000000002,
+     "look-alike ratio": 1.0041110790199774,
+     "partner ratio": 1.0474523827639552,
+     "quotient": 0.9586221727525108,
+     "low": 0.8228686919404824,
+     "high": 1.0943756535645393
+    },
+    "3 to 5 lines apart": {
+     "look-alike pairs seen": 1120.0,
+     "after dealing out": 1123.5000000000002,
+     "partner pairs seen": 1052.0,
+     "partners after dealing out": 1082.625,
+     "look-alike ratio": 0.996884735202492,
+     "partner ratio": 0.971712273409537,
+     "quotient": 1.0259052627838383,
+     "low": 0.8871673549383816,
+     "high": 1.164643170629295
+    },
+    "6 or more lines apart": {
+     "look-alike pairs seen": 6441.0,
+     "after dealing out": 6443.259999999999,
+     "partner pairs seen": 5936.0,
+     "partners after dealing out": 6235.164999999999,
+     "look-alike ratio": 0.9996492458786392,
+     "partner ratio": 0.9520197139931342,
+     "quotient": 1.0500299848684105,
+     "low": 0.939112469195716,
+     "high": 1.160947500541105
+    },
+    "other side of the leaf": {
+     "look-alike pairs seen": 8437.0,
+     "after dealing out": 8522.015000000003,
+     "partner pairs seen": 7954.0,
+     "partners after dealing out": 8238.195,
+     "look-alike ratio": 0.9900240729451892,
+     "partner ratio": 0.9655027587960713,
+     "quotient": 1.025397456325961,
+     "low": 0.8759795031174595,
+     "high": 1.1748154095344623
+    }
+   }
+  }
+ },
+ {
+  "text": "parts b1, latin_1753_catalogue",
+  "result": {
+   "words used": 619,
+   "look-alike pairs": 1975,
+   "partner pairs": 1919,
+   "bins": {
+    "same line": {
+     "look-alike pairs seen": 2393.0,
+     "after dealing out": 1522.7649999999999,
+     "partner pairs seen": 732.0,
+     "partners after dealing out": 753.69,
+     "look-alike ratio": 1.5714834527980353,
+     "partner ratio": 0.9712215897782908,
+     "quotient": 1.6180483108461083,
+     "low": 1.3984326222835417,
+     "high": 1.837663999408675
+    },
+    "1 or 2 lines apart": {
+     "look-alike pairs seen": 6977.0,
+     "after dealing out": 6118.585000000001,
+     "partner pairs seen": 3079.0,
+     "partners after dealing out": 3031.135,
+     "look-alike ratio": 1.1402963266833752,
+     "partner ratio": 1.0157911145495004,
+     "quotient": 1.1225696999614851,
+     "low": 1.015045122610393,
+     "high": 1.2300942773125774
+    },
+    "3 to 5 lines apart": {
+     "look-alike pairs seen": 9607.0,
+     "after dealing out": 8416.285000000002,
+     "partner pairs seen": 4197.0,
+     "partners after dealing out": 4160.15,
+     "look-alike ratio": 1.1414775046234769,
+     "partner ratio": 1.0088578536831605,
+     "quotient": 1.1314552396615098,
+     "low": 1.01399960224032,
+     "high": 1.2489108770826998
+    },
+    "6 or more lines apart": {
+     "look-alike pairs seen": 51019.0,
+     "after dealing out": 48319.96500000001,
+     "partner pairs seen": 22795.0,
+     "partners after dealing out": 23941.835,
+     "look-alike ratio": 1.0558575528769525,
+     "partner ratio": 0.9520991185512723,
+     "quotient": 1.10897860559262,
+     "low": 0.9957162360454451,
+     "high": 1.222240975139795
+    },
+    "other side of the leaf": {
+     "look-alike pairs seen": 66428.0,
+     "after dealing out": 63783.04000000001,
+     "partner pairs seen": 29638.0,
+     "partners after dealing out": 31616.820000000003,
+     "look-alike ratio": 1.041468076780285,
+     "partner ratio": 0.9374124279418359,
+     "quotient": 1.1110030609119528,
+     "low": 0.9930170149994186,
+     "high": 1.228989106824487
+    }
+   }
+  }
+ },
+ {
+  "text": "parts b2, latin_1753_catalogue",
+  "result": {
+   "words used": 619,
+   "look-alike pairs": 1285,
+   "partner pairs": 1267,
+   "bins": {
+    "same line": {
+     "look-alike pairs seen": 1359.0,
+     "after dealing out": 833.435,
+     "partner pairs seen": 556.0,
+     "partners after dealing out": 549.3450000000001,
+     "look-alike ratio": 1.6306010666698665,
+     "partner ratio": 1.0121144271814613,
+     "quotient": 1.6110837103772626,
+     "low": 1.4168565915205877,
+     "high": 1.8053108292339375
+    },
+    "1 or 2 lines apart": {
+     "look-alike pairs seen": 3803.0,
+     "after dealing out": 3341.2649999999994,
+     "partner pairs seen": 2235.0,
+     "partners after dealing out": 2203.445,
+     "look-alike ratio": 1.1381916729143007,
+     "partner ratio": 1.0143207568148966,
+     "quotient": 1.1221220361184123,
+     "low": 1.0074944591135389,
+     "high": 1.2367496131232858
+    },
+    "3 to 5 lines apart": {
+     "look-alike pairs seen": 5317.0,
+     "after dealing out": 4590.455,
+     "partner pairs seen": 3124.0,
+     "partners after dealing out": 3027.7150000000006,
+     "look-alike ratio": 1.158272981654324,
+     "partner ratio": 1.0318012098232494,
+     "quotient": 1.1225737774166205,
+     "low": 1.0298170524078676,
+     "high": 1.2153305024253733
+    },
+    "6 or more lines apart": {
+     "look-alike pairs seen": 28018.0,
+     "after dealing out": 26355.829999999994,
+     "partner pairs seen": 16800.0,
+     "partners after dealing out": 17446.655,
+     "look-alike ratio": 1.0630665017948593,
+     "partner ratio": 0.9629353019246384,
+     "quotient": 1.1039853868376064,
+     "low": 0.9865176377846246,
+     "high": 1.221453135890588
+    },
+    "other side of the leaf": {
+     "look-alike pairs seen": 36205.0,
+     "after dealing out": 34762.245,
+     "partner pairs seen": 22229.0,
+     "partners after dealing out": 23033.040000000005,
+     "look-alike ratio": 1.0415035047362446,
+     "partner ratio": 0.9650918853959354,
+     "quotient": 1.079175486289537,
+     "low": 0.9799194242522286,
+     "high": 1.1784315483268457
+    }
+   }
+  }
+ },
+ {
+  "text": "published copy-and-change sample",
+  "result": {
+   "words used": 597,
+   "look-alike pairs": 2049,
+   "partner pairs": 2015,
+   "bins": {
+    "same line": {
+     "look-alike pairs seen": 1910.0,
+     "after dealing out": 1141.5649999999998,
+     "partner pairs seen": 994.0,
+     "partners after dealing out": 1042.46,
+     "look-alike ratio": 1.673141695829848,
+     "partner ratio": 0.9535138038869596,
+     "quotient": 1.75471156160441,
+     "low": 1.536824940427138,
+     "high": 1.972598182781682
+    },
+    "1 or 2 lines apart": {
+     "look-alike pairs seen": 7414.0,
+     "after dealing out": 4582.72,
+     "partner pairs seen": 4038.0,
+     "partners after dealing out": 4179.34,
+     "look-alike ratio": 1.6178164932616437,
+     "partner ratio": 0.9661812630702455,
+     "quotient": 1.6744440770054774,
+     "low": 1.4991398377290917,
+     "high": 1.849748316281863
+    },
+    "3 to 5 lines apart": {
+     "look-alike pairs seen": 9594.0,
+     "after dealing out": 6307.435,
+     "partner pairs seen": 5604.0,
+     "partners after dealing out": 5764.550000000001,
+     "look-alike ratio": 1.5210620482018442,
+     "partner ratio": 0.9721487366750221,
+     "quotient": 1.564639227330825,
+     "low": 1.3845971096439713,
+     "high": 1.7446813450176786
+    },
+    "6 or more lines apart": {
+     "look-alike pairs seen": 45600.0,
+     "after dealing out": 36258.575000000004,
+     "partner pairs seen": 32419.0,
+     "partners after dealing out": 33088.775,
+     "look-alike ratio": 1.2576335391007505,
+     "partner ratio": 0.9797582412766866,
+     "quotient": 1.2836161882771966,
+     "low": 1.134481265997081,
+     "high": 1.432751110557312
+    },
+    "other side of the leaf": {
+     "look-alike pairs seen": 51092.0,
+     "after dealing out": 47881.070000000014,
+     "partner pairs seen": 43530.0,
+     "partners after dealing out": 43727.74999999999,
+     "look-alike ratio": 1.0670605314375803,
+     "partner ratio": 0.9954777000874733,
+     "quotient": 1.071908020987127,
+     "low": 0.9650657088823417,
+     "high": 1.1787503330919122
+    }
+   }
+  }
+ },
+ {
+  "text": "our copy-and-change stand-in",
+  "result": {
+   "words used": 696,
+   "look-alike pairs": 1789,
+   "partner pairs": 1677,
+   "bins": {
+    "same line": {
+     "look-alike pairs seen": 316.0,
+     "after dealing out": 52.14499999999993,
+     "partner pairs seen": 36.0,
+     "partners after dealing out": 44.30999999999994,
+     "look-alike ratio": 6.060024930482317,
+     "partner ratio": 0.8124576844956003,
+     "quotient": 7.458880685268642,
+     "low": 1.9364097077036329,
+     "high": 12.98135166283365
+    },
+    "1 or 2 lines apart": {
+     "look-alike pairs seen": 1404.0,
+     "after dealing out": 213.55499999999995,
+     "partner pairs seen": 99.0,
+     "partners after dealing out": 181.14499999999992,
+     "look-alike ratio": 6.5744187679988775,
+     "partner ratio": 0.5465235032708606,
+     "quotient": 12.029526138678344,
+     "low": 4.930437770111004,
+     "high": 19.128614507245686
+    },
+    "3 to 5 lines apart": {
+     "look-alike pairs seen": 1590.0,
+     "after dealing out": 292.27,
+     "partner pairs seen": 160.0,
+     "partners after dealing out": 249.26499999999996,
+     "look-alike ratio": 5.4401751804837994,
+     "partner ratio": 0.6418871482157544,
+     "quotient": 8.475282914770588,
+     "low": 3.3403917922286466,
+     "high": 13.610174037312529
+    },
+    "6 or more lines apart": {
+     "look-alike pairs seen": 3619.0,
+     "after dealing out": 1688.7849999999996,
+     "partner pairs seen": 1320.0,
+     "partners after dealing out": 1430.38,
+     "look-alike ratio": 2.142960767652484,
+     "partner ratio": 0.9228316950740362,
+     "quotient": 2.3221577445717885,
+     "low": 0.8722655889506639,
+     "high": 3.772049900192913
+    },
+    "other side of the leaf": {
+     "look-alike pairs seen": 2369.0,
+     "after dealing out": 2228.1,
+     "partner pairs seen": 2076.0,
+     "partners after dealing out": 1894.2750000000003,
+     "look-alike ratio": 1.0632377361877834,
+     "partner ratio": 1.095933800530546,
+     "quotient": 0.9701660225034265,
+     "low": 0.07430870964646596,
+     "high": 1.8660233353603872
+    }
+   }
+  }
+ },
+ {
+  "text": "table and card nonsense",
+  "result": {
+   "words used": 482,
+   "look-alike pairs": 2326,
+   "partner pairs": 2283,
+   "bins": {
+    "same line": {
+     "look-alike pairs seen": 1940.0,
+     "after dealing out": 1820.2,
+     "partner pairs seen": 1547.0,
+     "partners after dealing out": 1565.145,
+     "look-alike ratio": 1.0658169431930558,
+     "partner ratio": 0.988406824926764,
+     "quotient": 1.0783180734026472,
+     "low": 1.03087628179244,
+     "high": 1.1257598650128544
+    },
+    "1 or 2 lines apart": {
+     "look-alike pairs seen": 7130.0,
+     "after dealing out": 7293.505000000001,
+     "partner pairs seen": 6194.0,
+     "partners after dealing out": 6273.49,
+     "look-alike ratio": 0.9775821090134303,
+     "partner ratio": 0.9873292218525893,
+     "quotient": 0.9901277986881926,
+     "low": 0.9596223272596933,
+     "high": 1.0206332701166918
+    },
+    "3 to 5 lines apart": {
+     "look-alike pairs seen": 9824.0,
+     "after dealing out": 10042.130000000001,
+     "partner pairs seen": 8569.0,
+     "partners after dealing out": 8642.929999999998,
+     "look-alike ratio": 0.9782785126263053,
+     "partner ratio": 0.9914461878089955,
+     "quotient": 0.9867187192359985,
+     "low": 0.9534534162257388,
+     "high": 1.0199840222462582
+    },
+    "6 or more lines apart": {
+     "look-alike pairs seen": 56552.0,
+     "after dealing out": 57736.38000000001,
+     "partner pairs seen": 50041.0,
+     "partners after dealing out": 49632.09,
+     "look-alike ratio": 0.9794864174026842,
+     "partner ratio": 1.0082388229067123,
+     "quotient": 0.9714825447594488,
+     "low": 0.9464037182047291,
+     "high": 0.9965613713141686
+    },
+    "other side of the leaf": {
+     "look-alike pairs seen": 76066.0,
+     "after dealing out": 76225.78,
+     "partner pairs seen": 65012.0,
+     "partners after dealing out": 65569.90000000001,
+     "look-alike ratio": 0.9979038587732392,
+     "partner ratio": 0.9914915227871324,
+     "quotient": 1.006467363400225,
+     "low": 0.9860585522174032,
+     "high": 1.0268761745830468
+    }
+   }
+  }
+ },
+ {
+  "text": "plain latin_1484_travel",
+  "result": {
+   "words used": 551,
+   "look-alike pairs": 297,
+   "partner pairs": 296,
+   "bins": {
+    "same line": {
+     "look-alike pairs seen": 130.0,
+     "after dealing out": 147.85499999999993,
+     "partner pairs seen": 100.0,
+     "partners after dealing out": 98.56999999999994,
+     "look-alike ratio": 0.8792397957458324,
+     "partner ratio": 1.014507456629807,
+     "quotient": 0.8666666666666665,
+     "low": 0.6358772750903592,
+     "high": 1.0974560582429738
+    },
+    "1 or 2 lines apart": {
+     "look-alike pairs seen": 616.0,
+     "after dealing out": 586.99,
+     "partner pairs seen": 368.0,
+     "partners after dealing out": 393.69499999999994,
+     "look-alike ratio": 1.0494216255813558,
+     "partner ratio": 0.9347337405859868,
+     "quotient": 1.1226957795740538,
+     "low": 0.9168866535274445,
+     "high": 1.328504905620663
+    },
+    "3 to 5 lines apart": {
+     "look-alike pairs seen": 871.0,
+     "after dealing out": 814.9499999999998,
+     "partner pairs seen": 541.0,
+     "partners after dealing out": 543.135,
+     "look-alike ratio": 1.0687772255966626,
+     "partner ratio": 0.9960691172544579,
+     "quotient": 1.0729950432984166,
+     "low": 0.8514765625082985,
+     "high": 1.2945135240885346
+    },
+    "6 or more lines apart": {
+     "look-alike pairs seen": 5147.0,
+     "after dealing out": 4671.524999999998,
+     "partner pairs seen": 2938.0,
+     "partners after dealing out": 3115.215,
+     "look-alike ratio": 1.101781538148678,
+     "partner ratio": 0.9431130756625145,
+     "quotient": 1.168239065474416,
+     "low": 0.9007970098365321,
+     "high": 1.4356811211122997
+    },
+    "other side of the leaf": {
+     "look-alike pairs seen": 6676.0,
+     "after dealing out": 6169.4299999999985,
+     "partner pairs seen": 3928.0,
+     "partners after dealing out": 4111.960000000001,
+     "look-alike ratio": 1.0821096924675377,
+     "partner ratio": 0.955262210721894,
+     "quotient": 1.132788129083202,
+     "low": 0.7655561468630008,
+     "high": 1.5000201113034033
+    }
+   }
+  }
+ },
+ {
+  "text": "plain latin_1753_catalogue",
+  "result": {
+   "words used": 607,
+   "look-alike pairs": 126,
+   "partner pairs": 125,
+   "bins": {
+    "same line": {
+     "look-alike pairs seen": 385.0,
+     "after dealing out": 148.52999999999992,
+     "partner pairs seen": 116.0,
+     "partners after dealing out": 133.02999999999992,
+     "look-alike ratio": 2.59206894230122,
+     "partner ratio": 0.8719837630609643,
+     "quotient": 2.972611477537337,
+     "low": 2.2003844919467443,
+     "high": 3.7448384631279295
+    },
+    "1 or 2 lines apart": {
+     "look-alike pairs seen": 635.0,
+     "after dealing out": 594.45,
+     "partner pairs seen": 544.0,
+     "partners after dealing out": 533.64,
+     "look-alike ratio": 1.0682143157540582,
+     "partner ratio": 1.0194138370436998,
+     "quotient": 1.0478711166525656,
+     "low": 0.8044450095244036,
+     "high": 1.2912972237807276
+    },
+    "3 to 5 lines apart": {
+     "look-alike pairs seen": 859.0,
+     "after dealing out": 818.445,
+     "partner pairs seen": 745.0,
+     "partners after dealing out": 734.855,
+     "look-alike ratio": 1.0495512832261178,
+     "partner ratio": 1.0138054446115219,
+     "quotient": 1.0352590714565488,
+     "low": 0.8017117107943934,
+     "high": 1.2688064321187043
+    },
+    "6 or more lines apart": {
+     "look-alike pairs seen": 4806.0,
+     "after dealing out": 4692.7699999999995,
+     "partner pairs seen": 4374.0,
+     "partners after dealing out": 4218.635,
+     "look-alike ratio": 1.024128606345506,
+     "partner ratio": 1.036828263170433,
+     "quotient": 0.9877514364952843,
+     "low": 0.7802621091926198,
+     "high": 1.1952407637979487
+    },
+    "other side of the leaf": {
+     "look-alike pairs seen": 5945.0,
+     "after dealing out": 6198.455,
+     "partner pairs seen": 5529.0,
+     "partners after dealing out": 5572.850000000001,
+     "look-alike ratio": 0.9591099717590916,
+     "partner ratio": 0.9921314946571321,
+     "quotient": 0.9667165863840939,
+     "low": 0.7900231753764929,
+     "high": 1.1434099973916947
+    }
+   }
+  }
+ },
+ {
+  "text": "plain italian_1350s_chronicle",
+  "result": {
+   "words used": 518,
+   "look-alike pairs": 332,
+   "partner pairs": 322,
+   "bins": {
+    "same line": {
+     "look-alike pairs seen": 932.0,
+     "after dealing out": 1077.3550000000002,
+     "partner pairs seen": 744.0,
+     "partners after dealing out": 692.02,
+     "look-alike ratio": 0.8650816119106514,
+     "partner ratio": 1.0751134360278605,
+     "quotient": 0.8046421734871088,
+     "low": 0.7138986069665834,
+     "high": 0.8953857400076342
+    },
+    "1 or 2 lines apart": {
+     "look-alike pairs seen": 4324.0,
+     "after dealing out": 4326.5199999999995,
+     "partner pairs seen": 2972.0,
+     "partners after dealing out": 2779.2200000000007,
+     "look-alike ratio": 0.99941754574115,
+     "partner ratio": 1.0693647858032107,
+     "quotient": 0.9345899163777657,
+     "low": 0.8697073761095797,
+     "high": 0.9994724566459516
+    },
+    "3 to 5 lines apart": {
+     "look-alike pairs seen": 5972.0,
+     "after dealing out": 5949.3600000000015,
+     "partner pairs seen": 3949.0,
+     "partners after dealing out": 3823.45,
+     "look-alike ratio": 1.003805451342665,
+     "partner ratio": 1.0328368358419753,
+     "quotient": 0.971891606213247,
+     "low": 0.8878593814107675,
+     "high": 1.0559238310157264
+    },
+    "6 or more lines apart": {
+     "look-alike pairs seen": 34311.0,
+     "after dealing out": 34157.28,
+     "partner pairs seen": 23901.0,
+     "partners after dealing out": 22007.83,
+     "look-alike ratio": 1.0045003583423504,
+     "partner ratio": 1.0860225656050595,
+     "quotient": 0.9249350705551037,
+     "low": 0.8684254652433515,
+     "high": 0.9814446758668559
+    },
+    "other side of the leaf": {
+     "look-alike pairs seen": 45138.0,
+     "after dealing out": 45143.200000000004,
+     "partner pairs seen": 31123.0,
+     "partners after dealing out": 29084.510000000002,
+     "look-alike ratio": 0.9998848110014353,
+     "partner ratio": 1.070088511032161,
+     "quotient": 0.9343944923182007,
+     "low": 0.8646816241101071,
+     "high": 1.0041073605262945
+    }
+   }
+  }
+ }
+]

@@ -1,0 +1,4115 @@
+{
+ "half": "check",
+ "credit": "Ryan Allen, Voynich glyph map, ryanallen.com/voynich (CC BY 4.0)",
+ "pages": 75,
+ "data": {
+  "boundaries by kind, all lines": {
+   "X": 9497,
+   "M": 2558,
+   "I": 39500,
+   "W": 8366,
+   "U": 661,
+   "XU": 331,
+   "D": 158,
+   "MD": 94
+  },
+  "boundaries by kind, paragraph text": {
+   "X": 6822,
+   "M": 2093,
+   "I": 38049,
+   "W": 8170,
+   "U": 635,
+   "XU": 282,
+   "D": 158,
+   "MD": 92
+  },
+  "no width (no ink of both sides in the band), share by kind": {
+   "W": 0.007,
+   "D": 0.006,
+   "U": 0.014,
+   "I": 0.01
+  },
+  "person against machine": {
+   "W machine": {
+    "n": 7817,
+    "pages": 75,
+    "middle width": [
+     1.565,
+     1.538,
+     1.592
+    ],
+    "spread 25-75": [
+     1.25,
+     1.91
+    ],
+    "letter height px": 22.0
+   },
+   "W one side by a person": {
+    "n": 289,
+    "pages": 40,
+    "middle width": [
+     1.628,
+     1.468,
+     1.788
+    ],
+    "spread 25-75": [
+     1.18,
+     1.94
+    ],
+    "letter height px": 22.0
+   },
+   "W both sides by a person": {
+    "n": 6,
+    "pages": 5,
+    "middle width": [
+     1.625,
+     0.68,
+     2.57
+    ],
+    "spread 25-75": [
+     1.2,
+     1.92
+    ],
+    "letter height px": 22.25
+   },
+   "U machine": {
+    "n": 605,
+    "pages": 67,
+    "middle width": [
+     0.778,
+     0.738,
+     0.818
+    ],
+    "spread 25-75": [
+     0.63,
+     0.95
+    ],
+    "letter height px": 22.0
+   },
+   "U both sides by a person": {
+    "n": 21,
+    "pages": 11,
+    "middle width": [
+     0.837,
+     0.72,
+     0.954
+    ],
+    "spread 25-75": [
+     0.65,
+     1.0
+    ],
+    "letter height px": 21.5
+   },
+   "I machine": {
+    "n": 37079,
+    "pages": 75,
+    "middle width": [
+     0.217,
+     0.217,
+     0.217
+    ],
+    "spread 25-75": [
+     0.1,
+     0.32
+    ],
+    "letter height px": 22.0
+   },
+   "I both sides by a person": {
+    "n": 580,
+    "pages": 36,
+    "middle width": [
+     0.217,
+     0.191,
+     0.244
+    ],
+    "spread 25-75": [
+     0.1,
+     0.32
+    ],
+    "letter height px": 22.0
+   }
+  },
+  "W: person less machine, same two signs": {
+   "n": 289,
+   "middle difference": [
+    -0.006,
+    -0.132,
+    0.119
+   ],
+   "spread (robust sd) person": 0.507,
+   "spread machine": 0.451,
+   "extra machine noise": 0.0
+  },
+  "I: person less machine, same two signs": {
+   "n": 565,
+   "middle difference": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "spread (robust sd) person": 0.129,
+   "spread machine": 0.129,
+   "extra machine noise": 0.0
+  },
+  "by trust level": {
+   "owner-traced": {
+    "inside gaps": 388,
+    "share with no width": 0.008,
+    "share overlapping (under -0.2)": 0.013,
+    "share as wide as a word space (over 1.0)": 0.01,
+    "inside middle": 0.227,
+    "word gaps": 4,
+    "word gap middle": 1.686,
+    "word gaps under 0.3": 0.0
+   },
+   "owner-answered": {
+    "inside gaps": 201,
+    "share with no width": 0.03,
+    "share overlapping (under -0.2)": 0.0,
+    "share as wide as a word space (over 1.0)": 0.0,
+    "inside middle": 0.211,
+    "word gaps": 0,
+    "word gap middle": null,
+    "word gaps under 0.3": null
+   },
+   "auto-placed": {
+    "inside gaps": 20710,
+    "share with no width": 0.014,
+    "share overlapping (under -0.2)": 0.008,
+    "share as wide as a word space (over 1.0)": 0.011,
+    "inside middle": 0.211,
+    "word gaps": 4432,
+    "word gap middle": 1.591,
+    "word gaps under 0.3": 0.017
+   },
+   "auto-checked": {
+    "inside gaps": 11824,
+    "share with no width": 0.007,
+    "share overlapping (under -0.2)": 0.006,
+    "share as wide as a word space (over 1.0)": 0.009,
+    "inside middle": 0.205,
+    "word gaps": 1656,
+    "word gap middle": 1.6,
+    "word gaps under 0.3": 0.007
+   },
+   "auto": {
+    "inside gaps": 4926,
+    "share with no width": 0.003,
+    "share overlapping (under -0.2)": 0.001,
+    "share as wide as a word space (over 1.0)": 0.008,
+    "inside middle": 0.25,
+    "word gaps": 461,
+    "word gap middle": 1.44,
+    "word gaps under 0.3": 0.002
+   }
+  },
+  "boxes": {
+   "word sides": 21552,
+   "share of sides where ink goes past its box": 0.208,
+   "share of sides where ink stops exactly on the box edge": 0.042,
+   "sure spaces": 8170,
+   "share where the two boxes touch or overlap": 0.11,
+   "share where boxes are apart and ink reaches into the strip between": 0.364
+  },
+  "stray ink": {
+   "sure space, middle width, letter ink only": 1.565,
+   "with stray ink counted": 1.524,
+   "share narrowed by more than 0.3": 0.079
+  }
+ },
+ "sizes": {
+  "all": {
+   "inside a word": {
+    "n": 38049,
+    "g1": [
+     0.217,
+     0.217,
+     0.217
+    ],
+    "g2": [
+     0.143,
+     0.137,
+     0.149
+    ],
+    "g4": [
+     0.174,
+     0.165,
+     0.182
+    ],
+    "g3": [
+     0.0,
+     -0.071,
+     0.071
+    ],
+    "g1 spread 10-25-50-75-90": [
+     0.0,
+     0.1,
+     0.22,
+     0.32,
+     0.48
+    ]
+   },
+   "unsure space": {
+    "n": 635,
+    "g1": [
+     0.779,
+     0.743,
+     0.815
+    ],
+    "g2": [
+     0.673,
+     0.597,
+     0.748
+    ],
+    "g4": [
+     0.65,
+     0.639,
+     0.661
+    ],
+    "g3": [
+     0.5,
+     0.478,
+     0.522
+    ],
+    "g1 spread 10-25-50-75-90": [
+     0.52,
+     0.64,
+     0.78,
+     0.95,
+     1.12
+    ]
+   },
+   "sure space": {
+    "n": 8170,
+    "g1": [
+     1.565,
+     1.531,
+     1.599
+    ],
+    "g2": [
+     1.478,
+     1.453,
+     1.503
+    ],
+    "g4": [
+     1.435,
+     1.391,
+     1.478
+    ],
+    "g3": [
+     1.333,
+     1.25,
+     1.417
+    ],
+    "g1 spread 10-25-50-75-90": [
+     0.98,
+     1.25,
+     1.57,
+     1.91,
+     2.27
+    ]
+   },
+   "drawing": {
+    "n": 158,
+    "g1": [
+     6.462,
+     4.485,
+     8.438
+    ],
+    "g2": [
+     6.325,
+     4.044,
+     8.606
+    ],
+    "g4": [
+     6.117,
+     4.073,
+     8.162
+    ],
+    "g3": [
+     6.02,
+     3.944,
+     8.096
+    ],
+    "g1 spread 10-25-50-75-90": [
+     3.4,
+     4.33,
+     6.46,
+     11.43,
+     16.36
+    ]
+   }
+  },
+  "B": {
+   "inside a word": {
+    "n": 28531,
+    "g1": [
+     0.208,
+     0.195,
+     0.222
+    ],
+    "g2": [
+     0.136,
+     0.126,
+     0.146
+    ],
+    "g4": [
+     0.164,
+     0.146,
+     0.182
+    ],
+    "g3": [
+     -0.045,
+     -0.048,
+     -0.043
+    ],
+    "g1 spread 10-25-50-75-90": [
+     0.0,
+     0.1,
+     0.21,
+     0.3,
+     0.45
+    ]
+   },
+   "unsure space": {
+    "n": 498,
+    "g1": [
+     0.789,
+     0.755,
+     0.824
+    ],
+    "g2": [
+     0.667,
+     0.638,
+     0.695
+    ],
+    "g4": [
+     0.641,
+     0.608,
+     0.675
+    ],
+    "g3": [
+     0.475,
+     0.441,
+     0.509
+    ],
+    "g1 spread 10-25-50-75-90": [
+     0.53,
+     0.64,
+     0.79,
+     0.96,
+     1.11
+    ]
+   },
+   "sure space": {
+    "n": 6047,
+    "g1": [
+     1.591,
+     1.552,
+     1.629
+    ],
+    "g2": [
+     1.5,
+     1.431,
+     1.569
+    ],
+    "g4": [
+     1.452,
+     1.423,
+     1.482
+    ],
+    "g3": [
+     1.364,
+     1.323,
+     1.405
+    ],
+    "g1 spread 10-25-50-75-90": [
+     1.0,
+     1.27,
+     1.59,
+     1.95,
+     2.29
+    ]
+   },
+   "drawing": {
+    "n": 41,
+    "g1": [
+     7.25,
+     0.296,
+     14.204
+    ],
+    "g2": [
+     7.125,
+     -0.116,
+     14.366
+    ],
+    "g4": [
+     7.135,
+     -0.038,
+     14.308
+    ],
+    "g3": [
+     7.125,
+     -0.104,
+     14.354
+    ],
+    "g1 spread 10-25-50-75-90": [
+     3.36,
+     3.83,
+     7.25,
+     11.43,
+     20.89
+    ]
+   }
+  },
+  "A": {
+   "inside a word": {
+    "n": 8617,
+    "g1": [
+     0.238,
+     0.209,
+     0.267
+    ],
+    "g2": [
+     0.167,
+     0.154,
+     0.179
+    ],
+    "g4": [
+     0.193,
+     0.177,
+     0.209
+    ],
+    "g3": [
+     0.04,
+     0.034,
+     0.046
+    ],
+    "g1 spread 10-25-50-75-90": [
+     0.0,
+     0.15,
+     0.24,
+     0.38,
+     0.51
+    ]
+   },
+   "unsure space": {
+    "n": 126,
+    "g1": [
+     0.743,
+     0.707,
+     0.779
+    ],
+    "g2": [
+     0.698,
+     0.6,
+     0.796
+    ],
+    "g4": [
+     0.684,
+     0.641,
+     0.726
+    ],
+    "g3": [
+     0.574,
+     0.469,
+     0.679
+    ],
+    "g1 spread 10-25-50-75-90": [
+     0.5,
+     0.61,
+     0.74,
+     0.89,
+     1.11
+    ]
+   },
+   "sure space": {
+    "n": 1921,
+    "g1": [
+     1.49,
+     1.387,
+     1.593
+    ],
+    "g2": [
+     1.393,
+     1.308,
+     1.477
+    ],
+    "g4": [
+     1.375,
+     1.305,
+     1.445
+    ],
+    "g3": [
+     1.283,
+     1.214,
+     1.352
+    ],
+    "g1 spread 10-25-50-75-90": [
+     0.92,
+     1.17,
+     1.49,
+     1.83,
+     2.17
+    ]
+   },
+   "drawing": {
+    "n": 111,
+    "g1": [
+     6.109,
+     4.956,
+     7.262
+    ],
+    "g2": [
+     6.04,
+     4.859,
+     7.221
+    ],
+    "g4": [
+     5.742,
+     4.284,
+     7.2
+    ],
+    "g3": [
+     5.741,
+     4.25,
+     7.231
+    ],
+    "g1 spread 10-25-50-75-90": [
+     3.4,
+     4.34,
+     6.11,
+     10.65,
+     15.03
+    ]
+   }
+  },
+  "cut-off between the two sizes": 0.71,
+  "inside gaps at or over the cut-off": [
+   0.025,
+   0.021,
+   0.03
+  ],
+  "sure spaces under the cut-off": [
+   0.029,
+   0.022,
+   0.035
+  ],
+  "unsure spaces at or over the cut-off": [
+   0.615,
+   0.577,
+   0.653
+  ],
+  "unsure spaces: place between the two sizes (0 = inside, 1 = sure)": [
+   0.417,
+   0.38,
+   0.454
+  ],
+  "unsure spaces wider than the middle sure space": 0.018,
+  "unsure spaces narrower than the middle inside gap": 0.013,
+  "histogram": {
+   "edges": [
+    -0.5,
+    -0.4,
+    -0.3,
+    -0.2,
+    -0.1,
+    -0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2,
+    1.3,
+    1.4,
+    1.5,
+    1.6,
+    1.7,
+    1.8,
+    1.9,
+    2.0,
+    2.1,
+    2.2,
+    2.3,
+    2.4,
+    2.5,
+    2.6,
+    2.7,
+    2.8,
+    2.9,
+    3.0,
+    3.1,
+    3.2,
+    3.3,
+    3.4,
+    3.5,
+    3.6,
+    3.7,
+    3.8,
+    3.9,
+    4.0
+   ],
+   "all": [
+    261,
+    18,
+    40,
+    39,
+    42,
+    8872,
+    7767,
+    9896,
+    4761,
+    2748,
+    1774,
+    882,
+    557,
+    490,
+    424,
+    606,
+    517,
+    593,
+    618,
+    627,
+    743,
+    639,
+    566,
+    538,
+    415,
+    521,
+    282,
+    236,
+    178,
+    161,
+    138,
+    78,
+    61,
+    51,
+    34,
+    38,
+    19,
+    20,
+    22,
+    12,
+    10,
+    7,
+    6,
+    4,
+    4
+   ],
+   "inside": [
+    205,
+    13,
+    30,
+    32,
+    30,
+    8866,
+    7764,
+    9888,
+    4746,
+    2712,
+    1661,
+    706,
+    332,
+    176,
+    98,
+    65,
+    28,
+    20,
+    25,
+    15,
+    15,
+    11,
+    10,
+    11,
+    12,
+    18,
+    12,
+    4,
+    9,
+    9,
+    9,
+    7,
+    8,
+    5,
+    1,
+    9,
+    4,
+    7,
+    17,
+    6,
+    0,
+    1,
+    1,
+    2,
+    3
+   ],
+   "unsure": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    2,
+    2,
+    13,
+    21,
+    79,
+    106,
+    113,
+    85,
+    65,
+    67,
+    20,
+    21,
+    11,
+    3,
+    3,
+    2,
+    1,
+    0,
+    1,
+    2,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sure": [
+    56,
+    5,
+    10,
+    7,
+    12,
+    1,
+    1,
+    6,
+    2,
+    15,
+    34,
+    70,
+    112,
+    229,
+    261,
+    474,
+    469,
+    552,
+    582,
+    609,
+    725,
+    626,
+    555,
+    527,
+    402,
+    501,
+    270,
+    232,
+    169,
+    150,
+    129,
+    71,
+    53,
+    46,
+    33,
+    29,
+    15,
+    13,
+    5,
+    6,
+    10,
+    6,
+    5,
+    2,
+    1
+   ]
+  }
+ },
+ "told by the signs": {
+  "share of the spread of sure-space widths explained, learned on other pages": {
+   "left sign": 0.023,
+   "right sign": 0.05,
+   "the two signs together": 0.074
+  },
+  "after the two signs: share explained by the page (adjusted)": 0.072,
+  "after the two signs: share explained by the line (adjusted)": 0.165,
+  "after the two signs: likeness of one gap to the next in the line (correlation)": 0.217,
+  "left sign effects (n over 30)": {
+   "o": [
+    -0.26,
+    219
+   ],
+   "l": [
+    -0.1,
+    1231
+   ],
+   "y": [
+    0.02,
+    3507
+   ],
+   "n": [
+    0.04,
+    1462
+   ],
+   "m": [
+    0.05,
+    47
+   ],
+   "r": [
+    0.06,
+    1210
+   ],
+   "d": [
+    0.07,
+    108
+   ],
+   "s": [
+    0.09,
+    237
+   ]
+  },
+  "right sign effects (n over 30)": {
+   "k": [
+    -0.31,
+    219
+   ],
+   "a": [
+    -0.18,
+    395
+   ],
+   "p": [
+    -0.18,
+    43
+   ],
+   "d": [
+    -0.12,
+    558
+   ],
+   "q": [
+    -0.09,
+    1513
+   ],
+   "l": [
+    -0.08,
+    488
+   ],
+   "t": [
+    -0.08,
+    124
+   ],
+   "cth": [
+    -0.06,
+    111
+   ],
+   "r": [
+    -0.06,
+    145
+   ],
+   "cph": [
+    -0.03,
+    32
+   ],
+   "s": [
+    -0.01,
+    190
+   ],
+   "y": [
+    0.02,
+    190
+   ],
+   "ckh": [
+    0.04,
+    31
+   ],
+   "ch": [
+    0.06,
+    1530
+   ],
+   "sh": [
+    0.07,
+    732
+   ],
+   "o": [
+    0.18,
+    1752
+   ]
+  },
+  "space or no space, guessed from the two signs alone: share right": 0.945
+ },
+ "groups": {
+  "B": {
+   "sure spaces": 6028,
+   "middle width of all sure spaces": [
+    1.591,
+    1.552,
+    1.629
+   ],
+   "pairs": {
+    "y q": {
+     "n at sure spaces": 989,
+     "middle width": [
+      1.436,
+      1.385,
+      1.486
+     ],
+     "less all sure spaces": [
+      -0.155,
+      -0.192,
+      -0.118
+     ],
+     "less the same second sign after other signs": [
+      -0.155,
+      -0.302,
+      -0.008
+     ],
+     "less the same first sign before other signs": [
+      -0.246,
+      -0.309,
+      -0.182
+     ],
+     "shapes held still (both)": [
+      -0.045,
+      -0.095,
+      0.006
+     ],
+     "share under 0.8": 0.048,
+     "same pair inside words": {
+      "n": 0,
+      "25-50-75": null
+     },
+     "same pair at unsure spaces": {
+      "n": 8,
+      "25-50-75": [
+       0.62,
+       0.7,
+       0.81
+      ]
+     },
+     "at sure spaces 25-50-75": [
+      1.19,
+      1.44,
+      1.71
+     ]
+    },
+    "r a": {
+     "n at sure spaces": 156,
+     "middle width": [
+      1.452,
+      1.404,
+      1.5
+     ],
+     "less all sure spaces": [
+      -0.139,
+      -0.204,
+      -0.073
+     ],
+     "less the same second sign after other signs": [
+      0.078,
+      -0.142,
+      0.297
+     ],
+     "less the same first sign before other signs": [
+      -0.271,
+      -0.358,
+      -0.184
+     ],
+     "shapes held still (both)": [
+      0.017,
+      -0.03,
+      0.065
+     ],
+     "share under 0.8": 0.051,
+     "same pair inside words": {
+      "n": 182,
+      "25-50-75": [
+       0.41,
+       0.55,
+       0.74
+      ]
+     },
+     "same pair at unsure spaces": {
+      "n": 71,
+      "25-50-75": [
+       0.79,
+       0.95,
+       1.04
+      ]
+     },
+     "at sure spaces 25-50-75": [
+      1.14,
+      1.45,
+      1.74
+     ]
+    },
+    "s a": {
+     "n at sure spaces": 50,
+     "middle width": [
+      1.389,
+      1.168,
+      1.61
+     ],
+     "less all sure spaces": [
+      -0.202,
+      -0.425,
+      0.021
+     ],
+     "less the same second sign after other signs": [
+      -0.054,
+      -0.281,
+      0.174
+     ],
+     "less the same first sign before other signs": [
+      -0.4,
+      -0.62,
+      -0.179
+     ],
+     "shapes held still (both)": [
+      -0.091,
+      -0.312,
+      0.13
+     ],
+     "share under 0.8": 0.08,
+     "same pair inside words": {
+      "n": 117,
+      "25-50-75": [
+       0.36,
+       0.55,
+       0.7
+      ]
+     },
+     "same pair at unsure spaces": {
+      "n": 20,
+      "25-50-75": [
+       0.84,
+       1.0,
+       1.16
+      ]
+     },
+     "at sure spaces 25-50-75": [
+      1.09,
+      1.39,
+      1.65
+     ]
+    },
+    "l k": {
+     "n at sure spaces": 51,
+     "middle width": [
+      1.261,
+      1.106,
+      1.416
+     ],
+     "less all sure spaces": [
+      -0.33,
+      -0.468,
+      -0.192
+     ],
+     "less the same second sign after other signs": [
+      0.079,
+      -0.108,
+      0.266
+     ],
+     "less the same first sign before other signs": [
+      -0.263,
+      -0.421,
+      -0.105
+     ],
+     "shapes held still (both)": [
+      0.091,
+      -0.064,
+      0.245
+     ],
+     "share under 0.8": 0.078,
+     "same pair inside words": {
+      "n": 354,
+      "25-50-75": [
+       0.26,
+       0.37,
+       0.5
+      ]
+     },
+     "same pair at unsure spaces": {
+      "n": 39,
+      "25-50-75": [
+       0.68,
+       0.81,
+       0.95
+      ]
+     },
+     "at sure spaces 25-50-75": [
+      1.1,
+      1.26,
+      1.58
+     ]
+    },
+    "o l": {
+     "n at sure spaces": 39,
+     "middle width": [
+      1.273,
+      1.089,
+      1.457
+     ],
+     "less all sure spaces": [
+      -0.318,
+      -0.518,
+      -0.119
+     ],
+     "less the same second sign after other signs": [
+      -0.227,
+      -0.394,
+      -0.06
+     ],
+     "less the same first sign before other signs": [
+      0.111,
+      -0.117,
+      0.34
+     ],
+     "shapes held still (both)": [
+      0.061,
+      -0.123,
+      0.245
+     ],
+     "share under 0.8": 0.077,
+     "same pair inside words": {
+      "n": 1027,
+      "25-50-75": [
+       0.23,
+       0.3,
+       0.41
+      ]
+     },
+     "same pair at unsure spaces": {
+      "n": 27,
+      "25-50-75": [
+       0.57,
+       0.68,
+       0.78
+      ]
+     },
+     "at sure spaces 25-50-75": [
+      0.99,
+      1.27,
+      1.56
+     ]
+    },
+    "n ch": {
+     "n at sure spaces": 352,
+     "middle width": [
+      1.644,
+      1.586,
+      1.702
+     ],
+     "less all sure spaces": [
+      0.053,
+      -0.003,
+      0.109
+     ],
+     "less the same second sign after other signs": [
+      -0.023,
+      -0.097,
+      0.052
+     ],
+     "less the same first sign before other signs": [
+      -0.023,
+      -0.087,
+      0.041
+     ],
+     "shapes held still (both)": [
+      -0.038,
+      -0.096,
+      0.021
+     ],
+     "share under 0.8": 0.014,
+     "same pair inside words": {
+      "n": 0,
+      "25-50-75": null
+     },
+     "same pair at unsure spaces": {
+      "n": 1,
+      "25-50-75": [
+       0.9,
+       0.9,
+       0.9
+      ]
+     },
+     "at sure spaces 25-50-75": [
+      1.36,
+      1.64,
+      2.05
+     ]
+    },
+    "n o": {
+     "n at sure spaces": 369,
+     "middle width": [
+      1.727,
+      1.581,
+      1.873
+     ],
+     "less all sure spaces": [
+      0.136,
+      0.011,
+      0.262
+     ],
+     "less the same second sign after other signs": [
+      -0.069,
+      -0.207,
+      0.07
+     ],
+     "less the same first sign before other signs": [
+      0.091,
+      -0.04,
+      0.222
+     ],
+     "shapes held still (both)": [
+      -0.051,
+      -0.197,
+      0.096
+     ],
+     "share under 0.8": 0.027,
+     "same pair inside words": {
+      "n": 6,
+      "25-50-75": [
+       0.44,
+       0.48,
+       0.68
+      ]
+     },
+     "same pair at unsure spaces": {
+      "n": 4,
+      "25-50-75": [
+       0.6,
+       0.71,
+       0.91
+      ]
+     },
+     "at sure spaces 25-50-75": [
+      1.39,
+      1.73,
+      2.05
+     ]
+    }
+   },
+   "group 1 (y then q): shapes held still": [
+    -0.045,
+    -0.097,
+    0.007
+   ],
+   "group 1 (y then q): less all sure spaces": [
+    -0.155,
+    -0.192,
+    -0.118
+   ],
+   "group 2 (r-a, s-a, l-k, o-l): shapes held still": [
+    0.02,
+    -0.054,
+    0.094
+   ],
+   "group 2 (r-a, s-a, l-k, o-l): less all sure spaces": [
+    -0.208,
+    -0.313,
+    -0.103
+   ],
+   "tie by fifths of width, raw width": [
+    {
+     "from": -0.5,
+     "to": 1.19,
+     "n": 1206,
+     "tie": 0.395,
+     "seen against chance": {
+      "y q": [
+       258,
+       144.2
+      ],
+      "r a": [
+       44,
+       12.0
+      ],
+      "s a": [
+       16,
+       2.3
+      ],
+      "l k": [
+       22,
+       11.4
+      ],
+      "o l": [
+       17,
+       5.2
+      ],
+      "n ch": [
+       47,
+       25.7
+      ],
+      "n o": [
+       60,
+       29.3
+      ]
+     }
+    },
+    {
+     "from": 1.19,
+     "to": 1.48,
+     "n": 1207,
+     "tie": 0.281,
+     "seen against chance": {
+      "y q": [
+       275,
+       166.9
+      ],
+      "r a": [
+       38,
+       10.0
+      ],
+      "s a": [
+       13,
+       1.7
+      ],
+      "l k": [
+       15,
+       4.6
+      ],
+      "o l": [
+       5,
+       1.7
+      ],
+      "n ch": [
+       69,
+       30.3
+      ],
+      "n o": [
+       52,
+       35.2
+      ]
+     }
+    },
+    {
+     "from": 1.48,
+     "to": 1.72,
+     "n": 1241,
+     "tie": 0.229,
+     "seen against chance": {
+      "y q": [
+       218,
+       135.3
+      ],
+      "r a": [
+       31,
+       10.1
+      ],
+      "s a": [
+       11,
+       1.4
+      ],
+      "l k": [
+       8,
+       2.6
+      ],
+      "o l": [
+       11,
+       2.0
+      ],
+      "n ch": [
+       79,
+       48.6
+      ],
+      "n o": [
+       73,
+       52.5
+      ]
+     }
+    },
+    {
+     "from": 1.72,
+     "to": 2.04,
+     "n": 1206,
+     "tie": 0.127,
+     "seen against chance": {
+      "y q": [
+       146,
+       95.5
+      ],
+      "r a": [
+       27,
+       7.8
+      ],
+      "s a": [
+       3,
+       1.0
+      ],
+      "l k": [
+       3,
+       1.5
+      ],
+      "o l": [
+       3,
+       0.5
+      ],
+      "n ch": [
+       68,
+       47.5
+      ],
+      "n o": [
+       90,
+       77.2
+      ]
+     }
+    },
+    {
+     "from": 2.04,
+     "to": 4.0,
+     "n": 1212,
+     "tie": 0.077,
+     "seen against chance": {
+      "y q": [
+       99,
+       67.7
+      ],
+      "r a": [
+       16,
+       5.7
+      ],
+      "s a": [
+       7,
+       1.2
+      ],
+      "l k": [
+       3,
+       0.7
+      ],
+      "o l": [
+       3,
+       0.4
+      ],
+      "n ch": [
+       92,
+       55.9
+      ],
+      "n o": [
+       95,
+       99.2
+      ]
+     }
+    }
+   ],
+   "tie in the narrower half less the wider half, raw width": [
+    0.197,
+    0.151,
+    0.243
+   ],
+   "tie by fifths of width, shapes held still": [
+    {
+     "from": -2.32,
+     "to": -0.37,
+     "n": 1208,
+     "tie": 0.349,
+     "seen against chance": {
+      "y q": [
+       188,
+       94.3
+      ],
+      "r a": [
+       34,
+       11.0
+      ],
+      "s a": [
+       14,
+       1.9
+      ],
+      "l k": [
+       4,
+       3.0
+      ],
+      "o l": [
+       5,
+       1.8
+      ],
+      "n ch": [
+       70,
+       44.2
+      ],
+      "n o": [
+       95,
+       63.4
+      ]
+     }
+    },
+    {
+     "from": -0.37,
+     "to": -0.11,
+     "n": 1208,
+     "tie": 0.242,
+     "seen against chance": {
+      "y q": [
+       227,
+       136.9
+      ],
+      "r a": [
+       29,
+       8.7
+      ],
+      "s a": [
+       10,
+       1.1
+      ],
+      "l k": [
+       8,
+       3.3
+      ],
+      "o l": [
+       11,
+       1.8
+      ],
+      "n ch": [
+       78,
+       39.2
+      ],
+      "n o": [
+       71,
+       51.2
+      ]
+     }
+    },
+    {
+     "from": -0.11,
+     "to": 0.12,
+     "n": 1207,
+     "tie": 0.255,
+     "seen against chance": {
+      "y q": [
+       230,
+       137.7
+      ],
+      "r a": [
+       26,
+       8.6
+      ],
+      "s a": [
+       12,
+       1.8
+      ],
+      "l k": [
+       15,
+       4.3
+      ],
+      "o l": [
+       5,
+       1.6
+      ],
+      "n ch": [
+       64,
+       38.4
+      ],
+      "n o": [
+       74,
+       52.1
+      ]
+     }
+    },
+    {
+     "from": 0.12,
+     "to": 0.41,
+     "n": 1207,
+     "tie": 0.183,
+     "seen against chance": {
+      "y q": [
+       186,
+       127.7
+      ],
+      "r a": [
+       37,
+       9.5
+      ],
+      "s a": [
+       5,
+       1.1
+      ],
+      "l k": [
+       11,
+       3.7
+      ],
+      "o l": [
+       11,
+       1.7
+      ],
+      "n ch": [
+       62,
+       37.4
+      ],
+      "n o": [
+       60,
+       54.4
+      ]
+     }
+    },
+    {
+     "from": 0.41,
+     "to": 2.58,
+     "n": 1212,
+     "tie": 0.134,
+     "seen against chance": {
+      "y q": [
+       158,
+       107.8
+      ],
+      "r a": [
+       30,
+       9.6
+      ],
+      "s a": [
+       9,
+       1.8
+      ],
+      "l k": [
+       13,
+       3.8
+      ],
+      "o l": [
+       7,
+       1.6
+      ],
+      "n ch": [
+       78,
+       42.0
+      ],
+      "n o": [
+       69,
+       60.7
+      ]
+     }
+    }
+   ],
+   "tie in the narrower half less the wider half, shapes held still": [
+    0.113,
+    0.056,
+    0.171
+   ],
+   "tie by fifths of width, shapes and page held still": [
+    {
+     "from": -2.44,
+     "to": -0.37,
+     "n": 1206,
+     "tie": 0.345,
+     "seen against chance": {
+      "y q": [
+       214,
+       109.6
+      ],
+      "r a": [
+       23,
+       7.8
+      ],
+      "s a": [
+       13,
+       1.6
+      ],
+      "l k": [
+       4,
+       2.7
+      ],
+      "o l": [
+       4,
+       1.9
+      ],
+      "n ch": [
+       71,
+       42.5
+      ],
+      "n o": [
+       89,
+       57.3
+      ]
+     }
+    },
+    {
+     "from": -0.37,
+     "to": -0.11,
+     "n": 1205,
+     "tie": 0.253,
+     "seen against chance": {
+      "y q": [
+       231,
+       138.6
+      ],
+      "r a": [
+       34,
+       10.3
+      ],
+      "s a": [
+       12,
+       1.5
+      ],
+      "l k": [
+       6,
+       3.2
+      ],
+      "o l": [
+       11,
+       1.9
+      ],
+      "n ch": [
+       84,
+       42.2
+      ],
+      "n o": [
+       68,
+       49.3
+      ]
+     }
+    },
+    {
+     "from": -0.11,
+     "to": 0.11,
+     "n": 1206,
+     "tie": 0.243,
+     "seen against chance": {
+      "y q": [
+       224,
+       137.3
+      ],
+      "r a": [
+       25,
+       8.1
+      ],
+      "s a": [
+       10,
+       1.4
+      ],
+      "l k": [
+       14,
+       3.8
+      ],
+      "o l": [
+       6,
+       1.3
+      ],
+      "n ch": [
+       59,
+       37.5
+      ],
+      "n o": [
+       69,
+       54.0
+      ]
+     }
+    },
+    {
+     "from": 0.11,
+     "to": 0.39,
+     "n": 1205,
+     "tie": 0.189,
+     "seen against chance": {
+      "y q": [
+       179,
+       120.8
+      ],
+      "r a": [
+       42,
+       10.8
+      ],
+      "s a": [
+       6,
+       1.2
+      ],
+      "l k": [
+       15,
+       4.8
+      ],
+      "o l": [
+       11,
+       1.9
+      ],
+      "n ch": [
+       68,
+       37.4
+      ],
+      "n o": [
+       63,
+       53.1
+      ]
+     }
+    },
+    {
+     "from": 0.39,
+     "to": 2.57,
+     "n": 1206,
+     "tie": 0.123,
+     "seen against chance": {
+      "y q": [
+       141,
+       96.0
+      ],
+      "r a": [
+       32,
+       10.5
+      ],
+      "s a": [
+       9,
+       1.9
+      ],
+      "l k": [
+       12,
+       3.6
+      ],
+      "o l": [
+       7,
+       1.7
+      ],
+      "n ch": [
+       70,
+       41.9
+      ],
+      "n o": [
+       80,
+       66.7
+      ]
+     }
+    }
+   ],
+   "tie in the narrower half less the wider half, shapes and page held still": [
+    0.111,
+    0.059,
+    0.164
+   ],
+   "seen-over-chance, narrower half less wider half (shapes held still)": {
+    "y q": [
+     0.291,
+     0.16,
+     0.421
+    ],
+    "r a": [
+     -0.216,
+     -1.068,
+     0.637
+    ],
+    "s a": [
+     1.952,
+     -1.623,
+     5.526
+    ],
+    "l k": [
+     -1.414,
+     -2.713,
+     -0.116
+    ],
+    "o l": [
+     -0.601,
+     -2.484,
+     1.281
+    ],
+    "n ch": [
+     0.155,
+     -0.141,
+     0.452
+    ],
+    "n o": [
+     0.208,
+     -0.092,
+     0.508
+    ]
+   }
+  },
+  "A": {
+   "sure spaces": 1919,
+   "middle width of all sure spaces": [
+    1.49,
+    1.387,
+    1.593
+   ],
+   "pairs": {
+    "y q": {
+     "n at sure spaces": 101,
+     "middle width": [
+      1.269,
+      1.099,
+      1.44
+     ],
+     "less all sure spaces": [
+      -0.221,
+      -0.377,
+      -0.065
+     ],
+     "less the same second sign after other signs": [
+      -0.311,
+      -0.498,
+      -0.123
+     ],
+     "less the same first sign before other signs": [
+      -0.212,
+      -0.371,
+      -0.053
+     ],
+     "shapes held still (both)": [
+      -0.189,
+      -0.36,
+      -0.018
+     ],
+     "share under 0.8": 0.089,
+     "same pair inside words": {
+      "n": 0,
+      "25-50-75": null
+     },
+     "same pair at unsure spaces": {
+      "n": 0,
+      "25-50-75": null
+     },
+     "at sure spaces 25-50-75": [
+      1.07,
+      1.27,
+      1.57
+     ]
+    },
+    "r a": {
+     "n at sure spaces": 7,
+     "middle width": [
+      1.409,
+      1.017,
+      1.802
+     ],
+     "less all sure spaces": [
+      -0.081,
+      -0.523,
+      0.361
+     ],
+     "less the same second sign after other signs": [
+      0.253,
+      -0.169,
+      0.675
+     ],
+     "less the same first sign before other signs": [
+      -0.245,
+      -0.673,
+      0.183
+     ],
+     "shapes held still (both)": [
+      0.092,
+      -0.3,
+      0.485
+     ],
+     "share under 0.8": 0.0,
+     "same pair inside words": {
+      "n": 25,
+      "25-50-75": [
+       0.39,
+       0.54,
+       0.62
+      ]
+     },
+     "same pair at unsure spaces": {
+      "n": 3,
+      "25-50-75": [
+       0.67,
+       0.95,
+       1.05
+      ]
+     },
+     "at sure spaces 25-50-75": [
+      1.19,
+      1.41,
+      1.75
+     ]
+    },
+    "s a": {
+     "n at sure spaces": 9,
+     "middle width": [
+      1.208,
+      0.953,
+      1.464
+     ],
+     "less all sure spaces": [
+      -0.282,
+      -0.675,
+      0.111
+     ],
+     "less the same second sign after other signs": [
+      0.022,
+      -0.647,
+      0.691
+     ],
+     "less the same first sign before other signs": [
+      -0.357,
+      -0.718,
+      0.004
+     ],
+     "shapes held still (both)": [
+      0.0,
+      -0.256,
+      0.256
+     ],
+     "share under 0.8": 0.0,
+     "same pair inside words": {
+      "n": 51,
+      "25-50-75": [
+       0.46,
+       0.62,
+       0.82
+      ]
+     },
+     "same pair at unsure spaces": {
+      "n": 7,
+      "25-50-75": [
+       0.82,
+       0.89,
+       1.62
+      ]
+     },
+     "at sure spaces 25-50-75": [
+      1.12,
+      1.21,
+      1.43
+     ]
+    },
+    "l k": {
+     "n at sure spaces": 7,
+     "middle width": [
+      1.318,
+      1.017,
+      1.619
+     ],
+     "less all sure spaces": [
+      -0.172,
+      -0.571,
+      0.227
+     ],
+     "less the same second sign after other signs": [
+      0.129,
+      -0.271,
+      0.529
+     ],
+     "less the same first sign before other signs": [
+      -0.05,
+      -0.436,
+      0.335
+     ],
+     "shapes held still (both)": [
+      0.228,
+      -0.073,
+      0.53
+     ],
+     "share under 0.8": 0.0,
+     "same pair inside words": {
+      "n": 5,
+      "25-50-75": [
+       0.37,
+       0.41,
+       0.49
+      ]
+     },
+     "same pair at unsure spaces": {
+      "n": 2,
+      "25-50-75": [
+       0.83,
+       0.87,
+       0.92
+      ]
+     },
+     "at sure spaces 25-50-75": [
+      1.04,
+      1.32,
+      1.44
+     ]
+    },
+    "o l": {
+     "n at sure spaces": 6,
+     "middle width": [
+      1.082,
+      1.076,
+      1.087
+     ],
+     "less all sure spaces": [
+      -0.409,
+      -0.509,
+      -0.308
+     ],
+     "less the same second sign after other signs": [
+      -0.267,
+      -0.441,
+      -0.093
+     ],
+     "less the same first sign before other signs": [
+      -0.21,
+      -0.453,
+      0.033
+     ],
+     "shapes held still (both)": [
+      -0.039,
+      -0.045,
+      -0.034
+     ],
+     "share under 0.8": 0.167,
+     "same pair inside words": {
+      "n": 512,
+      "25-50-75": [
+       0.19,
+       0.27,
+       0.38
+      ]
+     },
+     "same pair at unsure spaces": {
+      "n": 4,
+      "25-50-75": [
+       0.55,
+       0.67,
+       0.78
+      ]
+     },
+     "at sure spaces 25-50-75": [
+      1.02,
+      1.08,
+      1.19
+     ]
+    },
+    "n ch": {
+     "n at sure spaces": 68,
+     "middle width": [
+      1.727,
+      1.56,
+      1.895
+     ],
+     "less all sure spaces": [
+      0.237,
+      0.07,
+      0.404
+     ],
+     "less the same second sign after other signs": [
+      0.192,
+      0.022,
+      0.362
+     ],
+     "less the same first sign before other signs": [
+      0.162,
+      -0.032,
+      0.356
+     ],
+     "shapes held still (both)": [
+      0.073,
+      -0.095,
+      0.24
+     ],
+     "share under 0.8": 0.029,
+     "same pair inside words": {
+      "n": 0,
+      "25-50-75": null
+     },
+     "same pair at unsure spaces": {
+      "n": 0,
+      "25-50-75": null
+     },
+     "at sure spaces 25-50-75": [
+      1.43,
+      1.73,
+      2.12
+     ]
+    },
+    "n o": {
+     "n at sure spaces": 36,
+     "middle width": [
+      1.694,
+      1.55,
+      1.839
+     ],
+     "less all sure spaces": [
+      0.204,
+      0.028,
+      0.379
+     ],
+     "less the same second sign after other signs": [
+      0.068,
+      -0.18,
+      0.316
+     ],
+     "less the same first sign before other signs": [
+      0.111,
+      -0.049,
+      0.271
+     ],
+     "shapes held still (both)": [
+      -0.014,
+      -0.158,
+      0.13
+     ],
+     "share under 0.8": 0.028,
+     "same pair inside words": {
+      "n": 3,
+      "25-50-75": [
+       0.2,
+       0.24,
+       0.24
+      ]
+     },
+     "same pair at unsure spaces": {
+      "n": 0,
+      "25-50-75": null
+     },
+     "at sure spaces 25-50-75": [
+      1.51,
+      1.69,
+      2.03
+     ]
+    }
+   },
+   "group 1 (y then q): shapes held still": [
+    -0.189,
+    -0.361,
+    -0.018
+   ],
+   "group 1 (y then q): less all sure spaces": [
+    -0.221,
+    -0.377,
+    -0.065
+   ],
+   "group 2 (r-a, s-a, l-k, o-l): shapes held still": [
+    0.0,
+    -0.307,
+    0.307
+   ],
+   "group 2 (r-a, s-a, l-k, o-l): less all sure spaces": [
+    -0.263,
+    -0.377,
+    -0.149
+   ],
+   "tie by fifths of width, raw width": [
+    {
+     "from": -0.5,
+     "to": 1.1,
+     "n": 384,
+     "tie": 0.219,
+     "seen against chance": {
+      "y q": [
+       29,
+       16.6
+      ],
+      "r a": [
+       1,
+       0.8
+      ],
+      "s a": [
+       1,
+       0.2
+      ],
+      "l k": [
+       3,
+       8.6
+      ],
+      "o l": [
+       4,
+       0.4
+      ],
+      "n ch": [
+       5,
+       5.8
+      ],
+      "n o": [
+       1,
+       3.3
+      ]
+     }
+    },
+    {
+     "from": 1.1,
+     "to": 1.37,
+     "n": 390,
+     "tie": 0.13,
+     "seen against chance": {
+      "y q": [
+       28,
+       15.8
+      ],
+      "r a": [
+       2,
+       1.3
+      ],
+      "s a": [
+       4,
+       0.3
+      ],
+      "l k": [
+       2,
+       5.9
+      ],
+      "o l": [
+       1,
+       0.2
+      ],
+      "n ch": [
+       9,
+       10.3
+      ],
+      "n o": [
+       4,
+       5.7
+      ]
+     }
+    },
+    {
+     "from": 1.37,
+     "to": 1.61,
+     "n": 391,
+     "tie": 0.095,
+     "seen against chance": {
+      "y q": [
+       22,
+       16.5
+      ],
+      "r a": [
+       1,
+       1.2
+      ],
+      "s a": [
+       4,
+       0.4
+      ],
+      "l k": [
+       1,
+       3.2
+      ],
+      "o l": [
+       0,
+       0.0
+      ],
+      "n ch": [
+       17,
+       15.9
+      ],
+      "n o": [
+       9,
+       7.8
+      ]
+     }
+    },
+    {
+     "from": 1.61,
+     "to": 1.91,
+     "n": 388,
+     "tie": -0.007,
+     "seen against chance": {
+      "y q": [
+       15,
+       12.6
+      ],
+      "r a": [
+       2,
+       0.8
+      ],
+      "s a": [
+       1,
+       0.2
+      ],
+      "l k": [
+       0,
+       1.0
+      ],
+      "o l": [
+       1,
+       0.1
+      ],
+      "n ch": [
+       15,
+       18.6
+      ],
+      "n o": [
+       11,
+       10.7
+      ]
+     }
+    },
+    {
+     "from": 1.91,
+     "to": 3.62,
+     "n": 384,
+     "tie": -0.012,
+     "seen against chance": {
+      "y q": [
+       8,
+       9.3
+      ],
+      "r a": [
+       1,
+       0.8
+      ],
+      "s a": [
+       0,
+       0.1
+      ],
+      "l k": [
+       1,
+       0.5
+      ],
+      "o l": [
+       0,
+       0.0
+      ],
+      "n ch": [
+       23,
+       17.6
+      ],
+      "n o": [
+       12,
+       14.4
+      ]
+     }
+    }
+   ],
+   "tie in the narrower half less the wider half, raw width": [
+    0.178,
+    0.076,
+    0.28
+   ],
+   "tie by fifths of width, shapes held still": [
+    {
+     "from": -2.12,
+     "to": -0.37,
+     "n": 385,
+     "tie": 0.188,
+     "seen against chance": {
+      "y q": [
+       29,
+       13.2
+      ],
+      "r a": [
+       0,
+       0.0
+      ],
+      "s a": [
+       0,
+       0.0
+      ],
+      "l k": [
+       0,
+       2.0
+      ],
+      "o l": [
+       1,
+       0.0
+      ],
+      "n ch": [
+       11,
+       14.1
+      ],
+      "n o": [
+       5,
+       8.9
+      ]
+     }
+    },
+    {
+     "from": -0.37,
+     "to": -0.11,
+     "n": 386,
+     "tie": 0.09,
+     "seen against chance": {
+      "y q": [
+       27,
+       17.7
+      ],
+      "r a": [
+       2,
+       1.3
+      ],
+      "s a": [
+       1,
+       0.2
+      ],
+      "l k": [
+       1,
+       4.1
+      ],
+      "o l": [
+       1,
+       0.1
+      ],
+      "n ch": [
+       16,
+       13.2
+      ],
+      "n o": [
+       8,
+       7.8
+      ]
+     }
+    },
+    {
+     "from": -0.11,
+     "to": 0.11,
+     "n": 384,
+     "tie": 0.131,
+     "seen against chance": {
+      "y q": [
+       19,
+       13.5
+      ],
+      "r a": [
+       2,
+       1.4
+      ],
+      "s a": [
+       4,
+       0.4
+      ],
+      "l k": [
+       2,
+       4.2
+      ],
+      "o l": [
+       3,
+       0.2
+      ],
+      "n ch": [
+       13,
+       14.8
+      ],
+      "n o": [
+       10,
+       6.6
+      ]
+     }
+    },
+    {
+     "from": 0.11,
+     "to": 0.39,
+     "n": 384,
+     "tie": 0.039,
+     "seen against chance": {
+      "y q": [
+       17,
+       15.2
+      ],
+      "r a": [
+       1,
+       0.9
+      ],
+      "s a": [
+       3,
+       0.2
+      ],
+      "l k": [
+       2,
+       4.1
+      ],
+      "o l": [
+       0,
+       0.1
+      ],
+      "n ch": [
+       12,
+       9.8
+      ],
+      "n o": [
+       4,
+       5.8
+      ]
+     }
+    },
+    {
+     "from": 0.39,
+     "to": 1.99,
+     "n": 384,
+     "tie": -0.03,
+     "seen against chance": {
+      "y q": [
+       9,
+       11.2
+      ],
+      "r a": [
+       2,
+       1.3
+      ],
+      "s a": [
+       1,
+       0.3
+      ],
+      "l k": [
+       2,
+       2.4
+      ],
+      "o l": [
+       1,
+       0.2
+      ],
+      "n ch": [
+       18,
+       13.8
+      ],
+      "n o": [
+       9,
+       10.1
+      ]
+     }
+    }
+   ],
+   "tie in the narrower half less the wider half, shapes held still": [
+    0.129,
+    0.037,
+    0.22
+   ],
+   "tie by fifths of width, shapes and page held still": [
+    {
+     "from": -1.94,
+     "to": -0.34,
+     "n": 384,
+     "tie": 0.179,
+     "seen against chance": {
+      "y q": [
+       25,
+       12.8
+      ],
+      "r a": [
+       1,
+       0.7
+      ],
+      "s a": [
+       1,
+       0.1
+      ],
+      "l k": [
+       0,
+       2.1
+      ],
+      "o l": [
+       1,
+       0.0
+      ],
+      "n ch": [
+       10,
+       14.4
+      ],
+      "n o": [
+       5,
+       9.2
+      ]
+     }
+    },
+    {
+     "from": -0.34,
+     "to": -0.1,
+     "n": 384,
+     "tie": 0.168,
+     "seen against chance": {
+      "y q": [
+       32,
+       16.0
+      ],
+      "r a": [
+       0,
+       1.3
+      ],
+      "s a": [
+       3,
+       0.3
+      ],
+      "l k": [
+       1,
+       4.2
+      ],
+      "o l": [
+       2,
+       0.1
+      ],
+      "n ch": [
+       10,
+       10.9
+      ],
+      "n o": [
+       11,
+       7.2
+      ]
+     }
+    },
+    {
+     "from": -0.1,
+     "to": 0.11,
+     "n": 383,
+     "tie": 0.042,
+     "seen against chance": {
+      "y q": [
+       18,
+       15.6
+      ],
+      "r a": [
+       3,
+       0.8
+      ],
+      "s a": [
+       1,
+       0.2
+      ],
+      "l k": [
+       3,
+       3.8
+      ],
+      "o l": [
+       2,
+       0.4
+      ],
+      "n ch": [
+       15,
+       13.8
+      ],
+      "n o": [
+       8,
+       7.0
+      ]
+     }
+    },
+    {
+     "from": 0.11,
+     "to": 0.35,
+     "n": 384,
+     "tie": 0.041,
+     "seen against chance": {
+      "y q": [
+       19,
+       16.9
+      ],
+      "r a": [
+       2,
+       1.3
+      ],
+      "s a": [
+       3,
+       0.4
+      ],
+      "l k": [
+       1,
+       3.4
+      ],
+      "o l": [
+       0,
+       0.0
+      ],
+      "n ch": [
+       16,
+       12.8
+      ],
+      "n o": [
+       3,
+       6.4
+      ]
+     }
+    },
+    {
+     "from": 0.35,
+     "to": 1.86,
+     "n": 384,
+     "tie": -0.022,
+     "seen against chance": {
+      "y q": [
+       7,
+       9.4
+      ],
+      "r a": [
+       1,
+       0.9
+      ],
+      "s a": [
+       1,
+       0.2
+      ],
+      "l k": [
+       2,
+       3.2
+      ],
+      "o l": [
+       1,
+       0.2
+      ],
+      "n ch": [
+       17,
+       12.8
+      ],
+      "n o": [
+       9,
+       9.2
+      ]
+     }
+    }
+   ],
+   "tie in the narrower half less the wider half, shapes and page held still": [
+    0.114,
+    0.027,
+    0.2
+   ],
+   "seen-over-chance, narrower half less wider half (shapes held still)": {
+    "y q": [
+     0.778,
+     0.273,
+     1.283
+    ],
+    "r a": [
+     -0.476,
+     -2.437,
+     1.486
+    ],
+    "s a": [
+     0.877,
+     -10.506,
+     12.259
+    ],
+    "l k": [
+     -0.121,
+     -0.864,
+     0.623
+    ],
+    "o l": [
+     6.557,
+     -3.175,
+     16.29
+    ],
+    "n ch": [
+     -0.179,
+     -0.74,
+     0.382
+    ],
+    "n o": [
+     0.009,
+     -0.577,
+     0.596
+    ]
+   }
+  }
+ },
+ "breaks": {
+  "B": {
+   "stretches of line used": 2531,
+   "typist, unsure spaces as spaces": {
+    "words": 9288,
+    "different words": 2539,
+    "signs in a word": 4.59,
+    "tie (M3)": 0.264,
+    "split words (M6)": 0.133,
+    "split words, before taking chance off": 0.2,
+    "words seen once (M8)": 0.698,
+    "one-sign words": 0.027,
+    "tie (M3) standard error": 0.0155,
+    "split words (M6) standard error": 0.0353,
+    "share of words (copies counted) seen more than once": 0.809,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 1.0,
+    "unsure spaces made a break": 1.0
+   },
+   "typist, unsure spaces joined": {
+    "words": 8619,
+    "different words": 2768,
+    "signs in a word": 4.95,
+    "tie (M3)": 0.215,
+    "split words (M6)": 0.067,
+    "split words, before taking chance off": 0.096,
+    "words seen once (M8)": 0.725,
+    "one-sign words": 0.008,
+    "tie (M3) standard error": 0.0137,
+    "split words (M6) standard error": 0.0289,
+    "share of words (copies counted) seen more than once": 0.767,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 1.0,
+    "unsure spaces made a break": 0.0
+   },
+   "measured width, cut-off 0.3": {
+    "words": 16454,
+    "different words": 1991,
+    "signs in a word": 2.59,
+    "tie (M3)": 1.128,
+    "split words (M6)": 0.058,
+    "split words, before taking chance off": 0.523,
+    "words seen once (M8)": 0.649,
+    "one-sign words": 0.4,
+    "tie (M3) standard error": 0.0419,
+    "split words (M6) standard error": 0.0183,
+    "share of words (copies counted) seen more than once": 0.921,
+    "inside-word places made a break": 0.26,
+    "sure spaces kept as a break": 0.988,
+    "unsure spaces made a break": 0.97
+   },
+   "measured width, cut-off 0.4": {
+    "words": 13081,
+    "different words": 2273,
+    "signs in a word": 3.26,
+    "tie (M3)": 0.878,
+    "split words (M6)": 0.154,
+    "split words, before taking chance off": 0.586,
+    "words seen once (M8)": 0.648,
+    "one-sign words": 0.262,
+    "tie (M3) standard error": 0.0425,
+    "split words (M6) standard error": 0.0375,
+    "share of words (copies counted) seen more than once": 0.887,
+    "inside-word places made a break": 0.142,
+    "sure spaces kept as a break": 0.988,
+    "unsure spaces made a break": 0.956
+   },
+   "measured width, cut-off 0.5": {
+    "words": 11272,
+    "different words": 2461,
+    "signs in a word": 3.79,
+    "tie (M3)": 0.68,
+    "split words (M6)": 0.255,
+    "split words, before taking chance off": 0.584,
+    "words seen once (M8)": 0.68,
+    "one-sign words": 0.172,
+    "tie (M3) standard error": 0.0388,
+    "split words (M6) standard error": 0.0512,
+    "share of words (copies counted) seen more than once": 0.852,
+    "inside-word places made a break": 0.08,
+    "sure spaces kept as a break": 0.987,
+    "unsure spaces made a break": 0.924
+   },
+   "measured width, cut-off 0.6": {
+    "words": 10108,
+    "different words": 2602,
+    "signs in a word": 4.22,
+    "tie (M3)": 0.518,
+    "split words (M6)": 0.319,
+    "split words, before taking chance off": 0.533,
+    "words seen once (M8)": 0.701,
+    "one-sign words": 0.109,
+    "tie (M3) standard error": 0.0333,
+    "split words (M6) standard error": 0.049,
+    "share of words (copies counted) seen more than once": 0.82,
+    "inside-word places made a break": 0.042,
+    "sure spaces kept as a break": 0.984,
+    "unsure spaces made a break": 0.801
+   },
+   "measured width, cut-off 0.8": {
+    "words": 9163,
+    "different words": 2797,
+    "signs in a word": 4.66,
+    "tie (M3)": 0.4,
+    "split words (M6)": 0.281,
+    "split words, before taking chance off": 0.396,
+    "words seen once (M8)": 0.722,
+    "one-sign words": 0.062,
+    "tie (M3) standard error": 0.0279,
+    "split words (M6) standard error": 0.0422,
+    "share of words (copies counted) seen more than once": 0.78,
+    "inside-word places made a break": 0.018,
+    "sure spaces kept as a break": 0.964,
+    "unsure spaces made a break": 0.472
+   },
+   "measured width, cut-off 1.0": {
+    "words": 8534,
+    "different words": 2990,
+    "signs in a word": 5.0,
+    "tie (M3)": 0.364,
+    "split words (M6)": 0.211,
+    "split words, before taking chance off": 0.275,
+    "words seen once (M8)": 0.752,
+    "one-sign words": 0.046,
+    "tie (M3) standard error": 0.0271,
+    "split words (M6) standard error": 0.0462,
+    "share of words (copies counted) seen more than once": 0.737,
+    "inside-word places made a break": 0.012,
+    "sure spaces kept as a break": 0.911,
+    "unsure spaces made a break": 0.225
+   },
+   "measured width, cut-off 1.2": {
+    "words": 7723,
+    "different words": 3244,
+    "signs in a word": 5.52,
+    "tie (M3)": 0.337,
+    "split words (M6)": 0.118,
+    "split words, before taking chance off": 0.164,
+    "words seen once (M8)": 0.791,
+    "one-sign words": 0.04,
+    "tie (M3) standard error": 0.028,
+    "split words (M6) standard error": 0.0294,
+    "share of words (copies counted) seen more than once": 0.668,
+    "inside-word places made a break": 0.01,
+    "sure spaces kept as a break": 0.8,
+    "unsure spaces made a break": 0.074
+   },
+   "measured width, cut-off 1.5": {
+    "words": 6370,
+    "different words": 3381,
+    "signs in a word": 6.7,
+    "tie (M3)": 0.319,
+    "split words (M6)": 0.077,
+    "split words, before taking chance off": 0.096,
+    "words seen once (M8)": 0.837,
+    "one-sign words": 0.037,
+    "tie (M3) standard error": 0.0363,
+    "split words (M6) standard error": 0.0177,
+    "share of words (copies counted) seen more than once": 0.556,
+    "inside-word places made a break": 0.008,
+    "sure spaces kept as a break": 0.589,
+    "unsure spaces made a break": 0.02
+   },
+   "measured width, cut-off 2.0": {
+    "words": 4154,
+    "different words": 2845,
+    "signs in a word": 10.27,
+    "tie (M3)": 0.391,
+    "split words (M6)": 0.043,
+    "split words, before taking chance off": 0.049,
+    "words seen once (M8)": 0.894,
+    "one-sign words": 0.04,
+    "tie (M3) standard error": 0.0583,
+    "split words (M6) standard error": 0.0124,
+    "share of words (copies counted) seen more than once": 0.388,
+    "inside-word places made a break": 0.006,
+    "sure spaces kept as a break": 0.232,
+    "unsure spaces made a break": 0.012
+   },
+   "measured edge-to-edge width (g2), cut-off 0.5": {
+    "words": 10370,
+    "different words": 2589,
+    "signs in a word": 4.11,
+    "tie (M3)": 0.567,
+    "split words (M6)": 0.311,
+    "split words, before taking chance off": 0.562,
+    "words seen once (M8)": 0.699,
+    "one-sign words": 0.125,
+    "tie (M3) standard error": 0.0332,
+    "split words (M6) standard error": 0.0484,
+    "share of words (copies counted) seen more than once": 0.825,
+    "inside-word places made a break": 0.051,
+    "sure spaces kept as a break": 0.983,
+    "unsure spaces made a break": 0.821
+   },
+   "measured edge-to-edge width (g2), cut-off 0.8": {
+    "words": 8776,
+    "different words": 2925,
+    "signs in a word": 4.86,
+    "tie (M3)": 0.366,
+    "split words (M6)": 0.256,
+    "split words, before taking chance off": 0.341,
+    "words seen once (M8)": 0.742,
+    "one-sign words": 0.052,
+    "tie (M3) standard error": 0.0271,
+    "split words (M6) standard error": 0.0408,
+    "share of words (copies counted) seen more than once": 0.753,
+    "inside-word places made a break": 0.014,
+    "sure spaces kept as a break": 0.937,
+    "unsure spaces made a break": 0.275
+   },
+   "typist's spaces, joined where narrower than 0.6": {
+    "words": 9099,
+    "different words": 2622,
+    "signs in a word": 4.69,
+    "tie (M3)": 0.255,
+    "split words (M6)": 0.107,
+    "split words, before taking chance off": 0.166,
+    "words seen once (M8)": 0.711,
+    "one-sign words": 0.022,
+    "tie (M3) standard error": 0.0131,
+    "split words (M6) standard error": 0.034,
+    "share of words (copies counted) seen more than once": 0.795,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 0.984,
+    "unsure spaces made a break": 0.817
+   },
+   "typist's spaces, the same share (0.029) joined at random": {
+    "words": 9073,
+    "different words": 2640,
+    "signs in a word": 4.7,
+    "tie (M3)": 0.268,
+    "split words (M6)": 0.128,
+    "split words, before taking chance off": 0.194,
+    "words seen once (M8)": 0.717,
+    "one-sign words": 0.026,
+    "tie (M3) standard error": 0.0154,
+    "split words (M6) standard error": 0.0311,
+    "share of words (copies counted) seen more than once": 0.791,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 0.967,
+    "unsure spaces made a break": 0.974
+   },
+   "typist's spaces, joined where narrower than 0.8": {
+    "words": 8816,
+    "different words": 2747,
+    "signs in a word": 4.84,
+    "tie (M3)": 0.242,
+    "split words (M6)": 0.099,
+    "split words, before taking chance off": 0.142,
+    "words seen once (M8)": 0.727,
+    "one-sign words": 0.017,
+    "tie (M3) standard error": 0.0149,
+    "split words (M6) standard error": 0.0288,
+    "share of words (copies counted) seen more than once": 0.773,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 0.964,
+    "unsure spaces made a break": 0.488
+   },
+   "typist's spaces, the same share (0.072) joined at random": {
+    "words": 8751,
+    "different words": 2817,
+    "signs in a word": 4.88,
+    "tie (M3)": 0.263,
+    "split words (M6)": 0.118,
+    "split words, before taking chance off": 0.177,
+    "words seen once (M8)": 0.741,
+    "one-sign words": 0.025,
+    "tie (M3) standard error": 0.0139,
+    "split words (M6) standard error": 0.0318,
+    "share of words (copies counted) seen more than once": 0.762,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 0.918,
+    "unsure spaces made a break": 0.922
+   },
+   "typist's spaces, joined where narrower than 1.0": {
+    "words": 8373,
+    "different words": 2922,
+    "signs in a word": 5.1,
+    "tie (M3)": 0.225,
+    "split words (M6)": 0.092,
+    "split words, before taking chance off": 0.127,
+    "words seen once (M8)": 0.753,
+    "one-sign words": 0.014,
+    "tie (M3) standard error": 0.0141,
+    "split words (M6) standard error": 0.0219,
+    "share of words (copies counted) seen more than once": 0.737,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 0.911,
+    "unsure spaces made a break": 0.241
+   },
+   "typist's spaces, the same share (0.140) joined at random": {
+    "words": 8320,
+    "different words": 2966,
+    "signs in a word": 5.13,
+    "tie (M3)": 0.264,
+    "split words (M6)": 0.102,
+    "split words, before taking chance off": 0.161,
+    "words seen once (M8)": 0.762,
+    "one-sign words": 0.025,
+    "tie (M3) standard error": 0.0138,
+    "split words (M6) standard error": 0.0246,
+    "share of words (copies counted) seen more than once": 0.728,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 0.851,
+    "unsure spaces made a break": 0.871
+   },
+   "typist's spaces, joined where narrower than 1.2": {
+    "words": 7628,
+    "different words": 3176,
+    "signs in a word": 5.59,
+    "tie (M3)": 0.199,
+    "split words (M6)": 0.066,
+    "split words, before taking chance off": 0.09,
+    "words seen once (M8)": 0.794,
+    "one-sign words": 0.011,
+    "tie (M3) standard error": 0.0165,
+    "split words (M6) standard error": 0.0185,
+    "share of words (copies counted) seen more than once": 0.669,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 0.8,
+    "unsure spaces made a break": 0.09
+   },
+   "typist's spaces, the same share (0.254) joined at random": {
+    "words": 7576,
+    "different words": 3200,
+    "signs in a word": 5.63,
+    "tie (M3)": 0.26,
+    "split words (M6)": 0.104,
+    "split words, before taking chance off": 0.146,
+    "words seen once (M8)": 0.802,
+    "one-sign words": 0.023,
+    "tie (M3) standard error": 0.0141,
+    "split words (M6) standard error": 0.0241,
+    "share of words (copies counted) seen more than once": 0.661,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 0.736,
+    "unsure spaces made a break": 0.763
+   },
+   "typist's spaces, joined where narrower than 1.5": {
+    "words": 6325,
+    "different words": 3310,
+    "signs in a word": 6.75,
+    "tie (M3)": 0.161,
+    "split words (M6)": 0.052,
+    "split words, before taking chance off": 0.067,
+    "words seen once (M8)": 0.841,
+    "one-sign words": 0.009,
+    "tie (M3) standard error": 0.0143,
+    "split words (M6) standard error": 0.0153,
+    "share of words (copies counted) seen more than once": 0.56,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 0.589,
+    "unsure spaces made a break": 0.036
+   },
+   "typist's spaces, the same share (0.453) joined at random": {
+    "words": 6301,
+    "different words": 3350,
+    "signs in a word": 6.77,
+    "tie (M3)": 0.25,
+    "split words (M6)": 0.088,
+    "split words, before taking chance off": 0.109,
+    "words seen once (M8)": 0.854,
+    "one-sign words": 0.019,
+    "tie (M3) standard error": 0.021,
+    "split words (M6) standard error": 0.0272,
+    "share of words (copies counted) seen more than once": 0.546,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 0.544,
+    "unsure spaces made a break": 0.54
+   }
+  },
+  "A": {
+   "stretches of line used": 1036,
+   "typist, unsure spaces as spaces": {
+    "words": 3300,
+    "different words": 1358,
+    "signs in a word": 4.15,
+    "tie (M3)": 0.15,
+    "split words (M6)": 0.116,
+    "split words, before taking chance off": 0.162,
+    "words seen once (M8)": 0.719,
+    "one-sign words": 0.049,
+    "tie (M3) standard error": 0.0265,
+    "split words (M6) standard error": 0.0492,
+    "share of words (copies counted) seen more than once": 0.704,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 1.0,
+    "unsure spaces made a break": 1.0
+   },
+   "typist, unsure spaces joined": {
+    "words": 3068,
+    "different words": 1427,
+    "signs in a word": 4.47,
+    "tie (M3)": 0.078,
+    "split words (M6)": 0.061,
+    "split words, before taking chance off": 0.082,
+    "words seen once (M8)": 0.747,
+    "one-sign words": 0.023,
+    "tie (M3) standard error": 0.0228,
+    "split words (M6) standard error": 0.0341,
+    "share of words (copies counted) seen more than once": 0.653,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 1.0,
+    "unsure spaces made a break": 0.0
+   },
+   "measured width, cut-off 0.3": {
+    "words": 6332,
+    "different words": 1034,
+    "signs in a word": 2.17,
+    "tie (M3)": 0.981,
+    "split words (M6)": 0.056,
+    "split words, before taking chance off": 0.402,
+    "words seen once (M8)": 0.723,
+    "one-sign words": 0.489,
+    "tie (M3) standard error": 0.0466,
+    "split words (M6) standard error": 0.0239,
+    "share of words (copies counted) seen more than once": 0.882,
+    "inside-word places made a break": 0.365,
+    "sure spaces kept as a break": 0.996,
+    "unsure spaces made a break": 0.992
+   },
+   "measured width, cut-off 0.4": {
+    "words": 5042,
+    "different words": 1199,
+    "signs in a word": 2.72,
+    "tie (M3)": 0.773,
+    "split words (M6)": 0.139,
+    "split words, before taking chance off": 0.464,
+    "words seen once (M8)": 0.716,
+    "one-sign words": 0.349,
+    "tie (M3) standard error": 0.0589,
+    "split words (M6) standard error": 0.0467,
+    "share of words (copies counted) seen more than once": 0.83,
+    "inside-word places made a break": 0.216,
+    "sure spaces kept as a break": 0.996,
+    "unsure spaces made a break": 0.952
+   },
+   "measured width, cut-off 0.5": {
+    "words": 4152,
+    "different words": 1330,
+    "signs in a word": 3.3,
+    "tie (M3)": 0.552,
+    "split words (M6)": 0.238,
+    "split words, before taking chance off": 0.486,
+    "words seen once (M8)": 0.728,
+    "one-sign words": 0.224,
+    "tie (M3) standard error": 0.0469,
+    "split words (M6) standard error": 0.0587,
+    "share of words (copies counted) seen more than once": 0.767,
+    "inside-word places made a break": 0.114,
+    "sure spaces kept as a break": 0.991,
+    "unsure spaces made a break": 0.921
+   },
+   "measured width, cut-off 0.6": {
+    "words": 3598,
+    "different words": 1396,
+    "signs in a word": 3.81,
+    "tie (M3)": 0.391,
+    "split words (M6)": 0.289,
+    "split words, before taking chance off": 0.426,
+    "words seen once (M8)": 0.728,
+    "one-sign words": 0.13,
+    "tie (M3) standard error": 0.0441,
+    "split words (M6) standard error": 0.0687,
+    "share of words (copies counted) seen more than once": 0.718,
+    "inside-word places made a break": 0.054,
+    "sure spaces kept as a break": 0.984,
+    "unsure spaces made a break": 0.786
+   },
+   "measured width, cut-off 0.8": {
+    "words": 3144,
+    "different words": 1474,
+    "signs in a word": 4.36,
+    "tie (M3)": 0.199,
+    "split words (M6)": 0.188,
+    "split words, before taking chance off": 0.225,
+    "words seen once (M8)": 0.757,
+    "one-sign words": 0.057,
+    "tie (M3) standard error": 0.0382,
+    "split words (M6) standard error": 0.0553,
+    "share of words (copies counted) seen more than once": 0.645,
+    "inside-word places made a break": 0.014,
+    "sure spaces kept as a break": 0.952,
+    "unsure spaces made a break": 0.373
+   },
+   "measured width, cut-off 1.0": {
+    "words": 2884,
+    "different words": 1527,
+    "signs in a word": 4.75,
+    "tie (M3)": 0.134,
+    "split words (M6)": 0.108,
+    "split words, before taking chance off": 0.132,
+    "words seen once (M8)": 0.784,
+    "one-sign words": 0.034,
+    "tie (M3) standard error": 0.0363,
+    "split words (M6) standard error": 0.0409,
+    "share of words (copies counted) seen more than once": 0.585,
+    "inside-word places made a break": 0.005,
+    "sure spaces kept as a break": 0.87,
+    "unsure spaces made a break": 0.159
+   },
+   "measured width, cut-off 1.2": {
+    "words": 2591,
+    "different words": 1595,
+    "signs in a word": 5.29,
+    "tie (M3)": 0.099,
+    "split words (M6)": 0.067,
+    "split words, before taking chance off": 0.076,
+    "words seen once (M8)": 0.826,
+    "one-sign words": 0.024,
+    "tie (M3) standard error": 0.0425,
+    "split words (M6) standard error": 0.0339,
+    "share of words (copies counted) seen more than once": 0.491,
+    "inside-word places made a break": 0.003,
+    "sure spaces kept as a break": 0.733,
+    "unsure spaces made a break": 0.071
+   },
+   "measured width, cut-off 1.5": {
+    "words": 2129,
+    "different words": 1583,
+    "signs in a word": 6.44,
+    "tie (M3)": 0.075,
+    "split words (M6)": 0.02,
+    "split words, before taking chance off": 0.025,
+    "words seen once (M8)": 0.875,
+    "one-sign words": 0.018,
+    "tie (M3) standard error": 0.0446,
+    "split words (M6) standard error": 0.0096,
+    "share of words (copies counted) seen more than once": 0.349,
+    "inside-word places made a break": 0.002,
+    "sure spaces kept as a break": 0.5,
+    "unsure spaces made a break": 0.024
+   },
+   "measured width, cut-off 2.0": {
+    "words": 1488,
+    "different words": 1329,
+    "signs in a word": 9.21,
+    "tie (M3)": 0.093,
+    "split words (M6)": 0.006,
+    "split words, before taking chance off": 0.007,
+    "words seen once (M8)": 0.938,
+    "one-sign words": 0.011,
+    "tie (M3) standard error": 0.128,
+    "split words (M6) standard error": 0.0044,
+    "share of words (copies counted) seen more than once": 0.163,
+    "inside-word places made a break": 0.002,
+    "sure spaces kept as a break": 0.171,
+    "unsure spaces made a break": 0.0
+   },
+   "measured edge-to-edge width (g2), cut-off 0.5": {
+    "words": 3804,
+    "different words": 1369,
+    "signs in a word": 3.6,
+    "tie (M3)": 0.446,
+    "split words (M6)": 0.287,
+    "split words, before taking chance off": 0.463,
+    "words seen once (M8)": 0.726,
+    "one-sign words": 0.166,
+    "tie (M3) standard error": 0.0371,
+    "split words (M6) standard error": 0.0633,
+    "share of words (copies counted) seen more than once": 0.739,
+    "inside-word places made a break": 0.077,
+    "sure spaces kept as a break": 0.985,
+    "unsure spaces made a break": 0.817
+   },
+   "measured edge-to-edge width (g2), cut-off 0.8": {
+    "words": 3006,
+    "different words": 1510,
+    "signs in a word": 4.56,
+    "tie (M3)": 0.151,
+    "split words (M6)": 0.144,
+    "split words, before taking chance off": 0.17,
+    "words seen once (M8)": 0.773,
+    "one-sign words": 0.039,
+    "tie (M3) standard error": 0.0354,
+    "split words (M6) standard error": 0.0516,
+    "share of words (copies counted) seen more than once": 0.612,
+    "inside-word places made a break": 0.007,
+    "sure spaces kept as a break": 0.919,
+    "unsure spaces made a break": 0.238
+   },
+   "typist's spaces, joined where narrower than 0.6": {
+    "words": 3242,
+    "different words": 1384,
+    "signs in a word": 4.23,
+    "tie (M3)": 0.143,
+    "split words (M6)": 0.105,
+    "split words, before taking chance off": 0.146,
+    "words seen once (M8)": 0.725,
+    "one-sign words": 0.044,
+    "tie (M3) standard error": 0.028,
+    "split words (M6) standard error": 0.0428,
+    "share of words (copies counted) seen more than once": 0.69,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 0.984,
+    "unsure spaces made a break": 0.786
+   },
+   "typist's spaces, the same share (0.028) joined at random": {
+    "words": 3239,
+    "different words": 1392,
+    "signs in a word": 4.23,
+    "tie (M3)": 0.15,
+    "split words (M6)": 0.11,
+    "split words, before taking chance off": 0.156,
+    "words seen once (M8)": 0.731,
+    "one-sign words": 0.048,
+    "tie (M3) standard error": 0.024,
+    "split words (M6) standard error": 0.0493,
+    "share of words (copies counted) seen more than once": 0.686,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 0.969,
+    "unsure spaces made a break": 0.992
+   },
+   "typist's spaces, joined where narrower than 0.8": {
+    "words": 3129,
+    "different words": 1426,
+    "signs in a word": 4.38,
+    "tie (M3)": 0.128,
+    "split words (M6)": 0.093,
+    "split words, before taking chance off": 0.127,
+    "words seen once (M8)": 0.741,
+    "one-sign words": 0.035,
+    "tie (M3) standard error": 0.0294,
+    "split words (M6) standard error": 0.0578,
+    "share of words (copies counted) seen more than once": 0.662,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 0.952,
+    "unsure spaces made a break": 0.373
+   },
+   "typist's spaces, the same share (0.084) joined at random": {
+    "words": 3113,
+    "different words": 1444,
+    "signs in a word": 4.4,
+    "tie (M3)": 0.153,
+    "split words (M6)": 0.108,
+    "split words, before taking chance off": 0.144,
+    "words seen once (M8)": 0.753,
+    "one-sign words": 0.046,
+    "tie (M3) standard error": 0.0293,
+    "split words (M6) standard error": 0.0448,
+    "share of words (copies counted) seen more than once": 0.651,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 0.906,
+    "unsure spaces made a break": 0.944
+   },
+   "typist's spaces, joined where narrower than 1.0": {
+    "words": 2944,
+    "different words": 1480,
+    "signs in a word": 4.66,
+    "tie (M3)": 0.106,
+    "split words (M6)": 0.091,
+    "split words, before taking chance off": 0.111,
+    "words seen once (M8)": 0.766,
+    "one-sign words": 0.028,
+    "tie (M3) standard error": 0.0299,
+    "split words (M6) standard error": 0.0446,
+    "share of words (copies counted) seen more than once": 0.615,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 0.87,
+    "unsure spaces made a break": 0.159
+   },
+   "typist's spaces, the same share (0.174) joined at random": {
+    "words": 2923,
+    "different words": 1501,
+    "signs in a word": 4.69,
+    "tie (M3)": 0.146,
+    "split words (M6)": 0.102,
+    "split words, before taking chance off": 0.135,
+    "words seen once (M8)": 0.781,
+    "one-sign words": 0.043,
+    "tie (M3) standard error": 0.0303,
+    "split words (M6) standard error": 0.0538,
+    "share of words (copies counted) seen more than once": 0.599,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 0.813,
+    "unsure spaces made a break": 0.857
+   },
+   "typist's spaces, joined where narrower than 1.2": {
+    "words": 2670,
+    "different words": 1555,
+    "signs in a word": 5.13,
+    "tie (M3)": 0.085,
+    "split words (M6)": 0.041,
+    "split words, before taking chance off": 0.057,
+    "words seen once (M8)": 0.815,
+    "one-sign words": 0.024,
+    "tie (M3) standard error": 0.0299,
+    "split words (M6) standard error": 0.0259,
+    "share of words (copies counted) seen more than once": 0.525,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 0.733,
+    "unsure spaces made a break": 0.071
+   },
+   "typist's spaces, the same share (0.308) joined at random": {
+    "words": 2642,
+    "different words": 1543,
+    "signs in a word": 5.19,
+    "tie (M3)": 0.158,
+    "split words (M6)": 0.09,
+    "split words, before taking chance off": 0.108,
+    "words seen once (M8)": 0.825,
+    "one-sign words": 0.037,
+    "tie (M3) standard error": 0.0378,
+    "split words (M6) standard error": 0.0462,
+    "share of words (copies counted) seen more than once": 0.518,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 0.678,
+    "unsure spaces made a break": 0.69
+   },
+   "typist's spaces, joined where narrower than 1.5": {
+    "words": 2216,
+    "different words": 1558,
+    "signs in a word": 6.19,
+    "tie (M3)": 0.079,
+    "split words (M6)": 0.033,
+    "split words, before taking chance off": 0.04,
+    "words seen once (M8)": 0.865,
+    "one-sign words": 0.021,
+    "tie (M3) standard error": 0.0295,
+    "split words (M6) standard error": 0.0207,
+    "share of words (copies counted) seen more than once": 0.392,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 0.5,
+    "unsure spaces made a break": 0.024
+   },
+   "typist's spaces, the same share (0.530) joined at random": {
+    "words": 2218,
+    "different words": 1536,
+    "signs in a word": 6.18,
+    "tie (M3)": 0.165,
+    "split words (M6)": 0.048,
+    "split words, before taking chance off": 0.058,
+    "words seen once (M8)": 0.872,
+    "one-sign words": 0.032,
+    "tie (M3) standard error": 0.0441,
+    "split words (M6) standard error": 0.0227,
+    "share of words (copies counted) seen more than once": 0.396,
+    "inside-word places made a break": 0.0,
+    "sure spaces kept as a break": 0.473,
+    "unsure spaces made a break": 0.452
+   }
+  }
+ },
+ "split words and width": {
+  "B": {
+   "sure spaces": 6028,
+   "of them, the two words joined are also a word": 261,
+   "middle width, joined is a word": [
+    1.381,
+    1.31,
+    1.452
+   ],
+   "middle width, joined is not a word": [
+    1.6,
+    1.545,
+    1.655
+   ],
+   "difference": [
+    -0.219,
+    -0.305,
+    -0.133
+   ],
+   "difference, shapes held still": [
+    -0.117,
+    -0.225,
+    -0.009
+   ],
+   "share where joined is a word, by fifths of width (narrow to wide)": [
+    0.072,
+    0.054,
+    0.038,
+    0.032,
+    0.019
+   ],
+   "the same, shapes held still": [
+    0.065,
+    0.044,
+    0.036,
+    0.043,
+    0.028
+   ],
+   "share under 0.8 wide: joined is a word / is not": [
+    0.073,
+    0.034
+   ],
+   "unsure spaces": 490,
+   "unsure spaces where the two pieces joined are also a word": 0.41,
+   "sure spaces where the two words joined are also a word": 0.043
+  },
+  "A": {
+   "sure spaces": 1919,
+   "of them, the two words joined are also a word": 100,
+   "middle width, joined is a word": [
+    1.142,
+    1.03,
+    1.255
+   ],
+   "middle width, joined is not a word": [
+    1.51,
+    1.404,
+    1.616
+   ],
+   "difference": [
+    -0.368,
+    -0.478,
+    -0.258
+   ],
+   "difference, shapes held still": [
+    -0.145,
+    -0.317,
+    0.027
+   ],
+   "share where joined is a word, by fifths of width (narrow to wide)": [
+    0.109,
+    0.056,
+    0.046,
+    0.021,
+    0.029
+   ],
+   "the same, shapes held still": [
+    0.088,
+    0.052,
+    0.055,
+    0.039,
+    0.026
+   ],
+   "share under 0.8 wide: joined is a word / is not": [
+    0.07,
+    0.047
+   ],
+   "unsure spaces": 126,
+   "unsure spaces where the two pieces joined are also a word": 0.46,
+   "sure spaces where the two words joined are also a word": 0.052
+  }
+ },
+ "squeeze": {
+  "B": {
+   "by gaps from the line end (1 = last), raw and shapes held still": {
+    "1": [
+     [
+      1.302,
+      1.26,
+      1.345
+     ],
+     [
+      -0.259,
+      -0.336,
+      -0.183
+     ]
+    ],
+    "2": [
+     [
+      1.545,
+      1.505,
+      1.586
+     ],
+     [
+      -0.034,
+      -0.126,
+      0.058
+     ]
+    ],
+    "3": [
+     [
+      1.591,
+      1.475,
+      1.707
+     ],
+     [
+      0.001,
+      -0.057,
+      0.058
+     ]
+    ],
+    "4": [
+     [
+      1.636,
+      1.577,
+      1.696
+     ],
+     [
+      0.066,
+      -0.009,
+      0.141
+     ]
+    ],
+    "5 or more": [
+     [
+      1.65,
+      1.599,
+      1.701
+     ],
+     [
+      0.043,
+      0.005,
+      0.081
+     ]
+    ]
+   },
+   "by gaps from the line start (1 = first)": {
+    "1": [
+     0.005,
+     -0.062,
+     0.073
+    ],
+    "2": [
+     0.058,
+     -0.043,
+     0.158
+    ],
+    "3": [
+     0.085,
+     0.028,
+     0.141
+    ],
+    "4 or more": [
+     -0.031,
+     -0.086,
+     0.025
+    ]
+   },
+   "last gap less the middle gaps (shapes held still)": [
+    -0.302,
+    -0.368,
+    -0.237
+   ],
+   "last tenth of the line's width less the rest (shapes held still)": [
+    -0.337,
+    -0.377,
+    -0.298
+   ],
+   "small-letter height: no test (one height is used for a whole line)": true,
+   "sure spaces next to a drawing": 62,
+   "next to a drawing less all others (shapes held still)": [
+    -0.172,
+    -0.29,
+    -0.053
+   ],
+   "in a line with a drawing less other lines (shapes held still)": [
+    -0.073,
+    -0.235,
+    0.088
+   ],
+   "inside-word gaps: last word of the line less other words": [
+    0.022,
+    -0.002,
+    0.047
+   ],
+   "away from line ends and drawings: gaps used": 4392,
+   "away from line ends and drawings: tie in the narrower half less the wider half": [
+    0.116,
+    0.047,
+    0.185
+   ],
+   "away from line ends and drawings: y then q, shapes held still": [
+    -0.056,
+    -0.128,
+    0.016
+   ],
+   "away from line ends and drawings: group 2, shapes held still": [
+    0.028,
+    -0.037,
+    0.094
+   ]
+  },
+  "A": {
+   "by gaps from the line end (1 = last), raw and shapes held still": {
+    "1": [
+     [
+      1.185,
+      1.099,
+      1.272
+     ],
+     [
+      -0.223,
+      -0.325,
+      -0.121
+     ]
+    ],
+    "2": [
+     [
+      1.44,
+      1.385,
+      1.495
+     ],
+     [
+      -0.016,
+      -0.032,
+      0.001
+     ]
+    ],
+    "3": [
+     [
+      1.537,
+      1.392,
+      1.682
+     ],
+     [
+      0.029,
+      -0.056,
+      0.114
+     ]
+    ],
+    "4": [
+     [
+      1.529,
+      1.474,
+      1.585
+     ],
+     [
+      0.042,
+      -0.055,
+      0.14
+     ]
+    ],
+    "5 or more": [
+     [
+      1.565,
+      1.515,
+      1.616
+     ],
+     [
+      0.059,
+      0.01,
+      0.108
+     ]
+    ]
+   },
+   "by gaps from the line start (1 = first)": {
+    "1": [
+     -0.003,
+     -0.108,
+     0.103
+    ],
+    "2": [
+     0.071,
+     -0.034,
+     0.176
+    ],
+    "3": [
+     0.042,
+     -0.037,
+     0.122
+    ],
+    "4 or more": [
+     -0.03,
+     -0.126,
+     0.065
+    ]
+   },
+   "last gap less the middle gaps (shapes held still)": [
+    -0.286,
+    -0.375,
+    -0.198
+   ],
+   "last tenth of the line's width less the rest (shapes held still)": [
+    -0.404,
+    -0.493,
+    -0.315
+   ],
+   "small-letter height: no test (one height is used for a whole line)": true,
+   "sure spaces next to a drawing": 178,
+   "next to a drawing less all others (shapes held still)": [
+    -0.116,
+    -0.207,
+    -0.026
+   ],
+   "in a line with a drawing less other lines (shapes held still)": [
+    0.0,
+    -0.06,
+    0.06
+   ],
+   "inside-word gaps: last word of the line less other words": [
+    0.0,
+    -0.029,
+    0.029
+   ],
+   "away from line ends and drawings: gaps used": 874,
+   "away from line ends and drawings: tie in the narrower half less the wider half": [
+    0.103,
+    -0.031,
+    0.237
+   ],
+   "away from line ends and drawings: y then q, shapes held still": [
+    -0.16,
+    -0.402,
+    0.083
+   ],
+   "away from line ends and drawings: group 2, shapes held still": [
+    0.164,
+    -0.266,
+    0.594
+   ]
+  },
+  "all": {
+   "by gaps from the line end (1 = last), raw and shapes held still": {
+    "1": [
+     [
+      1.28,
+      1.221,
+      1.339
+     ],
+     [
+      -0.258,
+      -0.306,
+      -0.21
+     ]
+    ],
+    "2": [
+     [
+      1.526,
+      1.496,
+      1.556
+     ],
+     [
+      -0.032,
+      -0.096,
+      0.032
+     ]
+    ],
+    "3": [
+     [
+      1.583,
+      1.503,
+      1.664
+     ],
+     [
+      0.013,
+      -0.037,
+      0.062
+     ]
+    ],
+    "4": [
+     [
+      1.625,
+      1.562,
+      1.688
+     ],
+     [
+      0.045,
+      -0.004,
+      0.094
+     ]
+    ],
+    "5 or more": [
+     [
+      1.63,
+      1.568,
+      1.692
+     ],
+     [
+      0.051,
+      0.022,
+      0.08
+     ]
+    ]
+   },
+   "by gaps from the line start (1 = first)": {
+    "1": [
+     0.0,
+     -0.038,
+     0.038
+    ],
+    "2": [
+     0.063,
+     0.016,
+     0.109
+    ],
+    "3": [
+     0.058,
+     0.012,
+     0.105
+    ],
+    "4 or more": [
+     -0.024,
+     -0.071,
+     0.023
+    ]
+   },
+   "last gap less the middle gaps (shapes held still)": [
+    -0.307,
+    -0.343,
+    -0.271
+   ],
+   "last tenth of the line's width less the rest (shapes held still)": [
+    -0.343,
+    -0.377,
+    -0.309
+   ],
+   "small-letter height: no test (one height is used for a whole line)": true,
+   "sure spaces next to a drawing": 252,
+   "next to a drawing less all others (shapes held still)": [
+    -0.171,
+    -0.226,
+    -0.116
+   ],
+   "in a line with a drawing less other lines (shapes held still)": [
+    -0.066,
+    -0.152,
+    0.019
+   ],
+   "inside-word gaps: last word of the line less other words": [
+    0.02,
+    -0.012,
+    0.052
+   ],
+   "away from line ends and drawings: gaps used": 5343,
+   "away from line ends and drawings: tie in the narrower half less the wider half": [
+    0.112,
+    0.052,
+    0.173
+   ],
+   "away from line ends and drawings: y then q, shapes held still": [
+    -0.069,
+    -0.142,
+    0.004
+   ],
+   "away from line ends and drawings: group 2, shapes held still": [
+    0.053,
+    -0.049,
+    0.155
+   ]
+  }
+ }
+}

@@ -31,6 +31,10 @@ and the same 300 tries. Both then make the tie. Each still misses 8 of 12 other 
 
 Most of points 1 and 3 were already in print for the whole book; see "What others had already found" below.
 
+**Corrected the same evening:** we then measured the gaps from traced ink ([GAPS.md](GAPS.md)). Point 2 is wrong for clear spaces: those
+pairs stand as far apart as other words do. It may be right for the spaces the typist was unsure of. And the tie as a whole
+gets stronger the closer two words stand.
+
 ## How sure
 
 | Statement | How sure | Why |

@@ -40,6 +40,18 @@ Full write-up, tables and picture: `TIE.md`. In short:
   not: in Currier B a fifth of the habit still showed across line ends, where we had claimed none.
 - Much of this was already in print for the whole book. `TIE.md` says which parts.
 
+## Follow-up 5: could the text be numbers? (24 December 2026)
+
+Full write-up, tables and picture: `NUMBERS.md`. In short:
+
+- No. Sixteen kinds of number text were poured into the book's lines. None lands as near the book as texts we
+  already had, and the best matches only 2 to 4 of the ten measures.
+- The signs inside words do keep an order, two to three times more than in any language text, on words the
+  test had not seen. But it is a quarter of the way to Roman numerals, and rule-made nonsense does as well.
+- Words do not rise or fall along a line like a count, a list or a table.
+- Seven of eight claims held on the second half. The one that did not was a weak test of first signs.
+- Not ruled out: a code book, numbers standing for words, in a notation we did not build.
+
 ## What changed from the first version, and why
 
 Three follow-up checks were written into the plan before they were run. They are
@@ -527,3 +539,55 @@ The book's value, then the middle 95% of each maker's 100 texts. "(in)" means th
 | N1 | 3.097 to 3.479 | -0.005 to 0.004 | -0.005 to 0.006 | not given | 0.045 to 0.142 | -0.028 to 0.016 | -0.005 to 0.006 | 0.428 to 0.847 (in) | -0.222 to 0.209 (in) | 0.045 to 0.098 (in) |
 | N3a | 2.968 to 3.293 | 0.000 to 0.041 | 0.176 to 0.491 | -0.004 to 0.614 | 0.164 to 0.449 | -0.052 to 0.045 | 0.011 to 0.072 (in) | 0.746 to 0.859 | -0.158 to 0.381 (in) | 0.045 to 0.107 (in) |
 | N3b | 2.928 to 3.357 | 0.003 to 0.078 | 0.473 to 1.064 | -0.025 to 0.314 | 0.230 to 0.611 | -0.080 to 0.014 | 0.011 to 0.153 | 0.714 to 0.901 | -0.248 to 0.444 (in) | 0.050 to 0.092 (in) |
+
+## Follow-up 7: the real gaps between words, measured (24 December 2026)
+
+Full write-up, tables and picture: `GAPS.md`. Gap widths were measured from Ryan Allen's Voynich glyph map,
+ryanallen.com/voynich (CC BY 4.0). In short:
+
+- There are three sizes of gap: about 0.2 of a small-letter height inside a word, about 0.8 at an unsure
+  space and about 1.6 at a sure space. Sure spaces are real: only about 3 in 100 are as narrow as an inside gap.
+- Follow-up 4's reading of the tie as two habits, one at wide gaps and one at narrow gaps, did not hold.
+  `y` then `q` sits at spaces a little narrower than usual, not wider. The second group (`r` then `a` and
+  others) sits at real spaces, two and a half to four times the same pair's inside gap.
+- What the widths show instead: the whole tie is stronger where two words stand closer (Currier B: about
+  0.40 bits across the narrowest fifth of sure spaces, about 0.07 across the widest).
+- "A word carrying on over a space" fits the unsure spaces only. They are a middle size, and there the two
+  pieces joined are also a word about 4 times in 10.
+- The scribe squeezes the last gap of a line by about a fifth. It does not change the above.
+- Nine claims were written before the second half was measured. Eight held. The one that did not: in
+  Currier A one wide cut-off gave fewer split words than the typist's breaks.
+- The map is mostly machine-placed. Person-checked and machine-placed ink gave the same widths, but no
+  photograph was used. `GAPS.md` lists ten places a person should check by eye.
+
+## Follow-up 8: does the text behave like recipes? (24 December 2026)
+
+Full write-up, tables and picture: `RECIPES.md`. In short:
+
+- No. A medieval cookery book (The Forme of Cury, about 1390) was set beside the book, plain and in cipher.
+- Recipes open and close with the same few words, repeat set phrases and keep one order. The book's
+  paragraphs do none of these: with the known first signs held still, paragraph-first words repeat less than
+  chance, and runs of three words almost never come back.
+- The star paragraphs of the last section are no more recipe-like than the plant section.
+- Two things fit: a paragraph is about as long as a recipe, and recipes with one step a line have a tie
+  between words that stops at the line end.
+- Five of eight claims held on the second half. The three misses were narrow or about a badly made mark; one
+  of them shows a small order by place inside paragraphs that the first half had understated.
+- Not ruled out: recipes in a cipher that gives every word many spellings. The tests are blind there.
+
+## Follow-up 6: five new ideas (shortened Latin, word symbols, fillers, pen strokes, reading order)
+
+Full write-up: `IDEAS.md`. Picture: `results/ideas.png`. Plan and claims: `PLAN.md`, "Follow-up 6".
+
+- None of the five ideas brings a made-up text nearer to the book than the nearest text we already had.
+- Shortened Latin makes the letters harder to guess, not easier, and gives no tie between words.
+- A text with one group of signs for each word, built from parts, gets easy letters and near copies, but no
+  tie. So near copies are not a sign of nonsense on their own.
+- q, a first o and a last y do not behave like fillers. Repeated e and i do, but they do so in meaningless
+  copied text as well.
+- Splitting signs into pen strokes does not describe the tie between words better than chance groupings do.
+- New, and it held on the second half: a line tends not to start with the sign that starts the line above
+  (3% to 12% of lines, where chance gives 11% to 15%). No order was found down the columns or in the last
+  signs of lines.
+- Five of seven claims held on the second half. The two misses: look-alike words in Currier A did not fade
+  with distance as claimed, and a small tie showed up for words read right to left in Currier B.

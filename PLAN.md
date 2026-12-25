@@ -563,3 +563,817 @@ by the wrong totals (replaced). All are in `TRIED.csv`.
 >   range), line-end tie 0.002, 8 of 12 missed. V: letters 0.40 or more above, leak 0.085, 8 of 12 missed.
 >
 > Seven of eight. The write-up is `TIE.md`.
+
+## Follow-up 5. Could the text be numbers?
+
+Written 24 December 2026, before any number text was scored and before the new tests were run on the book.
+Exploratory. No decoding. The held-back leaves stay shut.
+
+**The idea.** The "words" are numbers or data, not words of a language: amounts, a count, a table, or a code
+book where each number stands for a word.
+
+- *For:* signs keep a tight order inside words (as m, d, c, l, x, v, i do in Roman numerals); letters are easy
+  to guess; neighbours are often near copies (as xxi, xxii); word order is weak.
+- *Against:* the tie between neighbouring words; many words seen only once; the text is in paragraphs, not tables.
+
+**How the leaves are used.** The same split as follow-up 4 (`data/tie_split.json`). Everything is explored on the
+first half. Then claims, predictions and pass marks go into this file under the heading "Follow-up 5 claims,
+written before the second half was touched", that is committed, and only then is the second half run, once.
+
+**What earlier steps already used, frankly.**
+
+- The ten measures were taken on all open leaves in steps 3 to 5, and follow-up 4 used both halves for the
+  tie. So the book's own ten numbers are not fresh in either half. What is fresh on the second half: where the
+  number texts land beside it, and the three new tests (slot grammar, ordering, curves).
+- While building the tools, the ten measures were run once on the first half of the book to time them. Those
+  are numbers we already had. The new tests were tried on made-up and language texts only.
+
+**The number texts** (`src/numbers_make.py`, settings fixed there before any score): eight kinds, two settings
+each, so 16; six variants each (plain; each line starts again; a check sign in front of each word, worked out
+from the word before; the same with each line starting again; long amounts carried over into a second word;
+the same with each line starting again); three seeds each. Every kind gets the same tries. Nothing is tuned
+after seeing a score. If a setting turns out badly chosen, it stays, and we say so.
+
+**The measures.** The ten frozen ones, unchanged, on the book (Currier A and B apart) and on every text poured
+into the same layout. "Nearest" is worked out one way, fixed here: each gap to the book is divided by the
+spread of that measure over the language texts, ciphers and nonsense on the same layout; the distance is the
+root mean square of the ten gaps; a measure a text cannot give counts as 2 spreads; a "hit" is a gap of half
+a spread or less.
+
+**The three direct tests** (`src/numbers_tests.py`, settings fixed there):
+
+1. *Slot grammar.* One master row of signs; a word fits if its signs can be read off the row left to right
+   (repeats allowed, as in iii). Fitted on half of the different words, scored on the other half, and scored
+   again on false words (the same words with signs scrambled, and random words of the same lengths). The score
+   is "gain": share of unseen words that fit, less the share of scrambled words that fit, averaged over word
+   lengths 3 to 7 so that short words do not decide it.
+2. *Ordering.* A value for each word, fitted on half of the pages and scored on the other half: are
+   neighbours' values alike, and do values go steadily up along a line, more than in a shuffle?
+3. *Curves.* The first-digit law on first signs; how evenly the last signs and the slots are filled.
+
+**What would count against the idea** (written before running):
+
+- *Measures.* No kind of number text, in any variant, lands nearer the book than the nearest language text,
+  cipher or nonsense does, in both A and B. Or the best kind still misses five or more of the ten.
+- *Letters.* Numbers written one sign per digit should have letters that are hard to guess. If so, plain
+  place-value numbers are out, and only Roman-style or several-signs-per-digit writing stays possible.
+- *The tie.* Only the check-sign and carried-over variants can tie one word to the next. If none of them has
+  the tie, the stop at line ends and the letters right at the same time, the idea has no account of the tie.
+- *Slot grammar.* The book's gain is inside the range of the language texts. (If instead it is above every
+  language text and at least half way to Roman numerals, that fits the idea. But if rule-made nonsense scores
+  as high, the slots do not point to numbers in particular.)
+- *Ordering.* The book's "alike" and "trend" are no higher than the highest language or nonsense text, or
+  under a quarter of the weakest ordered number text (counts, sorted lists, tables). That would rule out
+  counts, lists and tables. It would say nothing about scattered amounts or a code book.
+- *Curves.* First signs no closer to the first-digit law than in the language texts, and slots no more evenly
+  filled than in language texts.
+
+**Our guess before starting:** it looks like numbers, 10%; we cannot tell, 40%; the kinds of number text we
+built are clearly not it, 50%. Most likely single result: the slot grammar fits the book far better than any
+language (others have shown slot structure, without this comparison), the ordering test finds nothing, and no
+number text matches the tie and the words seen once together.
+
+### Follow-up 5 claims, written before the second half was touched
+
+Written 24 December 2026 after exploring on the first half only. The programs are frozen as committed with this
+text. The second half is run once: `python src/numbers_run.py check measures`, `check direct`, `check closest`.
+Number texts and nonsense get new seeds (4, 5, 6); language texts are read from further on in each book.
+First-half values are in square brackets. "Chance" is our guess that the claim holds.
+
+What the first half showed, in short: no number text is nearer the book than the published copy-and-change
+sample is; the book keeps its signs in order far better than any language but far worse than Roman numerals,
+and rule-made nonsense does as well or better; neighbours do not rise or fall like a count or a list.
+
+**Claim 1. No number text is the nearest.** In A and in B, the nearest number text (a kind and variant, middle
+distance of its three seeds) is farther from the book than the nearest language text, cipher or nonsense.
+[A: fast table, plain, 2.53 against the published sample's 2.38. B: fast table, carried over with fresh lines,
+1.66 against 1.51.] *Pass:* both A and B. *Chance:* 60%. The gaps are thin, and the distance is crude.
+
+**Claim 2. The best number text misses most measures.** The number text with the lowest distance (mean of A and
+B) hits 4 or fewer of the ten on average, and no kind and variant averages more than 5 hits.
+[Nearest: 2.8 hits. Most hits by any: 4.3.] *Pass:* both parts. *Chance:* 85%.
+
+**Claim 3. Letters sort the ways of writing numbers.** In A and in B: every text written in Roman numerals (all
+variants) has letters at least 0.3 easier to guess than the book's (M1 lower); every plain base-20 text has
+letters at least 0.8 harder; and the plain several-signs texts (middle seed) are 0.2 or more harder.
+[Book 2.17 and 2.00. Roman at most 1.65 and 1.63. Base 20 at least 3.23. Several signs 2.57 to 2.60.]
+*Pass:* all three in A and B. *Chance:* 80%.
+
+**Claim 4. No number text has the tie, the stop and the letters together.** Take the middle of the three seeds.
+"Tie": M3 between half and double the book's. "Stop": M4 can be worked out and is under 0.25. "Letters": M1
+within 0.3 of the book's. No kind and variant has all three in A, and none has all three in B.
+[Tie and stop together: six kinds in A and five in B, all with each line starting again, most with amounts
+carried over; all but one are Roman-written with letters 0.45 or more too easy. The one exception, a code book
+in several signs with carried amounts and fresh lines, has letters 0.33 too hard in A and no stop in B.]
+*Pass:* none in A and none in B. *Chance:* 65%.
+
+**Claim 5. Signs in order: more than language, much less than Roman numerals, no more than rule-made nonsense.**
+Gain on unseen words, plain row, word lengths 3 to 7. In A and in B:
+(a) the book is above every language text and cipher [0.21 and 0.27, against at most 0.11 and 0.14];
+(b) the book is under half of every Roman-written number text [which are 0.85 or more];
+(c) the table-and-card nonsense is above the book [0.63 and 0.59];
+(d) with rows fitted on the first half and scored on second-half words the first half never had, the book is
+    still above every language text and cipher scored the same way [not run yet: there was no second text].
+*Pass:* all four in A and B. *Chance:* 70%.
+Also reported, no mark: the row with five extra places [book 0.46 and 0.47; languages and ciphers at most 0.27;
+Roman 0.86 or more]; the published sample [0.19 and 0.18]; the book with signs scrambled inside words [0.01].
+
+**Claim 6. Neighbours do not rise or fall like a count, a list or a table.**
+(a) In A and in B the book's "trend" (edge words left out) is under half that of every count and sorted list,
+    plain or with fresh lines [book 0.10 and 0.18; those texts 0.49 or more], and its "up" share is under 0.6
+    where theirs is 0.7 or more [0.53 and 0.54; 0.74 or more].
+(b) In A and in B the book's "alike 2" is under 0.2, and every plain table and accounts text is 0.3 or more
+    [0.05 and 0.09; 0.34 or more].
+(c) In B the book's trend is above zero by more than twice its standard error, and above every language text,
+    cipher and nonsense text [0.18, standard error 0.03; others at most 0.03]. A is not claimed [0.10, 0.07].
+*Pass:* all three. *Chance:* 70%.
+Also reported, no mark: "alike 1" [book 0.13 and 0.31; five language books and their ciphers at most 0.26; the
+plant list 0.54; check-sign number texts about 0.5]. It picks up the tie itself, so it is not a sign of numbers.
+
+**Claim 7. The slots are not filled evenly.** In A and in B the book's slot evenness is no more than 0.05 outside
+the range of the language texts and ciphers, and at least 0.2 under every plain Roman-written number text.
+[Book 0.45 and 0.50; languages and ciphers 0.40 to 0.62; Roman-written 0.76 or more.] *Chance:* 85%.
+
+**Claim 8. No first-digit curve.** In A and in B at least one language text or cipher has first signs as close
+to the first-digit law as the book's, or closer. [Book 0.12 and 0.08; closest language or cipher 0.05 and
+0.07; true base-20 amounts 0.03.] *Pass:* both. *Chance:* 55%. In B it could go either way.
+
+**Our reading if the claims hold:** the text does not look like numbers of any kind we built. The slot order is
+real but is not a mark of numbers. What stays open: a code book written in a notation we did not build.
+
+**What was tried while exploring** (all in `TRIED.csv`): the trend and the "alike" figures were first plain
+correlations; made-up texts showed that a few odd lines swamp them, so both became rank-based. The ridge was
+first applied before centring and missed a plain count; it is now applied after. A "steady" figure (three
+words in a row all up or all down) was dropped: a sorted list scored no better than chance on it. A fourth
+curve, "slot dependence", is reported but claims nothing: it did not separate Roman numerals from language.
+None of these was tried on the book before it was fixed. Known weak settings, left as they are: the base-20
+amounts are never long enough to be carried over, so that variant equals the plain one; and the uneven count
+runs to 25,000, which additive Roman numerals write as a very long row of m.
+
+## Follow-up 6. Five new ideas
+
+Written 24 December 2026, before any of the new tests was run on the book. Exploratory. No decoding. The
+held-back leaves stay shut. Code: `src/ideas_*.py`. Another agent is on follow-up 5 at the same time; its
+number texts are not repeated here, and its code-book result is quoted when it is in.
+
+**How the leaves are used.** The same split as follow-ups 4 and 5 (`data/tie_split.json`). Everything is
+explored on the first half. Then claims and pass marks go into this file under the heading "Follow-up 6
+claims, written before the second half was touched", that is committed, and only then is the second half
+run, once.
+
+**What earlier steps already used, frankly.**
+
+- The ten measures were taken on all open leaves in steps 3 to 5. Follow-up 4 used both halves for the tie,
+  and follow-up 5 used both halves for the ten measures. So the book's ten numbers, the size of the tie and
+  its stop at line ends are not fresh in either half.
+- Fresh on the second half: where the new made-up texts land beside the book, the look-alike test, the filler
+  scores, the stroke groupings and the other reading orders.
+- Before this was written: the new code was run on a few tiny made-up inputs to see that it does not crash,
+  and the layout of the first half (words per line) was counted. No score was read, and nothing new was
+  measured on the book.
+
+**Same tries for every made-up text.** Idea 1: 12 kinds (4 strengths, 3 cipher settings), 3 seeds each, on
+each of the 2 Latin texts we hold. Idea 2: 4 makers, 3 seeds each, 2 Latin texts. Idea 3: 6 planting rules, 6
+ciphers each. Idea 5: 10 planted orders, 3 texts each. Nothing is tuned after a score is seen. A badly chosen
+setting stays, and we say so. Second-half texts get new seeds (4, 5, 6) and read each book further on.
+
+**Allowing for five ideas.** A "hit" on the first half counts only if it would be rarer than 1 in 100 by
+chance (0.05 shared among five ideas), after any sharing inside the idea, and only if it comes back on the
+second half. Where no chance value can be worked out, a hit needs the pass mark in both Currier A and B.
+
+**"Nearer to the book than what we had."** Worked out exactly as in follow-up 5: the ten frozen measures, each
+gap to the book divided by the spread of that measure over the language texts, ciphers and nonsense on the
+same layout; the distance is the root mean square of the ten gaps; a hit on a measure is a gap of half a
+spread or less. The bar is the nearest of those comparison texts. On the first half follow-up 5 found that
+to be the published copy-and-change sample (about 2.4 in A and 1.5 in B, 5 of 10 measures), with every
+number text farther away. A made-up text is "nearer" only if the middle of its three seeds beats the bar in
+both A and B.
+
+**Three small new numbers** (`src/ideas_common.py`), in bits: "ends", how much "this is the last sign of its
+word" tells about which sign it is; "starts", the same for the first sign; "place", the same for first,
+middle, last or only sign together.
+
+**Earlier work found (six searches, 24 December 2026).**
+
+- Shortened Latin: we found no test with a long machine-readable shortened text. One blog made a shortened
+  copy of a Latin book and compared word length only ([Edwards, May 2024](https://www.goodreads.com/author_blog_posts/24737779-voynich-reconsidered-latin-as-precursor); read through a summary tool).
+  Lindemann and Bowern (in `KNOWN.md`) say changes of this kind do not bring the letters to the book's level.
+- Strokes: the keeper of the typed copies has an "analytical alphabet" that orders the strokes into families
+  ([voynich.nu, May 2025](https://voynich.nu/extra/sta-aaa.html); read through a summary tool, which gave
+  the same split for two of the tall signs, so one line of our second mapping is a guess). We found no test
+  of the tie between words at stroke level.
+- Reading order: one draft compares left to right with right to left, sign by sign, and finds the book a
+  little easier to guess right to left ([Parisel, September 2025](https://arxiv.org/abs/2509.10573); method
+  and numbers read through a summary tool). It has no column or first-sign test. We found none elsewhere.
+- Fillers: a 2001 master's paper took the tall signs out to see if they were fillers and found against it
+  (search result only). We found no finder checked on planted fillers.
+- Look-alike words: that similar words stand near each other is Timm's main finding (2014, 2016; in
+  `KNOWN.md`). The search found no test that holds section and Currier language still (search result only).
+
+### Idea 1. Shortened Latin
+
+*Settings* (`src/ideas_latin.py`). Three strengths on top of plain: light (-us, -rum, -que, final m, con-,
+per, pro, prae, m or n dropped before a consonant), medium (light, and et, est, non, the qu- words, -ur,
+-bus, er and re left out), heavy (medium, and about fifty common words cut to two or three letters, and any
+word still longer than six signs cut to three signs, a mark and its last sign). Each rule is used 9 times in
+10. Each extra sign is one sign; the "9" sign stands for -us at word ends and con- at word starts, as in real
+hands. With no cipher, and under the project's many-signs cipher with one or two code groups a letter. Texts:
+the 1484 travel book and the 1753 plant list. The rules are from general knowledge of the handbooks; no real
+shortened manuscript is copied.
+
+*Prediction.* Shortening makes letters harder to guess, not easier, because it removes the most
+predictable letters. It gives special word ends. It does little for the tie.
+
+*Pass marks, each against plain Latin from the same book under the same cipher setting, middle of 3 seeds:*
+(a) easier letters: M1 lower by 0.2 or more at some strength; (b) special word ends: "ends" at least half
+way from plain Latin to the book; (c) the tie: M3 at least half the book's. Each in both A and B layouts for
+the travel book. (d) nearer than what we had, as defined above.
+*Our chances:* (a) 15% with no cipher; (b) 60%; (c) 15%; (d) 20%.
+
+*What would count against it.* Letters get harder at every strength with no cipher, and the tie stays
+under half the book's in every setting. Then shortening alone does not explain the two oddest facts, and
+under a cipher it adds nothing the cipher did not already give.
+
+### Idea 2. Each word is one symbol
+
+*Settings* (`src/ideas_words.py`). Four makers, each turning every word of a Latin text into its own group of
+signs. Free a1: 37 signs, the commonest words get the shortest groups (1 to 4 signs). Free a2: 20 signs,
+groups of 2 to 5 by chance. Parts b1: class sign, detail, ending, all from one set of 15 signs. Parts b2:
+the same with separate signs for each place in the word (38 signs). The class is found from where a word's
+stem turns up in the text, as a stand-in for its subject; the detail numbers the stems of a class from the
+commonest down; the ending sign comes from the Latin ending. Follow-up 5's code book (each word a number) is
+the nearest thing already made, so it is quoted, not rebuilt.
+
+*Prediction.* Free choice: letters much harder to guess than the book's (M1 above 3.5), word order as strong
+as Latin's, no tie. Parts: letters easier than free choice but still harder than the book's for b1; more
+near copies than a language; a small tie at best.
+
+*Pass mark.* Nearer than what we had, as defined above. *Our chances:* free 3%, parts 25%.
+
+*The prediction on the book itself* (`lookalike()` in `src/ideas_words.py`). If related words look alike,
+words that look alike should keep to the same pages. Two different words "look alike" if one change (swap,
+add or drop one sign) turns one into the other; both must be seen 3 times or more. Each such pair gets a
+partner pair: the same first word with a word that is as common as the second but three or more changes
+away. For every two words on one page we count how often they are a look-alike pair, and how often a partner
+pair, and divide each by the same count after the words are dealt out again inside pages of the same
+section, Currier language and scribe. "Quotient" is the look-alike figure over the partner figure. Closeness
+is held still by doing this apart for words in the same line, 1 or 2 lines apart, 3 to 5 apart, 6 or more
+apart, and on the two sides of one leaf. Ranges come from leaving out one of 20 groups of pages at a time.
+
+Copying nearby words would also make look-alikes share a page, so the shape matters. Class signs predict a
+quotient that stays up at a distance. Copying predicts one that falls off with distance.
+
+*Pass mark for "fits class signs":* in A and in B the quotient at 6 or more lines apart is above 1 with its
+range clear of 1, and its excess there is at least half the excess at 1 or 2 lines apart.
+*Check on made-up texts, same test:* the parts texts should pass that mark; the published copy-and-change
+sample should fail it. If they do not separate, we say the test cannot tell the two causes apart.
+*What would count against it:* the far quotient is not clear of 1, or the excess falls to under half.
+*Our chances:* look-alikes share pages at all, 80%; the fall-off looks like copying, 65%.
+
+### Idea 3. Fillers
+
+*Settings* (`src/ideas_fillers.py`). A "cut" takes out one sign everywhere, or only as first sign, or only as
+last sign, or collapses its repeats. Named cuts: q anywhere; a first o; a last y; repeated e; repeated i.
+
+*The finder.* For each cut: how much does the word that is left tell about whether something was cut from
+it? 0 means nothing (filler-like), 1 means everything (a real part of the word). Words whose cut form is
+seen fewer than 5 times are left out; a cut needs 30 words on each side.
+
+*Check first, on planted fillers.* Six rules (in front of a word, after it, inside it, a sign written
+double, in front depending on the word before, and one of the text's own signs re-used in front), each
+planted into six ciphers of real text (Latin, Italian, German; letter for letter and many signs).
+*Mark:* a rule is "found" if the true filler has the lowest score of all cuts in 5 of its 6 texts. The
+finder is usable if 4 of the 6 rules are found. If not, we say so and stop: the book's scores are listed but
+not read. If usable, the line between "filler-like" and "real" is set half way between the highest score of
+any found filler and the lowest score of any real sign in those texts, before the book is scored.
+*Our chance that it is usable:* 70%. "Double" and "re-used" are the doubtful ones.
+
+*On the book.* A named cut is filler-like if its score is under that line in both A and B.
+*Prediction:* none is (65%); q comes lowest of the five. But the published copy-and-change sample, which has
+no message and so no fillers, will score about as low on the same cuts. If it does, a low score in the book
+shows that words are built from parts that come and go, not that anything is a filler.
+
+*What is left after a cut.* The ten measures on the cut text, and its distance to the nearest language text,
+cipher and nonsense text, against the same for the uncut book, and against the same cut made on every other
+common sign in that place. *Mark for "moves towards a language":* the distance to the nearest language text
+falls by 0.3 spreads or more, by more than for any other sign in that place, in A and B.
+*Prediction:* none does (75%). Cutting q takes away much of the tie in B (known from follow-up 4).
+*Warning written first:* step 2 showed these measures cannot tell cipher from nonsense, so "towards cipher"
+and "towards nonsense" are reported but not read as evidence.
+
+### Idea 4. Pen strokes
+
+*Settings* (`src/ideas_strokes.py`, where the three mappings are written out sign by sign). Map 1, "shape
+parts": our own finest split (a = curve + short line, o = curve + closing curve, and so on). Map 2, "stroke
+families": after the analytical alphabet named above, which keeps a, o, y, d, l and q whole. Map 3, "curve or
+line, then a finish": a coarse split where n, r and s share one rising tail and y, l and m one falling tail.
+For a yardstick the letters of plain Latin and Italian are split into book-hand strokes too (our own rough
+table).
+
+*What is measured.* The ten measures and the place numbers on the text written as strokes. Then the main
+test: swap the last sign of a word for its last stroke and the first sign of the next word for its first
+stroke. That lumps signs together, so the tie can only fall. Does it fall less than when the same signs are
+lumped together by chance (2,000 chance groupings, same number and sizes of groups)? And a second look: does
+the way strokes meet inside words match the way they meet across spaces better than signs do?
+
+*Pass mark for "the join is stroke meeting stroke":* in B, for at least 2 of the 3 maps, the share of the tie
+kept is above 99 in 100 chance groupings; in A the share kept is above the chance middle for those maps.
+*Our chance:* 50%.
+*Predictions, no mark:* letters get easier to guess per stroke in the book and in Latin alike, and the gap
+between the two stays about as wide (60%); the stroke match inside and across beats the sign match by 0.1
+or more in at most one map (60%).
+*What would count against it:* stroke groups keep no more of the tie than chance groups do.
+
+### Idea 5. Reading order
+
+*Settings* (`src/ideas_order.py`, where each reading and what its shuffle holds still are written out).
+Twelve other readings: words right to left; down a column counted from the left and from the right (words,
+and signs); every other line; back and forth; bottom to top; the first words of the lines read down (signs,
+and words); first signs of lines read down; last signs of lines read down. Two normal readings are given for
+scale. Each reading is compared with 5,000 deals that keep the layout. A plain mirror reading has the very
+same pairs as the normal one, so this method cannot test it; we say so and do not claim anything about it.
+
+*Check first, on planted orders.* Latin, Italian and German poured into the layout in each of 8 hidden
+orders, plus "none" (chance order) and "normal". *Mark:* each planted order is flagged by its own reading in
+3 of 3 texts (chance of 0.05/12 or less), and the "none" and "normal" texts raise at most 2 false flags in
+72. A reading whose planted order is not found is not read on the book.
+*Our chance that all 8 are found:* 70%.
+
+*On the book.* *Mark for a hidden order:* a reading has a chance value of 0.0004 or less on the first half
+(0.05 shared among 12 readings, 2 Currier languages and 5 ideas), comes back at 0.004 or less on the second
+half, and its tie above the deals is larger than that of the normal reading of the same kind.
+*Predictions:* no reading beats the normal one (90%). "Down a column" may be flagged weakly, because words
+are known to resemble the words above them (50%); that would be the known copying habit, not a new order.
+*What would count against a hidden order:* no reading clears the mark.
+
+> **Outcome of the follow-up 5 claims, 24 December 2026, after the one run on the second half.** Nothing above
+> was changed.
+>
+> - Claim 1: passed. A: nearest number text 1.95 (code book in base 20) against 1.56 (published sample).
+>   B: 1.73 (fast table, carried, fresh lines) against 1.60 (German 1464).
+> - Claim 2: passed. The nearest number text hits 2.5 of ten; the most by any kind and variant is 4.0.
+> - Claim 3: passed. Book 2.14 and 1.99. Roman-written at most 1.64 and 1.65. Base 20 at least 3.15 and 3.34.
+>   Several signs 2.53 to 2.72.
+> - Claim 4: passed, narrowly. None in A, none in B. In A the code book in several signs, carried, with fresh
+>   lines, missed the tie mark by 0.007 bits and the letters mark by 0.03.
+> - Claim 5: passed. Book 0.22 and 0.27; languages and ciphers at most 0.12 and 0.10; Roman-written at least
+>   0.82; table-and-card nonsense 0.62 and 0.63. Carried rows: book 0.15 and 0.19, language texts at most 0.06
+>   and 0.09. The cipher part of (d) is empty: cipher keys differ between the halves, which we had not thought of.
+> - Claim 6: passed. Trend 0.21 and 0.19, counts and lists at least 0.51; "up" 0.55 and 0.53 against at least
+>   0.76; "alike 2" 0.07 and 0.13 against at least 0.32; B trend 8 standard errors above zero and above every
+>   other text (at most 0.04).
+> - Claim 7: passed. Book 0.47 and 0.50; languages and ciphers 0.40 to 0.56; Roman-written at least 0.76.
+> - Claim 8: **failed** in B. Book 0.096, closest language text or cipher 0.102. In A it held by 0.002.
+>
+> Seven of eight. The write-up is `NUMBERS.md`.
+
+## Follow-up 7. The real gaps between words, measured from traced ink
+
+Added 24 December 2026. Exploratory. No decoding. The held-back leaves are not in the data at all: they were
+cut out of the map before this follow-up began, and the programs refuse the folder if one turns up.
+
+**The question.** `TIE.md` says the tie between neighbouring words is two habits. Group 1 (`y` then `q`) is
+said to sit at clear, wide spaces. Group 2 (`r` then `a`, `s` then `a`, `l` then `k`, `o` then `l`) is said to
+be the inside of a word carrying on over a narrow space. Nobody here had measured a gap. This follow-up
+measures them.
+
+**The data.** Ryan Allen, Voynich glyph map, ryanallen.com/voynich (CC BY 4.0), snapshot of 22 November 2026.
+For every word and letter it gives the traced ink, in pixels of Yale's page photographs. No photograph is
+used. Most of the map is machine-placed; a person checked 385 of the words on our open leaves.
+
+**How a gap is measured** (`src/gaps.py`). Only ink is used, never the word boxes.
+
+- The "band" is the strip where small letters sit. A straight line is fitted through the middles of the small
+  letters (`a o e c i`) of each line of text, so the band follows the slope of the line. Ink above or below
+  the band (tails, loops, tall signs) does not count.
+- Main width (g1): the smallest clear run between the two sides, over the rows of the band. "Closest ink at
+  the same height."
+- Checks: edge to edge inside the band (g2), closest ink in any direction with all the ink (g4), edge to edge
+  of all the ink (g3, the crude way), the middle clear run (g1m), and g1 with stray ink counted (g1s).
+- Unit: the middle height of the small letters of the line (of the page if the line has under 8 of them).
+- The same is done between every two signs inside a word.
+
+**How the halves are used.** The halves of `data/tie_split.json`. Widths were measured and explored on the
+first half only (84 pages). The second half is measured and analysed once, after this section is committed,
+with `python src/gaps.py check` and `python src/gaps_explore.py check`. The programs refuse the second half
+until the line below is in the committed plan.
+
+**To be frank about what was already used.**
+
+- Follow-up 4 used both halves for the tie, the pairs and the unsure spaces. So the tie itself is not fresh on
+  the second half. Only the widths are.
+- Before the split was applied here, the map's word list was matched against our typed text on all open
+  leaves. That used word spellings and trust labels only. No width, box or ink of the second half was read.
+- Others have measured gaps before (`SEARCH.md`, section 4): two sizes of gap at about 0.25 and 1.47 letter
+  heights; unsure spaces mostly narrower than word spaces; `q` words sitting close to whatever comes before.
+  Where our numbers repeat those, they are checks, not new findings.
+
+### Follow-up 7 claims, written before the second half was touched
+
+Numbers in square brackets are what the first half showed. Ranges are the value give or take 1.96 standard
+errors, leaving out one page at a time (40 groups of pages when there are more than 60). Widths are in
+small-letter heights. Paragraph text only. Nothing below may be changed after the second half is run.
+
+**Claim 1. The machine-placed ink gives the same widths as the person-checked ink.** For the same two signs,
+the person-checked width less the machine's middle width is within 0.05 of zero for gaps inside words [0.00,
+572 gaps] and within 0.15 of zero for gaps between words [+0.05, 268 gaps]. *Chance:* 75%.
+
+**Claim 2. Three sizes, not two.** Middle widths: inside a word 0.15 to 0.30 [0.23]; unsure space 0.60 to
+0.95 [0.77]; sure space 1.40 to 1.75 [1.57]. With the first half's cut-off of 0.71: under 6% of inside gaps
+are at or over it [3.1%], under 6% of sure spaces are under it [3.0%], and 45% to 75% of unsure spaces are at
+or over it [60%]. The order inside, unsure, sure also holds for g2 and g4, with ranges that do not touch.
+*Chance:* 85%.
+
+**Claim 3. The two signs say "space or no space", but not how wide.** Guessing space or no space from the two
+signs alone, learned on other pages, is right 92% to 97% of the time [94.9%]. The two signs together explain
+under 15% of the spread in the width of sure spaces [5.9%]. One gap is like the next gap in its line: after
+taking the signs off, the correlation is over 0.15 [0.30]. *Pass:* all three. *Chance:* 80%.
+
+**Claim 4. `y` then `q` does NOT sit at wide spaces.** In Currier B its sure spaces are narrower than sure
+spaces in general [-0.18, range -0.23 to -0.12], narrower than `q` after other signs [-0.22, -0.33 to -0.12]
+and narrower than `y` before other signs [-0.27, -0.35 to -0.19]. *Pass:* all three below zero, with the
+whole range below zero. *Chance:* 70%. If this holds, that half of `TIE.md`'s reading is wrong.
+
+**Claim 5. Group 2 sits at somewhat narrower spaces, but they are real spaces.** In Currier B:
+(a) group 2 sure spaces are narrower than sure spaces in general, whole range below zero [-0.25, -0.31 to -0.18];
+(b) the middle width of `r` then `a` and of `l` then `k` at sure spaces is at least twice the middle width of
+    the same pair inside words [1.33 against 0.56; 1.10 against 0.37];
+(c) under 20% of `r` then `a` and of `l` then `k` sure spaces are under 0.8 wide [7.5% and 13%].
+*Pass:* all three. *Chance:* 70%. If this holds, "the inside of a word carrying on over a narrow space" is
+too strong for sure spaces. It may still be fair for unsure spaces.
+
+**Claim 6. The tie is stronger where the words stand closer.** In Currier B, the tie over the narrower half
+of the sure spaces less the tie over the wider half is above zero, whole range above zero, three ways: raw
+width [0.22, 0.16 to 0.27]; with each sign's usual width taken off [0.11, 0.06 to 0.17]; with the page's usual
+width taken off as well [0.11, 0.06 to 0.15]. And joining the spaces narrower than 1.0 leaves a tie at least
+0.03 lower than joining the same share of spaces at random [0.215 against 0.268]. Currier A: only the sign of
+the raw figure is claimed [0.10]. *Pass:* all of these. *Chance:* 65%.
+
+**Claim 7. Split words lean to narrow gaps, and width alone does not draw better word breaks.**
+(a) In A and in B, neighbours at a sure space whose joined spelling is also a word are a bigger share of the
+    narrowest fifth of gaps than of the widest fifth [B 5.5% against 3.0%; A 8.9% against 2.7%].
+(b) In A and in B, that share at unsure spaces is at least four times the share at sure spaces [B 35.5%
+    against 3.7%; A 30.2% against 4.6%].
+(c) In A and in B, no measured cut-off from 0.6 to 1.5 gives fewer split words (M6) than the typist's own
+    breaks with unsure spaces joined [B: lowest 0.111, against 0.050; A: 0.067 against 0.036].
+*Pass:* all three. *Chance:* 60%.
+
+**Claim 8. Joining narrow spaces does not make known longer words.** In A and in B, after joining the spaces
+narrower than 1.0, the share of words (copies counted) whose spelling is seen more than once is within 0.03 of
+the same share after joining as many spaces at random [B 0.722 against 0.712; A 0.636 against 0.634].
+*Chance:* 75%.
+
+**Claim 9. The scribe squeezes at the end of a line, and it does not change the above.** In A and in B the
+last gap of a line (lines of 6 words or more) is narrower than the middle gaps, signs taken off, whole range
+below zero [B -0.27, -0.35 to -0.19; A -0.32, -0.55 to -0.09]. With the last two gaps of every line and all
+lines with a drawing left out, claim 6's second figure for Currier B is still above zero, whole range above
+zero [0.14, 0.05 to 0.23]. *Pass:* both. *Chance:* 65%. Drawings: no claim. On the first half, gaps next to
+a drawing were narrower in A [-0.24] and no different in B [+0.02].
+
+**Our reading if the claims hold.** At sure spaces the "words" are whole as far as the pen shows: the gaps are
+one clear size, about six times the gap inside a word, and hardly any are as narrow as an inside gap. The tie
+is not two habits told apart by gap width. Both groups sit at spaces a little narrower than usual, and the
+whole tie is stronger where words stand closer. Unsure spaces are a real third size, in between, and there the
+two pieces often do make a known word.
+
+**What was tried while exploring** (all in `TRIED.csv`). Six ways of measuring a width. A first variance sum
+that clipped wide gaps but not overlaps, and so was swamped by a few badly placed words; widths are now kept
+between -0.5 and 4. A "both signs held still" figure for single pairs: it cannot work for `y` then `q`,
+because that pair is most of the `q` gaps and so sets the `q` level itself; the two one-sided comparisons
+replace it. Word breaks drawn by width at nine cut-offs: they made more split words, not fewer, because a few
+badly placed letters open false breaks inside words. So a second kind was added: keep the typist's breaks and
+only join the narrow ones, against joining as many at random. A check that holds the page still was added
+after seeing that the page explains about a seventh of the spread.
+
+### Follow-up 6: the two checks on made-up texts (run before the book was scored)
+
+Run once with `python src/ideas_run.py selftest`; numbers in `results/ideas_selftest.json`. No setting was
+changed afterwards. One crash on tiny inputs was fixed in `src/ideas_words.py` (it cannot change a real run).
+
+**The filler finder is usable.** The true filler had the lowest score of all cuts in 36 of 36 texts, so all
+six rules are "found" (mark: 4 of 6). Scores of the true fillers: -0.01 to 0.31. Lowest score of any real
+sign: 0.33. As the plan says, the line is set half way: **a cut scoring under 0.317 is filler-like.** The gap
+is thin at one point (a re-used sign at 0.31, a real sign in one Italian cipher at 0.33); elsewhere real signs
+score 0.57 or more.
+
+**The reading-order method finds some planted orders and not others.**
+
+| Planted order | Flagged by its own reading | Read on the book? |
+|---|---|---|
+| Down the columns | 3 of 3 texts | Yes |
+| First signs of lines | 3 of 3 | Yes |
+| Last signs of lines | 3 of 3 | Yes |
+| Words right to left | 3 of 3, but the same reading is also flagged in all 3 texts in normal order | Only against the normal reading |
+| Every other line | 2 of 3 (missed in Latin) | No |
+| Bottom to top | 2 of 3 (missed in Latin) | No |
+| First words of lines | 2 of 3 (missed in Latin) | No |
+| Back and forth | 0 of 3 | No |
+
+- The mark (each order found in 3 of 3) is met by four orders and missed by four. The readings that go from
+  one line to the next have only about 900 pairs, and the Latin text's own normal line-to-line tie could not
+  be seen either. So those four readings are listed for the book but not read.
+- The false-flag mark (at most 2 in 72) is missed: "words right to left" was flagged in all 3 texts in normal
+  order. That is a real tie seen from the other side (the first sign of a word and the last sign of the word
+  after it), not noise. So this reading means something only if it is larger than the normal one, which the
+  book's mark already asks. The chance-order texts raised 0 flags in 36.
+- "Down a column, counted from the right" was not planted, so it is listed but not read.
+
+## Follow-up 8. Does the text behave like recipes?
+
+Written 24 December 2026, before any of the new tests was run on the book. Exploratory. No decoding. The
+held-back leaves stay shut. Code: `src/recipes_make.py`, `src/recipes_tests.py`, `src/recipes_run.py`.
+
+**The idea.** The text is a set of recipes or remedies: short closed entries that open and close with set
+words ("Take ...", "... and serve it forth"), follow one order (what to take, what to do, how to serve), and
+repeat set phrases and amounts.
+
+- *For:* the last section is short paragraphs, each marked with a star, about as long as a medieval recipe.
+  Lines and paragraphs behave as units. A recipe text has a strong tie between neighbouring words.
+- *Against:* the book is known to have very few runs of words that come back, and weak word order.
+
+**The recipe text.** The Forme of Cury, English cookery of about 1390, in the printed edition of 1780
+(Project Gutenberg 8102). Both medieval rolls in it are used: the Forme of Cury itself (195 recipes, about
+11,300 words) and the older roll printed after it (91 recipes, about 5,300 words). The editor's preface,
+notes, numbers, contents table, index and other papers are cut away; `src/recipes_make.py` and `SOURCES.md`
+say how. It is one book in one language, so a second kind of list is set beside it wherever the test allows:
+the plant list of 1753, entry by entry.
+
+**How the leaves are used.** The same split as follow-ups 4 to 7 (`data/tie_split.json`). Everything is
+explored on the first half. Then claims and pass marks go into this file under the heading "Follow-up 8
+claims, written before the second half was touched", that is committed, and only then is the second half
+run, once. The comparison texts are split too: the first half of the recipes goes with the first half of the
+leaves, and each other text is read further on for the second half.
+
+**What earlier steps already used, frankly.**
+
+- The book's ten measures were taken on all open leaves in steps 3 to 5, and follow-ups 4 to 6 used both
+  halves for them. So the book's own ten numbers are not fresh in either half. Fresh: where recipes land.
+- That paragraphs open with a few special signs, and that first lines of paragraphs are special, is well
+  known. It is held still here (below), not counted as a finding.
+- That the book has few repeated runs of words is in print (see the end of this part). So the set-phrase test
+  is a repeat on our pages, with a recipe text beside it.
+- Before this was written: the recipe cutter and the tests were tried on the recipes, the other comparison
+  texts and made-up texts. On the book only the layout of the first half was counted (paragraphs and words
+  in each section). No score was taken on the book.
+
+**Part 1. The ten frozen measures.** Unchanged, on the book (Currier A and B apart) and on seven texts: the
+recipes, the plant list and the five books. Sizes are matched: the Currier B pages are cut to 8,000 words,
+so that the recipes can fill the layout in each half without using a recipe twice. Each text is measured:
+
+- poured into the book's own lines (as every comparison text has been so far);
+- in the recipes' own lines: each recipe is its own paragraph, each step its own line (a step ends where the
+  edition has a point; a piece longer than 12 words is cut again before "and"). The other six texts are
+  poured into that same shape, so we can see what the layout does by itself;
+- the plant list also with one entry a line, and the verse also in its own verse lines.
+
+**Part 2. In cipher.** Every one of those texts, in every layout, also (a) in the project's many-signs cipher
+with one code group a letter, (b) with two code groups a letter, (c) shortened in the scribes' way (the
+"medium" rules of follow-up 6, `src/ideas_latin.py`, fixed there; they are Latin rules, most of which English
+scribes also used, and they do nothing to Hebrew) and then put in the cipher. Three keys each. In the
+recipes' own lines the lines are fresh: every line ends where a step ends.
+
+Every text gets the same tries. Nothing is tuned after a score is seen. "Nearer to the book" is worked out as
+in follow-ups 5 and 6: each gap is divided by the spread of that measure over the language texts, ciphers
+and nonsense of follow-up 5 on the same layout; the distance is the root mean square of the ten gaps; a hit
+is a gap of half a spread or less. The bar is the nearest of those older texts.
+
+**Part 3. Structure tests** (`src/recipes_tests.py`, settings fixed there). An entry is a paragraph of the
+book, a recipe, a plant-list entry, or a paragraph of a prose book as its edition prints it. Entries under
+five words are left out everywhere. On the book: Currier A, Currier B, the star section and the plant
+section, each by itself.
+
+1. *Openings.* The chance that two entries open with the same word. The known first signs are held still in
+   two ways. "Sign held": the chance left over once each opening word is swapped for a random word with the
+   same first sign from elsewhere in the text. "Sign off": the first sign is taken off every word first. Also
+   for the first two words.
+2. *Closings.* The same for the last word, with the last sign held or taken off.
+3. *A fixed order.* How much the place in the entry (fifths) tells about which word stands there, with the
+   first and last word of each entry left out and a shuffle inside each entry taken off. Three kinds of
+   "kind of word": the 50 commonest words as themselves; the word's last sign; its first sign. Also with the
+   whole first fifth of each entry left out, because first lines are known to be special.
+4. *Set phrases.* The share of runs of three words seen again within the next 1,500 words, less the same
+   share when the words are shuffled.
+
+Ranges: each number give or take 1.96 standard errors, found by leaving out a tenth of the entries (or an
+eighth of the pages) at a time; for cipher texts the lowest and highest of three keys.
+
+"Repeated amounts" has no test of its own: without reading the text an amount cannot be told from any other
+repeated word. It is covered only as far as set phrases cover it.
+
+**What would count against the idea** (written before running):
+
+- *Measures.* In no layout and no cipher do the recipes land nearer the book than the nearest of the five
+  books treated the same way; or the best recipe text is still farther than the nearest text we already had.
+- *Openings and closings.* With the edge sign held, the book's paragraphs open and close alike no more than
+  the paragraphs of the prose books do, or under a quarter as much as the recipes do. One of the two failing
+  is a point against; both failing is a clear miss.
+- *Order.* The place in the paragraph tells no more about the word than in the prose books, or under a
+  quarter of what it tells in the recipes.
+- *Set phrases.* Runs of three words come back no more than in the prose books, and under a quarter as much
+  as in the recipes. This is expected. It counts fully against plain recipes. It counts against recipes in a
+  cipher only if the recipes in the two-groups cipher still beat the book.
+- *The last section.* The star paragraphs are no higher than the plant section on openings, closings and
+  order (the gap is inside its range). Then nothing here marks the last section out as recipes.
+
+**What would count for it:** the book above every prose book and at least half way to the recipes on
+openings and closings with the sign held, and on order, in both Currier languages, with the star section
+clearly above the plant section.
+
+**Our guess before starting:** it looks like recipes, 7%; some recipe-like structure in the star section but
+no fit overall, 25%; we cannot tell, 23%; clearly not like these recipes, 45%. Most likely single result: the
+book's paragraphs open alike mostly because of the known first signs, close alike a little, keep some order
+by place (first lines), and have almost no set phrases, where recipes have very many.
+
+**Earlier work found (four searches, 24 December 2026; search summaries only, no page opened).**
+
+- The last section is called the "recipes" section because of its starred short paragraphs
+  ([voynich.nu, quire 20](https://voynich.nu/q20/)). Tiltman studied it, and Petersen wrote each paragraph on
+  one line to look for a shared structure.
+- Stolfi compared the starred paragraphs, entry by entry, with a Chinese book of remedies: 328 entries of
+  about 32 words against 357 of about 36
+  ([Note 061](https://www.ic.unicamp.br/~stolfi/voynich/work/Notes/061/Note-061.txt),
+  [Note 077](https://ic.unicamp.br/~stolfi/voynich/Notes/063/077/Note-077.txt)). He also notes that where a
+  paragraph breaks in that section is often unsure
+  ([Note 086](https://ic.unicamp.br/~stolfi/voynich/Notes/086/model-report.html)).
+- A 2026 draft counts four-word runs that come back in three or more paragraphs: none in the book, 54 in a
+  Latin cookery book, 213 in English recipes of the 1300s ([arXiv 2609.20835](https://arxiv.org/pdf/2609.20835)).
+  So the set-phrase result is already reported, with a recipe text.
+- Timm counts only 35 runs of three or more words that come three times or more
+  ([arXiv 1407.6639](https://arxiv.org/pdf/1407.6639)).
+- Paragraphs open with a few tall signs (Tiltman; a 2022 paper measures it by scribe,
+  [CEUR 3313, paper 12 or 13](https://ceur-ws.org/Vol-3313/paper13.pdf)), words in first lines are longer
+  (Timm), and signs drift down a paragraph (Feaster 2022).
+- Not found: openings and closings scored with the first sign held still, or a place-in-paragraph test, set
+  beside a medieval recipe text and a list. Four searches is a small net.
+
+### Follow-up 8 claims, written before the second half was touched
+
+Written 24 December 2026 after exploring on the first half only. The programs are frozen as committed with
+this text. The second half is run once: `python src/recipes_run.py check structure` and `check measures`.
+Cipher keys are new (4, 5, 6). The prose books and the plant list are read further on. The recipes of the
+second half are the rest of the Forme of Cury and the whole older roll, which spells differently and opens
+its recipes with "nym" and "tak" as well as "take". First-half values are in square brackets. "Chance" is
+our guess that the claim holds. "The four parts of the book" are Currier A, Currier B, the star section and
+the plant section. "Clear of zero" means the value less 1.96 standard errors is above zero.
+
+What the first half showed, in short: the book's paragraphs do not open or close with set words at all once
+the known first signs are held still, runs of three words almost never come back, and place in the paragraph
+tells nothing about the word. Recipes do all three very strongly. On the ten measures the recipes are no
+nearer the book than the texts we had. Two things fit: a paragraph is about as long as a recipe, and recipes
+in their own lines have a tie between neighbours that stops at line ends.
+
+**Claim 1. No recipe text is the nearest.** In A and in B, the nearest recipe text (any layout, any cipher;
+middle distance of its three keys) is farther from the book than the nearest text we already had.
+[A: 2.61, two-groups cipher in own lines, against the published sample's 2.38. B: 1.71 against 1.54.]
+*Pass:* both A and B. *Chance:* 65%. The gap in B is thin and the distance is crude.
+
+**Claim 2. Recipes miss on word order, on pairs that come back and on words seen once.** For the recipes plain,
+in the one-group cipher and shortened then in cipher, in both layouts, in A and in B (middle key): word order
+(M2) is at least 0.05 above the book's [0.11 to 0.14 against -0.02]; word pairs that come back (M9) at least
+0.2 above [0.39 to 0.69 against 0.06 and 0.10]; words seen once (M8) at least 0.10 below [0.51 to 0.53
+against 0.72 and 0.69]. *Pass:* all three, in every one of those 12 texts. *Chance:* 70%.
+
+**Claim 3. What recipes do get: the tie, and its stop when each step is a line.** Plain recipes in their own
+lines have a tie (M3) at least as large as the book's and a share left at line ends (M4) under 0.25
+[0.43 and -0.03 in A; 0.43 and 0.04 in B]. The same recipes poured into the book's lines leave a share over
+0.5 [1.08; 0.74]. In the one-group cipher in own lines the tie is at least half the book's and the share
+left is under 0.25 [0.20 and -0.04; 0.19 and 0.00]. *Pass:* all, in A and B. *Chance:* 75%.
+
+**Claim 4. No set openings.** In each of the four parts of the book: the chance that two paragraphs open with
+the same word is under 0.01 [0.001 to 0.002]; and with the first sign held it is not clear of zero and under
+0.01 [-0.015 to -0.001]. For the recipes the chance is 0.2 or more and, sign held, 0.1 or more [0.92; 0.71].
+At least four of the six other texts (five books and the plant list) have a higher chance than every part of
+the book [all six: 0.012 to 0.163]. *Pass:* all. *Chance:* 75%.
+
+**Claim 5. No set closings.** In each of the four parts, the chance that two paragraphs close with the same
+word, last sign held, is not clear of zero and under 0.02 [-0.002 to 0.005]. For the recipes it is 0.05 or
+more [0.23]. *Pass:* all. *Chance:* 80%.
+
+**Claim 6. No fixed order of words by place; a small drift of first signs.**
+(a) In each of the four parts, "order" for the 50 commonest words is under 0.02 and under a quarter of the
+    recipes' [0.004 to 0.007 against 0.104].
+(b) The first-sign order is clear of zero in at least three of the four parts [all four: 0.010 to 0.020]. This
+    is the known habit of first lines, not a finding.
+(c) With the first fifth of each paragraph left out, the first-sign order is under half of the recipes' in
+    each part [0.003 to 0.010 against 0.028].
+*Pass:* all three. *Chance:* 65%.
+
+**Claim 7. No set phrases, and what a cipher could hide.** In each of the four parts, runs of three words come
+back less than 0.01 more often than in a shuffle [0.001 to 0.002]. Plain recipes: 0.1 or more [0.205]. Recipes
+in the two-groups cipher: under 0.01 too [0.001], so this test cannot speak against recipes in such a cipher.
+But the openings still can: in the two-groups cipher the recipes' chance of a shared opening word is 0.02 or
+more for each key, and above every part of the book [0.054 to 0.063 against 0.002]. *Pass:* all. *Chance:* 75%.
+
+**Claim 8. The star section is no more recipe-like than the plant section.** Five numbers: openings with the
+sign held, closings with the sign held, order for the commonest words, order for first signs, runs of three.
+For at least four of the five the star section less the plant section is inside 1.96 joint standard errors
+of zero, and for none is the star section higher by more than a quarter of the recipes' value.
+[All five inside: -0.009, -0.004, +0.002, -0.007, 0.000.] *Pass:* both parts. *Chance:* 75%.
+
+**Our reading if the claims hold:** the book does not behave like these recipes or like the plant list. Its
+entries have the size of recipes and nothing else of them that we can measure. A cipher that gives a word
+many spellings would hide set phrases, but would have to hide the opening word too, and two spellings a
+letter do not manage that.
+
+**What was tried while exploring** (all in `TRIED.csv`): the cutter was changed twice before any score: two
+headings in small letters in the older roll were at first read as recipe text, and "an" was at first taken
+as "and" when cutting long steps. The structure tests were run on shuffled recipes 30 times to see that they
+give zero; openings come out 0.003 high, which is far below anything claimed. Nothing was changed after a
+score on the book was seen. Known weak points, left as they are: the Finnish verse has only 27 long entries
+in each half; the prose books' paragraphs are the printed edition's, headings and all; the "order" test
+mixes place in the paragraph with place in the line for the book.
+
+### Follow-up 6 claims, written before the second half was touched
+
+Written 24 December 2026 after exploring on the first half only. The programs are frozen as committed with
+this text. The second half is run once: `python src/ideas_run.py check latin`, then `words`, `pages`,
+`fillers`, `strokes`, `order`, and `python src/ideas_firstsigns.py check`. Made-up texts get new seeds (4, 5,
+6) and read each book further on. First-half values are in square brackets, Currier A first, then B.
+"Chance" is our guess that the claim holds.
+
+**What changed while exploring, frankly** (all in `TRIED.csv`):
+
+- One maker (free a2) ran for ever: it asked for more two-sign groups than exist. It now draws another length
+  when one is full. No score had been seen.
+- The q cut was skipped in Currier A because q is rare there. Named cuts are now always made.
+- The stroke test first took a textbook small-sample term off each tie. With many rare signs that took off
+  too much and gave "shares kept" above 1, which cannot be. It now takes off the mean of re-dealt copies.
+- The reading-order deals could pair a line with itself, which made every line-to-line test too hard to pass.
+  That was seen because two readings came out far *below* their deals. Fixed, and the planted-order check was
+  run again: the same four orders found, the same four not, so the table above stands.
+- After that fix one reading was flagged (first signs of lines). A closer look at it was added
+  (`src/ideas_firstsigns.py`). It is exploring, on the first half only.
+
+**Claim 1. Shortened Latin does not get easier letters, special word ends or the tie.** For the 1484 travel
+book, in the A and B layouts, middle of three seeds:
+(a) with no cipher, every strength has letters harder to guess than plain Latin [plain 3.33; 3.38 to 3.47];
+(b) "ends" for the heavy strength with no cipher is 0.13 to 0.25, under half way to the book [0.18, 0.19;
+    plain 0.10; the book 0.50, 0.53];
+(c) the tie is under half the book's in all 12 kinds [largest 0.058 against the book's 0.127; 0.038 against 0.260];
+(d) no kind is nearer the book than the nearest comparison text [best 2.65 against 2.38; 1.64 against 1.51].
+*Pass:* all four in A and B. *Chance:* 70%. (c) is tight in A.
+
+**Claim 2. A word-for-symbol text does not come nearer either.** For the travel book, A and B layouts:
+(a) both free-choice makers have letters at 3.5 or more [3.85 to 4.04];
+(b) parts b2 has letters within 0.5 of the book's [2.42 against 2.17; 2.43 against 2.00], and both parts
+    makers have more near copies than the book [0.13 to 0.16 and 0.11 to 0.13, against 0.072 and 0.063];
+(c) both parts makers have a tie under 0.02 [0.007 to 0.009];
+(d) no maker is nearer the book than the nearest comparison text [best 2.72 against 2.38; 1.67 against 1.51].
+*Pass:* all four. *Chance:* 80%.
+
+**Claim 3. Look-alike words share pages, but mostly when they are close together.** In A and in B:
+(a) at 1 or 2 lines apart the quotient is above 1 with its range clear of 1 [1.30 (1.17 to 1.43); 1.21
+    (1.11 to 1.32)];
+(b) at 6 or more lines apart the excess is under half of that [1.06, a fifth; 1.09, two fifths];
+(c) on the other side of the leaf the range includes 1 [1.03 (0.94 to 1.12); 1.00 (0.93 to 1.07)].
+So the mark for "fits class signs" is not met. Also (d): the published copy-and-change sample again has a
+lower quotient at 6 or more lines than at 1 or 2, with its range there clear of 1 [1.59, then 1.25 (1.12 to
+1.38)]. *Pass:* all four. *Chance:* 60%. B is close to the half-way line.
+To be frank about the check on made-up texts: our class-sign texts were flat, as they should be [1.25 near,
+1.14 far], but their far range did not clear 1 [0.98 to 1.30]. By our own rule the test is too weak to rule
+class signs out. It can say the book's pattern has the shape that copying gives.
+
+**Claim 4. Repeats of e and i behave like fillers; q, a first o and a last y do not.** The line is 0.317. In A
+and in B:
+(a) q, a first o and a last y score above the line [0.50, 0.46; 0.49, 0.56; 0.70, 0.83];
+(b) repeated e and repeated i score under it [0.20, 0.26; 0.19, 0.11];
+(c) in the published copy-and-change sample, which has no message, repeated e and repeated i also score
+    under it [0.09 to 0.12];
+(d) plain Latin and its many-signs cipher have no cut under the line [lowest 0.57].
+*Pass:* all four. *Chance:* 65%. Repeated e in B is near the line.
+*Our reading if it holds:* a low score does not show a filler. It shows that the book's words, like the
+copying sample's, come in pairs that differ only by a repeat. A language or a simple cipher of one does not
+do that.
+
+**Claim 5. Nothing moves towards a language when a named sign is cut.** No named cut meets the mark (nearest
+language text closer by 0.3 spreads or more, and by more than for every other sign in that place) in both A
+and B [a first o and a last y meet it in B only; they move just as far towards the ciphers and the
+nonsense]. And cutting q lowers the tie in B by 15% to 40% [0.256 to 0.193, a quarter] while the letters
+stay within 0.03 [2.00 to 1.99]. *Pass:* both. *Chance:* 80%.
+
+**Claim 6. The join between words is not better described as stroke meeting stroke.** In A and in B:
+(a) no map keeps more of the tie than 99 in 100 chance groupings [nearest: stroke families, beaten by 28 and
+    25 in 1,000];
+(b) the share kept is highest for stroke families, then shape parts, then curve or line [0.92, 0.57, 0.32;
+    0.94, 0.64, 0.45];
+(c) per stroke the book's letters are at 1.5 to 2.0 for every map, and plain Latin split into strokes is
+    within 0.25 of 2.1 [book 1.65 to 1.93 and 1.56 to 1.76; Latin 2.10 and 2.08].
+*Pass:* all three. *Chance:* 70%.
+Reported, no mark: the match between inside-word and across-space pairs, signs against strokes [signs 0.61
+and 0.53; shape parts 0.80 and 0.62; stroke families 0.62 and 0.66; curve or line 0.41 and 0.48].
+
+**Claim 7. One reading shows order: the first signs of the lines, read down. It looks like a habit.**
+(a) It comes back in A and in B at a chance of 0.004 or less, with a tie above the deals larger than the
+    normal line-to-line reading's [0.131 bits, 6.2 spreads; 0.094 bits, 5.8 spreads; both 1 in 5,000].
+(b) In A and in B a line starts with the same sign as the line above less often than after dealing [7.9%
+    against 13.8%; 12.1% against 15.3%]; there is no tie two lines apart (under 2.5 spreads) [-0.3; 0.1];
+    and the first words of neighbouring lines are not near copies more often than after dealing (within 2.5
+    spreads) [0.0; 0.3].
+(c) No other counted reading reaches a chance of 0.004 in A or B [lowest: words right to left, 0.022 and 0.050].
+(d) "Words right to left" stands above its deals by under a tenth of what the normal reading does [0.009
+    against 0.127; 0.003 against 0.258]. In Latin, Italian and German in normal order it is 0.4 to 1.1 times.
+*Pass:* (a) alone decides whether the reading "held"; all four for the claim. *Chance:* (a) 65%; all four 45%.
+*Our reading if it holds:* the scribe avoided starting a line with the sign that starts the line above. That
+is a tie about a fifth as strong as a real text spelt down the margin gave in the planted check (0.45 to
+0.74 bits). It reaches one line only. We cannot rule out a hidden text spelt with a many-signs cipher, and
+say so.

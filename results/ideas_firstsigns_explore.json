@@ -1,0 +1,412 @@
+{
+ "A": {
+  "first signs, 1 apart, deal holds paragraph": {
+   "pairs": 453,
+   "tie above deals": 0.1317119486040014,
+   "tie in spreads": 6.057327747307895,
+   "tie chance": 0.0001999600079984003,
+   "same sign, seen": 0.07947019867549669,
+   "same sign, dealt": 0.138437527593819,
+   "same in spreads": -4.212663969293648,
+   "tie without same-sign pairs, above deals": 0.0383460353401856,
+   "without same, in spreads": 1.720034629746669,
+   "without same, chance": 0.05058988202359528
+  },
+  "first signs, 1 apart, deal holds paragraph and place": {
+   "pairs": 453,
+   "tie above deals": 0.08076097575611518,
+   "tie in spreads": 4.05109897294267,
+   "tie chance": 0.0001999600079984003,
+   "same sign, seen": 0.07947019867549669,
+   "same sign, dealt": 0.10210993377483445,
+   "same in spreads": -2.3740299174383366,
+   "tie without same-sign pairs, above deals": 0.03394223632977461,
+   "without same, in spreads": 1.9130014739424592,
+   "without same, chance": 0.03459308138372325
+  },
+  "first signs, 2 apart, deal holds paragraph": {
+   "pairs": 365,
+   "tie above deals": -0.007765796035832995,
+   "tie in spreads": -0.3337675323010184,
+   "tie chance": 0.6083916083916084,
+   "same sign, seen": 0.1863013698630137,
+   "same sign, dealt": 0.1425671232876712,
+   "same in spreads": 2.5905077012229643,
+   "tie without same-sign pairs, above deals": -0.01738679242951846,
+   "without same, in spreads": -0.6874390358268867,
+   "without same, chance": 0.7452547452547452
+  },
+  "first signs, 3 apart, deal holds paragraph": {
+   "pairs": 287,
+   "tie above deals": 0.030387098516412026,
+   "tie in spreads": 1.0316821070655249,
+   "tie chance": 0.15484515484515485,
+   "same sign, seen": 0.16376306620209058,
+   "same sign, dealt": 0.1503275261324042,
+   "same in spreads": 0.7022611897033855,
+   "tie without same-sign pairs, above deals": 0.04302538182455895,
+   "without same, in spreads": 1.3037461274573383,
+   "without same, chance": 0.1028971028971029
+  },
+  "last signs, 1 apart, deal holds paragraph": {
+   "pairs": 453,
+   "tie above deals": -0.02005212213198876,
+   "tie in spreads": -0.930368532977121,
+   "tie chance": 0.8264347130573885,
+   "same sign, seen": 0.2141280353200883,
+   "same sign, dealt": 0.23309094922737308,
+   "same in spreads": -1.3329909598446996,
+   "tie without same-sign pairs, above deals": 0.002075540514852481,
+   "without same, in spreads": 0.08350002127230143,
+   "without same, chance": 0.4537092581483703
+  },
+  "last signs, 1 apart, deal holds paragraph and place": {
+   "pairs": 453,
+   "tie above deals": 0.0036504599602937005,
+   "tie in spreads": 0.2584002821848191,
+   "tie chance": 0.3835232953409318,
+   "same sign, seen": 0.2141280353200883,
+   "same sign, dealt": 0.21999116997792495,
+   "same in spreads": -0.5700980246704919,
+   "tie without same-sign pairs, above deals": 0.010468675658132365,
+   "without same, in spreads": 0.5913717522883806,
+   "without same, chance": 0.2679464107178564
+  },
+  "last signs, 2 apart, deal holds paragraph": {
+   "pairs": 365,
+   "tie above deals": -0.004369925014510556,
+   "tie in spreads": -0.17574190644016544,
+   "tie chance": 0.5464535464535465,
+   "same sign, seen": 0.2465753424657534,
+   "same sign, dealt": 0.23512054794520548,
+   "same in spreads": 0.6880942293514538,
+   "tie without same-sign pairs, above deals": -0.01679667704968657,
+   "without same, in spreads": -0.6214558449565747,
+   "without same, chance": 0.7072927072927073
+  },
+  "last signs, 3 apart, deal holds paragraph": {
+   "pairs": 287,
+   "tie above deals": 0.029641798522750118,
+   "tie in spreads": 1.0609601179278985,
+   "tie chance": 0.14885114885114886,
+   "same sign, seen": 0.24041811846689895,
+   "same sign, dealt": 0.2365644599303136,
+   "same in spreads": 0.1895137325625125,
+   "tie without same-sign pairs, above deals": 0.030673552121794567,
+   "without same, in spreads": 0.9777603784941292,
+   "without same, chance": 0.17182817182817184
+  },
+  "first words of neighbouring lines": {
+   "pairs": 453,
+   "same word": {
+    "seen": 0.002207505518763797,
+    "dealt": 0.0018874172185430465,
+    "in spreads": 0.1653529288492761,
+    "chance": 0.5912043978010995
+   },
+   "one change apart": {
+    "seen": 0.03532008830022075,
+    "dealt": 0.035524282560706395,
+    "in spreads": -0.031301229826500236,
+    "chance": 0.5692153923038481
+   },
+   "same but for the first sign": {
+    "seen": 0.006622516556291391,
+    "dealt": 0.007590507726269315,
+    "in spreads": -0.30542716487853855,
+    "chance": 0.7161419290354822
+   },
+   "pairs of first signs that stand out": [
+    {
+     "line above starts": "o",
+     "line starts": "o",
+     "seen": 3,
+     "dealt": 15.0,
+     "pull": -2.9929618160732807
+    },
+    {
+     "line above starts": "q",
+     "line starts": "q",
+     "seen": 1,
+     "dealt": 9.1,
+     "pull": -2.5457156143004114
+    },
+    {
+     "line above starts": "o",
+     "line starts": "q",
+     "seen": 33,
+     "dealt": 21.3,
+     "pull": 2.4797516994538222
+    },
+    {
+     "line above starts": "y",
+     "line starts": "o",
+     "seen": 30,
+     "dealt": 19.7,
+     "pull": 2.275413848259392
+    },
+    {
+     "line above starts": "t",
+     "line starts": "o",
+     "seen": 11,
+     "dealt": 5.7,
+     "pull": 2.051614750762063
+    },
+    {
+     "line above starts": "y",
+     "line starts": "q",
+     "seen": 5,
+     "dealt": 11.4,
+     "pull": -1.8208472028383822
+    },
+    {
+     "line above starts": "y",
+     "line starts": "s",
+     "seen": 2,
+     "dealt": 6.1,
+     "pull": -1.5445678925594843
+    },
+    {
+     "line above starts": "y",
+     "line starts": "d",
+     "seen": 22,
+     "dealt": 15.9,
+     "pull": 1.4871414446515325
+    },
+    {
+     "line above starts": "q",
+     "line starts": "y",
+     "seen": 17,
+     "dealt": 12.4,
+     "pull": 1.249748691347813
+    },
+    {
+     "line above starts": "s",
+     "line starts": "o",
+     "seen": 3,
+     "dealt": 6.4,
+     "pull": -1.2497232749978338
+    },
+    {
+     "line above starts": "d",
+     "line starts": "sh",
+     "seen": 7,
+     "dealt": 4.3,
+     "pull": 1.1630131011669047
+    },
+    {
+     "line above starts": "s",
+     "line starts": "q",
+     "seen": 11,
+     "dealt": 8.0,
+     "pull": 1.0161788972742476
+    }
+   ]
+  }
+ },
+ "B": {
+  "first signs, 1 apart, deal holds paragraph": {
+   "pairs": 634,
+   "tie above deals": 0.09400651285442296,
+   "tie in spreads": 6.0734654856426475,
+   "tie chance": 0.0001999600079984003,
+   "same sign, seen": 0.12145110410094637,
+   "same sign, dealt": 0.15344637223974764,
+   "same in spreads": -2.788565114882834,
+   "tie without same-sign pairs, above deals": 0.0928557445949354,
+   "without same, in spreads": 5.228033065164702,
+   "without same, chance": 0.0001999600079984003
+  },
+  "first signs, 1 apart, deal holds paragraph and place": {
+   "pairs": 634,
+   "tie above deals": 0.0522018346272306,
+   "tie in spreads": 3.8012622456696286,
+   "tie chance": 0.0003999200159968006,
+   "same sign, seen": 0.12145110410094637,
+   "same sign, dealt": 0.13556876971608833,
+   "same in spreads": -1.9967401355523366,
+   "tie without same-sign pairs, above deals": 0.051776791462676275,
+   "without same, in spreads": 3.4439981680438034,
+   "without same, chance": 0.0005998800239952009
+  },
+  "first signs, 2 apart, deal holds paragraph": {
+   "pairs": 469,
+   "tie above deals": 0.0024503353991443266,
+   "tie in spreads": 0.11386017530278131,
+   "tie chance": 0.44955044955044954,
+   "same sign, seen": 0.18550106609808104,
+   "same sign, dealt": 0.16739019189765458,
+   "same in spreads": 1.33920860210647,
+   "tie without same-sign pairs, above deals": -0.002128558428211025,
+   "without same, in spreads": -0.08754683921494917,
+   "without same, chance": 0.5294705294705294
+  },
+  "first signs, 3 apart, deal holds paragraph": {
+   "pairs": 343,
+   "tie above deals": -0.001572670409481114,
+   "tie in spreads": -0.06299919301005487,
+   "tie chance": 0.5094905094905094,
+   "same sign, seen": 0.14868804664723032,
+   "same sign, dealt": 0.1572128279883382,
+   "same in spreads": -0.4935963298730493,
+   "tie without same-sign pairs, above deals": -0.009918304005430922,
+   "without same, in spreads": -0.35366545333405974,
+   "without same, chance": 0.6303696303696303
+  },
+  "last signs, 1 apart, deal holds paragraph": {
+   "pairs": 634,
+   "tie above deals": 0.008433180216674802,
+   "tie in spreads": 0.5635603787556323,
+   "tie chance": 0.27894421115776846,
+   "same sign, seen": 0.2697160883280757,
+   "same sign, dealt": 0.25856246056782334,
+   "same in spreads": 0.9799908771922539,
+   "tie without same-sign pairs, above deals": 0.013264666790394508,
+   "without same, in spreads": 0.7167120364310732,
+   "without same, chance": 0.23175364927014597
+  },
+  "last signs, 1 apart, deal holds paragraph and place": {
+   "pairs": 634,
+   "tie above deals": -0.003318267498629457,
+   "tie in spreads": -0.2941594581663314,
+   "tie chance": 0.6062787442511498,
+   "same sign, seen": 0.2697160883280757,
+   "same sign, dealt": 0.2699694006309149,
+   "same in spreads": -0.036761442559518305,
+   "tie without same-sign pairs, above deals": 0.004474699193597831,
+   "without same, in spreads": 0.31203435857227524,
+   "without same, chance": 0.3685262947410518
+  },
+  "last signs, 2 apart, deal holds paragraph": {
+   "pairs": 469,
+   "tie above deals": 0.023709478064577127,
+   "tie in spreads": 1.3586787604974198,
+   "tie chance": 0.09090909090909091,
+   "same sign, seen": 0.26652452025586354,
+   "same sign, dealt": 0.2574029850746269,
+   "same in spreads": 0.658616084051981,
+   "tie without same-sign pairs, above deals": 0.03011274858824109,
+   "without same, in spreads": 1.3836490947602815,
+   "without same, chance": 0.0939060939060939
+  },
+  "last signs, 3 apart, deal holds paragraph": {
+   "pairs": 343,
+   "tie above deals": -0.03562265984596871,
+   "tie in spreads": -1.614400272387455,
+   "tie chance": 0.9560439560439561,
+   "same sign, seen": 0.2594752186588921,
+   "same sign, dealt": 0.2567201166180758,
+   "same in spreads": 0.16577423121734633,
+   "tie without same-sign pairs, above deals": -0.04764588549787463,
+   "without same, in spreads": -1.7373921873267753,
+   "without same, chance": 0.9630369630369631
+  },
+  "first words of neighbouring lines": {
+   "pairs": 634,
+   "same word": {
+    "seen": 0.011041009463722398,
+    "dealt": 0.012941640378548896,
+    "in spreads": -0.511725725852856,
+    "chance": 0.7616191904047976
+   },
+   "one change apart": {
+    "seen": 0.0473186119873817,
+    "dealt": 0.0458730283911672,
+    "in spreads": 0.25781097907981354,
+    "chance": 0.4362818590704648
+   },
+   "same but for the first sign": {
+    "seen": 0.026813880126182965,
+    "dealt": 0.022633280757097793,
+    "in spreads": 1.0984458781446804,
+    "chance": 0.18240879560219891
+   },
+   "pairs of first signs that stand out": [
+    {
+     "line above starts": "d",
+     "line starts": "q",
+     "seen": 37,
+     "dealt": 22.7,
+     "pull": 2.946623897257719
+    },
+    {
+     "line above starts": "q",
+     "line starts": "sh",
+     "seen": 12,
+     "dealt": 5.7,
+     "pull": 2.46013346949059
+    },
+    {
+     "line above starts": "q",
+     "line starts": "q",
+     "seen": 8,
+     "dealt": 18.5,
+     "pull": -2.3730625878305434
+    },
+    {
+     "line above starts": "y",
+     "line starts": "d",
+     "seen": 23,
+     "dealt": 16.1,
+     "pull": 1.6559710285028575
+    },
+    {
+     "line above starts": "q",
+     "line starts": "ch",
+     "seen": 7,
+     "dealt": 3.5,
+     "pull": 1.6541750658703502
+    },
+    {
+     "line above starts": "d",
+     "line starts": "d",
+     "seen": 15,
+     "dealt": 21.7,
+     "pull": -1.407231771814461
+    },
+    {
+     "line above starts": "q",
+     "line starts": "o",
+     "seen": 13,
+     "dealt": 9.5,
+     "pull": 1.086249464651737
+    },
+    {
+     "line above starts": "d",
+     "line starts": "y",
+     "seen": 16,
+     "dealt": 20.5,
+     "pull": -0.9717499035554941
+    },
+    {
+     "line above starts": "y",
+     "line starts": "q",
+     "seen": 11,
+     "dealt": 14.8,
+     "pull": -0.9631799092914577
+    },
+    {
+     "line above starts": "y",
+     "line starts": "s",
+     "seen": 10,
+     "dealt": 13.7,
+     "pull": -0.962754302778034
+    },
+    {
+     "line above starts": "o",
+     "line starts": "d",
+     "seen": 5,
+     "dealt": 7.9,
+     "pull": -0.9602722670275996
+    },
+    {
+     "line above starts": "o",
+     "line starts": "t",
+     "seen": 9,
+     "dealt": 6.4,
+     "pull": 0.9398308906389522
+    }
+   ]
+  }
+ }
+}

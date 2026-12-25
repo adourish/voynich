@@ -1,0 +1,7969 @@
+[
+ {
+  "name": "book, Currier A",
+  "kind": "book",
+  "treatment": "plain",
+  "open 1: seen": [
+   0.0014035087719298245,
+   0.0008413163225685941
+  ],
+  "open 1: above sign held": [
+   -0.0008153368013970781,
+   0.001285333943700919
+  ],
+  "open 1: above sign held, line": [
+   -0.00234124527003784,
+   0.00391949364381948
+  ],
+  "open 1: above sign off": [
+   -0.011329102159592883,
+   0.001146510515941716
+  ],
+  "open 2: seen": [
+   0.0,
+   0.0
+  ],
+  "open 2: above sign held": [
+   -4.698888047382527e-05,
+   4.392600454389309e-05
+  ],
+  "open 2: above sign held, line": [
+   -1.5402861851732052e-06,
+   2.8115311919690818e-06
+  ],
+  "close 1: seen": [
+   0.021052631578947368,
+   0.011079913378115196
+  ],
+  "close 1: above sign held": [
+   0.011224254897185896,
+   0.009306478669214054
+  ],
+  "close 1: above sign held, line": [
+   0.010812779744823099,
+   0.010065943137118755
+  ],
+  "close 1: above sign off": [
+   0.010589143909259713,
+   0.010637757245584278
+  ],
+  "close 2: seen": [
+   0.0003508771929824561,
+   0.0005213141353915681
+  ],
+  "close 2: above sign held": [
+   0.00023312328730908224,
+   0.0005056230243295202
+  ],
+  "close 2: above sign held, line": [
+   0.00018638906900263343,
+   0.0005676312003805364
+  ],
+  "order: word": [
+   0.020088081774261912,
+   0.008949403008263261
+  ],
+  "order, first fifth left out: word": [
+   0.015678067179701605,
+   0.014336399733378174
+  ],
+  "order: last": [
+   0.005810405862275464,
+   0.006179300570324464
+  ],
+  "order, first fifth left out: last": [
+   0.002325421694000268,
+   0.006715765768650994
+  ],
+  "order: first": [
+   0.018777125470490093,
+   0.005225232977236999
+  ],
+  "order, first fifth left out: first": [
+   0.0007845872690171174,
+   0.005229043725587345
+  ],
+  "runs of 2 come back": [
+   0.031384790011350736,
+   0.010479790431420473
+  ],
+  "runs of 3 come back": [
+   0.001048951048951049,
+   0.0016979371880024587
+  ],
+  "entries": 76,
+  "words": 3308,
+  "middle entry, words": 39.0,
+  "lines an entry": 6.131578947368421,
+  "open 1: share of the top 3": 0.07894736842105263,
+  "open 1: any word": 0.005246781641952496,
+  "open 1: sign held": 0.0022188455733269026,
+  "close 1: share of the top 3": 0.19736842105263158,
+  "close 1: any word": 0.004933449473081013,
+  "close 1: sign held": 0.009828376681761472,
+  "runs of 3 come back, seen": 0.0011655011655011655
+ },
+ {
+  "name": "book, Currier B",
+  "kind": "book",
+  "treatment": "plain",
+  "open 1: seen": [
+   0.0018780772549616771,
+   0.0007437350408434654
+  ],
+  "open 1: above sign held": [
+   -0.020519764295537663,
+   0.009844967847461495
+  ],
+  "open 1: above sign held, line": [
+   -0.08786660850408488,
+   0.02529694401826311
+  ],
+  "open 1: above sign off": [
+   -0.007001843423616926,
+   0.0023995546799819444
+  ],
+  "open 2: seen": [
+   0.0,
+   0.0
+  ],
+  "open 2: above sign held": [
+   -0.0002687211181567537,
+   0.00025813187637600723
+  ],
+  "open 2: above sign held, line": [
+   -3.977798049270908e-05,
+   5.8919027030764565e-05
+  ],
+  "close 1: seen": [
+   0.002740977615349475,
+   0.0006101263473228239
+  ],
+  "close 1: above sign held": [
+   -0.0026905000262924727,
+   0.0009596731484461618
+  ],
+  "close 1: above sign held, line": [
+   -0.0015435450167346166,
+   0.0009547952390372523
+  ],
+  "close 1: above sign off": [
+   -0.00398591577774903,
+   0.0009089755521063082
+  ],
+  "close 2: seen": [
+   0.0,
+   0.0
+  ],
+  "close 2: above sign held": [
+   -7.038261154945531e-05,
+   2.1403930537422868e-05
+  ],
+  "close 2: above sign held, line": [
+   -7.76884448101719e-05,
+   3.8224166195527974e-05
+  ],
+  "order: word": [
+   0.01111832627174211,
+   0.0026018350815045625
+  ],
+  "order, first fifth left out: word": [
+   0.005865082152676121,
+   0.0025405625393745274
+  ],
+  "order: last": [
+   0.004083884385892489,
+   0.0026849355110181374
+  ],
+  "order, first fifth left out: last": [
+   -0.00012279353591838037,
+   0.0015087456920352986
+  ],
+  "order: first": [
+   0.009211289712979126,
+   0.0034624145456280133
+  ],
+  "order, first fifth left out: first": [
+   0.004606073897755501,
+   0.002777544502395087
+  ],
+  "runs of 2 come back": [
+   0.04979720005233546,
+   0.010020390410887585
+  ],
+  "runs of 3 come back": [
+   0.002737713675213675,
+   0.0010918950288675135
+  ],
+  "entries": 199,
+  "words": 9298,
+  "middle entry, words": 36.0,
+  "lines an entry": 4.974874371859296,
+  "open 1: share of the top 3": 0.06030150753768844,
+  "open 1: any word": 0.004707746794734968,
+  "open 1: sign held": 0.02239784155049934,
+  "close 1: share of the top 3": 0.06532663316582915,
+  "close 1: any word": 0.004589147138492774,
+  "close 1: sign held": 0.005431477641641948,
+  "runs of 3 come back, seen": 0.0028044871794871795
+ },
+ {
+  "name": "book, star section",
+  "kind": "book",
+  "treatment": "plain",
+  "open 1: seen": [
+   0.0027578055747069833,
+   0.0012692259577662725
+  ],
+  "open 1: above sign held": [
+   -0.006106760934075705,
+   0.003638713436278084
+  ],
+  "open 1: above sign held, line": [
+   0.0018402341756741335,
+   0.0015421966257505124
+  ],
+  "open 1: above sign off": [
+   -0.0030231569402168,
+   0.00200850247553527
+  ],
+  "open 2: seen": [
+   0.0,
+   0.0
+  ],
+  "open 2: above sign held": [
+   -0.00041373334218330746,
+   0.0006054955043623548
+  ],
+  "open 2: above sign held, line": [
+   -1.1983308939726824e-06,
+   1.5911232943785413e-06
+  ],
+  "close 1: seen": [
+   0.002560819462227913,
+   0.0008831884337938827
+  ],
+  "close 1: above sign held": [
+   -0.0017544759291052226,
+   0.0008977758472575287
+  ],
+  "close 1: above sign held, line": [
+   3.002268293508933e-05,
+   0.000867094932778727
+  ],
+  "close 1: above sign off": [
+   -0.0030985430228661227,
+   0.0010408581200103708
+  ],
+  "close 2: seen": [
+   0.0,
+   0.0
+  ],
+  "close 2: above sign held": [
+   -3.768724446950354e-05,
+   8.625825150941417e-06
+  ],
+  "close 2: above sign held, line": [
+   -4.422137218917903e-06,
+   7.791173292180385e-06
+  ],
+  "order: word": [
+   0.01560348156588827,
+   0.007797422864349899
+  ],
+  "order, first fifth left out: word": [
+   0.004296727213381715,
+   0.00671799147457755
+  ],
+  "order: last": [
+   0.01051113238496999,
+   0.004039930250460066
+  ],
+  "order, first fifth left out: last": [
+   0.0005472840474532066,
+   0.0029310745967972758
+  ],
+  "order: first": [
+   0.022539244234002637,
+   0.0044419442153581755
+  ],
+  "order, first fifth left out: first": [
+   0.013568420790932265,
+   0.002687444526970833
+  ],
+  "runs of 2 come back": [
+   0.0248814416693013,
+   0.00692510663316782
+  ],
+  "runs of 3 come back": [
+   0.001272845953002611,
+   0.0006386963747601672
+  ],
+  "entries": 143,
+  "words": 4762,
+  "middle entry, words": 31.0,
+  "lines an entry": 3.3496503496503496,
+  "open 1: share of the top 3": 0.07692307692307693,
+  "open 1: any word": 0.0036021588199681,
+  "open 1: sign held": 0.008864566508782689,
+  "close 1: share of the top 3": 0.07692307692307693,
+  "close 1: any word": 0.003453545624860353,
+  "close 1: sign held": 0.004315295391333135,
+  "runs of 3 come back, seen": 0.0013054830287206266
+ },
+ {
+  "name": "book, plant section",
+  "kind": "book",
+  "treatment": "plain",
+  "open 1: seen": [
+   0.00149812734082397,
+   0.0008281733249999221
+  ],
+  "open 1: above sign held": [
+   -0.0020320161134634784,
+   0.0018458123713599333
+  ],
+  "open 1: above sign held, line": [
+   -0.02240080764330515,
+   0.03526935308764451
+  ],
+  "open 1: above sign off": [
+   -0.00844738004821002,
+   0.001887457344520003
+  ],
+  "open 2: seen": [
+   0.0,
+   0.0
+  ],
+  "open 2: above sign held": [
+   -2.7330982265314318e-05,
+   3.1154512036218486e-05
+  ],
+  "open 2: above sign held, line": [
+   -1.2471922584282135e-06,
+   2.5813522942604308e-06
+  ],
+  "close 1: seen": [
+   0.014731585518102372,
+   0.006679514369211643
+  ],
+  "close 1: above sign held": [
+   0.006511026729324302,
+   0.006983261221894174
+  ],
+  "close 1: above sign held, line": [
+   0.0059993927984962996,
+   0.007218032956813102
+  ],
+  "close 1: above sign off": [
+   0.006589863598699642,
+   0.0063303367287515
+  ],
+  "close 2: seen": [
+   0.00024968789013732833,
+   0.00037037037037037035
+  ],
+  "close 2: above sign held": [
+   0.00013483036421184925,
+   0.00034768619751635103
+  ],
+  "close 2: above sign held, line": [
+   -1.994230039321633e-05,
+   0.00041315357584101065
+  ],
+  "order: word": [
+   0.016340392906260742,
+   0.006035797439251767
+  ],
+  "order, first fifth left out: word": [
+   0.013619506362979032,
+   0.009015344152489021
+  ],
+  "order: last": [
+   0.006155900417469537,
+   0.00618124605191742
+  ],
+  "order, first fifth left out: last": [
+   0.0025407354197633583,
+   0.005526692784452939
+  ],
+  "order: first": [
+   0.010143500813012647,
+   0.005813939340898623
+  ],
+  "order, first fifth left out: first": [
+   -0.002041679992477761,
+   0.005442242543002378
+  ],
+  "runs of 2 come back": [
+   0.022714790113770103,
+   0.005069645391423366
+  ],
+  "runs of 3 come back": [
+   0.0008035355564483728,
+   0.000938867925234487
+  ],
+  "entries": 90,
+  "words": 4108,
+  "middle entry, words": 42.5,
+  "lines an entry": 6.111111111111111,
+  "open 1: share of the top 3": 0.06666666666666667,
+  "open 1: any word": 0.0043344903126371955,
+  "open 1: sign held": 0.0035301434542874487,
+  "close 1: share of the top 3": 0.16666666666666666,
+  "close 1: any word": 0.004090133111478804,
+  "close 1: sign held": 0.00822055878877807,
+  "runs of 3 come back, seen": 0.0008035355564483728
+ },
+ {
+  "name": "recipes",
+  "kind": "recipes",
+  "treatment": "plain",
+  "open 1: seen": [
+   0.23067073771299124,
+   0.038820826508286894
+  ],
+  "open 1: above sign held": [
+   0.17668702300430006,
+   0.036971180478647815
+  ],
+  "open 1: above sign held, line": [
+   -0.0847594825192951,
+   0.08599769154632353
+  ],
+  "open 1: above sign off": [
+   0.19991792850913223,
+   0.040533916444698635
+  ],
+  "open 2: seen": [
+   0.006796020880527923,
+   0.0019584838725845454
+  ],
+  "open 2: above sign held": [
+   0.0035292413901501186,
+   0.002402276780342648
+  ],
+  "open 2: above sign held, line": [
+   -0.0035289946030895546,
+   0.006662545051984295
+  ],
+  "close 1: seen": [
+   0.3333005023145868,
+   0.044874283996187515
+  ],
+  "close 1: above sign held": [
+   0.29523610577573206,
+   0.034418468668422596
+  ],
+  "close 1: above sign held, line": [
+   0.30354161460913787,
+   0.038747238517125325
+  ],
+  "close 1: above sign off": [
+   0.2980983374377217,
+   0.045156879469245556
+  ],
+  "close 2: seen": [
+   0.12912439673003054,
+   0.0186853076527405
+  ],
+  "close 2: above sign held": [
+   0.12399137709571402,
+   0.017695885539917036
+  ],
+  "close 2: above sign held, line": [
+   0.1176315176941221,
+   0.015483659100824226
+  ],
+  "order: word": [
+   0.06937882512750251,
+   0.013860509588653607
+  ],
+  "order, first fifth left out: word": [
+   0.06726670025326005,
+   0.01444561870437376
+  ],
+  "order: last": [
+   0.021621158525866734,
+   0.005252216467107793
+  ],
+  "order, first fifth left out: last": [
+   0.015336114517530355,
+   0.004599412191067218
+  ],
+  "order: first": [
+   0.02441829802790883,
+   0.004951194561078235
+  ],
+  "order, first fifth left out: first": [
+   0.016278054193767988,
+   0.004344659312941284
+  ],
+  "runs of 2 come back": [
+   0.24352078239608804,
+   0.01552279459366611
+  ],
+  "runs of 3 come back": [
+   0.17678023102792806,
+   0.012598481388385685
+  ],
+  "entries": 143,
+  "words": 8567,
+  "middle entry, words": 51.0,
+  "lines an entry": 10.083916083916083,
+  "open 1: share of the top 3": 0.8251748251748252,
+  "open 1: any word": 0.0316118226007814,
+  "open 1: sign held": 0.05398371470869116,
+  "close 1: share of the top 3": 0.8181818181818182,
+  "close 1: any word": 0.031710307067464055,
+  "close 1: sign held": 0.03806439653885474,
+  "runs of 3 come back, seen": 0.19871326217283228
+ },
+ {
+  "name": "recipes",
+  "kind": "recipes",
+  "treatment": "cipher, 1 group a letter",
+  "seed": 4,
+  "open 1: seen": [
+   0.23067073771299124,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.20410449250107718,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   0.04477412476232101,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.19879190213199094,
+   NaN
+  ],
+  "open 2: seen": [
+   0.006796020880527923,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.0037041017213723573,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   -0.007103785184979897,
+   NaN
+  ],
+  "close 1: seen": [
+   0.3333005023145868,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.2866937719144164,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   0.3160025193036136,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.29896643263087924,
+   NaN
+  ],
+  "close 2: seen": [
+   0.12912439673003054,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.12704706325471485,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   0.12241692670510634,
+   NaN
+  ],
+  "order: word": [
+   0.06926108870149969,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.06692239093954572,
+   NaN
+  ],
+  "order: last": [
+   0.01457325085080731,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.010062874325220274,
+   NaN
+  ],
+  "order: first": [
+   0.011515535335014225,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.004207512885834443,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.2416942327053071,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.1768972071940342,
+   NaN
+  ],
+  "entries": 143,
+  "words": 8567,
+  "middle entry, words": 51.0,
+  "lines an entry": 10.083916083916083,
+  "open 1: share of the top 3": 0.8251748251748252,
+  "open 1: any word": 0.0316118226007814,
+  "open 1: sign held": 0.026566245211914054,
+  "close 1: share of the top 3": 0.8181818181818182,
+  "close 1: any word": 0.031710307067464055,
+  "close 1: sign held": 0.04660673040017037,
+  "runs of 3 come back, seen": 0.19871326217283228
+ },
+ {
+  "name": "recipes",
+  "kind": "recipes",
+  "treatment": "cipher, 2 groups a letter",
+  "seed": 4,
+  "open 1: seen": [
+   0.021372993203979118,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.015337620388717624,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   0.006549690585934048,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.0359281948624287,
+   NaN
+  ],
+  "open 2: seen": [
+   9.849305623953512e-05,
+   NaN
+  ],
+  "open 2: above sign held": [
+   7.610058032265304e-05,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   9.760319739597041e-05,
+   NaN
+  ],
+  "close 1: seen": [
+   0.011622180636265144,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.004816181613495938,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   0.011095128590760294,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.005857766980759637,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0010834236186348862,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0009996446477055084,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   0.001050669457856427,
+   NaN
+  ],
+  "order: word": [
+   0.019224320462368886,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.015113601659057549,
+   NaN
+  ],
+  "order: last": [
+   0.010393517261615005,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.005512957743579925,
+   NaN
+  ],
+  "order: first": [
+   0.0028495939802354545,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0016874001243234633,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.010211419531137637,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.0014329580348004095,
+   NaN
+  ],
+  "entries": 143,
+  "words": 8567,
+  "middle entry, words": 51.0,
+  "lines an entry": 10.083916083916083,
+  "open 1: share of the top 3": 0.14685314685314685,
+  "open 1: any word": 0.0046414821534533435,
+  "open 1: sign held": 0.0060353728152614935,
+  "close 1: share of the top 3": 0.1258741258741259,
+  "close 1: any word": 0.004658845184786061,
+  "close 1: sign held": 0.006805999022769206,
+  "runs of 3 come back, seen": 0.0016084222839596433
+ },
+ {
+  "name": "recipes",
+  "kind": "recipes",
+  "treatment": "shortened, then cipher",
+  "seed": 4,
+  "open 1: seen": [
+   0.2164877376144982,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.1638320430579902,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   -0.10224742654222996,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.1931760866195365,
+   NaN
+  ],
+  "open 2: seen": [
+   0.006402048655569782,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.0038034456461076465,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   -0.0015345645195514344,
+   NaN
+  ],
+  "close 1: seen": [
+   0.3333005023145868,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.2916717358447708,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   0.31386417095336644,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.3037395468562868,
+   NaN
+  ],
+  "close 2: seen": [
+   0.12912439673003054,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.1273809773311643,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   0.12502943607098543,
+   NaN
+  ],
+  "order: word": [
+   0.06716778420145296,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.06396355693831544,
+   NaN
+  ],
+  "order: last": [
+   0.018240210928929735,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.013295144196397074,
+   NaN
+  ],
+  "order: first": [
+   0.007357003079421247,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.006420838804105529,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.2323457500359557,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.15964322269337625,
+   NaN
+  ],
+  "entries": 143,
+  "words": 8567,
+  "middle entry, words": 51.0,
+  "lines an entry": 10.083916083916083,
+  "open 1: share of the top 3": 0.7832167832167832,
+  "open 1: any word": 0.02733471042466254,
+  "open 1: sign held": 0.052655694556507975,
+  "close 1: share of the top 3": 0.8181818181818182,
+  "close 1: any word": 0.027423865080677776,
+  "close 1: sign held": 0.04162876646981598,
+  "runs of 3 come back, seen": 0.1761953501973973
+ },
+ {
+  "name": "recipes",
+  "kind": "recipes",
+  "treatment": "cipher, 1 group a letter",
+  "seed": 5,
+  "open 1: seen": [
+   0.23067073771299124,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.18444961859662506,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   -0.07267434758505587,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.2026148920870171,
+   NaN
+  ],
+  "open 2: seen": [
+   0.006796020880527923,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.004859416297925556,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   -0.0046187734711220126,
+   NaN
+  ],
+  "close 1: seen": [
+   0.3333005023145868,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.28098622723449435,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   0.3139474068496392,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.30146276299930586,
+   NaN
+  ],
+  "close 2: seen": [
+   0.12912439673003054,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.12681932697004356,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   0.12205378232989253,
+   NaN
+  ],
+  "order: word": [
+   0.06945993552079785,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.06714812121505355,
+   NaN
+  ],
+  "order: last": [
+   0.02116965620264459,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.014336988286629122,
+   NaN
+  ],
+  "order: first": [
+   0.017678222936568986,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.010569741259922213,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.2417805263914857,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.1764731685918994,
+   NaN
+  ],
+  "entries": 143,
+  "words": 8567,
+  "middle entry, words": 51.0,
+  "lines an entry": 10.083916083916083,
+  "open 1: share of the top 3": 0.8251748251748252,
+  "open 1: any word": 0.0316118226007814,
+  "open 1: sign held": 0.046221119116366165,
+  "close 1: share of the top 3": 0.8181818181818182,
+  "close 1: any word": 0.031710307067464055,
+  "close 1: sign held": 0.052314275080092454,
+  "runs of 3 come back, seen": 0.19871326217283228
+ },
+ {
+  "name": "recipes",
+  "kind": "recipes",
+  "treatment": "cipher, 2 groups a letter",
+  "seed": 5,
+  "open 1: seen": [
+   0.02275189599133261,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.017089421831565664,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   0.00718494438937009,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.018549521621815848,
+   NaN
+  ],
+  "open 2: seen": [
+   9.849305623953512e-05,
+   NaN
+  ],
+  "open 2: above sign held": [
+   6.151159504017104e-05,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   6.861447530390498e-05,
+   NaN
+  ],
+  "close 1: seen": [
+   0.011425194523786073,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.009154092371998069,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   0.010607401286141228,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.01468540479626267,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0007879444499162809,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0007387687719422391,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   0.0007623147726315103,
+   NaN
+  ],
+  "order: word": [
+   0.01965069809186861,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.015811855547466037,
+   NaN
+  ],
+  "order: last": [
+   0.015677845728027967,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.01075080846733293,
+   NaN
+  ],
+  "order: first": [
+   0.010794574526542266,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.007656247282917405,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.01159211850999569,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.001476824097090218,
+   NaN
+  ],
+  "entries": 143,
+  "words": 8567,
+  "middle entry, words": 51.0,
+  "lines an entry": 10.083916083916083,
+  "open 1: share of the top 3": 0.16083916083916083,
+  "open 1: any word": 0.004646386646070052,
+  "open 1: sign held": 0.005662474159766947,
+  "close 1: share of the top 3": 0.13286713286713286,
+  "close 1: any word": 0.004663580556967711,
+  "close 1: sign held": 0.002271102151788004,
+  "runs of 3 come back, seen": 0.0016084222839596433
+ },
+ {
+  "name": "recipes",
+  "kind": "recipes",
+  "treatment": "shortened, then cipher",
+  "seed": 5,
+  "open 1: seen": [
+   0.22515512656357728,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.16653750791786776,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   -0.08314022321848152,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.19774476293096505,
+   NaN
+  ],
+  "open 2: seen": [
+   0.006402048655569782,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.004654917350164826,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   -0.0014161734782874571,
+   NaN
+  ],
+  "close 1: seen": [
+   0.3333005023145868,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.31741349051792045,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   0.31227594288693417,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.3057809996278832,
+   NaN
+  ],
+  "close 2: seen": [
+   0.12912439673003054,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.1266887991775864,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   0.12098433135975273,
+   NaN
+  ],
+  "order: word": [
+   0.06640271139080978,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.06331799070657927,
+   NaN
+  ],
+  "order: last": [
+   0.016243459708486015,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.013384348164477889,
+   NaN
+  ],
+  "order: first": [
+   0.011109306031397991,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.005809070583803688,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.22219185962893714,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.15198128381342302,
+   NaN
+  ],
+  "entries": 143,
+  "words": 8567,
+  "middle entry, words": 51.0,
+  "lines an entry": 10.083916083916083,
+  "open 1: share of the top 3": 0.8111888111888111,
+  "open 1: any word": 0.027400667394335526,
+  "open 1: sign held": 0.05861761864570951,
+  "close 1: share of the top 3": 0.8181818181818182,
+  "close 1: any word": 0.02749498022362006,
+  "close 1: sign held": 0.01588701179666635,
+  "runs of 3 come back, seen": 0.16888433981576254
+ },
+ {
+  "name": "recipes",
+  "kind": "recipes",
+  "treatment": "cipher, 1 group a letter",
+  "seed": 6,
+  "open 1: seen": [
+   0.23067073771299124,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.17485160260084842,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   -0.0750254027503966,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.1989451816196327,
+   NaN
+  ],
+  "open 2: seen": [
+   0.006796020880527923,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.004084917155633396,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   -0.003569542368907363,
+   NaN
+  ],
+  "close 1: seen": [
+   0.3333005023145868,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.29480321392055303,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   0.3031826034960401,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.30128014111618134,
+   NaN
+  ],
+  "close 2: seen": [
+   0.12912439673003054,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.12413402488898462,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   0.11768119210893013,
+   NaN
+  ],
+  "order: word": [
+   0.06970850470792288,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.06719851947068112,
+   NaN
+  ],
+  "order: last": [
+   0.015948583075765407,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.011051376693150611,
+   NaN
+  ],
+  "order: first": [
+   0.015376284712382341,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.012983613474226007,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.24383719257874303,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.1783009211873081,
+   NaN
+  ],
+  "entries": 143,
+  "words": 8567,
+  "middle entry, words": 51.0,
+  "lines an entry": 10.083916083916083,
+  "open 1: share of the top 3": 0.8251748251748252,
+  "open 1: any word": 0.0316118226007814,
+  "open 1: sign held": 0.0558191351121428,
+  "close 1: share of the top 3": 0.8181818181818182,
+  "close 1: any word": 0.031710307067464055,
+  "close 1: sign held": 0.03849728839403376,
+  "runs of 3 come back, seen": 0.19871326217283228
+ },
+ {
+  "name": "recipes",
+  "kind": "recipes",
+  "treatment": "cipher, 2 groups a letter",
+  "seed": 6,
+  "open 1: seen": [
+   0.021077514035260515,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.012063114233326786,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   -0.024135434905233212,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.01631336319291109,
+   NaN
+  ],
+  "open 2: seen": [
+   0.0,
+   NaN
+  ],
+  "open 2: above sign held": [
+   -2.8359413719872154e-05,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   -0.00015676338795421235,
+   NaN
+  ],
+  "close 1: seen": [
+   0.009455333398995371,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.0021027535867751933,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   0.007522872888808644,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.012138312276013708,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0009849305623953512,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0009523637868201325,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   0.000954000975478747,
+   NaN
+  ],
+  "order: word": [
+   0.021936614875860433,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.018358754577846314,
+   NaN
+  ],
+  "order: last": [
+   0.010831886911517383,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.006709223086667517,
+   NaN
+  ],
+  "order: first": [
+   0.01486785364498962,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.010124219176245858,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.013993959441967498,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.0005117707267144319,
+   NaN
+  ],
+  "entries": 143,
+  "words": 8567,
+  "middle entry, words": 51.0,
+  "lines an entry": 10.083916083916083,
+  "open 1: share of the top 3": 0.15384615384615385,
+  "open 1: any word": 0.0046514038856434676,
+  "open 1: sign held": 0.009014399801933729,
+  "close 1: share of the top 3": 0.1048951048951049,
+  "close 1: any word": 0.0046695843324123035,
+  "close 1: sign held": 0.007352579812220178,
+  "runs of 3 come back, seen": 0.0005848808305307793
+ },
+ {
+  "name": "recipes",
+  "kind": "recipes",
+  "treatment": "shortened, then cipher",
+  "seed": 6,
+  "open 1: seen": [
+   0.23067073771299124,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.1869733558596521,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   -0.07387870707901129,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.20271434056905205,
+   NaN
+  ],
+  "open 2: seen": [
+   0.0066975278242883875,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.005173645992937013,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   -0.004462855104873764,
+   NaN
+  ],
+  "close 1: seen": [
+   0.3333005023145868,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.3012202716990814,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   0.3067312268846935,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.3050213670070768,
+   NaN
+  ],
+  "close 2: seen": [
+   0.12882891756131193,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.124675348463632,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   0.11944452291349138,
+   NaN
+  ],
+  "order: word": [
+   0.06742853236875927,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.06353766080448581,
+   NaN
+  ],
+  "order: last": [
+   0.016443351931767988,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.012550864904088962,
+   NaN
+  ],
+  "order: first": [
+   0.015853419658261973,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.00890459132036206,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.22968502804544796,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.1588974996344495,
+   NaN
+  ],
+  "entries": 143,
+  "words": 8567,
+  "middle entry, words": 51.0,
+  "lines an entry": 10.083916083916083,
+  "open 1: share of the top 3": 0.8251748251748252,
+  "open 1: any word": 0.027730818670309746,
+  "open 1: sign held": 0.04369738185333913,
+  "close 1: share of the top 3": 0.8181818181818182,
+  "close 1: any word": 0.02782744281220675,
+  "close 1: sign held": 0.032080230615505384,
+  "runs of 3 come back, seen": 0.17444070770580494
+ },
+ {
+  "name": "latin_1753_catalogue",
+  "kind": "list",
+  "treatment": "plain",
+  "open 1: seen": [
+   0.0564702376517917,
+   0.013280888517759257
+  ],
+  "open 1: above sign held": [
+   0.045734383405416044,
+   0.012872950255297966
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.046129681113689744,
+   0.01390209517038311
+  ],
+  "open 2: seen": [
+   0.023467183193026896,
+   0.004342719924048823
+  ],
+  "open 2: above sign held": [
+   0.018926702842008238,
+   0.003991440334607898
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0464341588531412,
+   0.005356862678803133
+  ],
+  "close 1: above sign held": [
+   0.024898986120682837,
+   0.0041387198213115785
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.06989038021530704,
+   0.011400754435564629
+  ],
+  "close 2: seen": [
+   0.03867562073626292,
+   0.0047126533149420636
+  ],
+  "close 2: above sign held": [
+   0.026642574210510424,
+   0.004201215980525644
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.4011115536312916,
+   0.03796059074548036
+  ],
+  "order, first fifth left out: word": [
+   0.316334461212625,
+   0.03452480578885434
+  ],
+  "order: last": [
+   0.26662145561020434,
+   0.02540636118182369
+  ],
+  "order, first fifth left out: last": [
+   0.25119650559011214,
+   0.025098399422846213
+  ],
+  "order: first": [
+   0.10833767160423288,
+   0.008834923642359396
+  ],
+  "order, first fifth left out: first": [
+   0.09246066196843249,
+   0.00628288394028175
+  ],
+  "runs of 2 come back": [
+   0.3516696750902527,
+   0.03065041623999904
+  ],
+  "runs of 3 come back": [
+   0.21953246753246752,
+   0.026011305770364944
+  ],
+  "entries": 434,
+  "words": 4007,
+  "middle entry, words": 8.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.3294930875576037,
+  "open 1: any word": 0.006577889603154679,
+  "open 1: sign held": 0.010735854246375659,
+  "close 1: share of the top 3": 0.3225806451612903,
+  "close 1: any word": 0.005815358375573426,
+  "close 1: sign held": 0.021535172732458363,
+  "runs of 3 come back, seen": 0.21974025974025974
+ },
+ {
+  "name": "latin_1753_catalogue",
+  "kind": "list",
+  "treatment": "cipher, 1 group a letter",
+  "seed": 4,
+  "open 1: seen": [
+   0.0564702376517917,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.04615089157572249,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.049888587105467695,
+   NaN
+  ],
+  "open 2: seen": [
+   0.023467183193026896,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.018732279474966564,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0464341588531412,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.03143964544400027,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.045581927373801956,
+   NaN
+  ],
+  "close 2: seen": [
+   0.03867562073626292,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.033610575771626086,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.40228909295911497,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.31722530924626274,
+   NaN
+  ],
+  "order: last": [
+   0.24250292179738078,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.22975970837913606,
+   NaN
+  ],
+  "order: first": [
+   0.0742486530677437,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.061267969242611214,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.3542418772563177,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.2193246753246753,
+   NaN
+  ],
+  "entries": 434,
+  "words": 4007,
+  "middle entry, words": 8.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.3294930875576037,
+  "open 1: any word": 0.006577889603154679,
+  "open 1: sign held": 0.010319346076069212,
+  "close 1: share of the top 3": 0.3225806451612903,
+  "close 1: any word": 0.005815358375573426,
+  "close 1: sign held": 0.014994513409140927,
+  "runs of 3 come back, seen": 0.21974025974025974
+ },
+ {
+  "name": "latin_1753_catalogue",
+  "kind": "list",
+  "treatment": "cipher, 2 groups a letter",
+  "seed": 4,
+  "open 1: seen": [
+   0.0008727025042304786,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.00013015704758766872,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   -0.0018339229299625752,
+   NaN
+  ],
+  "open 2: seen": [
+   6.385628079735209e-05,
+   NaN
+  ],
+  "open 2: above sign held": [
+   2.7876431122893464e-06,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.012111407924564447,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.01119713149657752,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.043335099039900564,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0036504507189152944,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0036050880684119434,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.1271164696185607,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.1301052596861393,
+   NaN
+  ],
+  "order: last": [
+   0.13032668671380862,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.11948926529461795,
+   NaN
+  ],
+  "order: first": [
+   0.043200421115922566,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.036073695155958665,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.0351985559566787,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.006233766233766234,
+   NaN
+  ],
+  "entries": 434,
+  "words": 4007,
+  "middle entry, words": 8.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.029953917050691243,
+  "open 1: any word": 0.0010016645307643584,
+  "open 1: sign held": 0.0007425454566428099,
+  "close 1: share of the top 3": 0.16359447004608296,
+  "close 1: any word": 0.0005249649840520339,
+  "close 1: sign held": 0.0009142764279869268,
+  "runs of 3 come back, seen": 0.006233766233766234
+ },
+ {
+  "name": "latin_1753_catalogue",
+  "kind": "list",
+  "treatment": "shortened, then cipher",
+  "seed": 4,
+  "open 1: seen": [
+   0.049595044752610125,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.040398562618709444,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.04309300083670356,
+   NaN
+  ],
+  "open 2: seen": [
+   0.021594065622971233,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.018188280237174392,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.04599780760102596,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.03289219995626198,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.04011318518875074,
+   NaN
+  ],
+  "close 2: seen": [
+   0.03822862677068145,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.033976798077596425,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.39679994809725927,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.31877143322772117,
+   NaN
+  ],
+  "order: last": [
+   0.20708827774090705,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.19180254915944114,
+   NaN
+  ],
+  "order: first": [
+   0.06947956113557645,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.053613474338319464,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.3340252707581227,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.1976103896103896,
+   NaN
+  ],
+  "entries": 434,
+  "words": 4007,
+  "middle entry, words": 8.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.31797235023041476,
+  "open 1: any word": 0.006500790268183455,
+  "open 1: sign held": 0.009196482133900678,
+  "close 1: share of the top 3": 0.3225806451612903,
+  "close 1: any word": 0.005639847694338119,
+  "close 1: sign held": 0.013105607644763977,
+  "runs of 3 come back, seen": 0.19792207792207792
+ },
+ {
+  "name": "latin_1753_catalogue",
+  "kind": "list",
+  "treatment": "cipher, 1 group a letter",
+  "seed": 5,
+  "open 1: seen": [
+   0.0564702376517917,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.045725524258578135,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.04871940389770285,
+   NaN
+  ],
+  "open 2: seen": [
+   0.023467183193026896,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.01878103371629973,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0464341588531412,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.03506904082958518,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.04416757490050114,
+   NaN
+  ],
+  "close 2: seen": [
+   0.03867562073626292,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.035290940009876814,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.40178251169730206,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.3169451106097245,
+   NaN
+  ],
+  "order: last": [
+   0.20003550998307498,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.1839547132964759,
+   NaN
+  ],
+  "order: first": [
+   0.07959706222437425,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.07377520903609679,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.351398916967509,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.21953246753246752,
+   NaN
+  ],
+  "entries": 434,
+  "words": 4007,
+  "middle entry, words": 8.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.3294930875576037,
+  "open 1: any word": 0.006577889603154679,
+  "open 1: sign held": 0.010744713393213565,
+  "close 1: share of the top 3": 0.3225806451612903,
+  "close 1: any word": 0.005815358375573426,
+  "close 1: sign held": 0.01136511802355602,
+  "runs of 3 come back, seen": 0.21974025974025974
+ },
+ {
+  "name": "latin_1753_catalogue",
+  "kind": "list",
+  "treatment": "cipher, 2 groups a letter",
+  "seed": 5,
+  "open 1: seen": [
+   0.0007982035099669012,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.0003001230898955387,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   -0.0005421026120023662,
+   NaN
+  ],
+  "open 2: seen": [
+   1.0642713466225348e-05,
+   NaN
+  ],
+  "open 2: above sign held": [
+   -3.360175613158636e-05,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.012260405913091603,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.01039822828715023,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.01824726487923935,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0033950255957258865,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0032909565054231515,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.12646960787781492,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.12744163979338152,
+   NaN
+  ],
+  "order: last": [
+   0.12711689337720378,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.11484200372358974,
+   NaN
+  ],
+  "order: first": [
+   0.026020395000335587,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.017900946622058773,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.030685920577617327,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.004155844155844156,
+   NaN
+  ],
+  "entries": 434,
+  "words": 4007,
+  "middle entry, words": 8.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.03225806451612903,
+  "open 1: any word": 0.0009913219370487065,
+  "open 1: sign held": 0.0004980804200713625,
+  "close 1: share of the top 3": 0.16589861751152074,
+  "close 1: any word": 0.0005118016829593859,
+  "close 1: sign held": 0.0018621776259413738,
+  "runs of 3 come back, seen": 0.004155844155844156
+ },
+ {
+  "name": "latin_1753_catalogue",
+  "kind": "list",
+  "treatment": "shortened, then cipher",
+  "seed": 5,
+  "open 1: seen": [
+   0.050031396004725365,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.04220431096558913,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.04312379705039293,
+   NaN
+  ],
+  "open 2: seen": [
+   0.021104500803524866,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.01699083493687838,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.04590202317982993,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.03069008907011111,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.045172649177355396,
+   NaN
+  ],
+  "close 2: seen": [
+   0.03817541320335033,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.03378489476061701,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.3977463424355266,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.32045927230388344,
+   NaN
+  ],
+  "order: last": [
+   0.21220491346759796,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.1925433157543414,
+   NaN
+  ],
+  "order: first": [
+   0.06317967088043126,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.048601117575774885,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.33393501805054154,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.1971948051948052,
+   NaN
+  ],
+  "entries": 434,
+  "words": 4007,
+  "middle entry, words": 8.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.32027649769585254,
+  "open 1: any word": 0.006494522029567908,
+  "open 1: sign held": 0.007827085039136235,
+  "close 1: share of the top 3": 0.3225806451612903,
+  "close 1: any word": 0.005642825107680504,
+  "close 1: sign held": 0.015211934109718817,
+  "runs of 3 come back, seen": 0.1974025974025974
+ },
+ {
+  "name": "latin_1753_catalogue",
+  "kind": "list",
+  "treatment": "cipher, 1 group a letter",
+  "seed": 6,
+  "open 1: seen": [
+   0.0564702376517917,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.0507448234081853,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.048300685558184335,
+   NaN
+  ],
+  "open 2: seen": [
+   0.023467183193026896,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.02215655871618074,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0464341588531412,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.035958519105193466,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.04389694369827491,
+   NaN
+  ],
+  "close 2: seen": [
+   0.03867562073626292,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.03643399392549608,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.4012743247496011,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.3174654737465872,
+   NaN
+  ],
+  "order: last": [
+   0.18199361672017822,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.16949767181983924,
+   NaN
+  ],
+  "order: first": [
+   0.05971200582910862,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.04828915557849836,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.35081227436823104,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.21963636363636363,
+   NaN
+  ],
+  "entries": 434,
+  "words": 4007,
+  "middle entry, words": 8.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.3294930875576037,
+  "open 1: any word": 0.006577889603154679,
+  "open 1: sign held": 0.005725414243606406,
+  "close 1: share of the top 3": 0.3225806451612903,
+  "close 1: any word": 0.005815358375573426,
+  "close 1: sign held": 0.010475639747947733,
+  "runs of 3 come back, seen": 0.21974025974025974
+ },
+ {
+  "name": "latin_1753_catalogue",
+  "kind": "list",
+  "treatment": "cipher, 2 groups a letter",
+  "seed": 6,
+  "open 1: seen": [
+   0.0009259160715616053,
+   NaN
+  ],
+  "open 1: above sign held": [
+   9.103562204798132e-05,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   -6.180442848022108e-05,
+   NaN
+  ],
+  "open 2: seen": [
+   3.1928140398676046e-05,
+   NaN
+  ],
+  "open 2: above sign held": [
+   -4.362458289600232e-05,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.012824469726801546,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.011231477858826087,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.012219271288470515,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0036078798650503933,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.003561810194181256,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.13194342331325962,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.1343588843249488,
+   NaN
+  ],
+  "order: last": [
+   0.18374896543638258,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.17370274083842202,
+   NaN
+  ],
+  "order: first": [
+   0.057932024423162344,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0498839561159444,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.03276173285198556,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.003116883116883117,
+   NaN
+  ],
+  "entries": 434,
+  "words": 4007,
+  "middle entry, words": 8.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.03917050691244239,
+  "open 1: any word": 0.001009813240964569,
+  "open 1: sign held": 0.000834880449513624,
+  "close 1: share of the top 3": 0.16820276497695852,
+  "close 1: any word": 0.0005219875707096493,
+  "close 1: sign held": 0.0015929918679754586,
+  "runs of 3 come back, seen": 0.003116883116883117
+ },
+ {
+  "name": "latin_1753_catalogue",
+  "kind": "list",
+  "treatment": "shortened, then cipher",
+  "seed": 6,
+  "open 1: seen": [
+   0.05110631006481413,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.04019971539701127,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.044609124033834616,
+   NaN
+  ],
+  "open 2: seen": [
+   0.02210491586935005,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.017328179675622068,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.04629580357808027,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.028710028841769916,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.04055472383010107,
+   NaN
+  ],
+  "close 2: seen": [
+   0.038473409180404636,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.029723594830655474,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.3955786314804235,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.31832966509710403,
+   NaN
+  ],
+  "order: last": [
+   0.1614079772424125,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.14576464585179325,
+   NaN
+  ],
+  "order: first": [
+   0.07996071886286862,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.05962222420539632,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.3309115523465704,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.19574025974025974,
+   NaN
+  ],
+  "entries": 434,
+  "words": 4007,
+  "middle entry, words": 8.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.3248847926267281,
+  "open 1: any word": 0.006496402501152573,
+  "open 1: sign held": 0.01090659466780286,
+  "close 1: share of the top 3": 0.3225806451612903,
+  "close 1: any word": 0.005658182292288594,
+  "close 1: sign held": 0.01758577473631035,
+  "runs of 3 come back, seen": 0.19584415584415585
+ },
+ {
+  "name": "latin_1484_travel",
+  "kind": "prose",
+  "treatment": "plain",
+  "open 1: seen": [
+   0.03473792394655704,
+   0.013436552845910752
+  ],
+  "open 1: above sign held": [
+   0.030884324386354647,
+   0.01324104940667377
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.026749494031934135,
+   0.01339404369164783
+  ],
+  "open 2: seen": [
+   0.0046248715313463515,
+   0.00192898878494052
+  ],
+  "open 2: above sign held": [
+   0.004576231681532985,
+   0.0019180169035357682
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0034943473792394654,
+   0.0019199395304158706
+  ],
+  "close 1: above sign held": [
+   -0.0010597415910120842,
+   0.002912627497939704
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.0014437976850386796,
+   0.0035836918523254784
+  ],
+  "close 2: seen": [
+   0.0011305241521068858,
+   0.0008354937980747165
+  ],
+  "close 2: above sign held": [
+   0.0010944593056461114,
+   0.0008351641838710697
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.004470128235778218,
+   0.001962163498377427
+  ],
+  "order, first fifth left out: word": [
+   0.0015192000193763279,
+   0.0009393664242107769
+  ],
+  "order: last": [
+   0.0011864426109300297,
+   0.0007277213191382469
+  ],
+  "order, first fifth left out: last": [
+   0.0004352678927447861,
+   0.0005965135324306159
+  ],
+  "order: first": [
+   0.0016130256905233687,
+   0.0006203943639348305
+  ],
+  "order, first fifth left out: first": [
+   0.0010729214303870549,
+   0.000555113671546484
+  ],
+  "runs of 2 come back": [
+   0.04218252661617825,
+   0.006601382475459546
+  ],
+  "runs of 3 come back": [
+   0.008337235243892363,
+   0.0022065657611498096
+  ],
+  "entries": 140,
+  "words": 38081,
+  "middle entry, words": 108.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.25,
+  "open 1: any word": 0.006874286140550298,
+  "open 1: sign held": 0.00385359956020239,
+  "close 1: share of the top 3": 0.09285714285714286,
+  "close 1: any word": 0.006885976460663747,
+  "close 1: sign held": 0.00455408897025155,
+  "runs of 3 come back, seen": 0.008813727380394966
+ },
+ {
+  "name": "latin_1484_travel",
+  "kind": "prose",
+  "treatment": "cipher, 1 group a letter",
+  "seed": 4,
+  "open 1: seen": [
+   0.03473792394655704,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.03123563856243806,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.02764233034832305,
+   NaN
+  ],
+  "open 2: seen": [
+   0.0046248715313463515,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.0045779468088277195,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0034943473792394654,
+   NaN
+  ],
+  "close 1: above sign held": [
+   -0.000538887661843194,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.003443791467172491,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0011305241521068858,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0010961205713862644,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.0044385993154864595,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.001583030536951764,
+   NaN
+  ],
+  "order: last": [
+   0.001022059562854114,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.0003042331036383494,
+   NaN
+  ],
+  "order: first": [
+   0.00038323586972744284,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0002317152988754145,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.04219624629568654,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.008339989533698737,
+   NaN
+  ],
+  "entries": 140,
+  "words": 38081,
+  "middle entry, words": 108.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.25,
+  "open 1: any word": 0.006874286140550298,
+  "open 1: sign held": 0.0035022853841189783,
+  "close 1: share of the top 3": 0.09285714285714286,
+  "close 1: any word": 0.006885976460663747,
+  "close 1: sign held": 0.0040332350410826594,
+  "runs of 3 come back, seen": 0.008813727380394966
+ },
+ {
+  "name": "latin_1484_travel",
+  "kind": "prose",
+  "treatment": "cipher, 2 groups a letter",
+  "seed": 4,
+  "open 1: seen": [
+   0.0011305241521068858,
+   NaN
+  ],
+  "open 1: above sign held": [
+   -0.001003494327279238,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   -0.00044976009384461134,
+   NaN
+  ],
+  "open 2: seen": [
+   0.0,
+   NaN
+  ],
+  "open 2: above sign held": [
+   -1.1942769288694237e-06,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0010277492291880781,
+   NaN
+  ],
+  "close 1: above sign held": [
+   -8.003315794930031e-05,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.0010287720194975558,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0,
+   NaN
+  ],
+  "close 2: above sign held": [
+   -8.052855627882476e-07,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.0014693041973219767,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0006180846300373943,
+   NaN
+  ],
+  "order: last": [
+   0.00045330914195650606,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   4.429290110147472e-05,
+   NaN
+  ],
+  "order: first": [
+   0.0006762061133908225,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0003001217770287391,
+   NaN
+  ],
+  "runs of 2 come back": [
+   -0.0010399517067281303,
+   NaN
+  ],
+  "runs of 3 come back": [
+   2.478860825736084e-05,
+   NaN
+  ],
+  "entries": 140,
+  "words": 38081,
+  "middle entry, words": 108.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.05,
+  "open 1: any word": 0.001567450458586638,
+  "open 1: sign held": 0.002134018479386124,
+  "close 1: share of the top 3": 0.06428571428571428,
+  "close 1: any word": 0.001569333080853541,
+  "close 1: sign held": 0.0011077823871373784,
+  "runs of 3 come back, seen": 2.7542898063734267e-05
+ },
+ {
+  "name": "latin_1484_travel",
+  "kind": "prose",
+  "treatment": "shortened, then cipher",
+  "seed": 4,
+  "open 1: seen": [
+   0.034018499486125384,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.028656865581867755,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.027524170979488196,
+   NaN
+  ],
+  "open 2: seen": [
+   0.003802672147995889,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.003761153248221194,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0029804727646454265,
+   NaN
+  ],
+  "close 1: above sign held": [
+   -0.0001870318019086526,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.0026270294431766103,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0008221993833504625,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0007892123454035062,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.004299639454591961,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0013935702746735324,
+   NaN
+  ],
+  "order: last": [
+   0.0012948320589616813,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.00037693732886335597,
+   NaN
+  ],
+  "order: first": [
+   0.0009261825994492589,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0009074989280636636,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.03607178136318736,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.006191643484727463,
+   NaN
+  ],
+  "entries": 140,
+  "words": 38081,
+  "middle entry, words": 108.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.25,
+  "open 1: any word": 0.005920701143552004,
+  "open 1: sign held": 0.005361633904257629,
+  "close 1: share of the top 3": 0.08571428571428572,
+  "close 1: any word": 0.005931780132449632,
+  "close 1: sign held": 0.003167504566554079,
+  "runs of 3 come back, seen": 0.0065001239430412866
+ },
+ {
+  "name": "latin_1484_travel",
+  "kind": "prose",
+  "treatment": "cipher, 1 group a letter",
+  "seed": 5,
+  "open 1: seen": [
+   0.03473792394655704,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.025782187634649446,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.027782436347876197,
+   NaN
+  ],
+  "open 2: seen": [
+   0.0046248715313463515,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.004565363833176899,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0034943473792394654,
+   NaN
+  ],
+  "close 1: above sign held": [
+   -0.0015603110163448083,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.0006757724229360757,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0011305241521068858,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0010927108329381633,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.004474548453098191,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.001625241165713298,
+   NaN
+  ],
+  "order: last": [
+   0.0008265227156078048,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   8.771160997078197e-05,
+   NaN
+  ],
+  "order: first": [
+   0.001063333837675522,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0004780150713971842,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.04164745911535507,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.008328972374473243,
+   NaN
+  ],
+  "entries": 140,
+  "words": 38081,
+  "middle entry, words": 108.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.25,
+  "open 1: any word": 0.006874286140550298,
+  "open 1: sign held": 0.008955736311907592,
+  "close 1: share of the top 3": 0.09285714285714286,
+  "close 1: any word": 0.006885976460663747,
+  "close 1: sign held": 0.005054658395584274,
+  "runs of 3 come back, seen": 0.008813727380394966
+ },
+ {
+  "name": "latin_1484_travel",
+  "kind": "prose",
+  "treatment": "cipher, 2 groups a letter",
+  "seed": 5,
+  "open 1: seen": [
+   0.001541623843782117,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.0005975481808350557,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   -3.549537373837984e-05,
+   NaN
+  ],
+  "open 2: seen": [
+   0.0,
+   NaN
+  ],
+  "open 2: above sign held": [
+   -6.390874301827434e-07,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0006166495375128469,
+   NaN
+  ],
+  "close 1: above sign held": [
+   -0.000546142451450815,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.0008130393707359567,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0,
+   NaN
+  ],
+  "close 2: above sign held": [
+   -7.014400769057961e-07,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.0008021846095271458,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0003685488915486433,
+   NaN
+  ],
+  "order: last": [
+   0.0005777345310049142,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.00018350932084810968,
+   NaN
+  ],
+  "order: first": [
+   0.00022460668559871172,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   5.673930071164795e-05,
+   NaN
+  ],
+  "runs of 2 come back": [
+   -0.0012457468993524313,
+   NaN
+  ],
+  "runs of 3 come back": [
+   -5.508579612746854e-06,
+   NaN
+  ],
+  "entries": 140,
+  "words": 38081,
+  "middle entry, words": 108.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.06428571428571428,
+  "open 1: any word": 0.0015669099862162872,
+  "open 1: sign held": 0.0009440756629470613,
+  "close 1: share of the top 3": 0.05,
+  "close 1: any word": 0.0015688412371026308,
+  "close 1: sign held": 0.0011627919889636619,
+  "runs of 3 come back, seen": 0.0
+ },
+ {
+  "name": "latin_1484_travel",
+  "kind": "prose",
+  "treatment": "shortened, then cipher",
+  "seed": 5,
+  "open 1: seen": [
+   0.0328879753340185,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.02881695902009406,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.026459777581652744,
+   NaN
+  ],
+  "open 2: seen": [
+   0.004008221993833504,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.003969226699585062,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0034943473792394654,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.0008587202184888081,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.0007654223665184857,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0011305241521068858,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0011015541793826297,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.004180344896528361,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0014436834966313405,
+   NaN
+  ],
+  "order: last": [
+   0.0009049737127799417,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.00010238890506832023,
+   NaN
+  ],
+  "order: first": [
+   0.0006083106732621957,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0003084075211163118,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.0355284820546592,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.006456055306139311,
+   NaN
+  ],
+  "entries": 140,
+  "words": 38081,
+  "middle entry, words": 108.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.25,
+  "open 1: any word": 0.00601994798766228,
+  "open 1: sign held": 0.0040710163139244405,
+  "close 1: share of the top 3": 0.09285714285714286,
+  "close 1: any word": 0.006030307272992192,
+  "close 1: sign held": 0.0026356271607506573,
+  "runs of 3 come back, seen": 0.006775552923678629
+ },
+ {
+  "name": "latin_1484_travel",
+  "kind": "prose",
+  "treatment": "cipher, 1 group a letter",
+  "seed": 6,
+  "open 1: seen": [
+   0.03473792394655704,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.030892604336500453,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.02783722135053764,
+   NaN
+  ],
+  "open 2: seen": [
+   0.0046248715313463515,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.004578264248694545,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0034943473792394654,
+   NaN
+  ],
+  "close 1: above sign held": [
+   -0.0010324077168455932,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.0032290799894323222,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0011305241521068858,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0010937135199153437,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.004539311897309375,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0015888099422196513,
+   NaN
+  ],
+  "order: last": [
+   0.0009173536511787717,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.0001698157501032327,
+   NaN
+  ],
+  "order: first": [
+   0.00029464275060014705,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.00017528991810102914,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.04219624629568654,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.008364778141956098,
+   NaN
+  ],
+  "entries": 140,
+  "words": 38081,
+  "middle entry, words": 108.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.25,
+  "open 1: any word": 0.006874286140550298,
+  "open 1: sign held": 0.0038453196100565862,
+  "close 1: share of the top 3": 0.09285714285714286,
+  "close 1: any word": 0.006885976460663747,
+  "close 1: sign held": 0.004526755096085059,
+  "runs of 3 come back, seen": 0.008813727380394966
+ },
+ {
+  "name": "latin_1484_travel",
+  "kind": "prose",
+  "treatment": "cipher, 2 groups a letter",
+  "seed": 6,
+  "open 1: seen": [
+   0.0013360739979445015,
+   NaN
+  ],
+  "open 1: above sign held": [
+   -0.0002600140460715225,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   -0.00024352250038919723,
+   NaN
+  ],
+  "open 2: seen": [
+   0.0,
+   NaN
+  ],
+  "open 2: above sign held": [
+   -8.715853693785977e-07,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0006166495375128469,
+   NaN
+  ],
+  "close 1: above sign held": [
+   -0.00045559090726916807,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.000568144803603756,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0,
+   NaN
+  ],
+  "close 2: above sign held": [
+   -5.890690047214924e-07,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.00019907252754149075,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   -0.00017473546749950056,
+   NaN
+  ],
+  "order: last": [
+   0.0005157077696750002,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.0002223374673101119,
+   NaN
+  ],
+  "order: first": [
+   0.0007782256969571931,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.00039649977954454136,
+   NaN
+  ],
+  "runs of 2 come back": [
+   -0.0014213587970585005,
+   NaN
+  ],
+  "runs of 3 come back": [
+   -8.26286941912028e-06,
+   NaN
+  ],
+  "entries": 140,
+  "words": 38081,
+  "middle entry, words": 108.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.06428571428571428,
+  "open 1: any word": 0.0015716978211474668,
+  "open 1: sign held": 0.001596088044016024,
+  "close 1: share of the top 3": 0.05,
+  "close 1: any word": 0.001573590169138258,
+  "close 1: sign held": 0.001072240444782015,
+  "runs of 3 come back, seen": 0.0
+ },
+ {
+  "name": "latin_1484_travel",
+  "kind": "prose",
+  "treatment": "shortened, then cipher",
+  "seed": 6,
+  "open 1: seen": [
+   0.03473792394655704,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.030068013756984653,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.028515615600734137,
+   NaN
+  ],
+  "open 2: seen": [
+   0.004316546762589928,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.004278978221075263,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0033915724563206577,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.0016788270412651238,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.002798012836856615,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0008221993833504625,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0007897187838055089,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.004669439391336657,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0018188866480718779,
+   NaN
+  ],
+  "order: last": [
+   0.0006577805541370196,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.0003246769925060811,
+   NaN
+  ],
+  "order: first": [
+   0.000729824285385412,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0004963724033175509,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.03589616946548129,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.006563472608587876,
+   NaN
+  ],
+  "entries": 140,
+  "words": 38081,
+  "middle entry, words": 108.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.25,
+  "open 1: any word": 0.0060914987489176136,
+  "open 1: sign held": 0.004669910189572386,
+  "close 1: share of the top 3": 0.09285714285714286,
+  "close 1: any word": 0.006099826747344047,
+  "close 1: sign held": 0.0017127454150555339,
+  "runs of 3 come back, seen": 0.006885724515933567
+ },
+ {
+  "name": "italian_1350s_chronicle",
+  "kind": "prose",
+  "treatment": "plain",
+  "open 1: seen": [
+   0.2273381294964029,
+   0.025501312046633477
+  ],
+  "open 1: above sign held": [
+   0.21264431610742032,
+   0.024838355775217584
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.20302205871087403,
+   0.025018013180651364
+  ],
+  "open 2: seen": [
+   0.03905447070914697,
+   0.0062020404805554884
+  ],
+  "open 2: above sign held": [
+   0.03852812280955337,
+   0.006170583808712821
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0062692702980472765,
+   0.001093539054811987
+  ],
+  "close 1: above sign held": [
+   -0.001971061916450006,
+   0.0013873683424189473
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.01791698084862864,
+   0.0016138538016285985
+  ],
+  "close 2: seen": [
+   0.0024665981500513875,
+   0.0008205965420395435
+  ],
+  "close 2: above sign held": [
+   0.0022496896548892145,
+   0.0008174731516383791
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.0023763777210563932,
+   0.0015138653423294273
+  ],
+  "order, first fifth left out: word": [
+   0.0012128828229658242,
+   0.0010250748446447224
+  ],
+  "order: last": [
+   0.0007695068753767308,
+   0.0005271441105854333
+  ],
+  "order, first fifth left out: last": [
+   0.000494071679705037,
+   0.0005286486170638938
+  ],
+  "order: first": [
+   0.00025906274050234044,
+   0.0008658422951353214
+  ],
+  "order, first fifth left out: first": [
+   0.00029367544780095406,
+   0.0009171429661510173
+  ],
+  "runs of 2 come back": [
+   0.116927180041187,
+   0.005516222032625566
+  ],
+  "runs of 3 come back": [
+   0.0384996269415994,
+   0.00413857781105114
+  ],
+  "entries": 140,
+  "words": 31256,
+  "middle entry, words": 164.5,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.6,
+  "open 1: any word": 0.010619093664473694,
+  "open 1: sign held": 0.01469381338898257,
+  "close 1: share of the top 3": 0.11428571428571428,
+  "close 1: any word": 0.010655863901536576,
+  "close 1: sign held": 0.008240332214497282,
+  "runs of 3 come back, seen": 0.040256392864410226
+ },
+ {
+  "name": "italian_1350s_chronicle",
+  "kind": "prose",
+  "treatment": "cipher, 1 group a letter",
+  "seed": 4,
+  "open 1: seen": [
+   0.2273381294964029,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.21202223112318566,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.21528772130235801,
+   NaN
+  ],
+  "open 2: seen": [
+   0.03905447070914697,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.038541466080369534,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0062692702980472765,
+   NaN
+  ],
+  "close 1: above sign held": [
+   -0.0015021493122962361,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.009558810785814678,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0024665981500513875,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0022614201415037728,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.0022373596840620635,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0011654311413429493,
+   NaN
+  ],
+  "order: last": [
+   0.000642960962045791,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.00047057418042946604,
+   NaN
+  ],
+  "order: first": [
+   0.000292014900052635,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.00041040371848051656,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.11804800648188785,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.03863528454181645,
+   NaN
+  ],
+  "entries": 140,
+  "words": 31256,
+  "middle entry, words": 164.5,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.6,
+  "open 1: any word": 0.010619093664473694,
+  "open 1: sign held": 0.015315898373217217,
+  "close 1: share of the top 3": 0.11428571428571428,
+  "close 1: any word": 0.010655863901536576,
+  "close 1: sign held": 0.007771419610343513,
+  "runs of 3 come back, seen": 0.040256392864410226
+ },
+ {
+  "name": "italian_1350s_chronicle",
+  "kind": "prose",
+  "treatment": "cipher, 2 groups a letter",
+  "seed": 4,
+  "open 1: seen": [
+   0.015416238437821172,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.012835207258616305,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.010789606833434714,
+   NaN
+  ],
+  "open 2: seen": [
+   0.0012332990750256938,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.0012284689728580278,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.00020554984583761563,
+   NaN
+  ],
+  "close 1: above sign held": [
+   -0.003873773372919917,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.004334909261971418,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0,
+   NaN
+  ],
+  "close 2: above sign held": [
+   -7.352738640808057e-06,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   6.845735827138138e-05,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   -0.00045459650692235374,
+   NaN
+  ],
+  "order: last": [
+   0.0002624645729942187,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.00017129108739053931,
+   NaN
+  ],
+  "order: first": [
+   0.0006689305708966842,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0006668001548462855,
+   NaN
+  ],
+  "runs of 2 come back": [
+   -0.002191013132574863,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.0001593976802550363,
+   NaN
+  ],
+  "entries": 140,
+  "words": 31256,
+  "middle entry, words": 164.5,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.15,
+  "open 1: any word": 0.0038070333489730783,
+  "open 1: sign held": 0.0025810311792048676,
+  "close 1: share of the top 3": 0.03571428571428571,
+  "close 1: any word": 0.003813759410314469,
+  "close 1: sign held": 0.004079323218757532,
+  "runs of 3 come back, seen": 0.00023740080037984129
+ },
+ {
+  "name": "italian_1350s_chronicle",
+  "kind": "prose",
+  "treatment": "shortened, then cipher",
+  "seed": 4,
+  "open 1: seen": [
+   0.22672147995889003,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.21795867386649379,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.21054131150527344,
+   NaN
+  ],
+  "open 2: seen": [
+   0.038746145940390546,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.0385253277256848,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.005549845837615622,
+   NaN
+  ],
+  "close 1: above sign held": [
+   -0.002027405457193942,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.010080591090546027,
+   NaN
+  ],
+  "close 2: seen": [
+   0.001644398766700925,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0014438488234043228,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.002214541741250571,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0012463860175803984,
+   NaN
+  ],
+  "order: last": [
+   0.0007295287977912501,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.0005485970061799251,
+   NaN
+  ],
+  "order: first": [
+   0.0005077257941810487,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0004874088051866109,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.1120387562877688,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.03639354269822967,
+   NaN
+  ],
+  "entries": 140,
+  "words": 31256,
+  "middle entry, words": 164.5,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.6,
+  "open 1: any word": 0.010514333606486617,
+  "open 1: sign held": 0.00876280609239623,
+  "close 1: share of the top 3": 0.10714285714285714,
+  "close 1: any word": 0.010550868348772805,
+  "close 1: sign held": 0.007577251294809564,
+  "runs of 3 come back, seen": 0.037984128060774607
+ },
+ {
+  "name": "italian_1350s_chronicle",
+  "kind": "prose",
+  "treatment": "cipher, 1 group a letter",
+  "seed": 5,
+  "open 1: seen": [
+   0.2273381294964029,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.21113310878304908,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.21512618028227312,
+   NaN
+  ],
+  "open 2: seen": [
+   0.03905447070914697,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.038513855054706475,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0062692702980472765,
+   NaN
+  ],
+  "close 1: above sign held": [
+   -0.0018751182159231598,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.007748388914894198,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0024665981500513875,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.002251868867418901,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.002261417599678772,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.001196089603552792,
+   NaN
+  ],
+  "order: last": [
+   0.0006378401887669938,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.00032177346569239873,
+   NaN
+  ],
+  "order: first": [
+   8.501755950183218e-05,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   -4.893274408168235e-05,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.1176293845582526,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.03855049854168079,
+   NaN
+  ],
+  "entries": 140,
+  "words": 31256,
+  "middle entry, words": 164.5,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.6,
+  "open 1: any word": 0.010619093664473694,
+  "open 1: sign held": 0.016205020713353793,
+  "close 1: share of the top 3": 0.11428571428571428,
+  "close 1: any word": 0.010655863901536576,
+  "close 1: sign held": 0.008144388513970436,
+  "runs of 3 come back, seen": 0.040256392864410226
+ },
+ {
+  "name": "italian_1350s_chronicle",
+  "kind": "prose",
+  "treatment": "cipher, 2 groups a letter",
+  "seed": 5,
+  "open 1: seen": [
+   0.015107913669064749,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.006299473895888702,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.010905740742234236,
+   NaN
+  ],
+  "open 2: seen": [
+   0.0009249743062692703,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.0009064940661583472,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0,
+   NaN
+  ],
+  "close 1: above sign held": [
+   -0.0025583046348390476,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.005790124534802275,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0,
+   NaN
+  ],
+  "close 2: above sign held": [
+   -9.344136796501002e-06,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.00045205563797134484,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.00024368280547566474,
+   NaN
+  ],
+  "order: last": [
+   0.0007298751627951639,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.0004572134144921946,
+   NaN
+  ],
+  "order: first": [
+   5.885658760206524e-05,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   8.106751653981438e-05,
+   NaN
+  ],
+  "runs of 2 come back": [
+   -0.0024037000776476174,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.00012887472020619957,
+   NaN
+  ],
+  "entries": 140,
+  "words": 31256,
+  "middle entry, words": 164.5,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.15714285714285714,
+  "open 1: any word": 0.003804566851048748,
+  "open 1: sign held": 0.008808439773176047,
+  "close 1: share of the top 3": 0.02142857142857143,
+  "close 1: any word": 0.003811239203055103,
+  "close 1: sign held": 0.0025583046348390476,
+  "runs of 3 come back, seen": 0.00020348640032557825
+ },
+ {
+  "name": "italian_1350s_chronicle",
+  "kind": "prose",
+  "treatment": "shortened, then cipher",
+  "seed": 5,
+  "open 1: seen": [
+   0.22682425488180885,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.2185542065429983,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.21117930610446928,
+   NaN
+  ],
+  "open 2: seen": [
+   0.038746145940390546,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.03851925305739626,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.005858170606372045,
+   NaN
+  ],
+  "close 1: above sign held": [
+   -0.004602994532971382,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.00926973910460005,
+   NaN
+  ],
+  "close 2: seen": [
+   0.00236382322713258,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0021742777643498114,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.002171040624206171,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.001155333896781006,
+   NaN
+  ],
+  "order: last": [
+   0.0001969390083815625,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   8.788937208317196e-05,
+   NaN
+  ],
+  "order: first": [
+   9.307883302312804e-05,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   -9.955549665397357e-05,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.11043178825833025,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.035596554296954484,
+   NaN
+  ],
+  "entries": 140,
+  "words": 31256,
+  "middle entry, words": 164.5,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.5928571428571429,
+  "open 1: any word": 0.010512920637826448,
+  "open 1: sign held": 0.008270048338810548,
+  "close 1: share of the top 3": 0.11428571428571428,
+  "close 1: any word": 0.010549831345457885,
+  "close 1: sign held": 0.010461165139343427,
+  "runs of 3 come back, seen": 0.03723801125958082
+ },
+ {
+  "name": "italian_1350s_chronicle",
+  "kind": "prose",
+  "treatment": "cipher, 1 group a letter",
+  "seed": 6,
+  "open 1: seen": [
+   0.2273381294964029,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.21371114331665939,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.213676057022968,
+   NaN
+  ],
+  "open 2: seen": [
+   0.03905447070914697,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.03855452862027615,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0062692702980472765,
+   NaN
+  ],
+  "close 1: above sign held": [
+   -0.00192122090242146,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.0061679215407696875,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0024665981500513875,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.002250728253728733,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.0022520512726636535,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0013265802402951006,
+   NaN
+  ],
+  "order: last": [
+   0.0005545402962750678,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.00013450760930139088,
+   NaN
+  ],
+  "order: first": [
+   0.0001831958527635535,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   3.618269480243786e-05,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.11667735728030787,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.038482669741572266,
+   NaN
+  ],
+  "entries": 140,
+  "words": 31256,
+  "middle entry, words": 164.5,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.6,
+  "open 1: any word": 0.010619093664473694,
+  "open 1: sign held": 0.01362698617974351,
+  "close 1: share of the top 3": 0.11428571428571428,
+  "close 1: any word": 0.010655863901536576,
+  "close 1: sign held": 0.008190491200468736,
+  "runs of 3 come back, seen": 0.040256392864410226
+ },
+ {
+  "name": "italian_1350s_chronicle",
+  "kind": "prose",
+  "treatment": "cipher, 2 groups a letter",
+  "seed": 6,
+  "open 1: seen": [
+   0.015210688591983556,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.012127342780640024,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.011299033634432694,
+   NaN
+  ],
+  "open 2: seen": [
+   0.0011305241521068858,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.0011212566047036781,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.00010277492291880781,
+   NaN
+  ],
+  "close 1: above sign held": [
+   -0.003908626396241092,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.005320818517907149,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0,
+   NaN
+  ],
+  "close 2: above sign held": [
+   -7.837309286443492e-06,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.00035310638445867643,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0002405339810839461,
+   NaN
+  ],
+  "order: last": [
+   0.0002645209610385457,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   1.2388084001884229e-05,
+   NaN
+  ],
+  "order: first": [
+   -0.0002907425090266714,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   -0.0004053362599872835,
+   NaN
+  ],
+  "runs of 2 come back": [
+   -0.0033962391546537955,
+   NaN
+  ],
+  "runs of 3 come back": [
+   -2.374008003798412e-05,
+   NaN
+  ],
+  "entries": 140,
+  "words": 31256,
+  "middle entry, words": 164.5,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.14285714285714285,
+  "open 1: any word": 0.003805969490990641,
+  "open 1: sign held": 0.003083345811343531,
+  "close 1: share of the top 3": 0.02857142857142857,
+  "close 1: any word": 0.00381239808524568,
+  "close 1: sign held": 0.0040114013191599,
+  "runs of 3 come back, seen": 0.00010174320016278913
+ },
+ {
+  "name": "italian_1350s_chronicle",
+  "kind": "prose",
+  "treatment": "shortened, then cipher",
+  "seed": 6,
+  "open 1: seen": [
+   0.22723535457348407,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.21682192913722118,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.21422901110852505,
+   NaN
+  ],
+  "open 2: seen": [
+   0.03895169578622816,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.038696374661965155,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.005035971223021582,
+   NaN
+  ],
+  "close 1: above sign held": [
+   -0.002883246345841058,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.009327919020996382,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0019527235354573483,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0017473188606623683,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.0023966447416160722,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0014313062920891899,
+   NaN
+  ],
+  "order: last": [
+   0.00053985350135763,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.000433049846525293,
+   NaN
+  ],
+  "order: first": [
+   0.0002764269217223258,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.00029705102151471156,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.11028999696161507,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.0361527504578444,
+   NaN
+  ],
+  "entries": 140,
+  "words": 31256,
+  "middle entry, words": 164.5,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.6,
+  "open 1: any word": 0.01052122699306408,
+  "open 1: sign held": 0.010413425436262882,
+  "close 1: share of the top 3": 0.1,
+  "close 1: any word": 0.010558098451566068,
+  "close 1: sign held": 0.00791921756886264,
+  "runs of 3 come back, seen": 0.037882384860611816
+ },
+ {
+  "name": "german_1464_building",
+  "kind": "prose",
+  "treatment": "plain",
+  "open 1: seen": [
+   0.18705035971223022,
+   0.09615769361219272
+  ],
+  "open 1: above sign held": [
+   0.1661863578825857,
+   0.0856202414629051
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.17683528255898692,
+   0.09546354392537741
+  ],
+  "open 2: seen": [
+   0.13720452209660844,
+   0.09244259896989261
+  ],
+  "open 2: above sign held": [
+   0.13274411318146495,
+   0.08877561993358223
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.1817060637204522,
+   0.08483079918164109
+  ],
+  "close 1: above sign held": [
+   0.1144669013926824,
+   0.06560530780587401
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.16876293790734329,
+   0.08442521856535785
+  ],
+  "close 2: seen": [
+   0.04594039054470709,
+   0.019460813582841865
+  ],
+  "close 2: above sign held": [
+   0.043907118839251226,
+   0.018401205673377132
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.04572850584772162,
+   0.026648615546175123
+  ],
+  "order, first fifth left out: word": [
+   0.01757398984567404,
+   0.014707005047744987
+  ],
+  "order: last": [
+   0.01866426793315455,
+   0.00701265436333767
+  ],
+  "order, first fifth left out: last": [
+   0.013403307348331844,
+   0.00593698499570298
+  ],
+  "order: first": [
+   0.013638085655015003,
+   0.012960685256749392
+  ],
+  "order, first fifth left out: first": [
+   0.005403653609233068,
+   0.003718182231562135
+  ],
+  "runs of 2 come back": [
+   0.1760414370729557,
+   0.03574727303131711
+  ],
+  "runs of 3 come back": [
+   0.0953835860838537,
+   0.02243506937384954
+  ],
+  "entries": 140,
+  "words": 6090,
+  "middle entry, words": 16.5,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.6428571428571429,
+  "open 1: any word": 0.00929791180213891,
+  "open 1: sign held": 0.020864001829644502,
+  "close 1: share of the top 3": 0.6,
+  "close 1: any word": 0.009458774937105452,
+  "close 1: sign held": 0.0672391623277698,
+  "runs of 3 come back, seen": 0.09656556645851917
+ },
+ {
+  "name": "german_1464_building",
+  "kind": "prose",
+  "treatment": "cipher, 1 group a letter",
+  "seed": 4,
+  "open 1: seen": [
+   0.18705035971223022,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.1780507685310806,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.1778511442743236,
+   NaN
+  ],
+  "open 2: seen": [
+   0.13720452209660844,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.1361797441760677,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.1817060637204522,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.1606373026631728,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.17093727410677517,
+   NaN
+  ],
+  "close 2: seen": [
+   0.04594039054470709,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.043936249756379546,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.04599342244679862,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.016919031994569293,
+   NaN
+  ],
+  "order: last": [
+   0.012154853792406967,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.010691659112103569,
+   NaN
+  ],
+  "order: first": [
+   0.010388908872078897,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.00382384610698308,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.17679083094555872,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.09567350579839429,
+   NaN
+  ],
+  "entries": 140,
+  "words": 6090,
+  "middle entry, words": 16.5,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.6428571428571429,
+  "open 1: any word": 0.00929791180213891,
+  "open 1: sign held": 0.008999591181149623,
+  "close 1: share of the top 3": 0.6,
+  "close 1: any word": 0.009458774937105452,
+  "close 1: sign held": 0.0210687610572794,
+  "runs of 3 come back, seen": 0.09656556645851917
+ },
+ {
+  "name": "german_1464_building",
+  "kind": "prose",
+  "treatment": "cipher, 2 groups a letter",
+  "seed": 4,
+  "open 1: seen": [
+   0.022404933196300103,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.020678614323401803,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.04052317154146094,
+   NaN
+  ],
+  "open 2: seen": [
+   0.0020554984583761563,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.0020349158362003776,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.038643371017471735,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.03582795437174355,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.07781752253646554,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0011305241521068858,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0011148579010826544,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.0088592204192755,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0028427597031279034,
+   NaN
+  ],
+  "order: last": [
+   0.007677461474159966,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.003736748171307553,
+   NaN
+  ],
+  "order: first": [
+   0.0016247889900874134,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0014879926383305712,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.008904562486224378,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.00022301516503122213,
+   NaN
+  ],
+  "entries": 140,
+  "words": 6090,
+  "middle entry, words": 16.5,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.18571428571428572,
+  "open 1: any word": 0.0010846819817185572,
+  "open 1: sign held": 0.0017263188728983004,
+  "close 1: share of the top 3": 0.30714285714285716,
+  "close 1: any word": 0.0011050794498333877,
+  "close 1: sign held": 0.002815416645728186,
+  "runs of 3 come back, seen": 0.00022301516503122213
+ },
+ {
+  "name": "german_1464_building",
+  "kind": "prose",
+  "treatment": "shortened, then cipher",
+  "seed": 4,
+  "open 1: seen": [
+   0.18355601233299074,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.1678309378635899,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.17491471819556775,
+   NaN
+  ],
+  "open 2: seen": [
+   0.1327852004110997,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.13214862220383003,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.17543679342240492,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.16030323729125157,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.16627375352162363,
+   NaN
+  ],
+  "close 2: seen": [
+   0.04275436793422405,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0393334134821132,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.046369100837241266,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.01800263145694421,
+   NaN
+  ],
+  "order: last": [
+   0.011869324555371267,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.006502717783051111,
+   NaN
+  ],
+  "order: first": [
+   0.007268265825504567,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0009067971363579726,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.16638748071412826,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.08438893844781446,
+   NaN
+  ],
+  "entries": 140,
+  "words": 6090,
+  "middle entry, words": 16.5,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.6285714285714286,
+  "open 1: any word": 0.008408672596623118,
+  "open 1: sign held": 0.01572507446940084,
+  "close 1: share of the top 3": 0.5714285714285714,
+  "close 1: any word": 0.00857032676913428,
+  "close 1: sign held": 0.015133556131153369,
+  "runs of 3 come back, seen": 0.08496877787689563
+ },
+ {
+  "name": "german_1464_building",
+  "kind": "prose",
+  "treatment": "cipher, 1 group a letter",
+  "seed": 5,
+  "open 1: seen": [
+   0.18705035971223022,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.17071393618200553,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.177825774570214,
+   NaN
+  ],
+  "open 2: seen": [
+   0.13720452209660844,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.1357911241550089,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.1817060637204522,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.16132237385079787,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.17112887470061836,
+   NaN
+  ],
+  "close 2: seen": [
+   0.04594039054470709,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.043728253135102736,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.04517639026665134,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.016309351067441077,
+   NaN
+  ],
+  "order: last": [
+   0.016330822710339952,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.01318365496774657,
+   NaN
+  ],
+  "order: first": [
+   0.006427766926502087,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0025613465433555757,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.17577694511791933,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.09540588760035681,
+   NaN
+  ],
+  "entries": 140,
+  "words": 6090,
+  "middle entry, words": 16.5,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.6428571428571429,
+  "open 1: any word": 0.00929791180213891,
+  "open 1: sign held": 0.01633642353022468,
+  "close 1: share of the top 3": 0.6,
+  "close 1: any word": 0.009458774937105452,
+  "close 1: sign held": 0.02038368986965433,
+  "runs of 3 come back, seen": 0.09656556645851917
+ },
+ {
+  "name": "german_1464_building",
+  "kind": "prose",
+  "treatment": "cipher, 2 groups a letter",
+  "seed": 5,
+  "open 1: seen": [
+   0.024049331963001026,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.0219146027303009,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.022941370876397953,
+   NaN
+  ],
+  "open 2: seen": [
+   0.0028776978417266188,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.0028279987177102692,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.045323741007194246,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.04286581517687185,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.04420831811139908,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0008221993833504625,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0008083633544860105,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.012163648134580322,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.004649094442366514,
+   NaN
+  ],
+  "order: last": [
+   0.009808727299373139,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.006445673025404268,
+   NaN
+  ],
+  "order: first": [
+   0.0034110922392912,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   -0.00043757950691693595,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.0059951509808243335,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.00022301516503122213,
+   NaN
+  ],
+  "entries": 140,
+  "words": 6090,
+  "middle entry, words": 16.5,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.2,
+  "open 1: any word": 0.0010784101840433601,
+  "open 1: sign held": 0.002134729232700125,
+  "close 1: share of the top 3": 0.34285714285714286,
+  "close 1: any word": 0.001095134977843886,
+  "close 1: sign held": 0.0024579258303223917,
+  "runs of 3 come back, seen": 0.00022301516503122213
+ },
+ {
+  "name": "german_1464_building",
+  "kind": "prose",
+  "treatment": "shortened, then cipher",
+  "seed": 5,
+  "open 1: seen": [
+   0.18273381294964028,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.16408141126342315,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.1740077082868977,
+   NaN
+  ],
+  "open 2: seen": [
+   0.13401849948612538,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.1298259473939318,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.17656731757451183,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.11229965645706384,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.16781358310038935,
+   NaN
+  ],
+  "close 2: seen": [
+   0.041109969167523124,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0394332169601768,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.04383706278767592,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.01662040328037474,
+   NaN
+  ],
+  "order: last": [
+   0.014295087264167776,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.011841196499372285,
+   NaN
+  ],
+  "order: first": [
+   0.00696132201501948,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.002992312580061025,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.16411725810006614,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.0792149866190901,
+   NaN
+  ],
+  "entries": 140,
+  "words": 6090,
+  "middle entry, words": 16.5,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.6214285714285714,
+  "open 1: any word": 0.008362792419035188,
+  "open 1: sign held": 0.018652401686217134,
+  "close 1: share of the top 3": 0.5785714285714286,
+  "close 1: any word": 0.008519191842142807,
+  "close 1: sign held": 0.06426766111744799,
+  "runs of 3 come back, seen": 0.08006244424620874
+ },
+ {
+  "name": "german_1464_building",
+  "kind": "prose",
+  "treatment": "cipher, 1 group a letter",
+  "seed": 6,
+  "open 1: seen": [
+   0.18705035971223022,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.17767868320912317,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.17761311229687476,
+   NaN
+  ],
+  "open 2: seen": [
+   0.13720452209660844,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.13657554908267666,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.1817060637204522,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.1602779370109928,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.17213100626428768,
+   NaN
+  ],
+  "close 2: seen": [
+   0.04594039054470709,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.04435208749587434,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.04524021634642056,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.01624939645023925,
+   NaN
+  ],
+  "order: last": [
+   0.01754547661135746,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.012477798123818431,
+   NaN
+  ],
+  "order: first": [
+   0.006635077130491158,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.002900648226923863,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.17520387921534053,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.09551739518287243,
+   NaN
+  ],
+  "entries": 140,
+  "words": 6090,
+  "middle entry, words": 16.5,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.6428571428571429,
+  "open 1: any word": 0.00929791180213891,
+  "open 1: sign held": 0.009371676503107058,
+  "close 1: share of the top 3": 0.6,
+  "close 1: any word": 0.009458774937105452,
+  "close 1: sign held": 0.02142812670945941,
+  "runs of 3 come back, seen": 0.09656556645851917
+ },
+ {
+  "name": "german_1464_building",
+  "kind": "prose",
+  "treatment": "cipher, 2 groups a letter",
+  "seed": 6,
+  "open 1: seen": [
+   0.02117163412127441,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.01965951135797134,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.020076103624658212,
+   NaN
+  ],
+  "open 2: seen": [
+   0.0010277492291880781,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.0010183272976234596,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.040698869475847894,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.03895923212535989,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.039426259574600456,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0008221993833504625,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.000813871639803275,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.012147068575292009,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.004873344346825768,
+   NaN
+  ],
+  "order: last": [
+   0.010036983042577906,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.006876390781207764,
+   NaN
+  ],
+  "order: first": [
+   0.0055396149755467935,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.001875912130901227,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.006810667842186467,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.0,
+   NaN
+  ],
+  "entries": 140,
+  "words": 6090,
+  "middle entry, words": 16.5,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.17142857142857143,
+  "open 1: any word": 0.0010821393610394234,
+  "open 1: sign held": 0.0015121227633030677,
+  "close 1: share of the top 3": 0.3357142857142857,
+  "close 1: any word": 0.0011007287433379806,
+  "close 1: sign held": 0.0017396373504880032,
+  "runs of 3 come back, seen": 0.0
+ },
+ {
+  "name": "german_1464_building",
+  "kind": "prose",
+  "treatment": "shortened, then cipher",
+  "seed": 6,
+  "open 1: seen": [
+   0.1829393627954779,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.1632464336985399,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.17447260544200702,
+   NaN
+  ],
+  "open 2: seen": [
+   0.1327852004110997,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.12839929630333285,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.17687564234326825,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.1616334758095039,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.16820423227646794,
+   NaN
+  ],
+  "close 2: seen": [
+   0.04316546762589928,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.04000233762874296,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.04450301131864995,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.016367471679333966,
+   NaN
+  ],
+  "order: last": [
+   0.014460400904465676,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.009596803421406239,
+   NaN
+  ],
+  "order: first": [
+   0.0050711990326750825,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0024775797427378345,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.1663213577253692,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.0833407671721677,
+   NaN
+  ],
+  "entries": 140,
+  "words": 6090,
+  "middle entry, words": 16.5,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.6214285714285714,
+  "open 1: any word": 0.008463480197928894,
+  "open 1: sign held": 0.019692929096938004,
+  "close 1: share of the top 3": 0.5785714285714286,
+  "close 1: any word": 0.00862654693748402,
+  "close 1: sign held": 0.01524216653376433,
+  "runs of 3 come back, seen": 0.08407671721677074
+ },
+ {
+  "name": "hebrew_1204_philosophy",
+  "kind": "prose",
+  "treatment": "plain",
+  "open 1: seen": [
+   0.020452209660842754,
+   0.004455840265500475
+  ],
+  "open 1: above sign held": [
+   0.01528063943235998,
+   0.004679593563031951
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.01669232643030331,
+   0.004297020829901201
+  ],
+  "open 2: seen": [
+   0.003802672147995889,
+   0.002459725479216446
+  ],
+  "open 2: above sign held": [
+   0.003601577807807229,
+   0.002405341658305625
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.004830421377183967,
+   0.0027162732906629928
+  ],
+  "close 1: above sign held": [
+   0.0027246859854242805,
+   0.0026686059408925324
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.0015114507113076405,
+   0.0024999358644237275
+  ],
+  "close 2: seen": [
+   0.00328879753340185,
+   0.002826502369759931
+  ],
+  "close 2: above sign held": [
+   0.003221827238743824,
+   0.002819833127970647
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.006170137557694879,
+   0.003621787938218254
+  ],
+  "order, first fifth left out: word": [
+   0.0034733996044329623,
+   0.002414672596091878
+  ],
+  "order: last": [
+   0.0018360652696500779,
+   0.0010685330834309169
+  ],
+  "order, first fifth left out: last": [
+   0.0011034253045620803,
+   0.0012020938553859847
+  ],
+  "order: first": [
+   0.004174382855566581,
+   0.0019608619074916287
+  ],
+  "order, first fifth left out: first": [
+   0.0008429852310177207,
+   0.0017267366293822722
+  ],
+  "runs of 2 come back": [
+   0.08688172043010751,
+   0.008042955855546728
+  ],
+  "runs of 3 come back": [
+   0.019853109938030754,
+   0.0049695954358928264
+  ],
+  "entries": 140,
+  "words": 10456,
+  "middle entry, words": 62.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.2,
+  "open 1: any word": 0.002106296108412836,
+  "open 1: sign held": 0.005171570228482775,
+  "close 1: share of the top 3": 0.1,
+  "close 1: any word": 0.002121200787072287,
+  "close 1: sign held": 0.0021057353917596864,
+  "runs of 3 come back, seen": 0.019853109938030754
+ },
+ {
+  "name": "hebrew_1204_philosophy",
+  "kind": "prose",
+  "treatment": "cipher, 1 group a letter",
+  "seed": 4,
+  "open 1: seen": [
+   0.020452209660842754,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.014535760645590486,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.01739034133587866,
+   NaN
+  ],
+  "open 2: seen": [
+   0.003802672147995889,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.0035393647533994033,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.004830421377183967,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.0029289785477535565,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.0030299944006925246,
+   NaN
+  ],
+  "close 2: seen": [
+   0.00328879753340185,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.003226537861264073,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.006226356466691119,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.003724312187908616,
+   NaN
+  ],
+  "order: last": [
+   0.0019060262993620646,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.0016498366210992723,
+   NaN
+  ],
+  "order: first": [
+   0.003425765269061163,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0013974763888318976,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.08697226938313525,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.01983015836584806,
+   NaN
+  ],
+  "entries": 140,
+  "words": 10456,
+  "middle entry, words": 62.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.2,
+  "open 1: any word": 0.002106296108412836,
+  "open 1: sign held": 0.00591644901525227,
+  "close 1: share of the top 3": 0.1,
+  "close 1: any word": 0.002121200787072287,
+  "close 1: sign held": 0.0019014428294304106,
+  "runs of 3 come back, seen": 0.019853109938030754
+ },
+ {
+  "name": "hebrew_1204_philosophy",
+  "kind": "prose",
+  "treatment": "cipher, 2 groups a letter",
+  "seed": 4,
+  "open 1: seen": [
+   0.00328879753340185,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.0027358498489536112,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.004981379586644837,
+   NaN
+  ],
+  "open 2: seen": [
+   0.00020554984583761563,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.0002036995184013779,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.00010277492291880781,
+   NaN
+  ],
+  "close 1: above sign held": [
+   -0.00030687006247243455,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.0004668356589895437,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0,
+   NaN
+  ],
+  "close 2: above sign held": [
+   -1.2229928211664162e-06,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.003726255596896131,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0038187478761270103,
+   NaN
+  ],
+  "order: last": [
+   0.0016394778613262242,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.0016192398130137598,
+   NaN
+  ],
+  "order: first": [
+   0.0015015109987672661,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.00029410842575167346,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.004323712507074137,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.00011475786091347258,
+   NaN
+  ],
+  "entries": 140,
+  "words": 10456,
+  "middle entry, words": 62.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.07857142857142857,
+  "open 1: any word": 0.00038639392670995477,
+  "open 1: sign held": 0.0005529476844482388,
+  "close 1: share of the top 3": 0.02857142857142857,
+  "close 1: any word": 0.00038656308447532054,
+  "close 1: sign held": 0.00040964498539124237,
+  "runs of 3 come back, seen": 0.00011475786091347258
+ },
+ {
+  "name": "hebrew_1204_philosophy",
+  "kind": "prose",
+  "treatment": "shortened, then cipher",
+  "seed": 4,
+  "open 1: seen": [
+   0.020452209660842754,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.014535760645590486,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.01739034133587866,
+   NaN
+  ],
+  "open 2: seen": [
+   0.003802672147995889,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.0035393647533994033,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.004830421377183967,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.0029289785477535565,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.0030299944006925246,
+   NaN
+  ],
+  "close 2: seen": [
+   0.00328879753340185,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.003226537861264073,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.006226356466691119,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.003724312187908616,
+   NaN
+  ],
+  "order: last": [
+   0.0019060262993620646,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.0016498366210992723,
+   NaN
+  ],
+  "order: first": [
+   0.003425765269061163,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0013974763888318976,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.08697226938313525,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.01983015836584806,
+   NaN
+  ],
+  "entries": 140,
+  "words": 10456,
+  "middle entry, words": 62.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.2,
+  "open 1: any word": 0.002106296108412836,
+  "open 1: sign held": 0.00591644901525227,
+  "close 1: share of the top 3": 0.1,
+  "close 1: any word": 0.002121200787072287,
+  "close 1: sign held": 0.0019014428294304106,
+  "runs of 3 come back, seen": 0.019853109938030754
+ },
+ {
+  "name": "hebrew_1204_philosophy",
+  "kind": "prose",
+  "treatment": "cipher, 1 group a letter",
+  "seed": 5,
+  "open 1: seen": [
+   0.020452209660842754,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.0169795765079961,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.017659076639123084,
+   NaN
+  ],
+  "open 2: seen": [
+   0.003802672147995889,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.003708535348050925,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.004830421377183967,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.002820253773188723,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.0018443357311037378,
+   NaN
+  ],
+  "close 2: seen": [
+   0.00328879753340185,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.003212673479037128,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.006274314108267145,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0031875265557365935,
+   NaN
+  ],
+  "order: last": [
+   0.0013577655461322457,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.00025667193963908354,
+   NaN
+  ],
+  "order: first": [
+   0.001571894400353475,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0006947029721251496,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.08702886247877759,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.01983015836584806,
+   NaN
+  ],
+  "entries": 140,
+  "words": 10456,
+  "middle entry, words": 62.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.2,
+  "open 1: any word": 0.002106296108412836,
+  "open 1: sign held": 0.003472633152846656,
+  "close 1: share of the top 3": 0.1,
+  "close 1: any word": 0.002121200787072287,
+  "close 1: sign held": 0.0020101676039952438,
+  "runs of 3 come back, seen": 0.019853109938030754
+ },
+ {
+  "name": "hebrew_1204_philosophy",
+  "kind": "prose",
+  "treatment": "cipher, 2 groups a letter",
+  "seed": 5,
+  "open 1: seen": [
+   0.002672147995889003,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.002208060004135612,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.0022419610032565753,
+   NaN
+  ],
+  "open 2: seen": [
+   0.00020554984583761563,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.0002016060238786138,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.00020554984583761563,
+   NaN
+  ],
+  "close 1: above sign held": [
+   -0.00014820520972417,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.00031397124221520375,
+   NaN
+  ],
+  "close 2: seen": [
+   0.00010277492291880781,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.00010090160920963188,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.0016364514118327646,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0013903970599863941,
+   NaN
+  ],
+  "order: last": [
+   0.00039746453954029107,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   -4.697639374384721e-06,
+   NaN
+  ],
+  "order: first": [
+   0.0009514472517531659,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   -0.00028659043720399065,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.005263157894736842,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.00011475786091347258,
+   NaN
+  ],
+  "entries": 140,
+  "words": 10456,
+  "middle entry, words": 62.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.06428571428571428,
+  "open 1: any word": 0.0003890252697267557,
+  "open 1: sign held": 0.00046408799175339107,
+  "close 1: share of the top 3": 0.03571428571428571,
+  "close 1: any word": 0.0003893447899502244,
+  "close 1: sign held": 0.0003537550555617856,
+  "runs of 3 come back, seen": 0.00011475786091347258
+ },
+ {
+  "name": "hebrew_1204_philosophy",
+  "kind": "prose",
+  "treatment": "shortened, then cipher",
+  "seed": 5,
+  "open 1: seen": [
+   0.020452209660842754,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.0169795765079961,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.017659076639123084,
+   NaN
+  ],
+  "open 2: seen": [
+   0.003802672147995889,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.003708535348050925,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.004830421377183967,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.002820253773188723,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.0018443357311037378,
+   NaN
+  ],
+  "close 2: seen": [
+   0.00328879753340185,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.003212673479037128,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.006274314108267145,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0031875265557365935,
+   NaN
+  ],
+  "order: last": [
+   0.0013577655461322457,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.00025667193963908354,
+   NaN
+  ],
+  "order: first": [
+   0.001571894400353475,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0006947029721251496,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.08702886247877759,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.01983015836584806,
+   NaN
+  ],
+  "entries": 140,
+  "words": 10456,
+  "middle entry, words": 62.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.2,
+  "open 1: any word": 0.002106296108412836,
+  "open 1: sign held": 0.003472633152846656,
+  "close 1: share of the top 3": 0.1,
+  "close 1: any word": 0.002121200787072287,
+  "close 1: sign held": 0.0020101676039952438,
+  "runs of 3 come back, seen": 0.019853109938030754
+ },
+ {
+  "name": "hebrew_1204_philosophy",
+  "kind": "prose",
+  "treatment": "cipher, 1 group a letter",
+  "seed": 6,
+  "open 1: seen": [
+   0.020452209660842754,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.014943735183127454,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.017591601486049404,
+   NaN
+  ],
+  "open 2: seen": [
+   0.003802672147995889,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.0035534203046358836,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.004830421377183967,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.002687487256037202,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.0022426646779256107,
+   NaN
+  ],
+  "close 2: seen": [
+   0.00328879753340185,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0032255465622006026,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.005909806141163116,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.003208678059513713,
+   NaN
+  ],
+  "order: last": [
+   0.0009347469729495471,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   -0.00012386091481252125,
+   NaN
+  ],
+  "order: first": [
+   0.002168670507212944,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   -0.00026065711789280844,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.08698358800226372,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.019841634151939406,
+   NaN
+  ],
+  "entries": 140,
+  "words": 10456,
+  "middle entry, words": 62.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.2,
+  "open 1: any word": 0.002106296108412836,
+  "open 1: sign held": 0.0055084744777153,
+  "close 1: share of the top 3": 0.1,
+  "close 1: any word": 0.002121200787072287,
+  "close 1: sign held": 0.002142934121146765,
+  "runs of 3 come back, seen": 0.019853109938030754
+ },
+ {
+  "name": "hebrew_1204_philosophy",
+  "kind": "prose",
+  "treatment": "cipher, 2 groups a letter",
+  "seed": 6,
+  "open 1: seen": [
+   0.0017471736896197327,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.0012087902325005587,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.0013435444661497318,
+   NaN
+  ],
+  "open 2: seen": [
+   0.00010277492291880781,
+   NaN
+  ],
+  "open 2: above sign held": [
+   9.974248868245654e-05,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0008221993833504625,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.00048114895859169293,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.00037083007943278744,
+   NaN
+  ],
+  "close 2: seen": [
+   0.00010277492291880781,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.00010033999939009523,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.0009452284955638827,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   -0.0016491489596253302,
+   NaN
+  ],
+  "order: last": [
+   0.00042871353062640333,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.0006591675186331967,
+   NaN
+  ],
+  "order: first": [
+   0.0021312713571480122,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0015765463427151083,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.004086021505376344,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.0,
+   NaN
+  ],
+  "entries": 140,
+  "words": 10456,
+  "middle entry, words": 62.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.05714285714285714,
+  "open 1: any word": 0.0003835182446987366,
+  "open 1: sign held": 0.0005383834571191739,
+  "close 1: share of the top 3": 0.05,
+  "close 1: any word": 0.0003833866775478966,
+  "close 1: sign held": 0.0003410504247587696,
+  "runs of 3 come back, seen": 0.0
+ },
+ {
+  "name": "hebrew_1204_philosophy",
+  "kind": "prose",
+  "treatment": "shortened, then cipher",
+  "seed": 6,
+  "open 1: seen": [
+   0.020452209660842754,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.014943735183127454,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.017591601486049404,
+   NaN
+  ],
+  "open 2: seen": [
+   0.003802672147995889,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.0035534203046358836,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: seen": [
+   0.004830421377183967,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.002687487256037202,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.0022426646779256107,
+   NaN
+  ],
+  "close 2: seen": [
+   0.00328879753340185,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0032255465622006026,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   NaN,
+   NaN
+  ],
+  "order: word": [
+   0.005909806141163116,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.003208678059513713,
+   NaN
+  ],
+  "order: last": [
+   0.0009347469729495471,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   -0.00012386091481252125,
+   NaN
+  ],
+  "order: first": [
+   0.002168670507212944,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   -0.00026065711789280844,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.08698358800226372,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.019841634151939406,
+   NaN
+  ],
+  "entries": 140,
+  "words": 10456,
+  "middle entry, words": 62.0,
+  "lines an entry": 1.0,
+  "open 1: share of the top 3": 0.2,
+  "open 1: any word": 0.002106296108412836,
+  "open 1: sign held": 0.0055084744777153,
+  "close 1: share of the top 3": 0.1,
+  "close 1: any word": 0.002121200787072287,
+  "close 1: sign held": 0.002142934121146765,
+  "runs of 3 come back, seen": 0.019853109938030754
+ },
+ {
+  "name": "finnish_1849_verse",
+  "kind": "verse",
+  "treatment": "plain",
+  "open 1: seen": [
+   0.08994708994708994,
+   0.042367021337845076
+  ],
+  "open 1: above sign held": [
+   0.08879276192914166,
+   0.04201015360128695
+  ],
+  "open 1: above sign held, line": [
+   0.08795036457155911,
+   0.04235492428010927
+  ],
+  "open 1: above sign off": [
+   0.08878126861630534,
+   0.042370005845964225
+  ],
+  "open 2: seen": [
+   0.0873015873015873,
+   0.043544441013696186
+  ],
+  "open 2: above sign held": [
+   0.08697550071295414,
+   0.04331008423321943
+  ],
+  "open 2: above sign held, line": [
+   0.08679323368339206,
+   0.04324023665215641
+  ],
+  "close 1: seen": [
+   0.005291005291005291,
+   0.004681576632216289
+  ],
+  "close 1: above sign held": [
+   0.004553817067216633,
+   0.004720821554084139
+  ],
+  "close 1: above sign held, line": [
+   0.004558939942833066,
+   0.004783447140793796
+  ],
+  "close 1: above sign off": [
+   0.004218405574310391,
+   0.00467667205505344
+  ],
+  "close 2: seen": [
+   0.0026455026455026454,
+   0.003934372877705977
+  ],
+  "close 2: above sign held": [
+   0.002544203940182492,
+   0.00394128477077774
+  ],
+  "close 2: above sign held, line": [
+   0.002207307009313409,
+   0.003970231860389658
+  ],
+  "order: word": [
+   0.0004192433037963463,
+   0.0007804910890698578
+  ],
+  "order, first fifth left out: word": [
+   0.0006473136021244129,
+   0.001074406652159245
+  ],
+  "order: last": [
+   0.0009276599917531314,
+   0.00043146054222746957
+  ],
+  "order, first fifth left out: last": [
+   7.692630363720799e-05,
+   0.00030991434604144073
+  ],
+  "order: first": [
+   0.0016982804612795733,
+   0.0008299814338608498
+  ],
+  "order, first fifth left out: first": [
+   0.0020342476650971617,
+   0.0007788870055128552
+  ],
+  "runs of 2 come back": [
+   0.13825819862864944,
+   0.012732523406052996
+  ],
+  "runs of 3 come back": [
+   0.08262692128551467,
+   0.0111783153593338
+  ],
+  "entries": 28,
+  "words": 33757,
+  "middle entry, words": 1105.0,
+  "lines an entry": 401.85714285714283,
+  "open 1: share of the top 3": 0.5,
+  "open 1: any word": 0.0008533931127460122,
+  "open 1: sign held": 0.0011543280179482783,
+  "close 1: share of the top 3": 0.17857142857142858,
+  "close 1: any word": 0.0008556276185736034,
+  "close 1: sign held": 0.000737188223788657,
+  "runs of 3 come back, seen": 0.08262692128551467
+ },
+ {
+  "name": "finnish_1849_verse",
+  "kind": "verse",
+  "treatment": "cipher, 1 group a letter",
+  "seed": 4,
+  "open 1: seen": [
+   0.08994708994708994,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.08880592766304524,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   0.08798858314907844,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.08882867319154937,
+   NaN
+  ],
+  "open 2: seen": [
+   0.0873015873015873,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.08697786587440762,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   0.08679752794559599,
+   NaN
+  ],
+  "close 1: seen": [
+   0.005291005291005291,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.004554744778549138,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   0.004558939942833066,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.004233827356465883,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0026455026455026454,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.00254443885938518,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   0.002207307009313409,
+   NaN
+  ],
+  "order: word": [
+   0.00045366718622599257,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0006502049072970809,
+   NaN
+  ],
+  "order: last": [
+   0.0005210340960333682,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   -7.900956621789083e-06,
+   NaN
+  ],
+  "order: first": [
+   0.0013283896387386918,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0015512594144280634,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.13827371164406937,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.08262692128551467,
+   NaN
+  ],
+  "entries": 28,
+  "words": 33757,
+  "middle entry, words": 1105.0,
+  "lines an entry": 401.85714285714283,
+  "open 1: share of the top 3": 0.5,
+  "open 1: any word": 0.0008533931127460122,
+  "open 1: sign held": 0.0011411622840447066,
+  "close 1: share of the top 3": 0.17857142857142858,
+  "close 1: any word": 0.0008556276185736034,
+  "close 1: sign held": 0.0007362605124561527,
+  "runs of 3 come back, seen": 0.08262692128551467
+ },
+ {
+  "name": "finnish_1849_verse",
+  "kind": "verse",
+  "treatment": "cipher, 2 groups a letter",
+  "seed": 4,
+  "open 1: seen": [
+   0.0,
+   NaN
+  ],
+  "open 1: above sign held": [
+   -0.00010784264829174585,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   -0.00014443359169901175,
+   NaN
+  ],
+  "open 1: above sign off": [
+   -0.00010068461742419192,
+   NaN
+  ],
+  "open 2: seen": [
+   0.0,
+   NaN
+  ],
+  "open 2: above sign held": [
+   -3.469909232655808e-07,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   -2.148603595755961e-06,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0,
+   NaN
+  ],
+  "close 1: above sign held": [
+   -7.504370440506963e-05,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   -7.824794907511464e-06,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.00013847607082301207,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0,
+   NaN
+  ],
+  "close 2: above sign held": [
+   -3.743043477641656e-07,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   -1.282881079712992e-07,
+   NaN
+  ],
+  "order: word": [
+   -0.0002838426255536144,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   7.2998097340182255e-06,
+   NaN
+  ],
+  "order: last": [
+   0.0002602089047524104,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   -0.000123838359277233,
+   NaN
+  ],
+  "order: first": [
+   0.0011431337104075645,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0014881517893246432,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.0011603735534113121,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.0,
+   NaN
+  ],
+  "entries": 28,
+  "words": 33757,
+  "middle entry, words": 1105.0,
+  "lines an entry": 401.85714285714283,
+  "open 1: share of the top 3": 0.10714285714285714,
+  "open 1: any word": 8.804234251765509e-05,
+  "open 1: sign held": 0.00010784264829174585,
+  "close 1: share of the top 3": 0.10714285714285714,
+  "close 1: any word": 8.824627853339118e-05,
+  "close 1: sign held": 7.504370440506963e-05,
+  "runs of 3 come back, seen": 0.0
+ },
+ {
+  "name": "finnish_1849_verse",
+  "kind": "verse",
+  "treatment": "shortened, then cipher",
+  "seed": 4,
+  "open 1: seen": [
+   0.07936507936507936,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.078422633424501,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   0.07783309965957641,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.07845527508908401,
+   NaN
+  ],
+  "open 2: seen": [
+   0.06084656084656084,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.06056296370258786,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   0.06039395841292957,
+   NaN
+  ],
+  "close 1: seen": [
+   0.005291005291005291,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.00458518602780506,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   0.004610658769699118,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.004432051405692267,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0026455026455026454,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0025541306265889005,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   0.0022704028244506344,
+   NaN
+  ],
+  "order: word": [
+   0.0005520871185218466,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0007327689138739227,
+   NaN
+  ],
+  "order: last": [
+   0.0004402101049263507,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   -7.557055578729429e-05,
+   NaN
+  ],
+  "order: first": [
+   0.0013582467119985608,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0015700856141849507,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.132921721324191,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.07694457382394038,
+   NaN
+  ],
+  "entries": 28,
+  "words": 33757,
+  "middle entry, words": 1105.0,
+  "lines an entry": 401.85714285714283,
+  "open 1: share of the top 3": 0.4642857142857143,
+  "open 1: any word": 0.0008370975702472374,
+  "open 1: sign held": 0.0009424459405783617,
+  "close 1: share of the top 3": 0.17857142857142858,
+  "close 1: any word": 0.0008391791240630266,
+  "close 1: sign held": 0.0007058192632002303,
+  "runs of 3 come back, seen": 0.07694457382394038
+ },
+ {
+  "name": "finnish_1849_verse",
+  "kind": "verse",
+  "treatment": "cipher, 1 group a letter",
+  "seed": 5,
+  "open 1: seen": [
+   0.08994708994708994,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.08872223158631629,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   0.08787984712627844,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.0888534320787012,
+   NaN
+  ],
+  "open 2: seen": [
+   0.0873015873015873,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.08691658534504189,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   0.08691350326355629,
+   NaN
+  ],
+  "close 1: seen": [
+   0.005291005291005291,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.004516341725985759,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   0.004518588172644905,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.004387113401397178,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0026455026455026454,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0025383174153109983,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   0.002173221953854161,
+   NaN
+  ],
+  "order: word": [
+   0.0005185084280480987,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0005900081069823045,
+   NaN
+  ],
+  "order: last": [
+   0.0008007746975631491,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   -0.00012610490766473258,
+   NaN
+  ],
+  "order: first": [
+   0.0010006710591964562,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0013845661342805115,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.1382178647885576,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.08262692128551467,
+   NaN
+  ],
+  "entries": 28,
+  "words": 33757,
+  "middle entry, words": 1105.0,
+  "lines an entry": 401.85714285714283,
+  "open 1: share of the top 3": 0.5,
+  "open 1: any word": 0.0008533931127460122,
+  "open 1: sign held": 0.0012248583607736528,
+  "close 1: share of the top 3": 0.17857142857142858,
+  "close 1: any word": 0.0008556276185736034,
+  "close 1: sign held": 0.0007746635650195323,
+  "runs of 3 come back, seen": 0.08262692128551467
+ },
+ {
+  "name": "finnish_1849_verse",
+  "kind": "verse",
+  "treatment": "cipher, 2 groups a letter",
+  "seed": 5,
+  "open 1: seen": [
+   0.005291005291005291,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.0052351944255411035,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   0.005128475695599524,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.0051882268132816016,
+   NaN
+  ],
+  "open 2: seen": [
+   0.0,
+   NaN
+  ],
+  "open 2: above sign held": [
+   -3.1659873307722487e-07,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   -2.0499788500974037e-06,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0,
+   NaN
+  ],
+  "close 1: above sign held": [
+   -7.007701799640661e-05,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   -9.482394336173495e-06,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -0.00010081823067588109,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0,
+   NaN
+  ],
+  "close 2: above sign held": [
+   -4.113011005308641e-07,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   -2.2425733146948056e-07,
+   NaN
+  ],
+  "order: word": [
+   0.0004481839530757533,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0006138309178941358,
+   NaN
+  ],
+  "order: last": [
+   0.00017535903231168603,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   -0.0001696699606053187,
+   NaN
+  ],
+  "order: first": [
+   0.00023327000841852916,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0005365733952443641,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.0009835251776240267,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.0,
+   NaN
+  ],
+  "entries": 28,
+  "words": 33757,
+  "middle entry, words": 1105.0,
+  "lines an entry": 401.85714285714283,
+  "open 1: share of the top 3": 0.17857142857142858,
+  "open 1: any word": 8.847131137834137e-05,
+  "open 1: sign held": 5.581086546418756e-05,
+  "close 1: share of the top 3": 0.10714285714285714,
+  "close 1: any word": 8.866645704857159e-05,
+  "close 1: sign held": 7.007701799640661e-05,
+  "runs of 3 come back, seen": 0.0
+ },
+ {
+  "name": "finnish_1849_verse",
+  "kind": "verse",
+  "treatment": "shortened, then cipher",
+  "seed": 5,
+  "open 1: seen": [
+   0.07936507936507936,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.07866982699386328,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   0.07789431536183467,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.07831884365262566,
+   NaN
+  ],
+  "open 2: seen": [
+   0.07671957671957672,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.07655386026745868,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   0.07645592529851973,
+   NaN
+  ],
+  "close 1: seen": [
+   0.005291005291005291,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.004553289408724275,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   0.004545864578316245,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.004332926195560817,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0026455026455026454,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0025474075587408355,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   0.002215681158557324,
+   NaN
+  ],
+  "order: word": [
+   0.0006248353683928794,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0007314209927750427,
+   NaN
+  ],
+  "order: last": [
+   0.0007809731509986761,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   8.246608949404434e-05,
+   NaN
+  ],
+  "order: first": [
+   0.0008798691111375767,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0010793933784825072,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.133166826967826,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.07688247166589039,
+   NaN
+  ],
+  "entries": 28,
+  "words": 33757,
+  "middle entry, words": 1105.0,
+  "lines an entry": 401.85714285714283,
+  "open 1: share of the top 3": 0.4642857142857143,
+  "open 1: any word": 0.0008374140226854485,
+  "open 1: sign held": 0.0006952523712160777,
+  "close 1: share of the top 3": 0.17857142857142858,
+  "close 1: any word": 0.0008393320760748285,
+  "close 1: sign held": 0.0007377158822810152,
+  "runs of 3 come back, seen": 0.07688247166589039
+ },
+ {
+  "name": "finnish_1849_verse",
+  "kind": "verse",
+  "treatment": "cipher, 1 group a letter",
+  "seed": 6,
+  "open 1: seen": [
+   0.08994708994708994,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.08881664847686097,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   0.08797109100146698,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.08885051368399324,
+   NaN
+  ],
+  "open 2: seen": [
+   0.0873015873015873,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.08698249271786478,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   0.08679865127739168,
+   NaN
+  ],
+  "close 1: seen": [
+   0.005291005291005291,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.004437904215543397,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   0.00442131682638227,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.004353696023922077,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0026455026455026454,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0025165965447309312,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   0.002090974285999728,
+   NaN
+  ],
+  "order: word": [
+   0.000507683112526607,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0005388509325886925,
+   NaN
+  ],
+  "order: last": [
+   0.0008767449079483214,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   -1.8928725150519905e-05,
+   NaN
+  ],
+  "order: first": [
+   0.0009056767766093721,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0012102078897355817,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.1382954298656573,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.08262692128551467,
+   NaN
+  ],
+  "entries": 28,
+  "words": 33757,
+  "middle entry, words": 1105.0,
+  "lines an entry": 401.85714285714283,
+  "open 1: share of the top 3": 0.5,
+  "open 1: any word": 0.0008533931127460122,
+  "open 1: sign held": 0.0011304414702289723,
+  "close 1: share of the top 3": 0.17857142857142858,
+  "close 1: any word": 0.0008556276185736034,
+  "close 1: sign held": 0.0008531010754618941,
+  "runs of 3 come back, seen": 0.08262692128551467
+ },
+ {
+  "name": "finnish_1849_verse",
+  "kind": "verse",
+  "treatment": "cipher, 2 groups a letter",
+  "seed": 6,
+  "open 1: seen": [
+   0.0026455026455026454,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.0025477267947943637,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   0.002314491121462618,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.00254753951904707,
+   NaN
+  ],
+  "open 2: seen": [
+   0.0,
+   NaN
+  ],
+  "open 2: above sign held": [
+   -4.259678043268125e-07,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   -2.616026807550532e-06,
+   NaN
+  ],
+  "close 1: seen": [
+   0.0,
+   NaN
+  ],
+  "close 1: above sign held": [
+   -0.00010729549974245997,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   -8.046834031153235e-06,
+   NaN
+  ],
+  "close 1: above sign off": [
+   -9.369277660882591e-05,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0,
+   NaN
+  ],
+  "close 2: above sign held": [
+   -4.554274240724618e-07,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   -1.6717877567255384e-07,
+   NaN
+  ],
+  "order: word": [
+   0.00020277529286639485,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.00046594213801999,
+   NaN
+  ],
+  "order: last": [
+   0.00036144718851916836,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   -0.00016899126386707766,
+   NaN
+  ],
+  "order: first": [
+   0.000985215904615888,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.001227202175332902,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.0011976047904191617,
+   NaN
+  ],
+  "runs of 3 come back": [
+   6.210215804999224e-05,
+   NaN
+  ],
+  "entries": 28,
+  "words": 33757,
+  "middle entry, words": 1105.0,
+  "lines an entry": 401.85714285714283,
+  "open 1: share of the top 3": 0.14285714285714285,
+  "open 1: any word": 8.868755387778568e-05,
+  "open 1: sign held": 9.777585070828143e-05,
+  "close 1: share of the top 3": 0.10714285714285714,
+  "close 1: any word": 8.886511885700418e-05,
+  "close 1: sign held": 0.00010729549974245997,
+  "runs of 3 come back, seen": 6.210215804999224e-05
+ },
+ {
+  "name": "finnish_1849_verse",
+  "kind": "verse",
+  "treatment": "shortened, then cipher",
+  "seed": 6,
+  "open 1: seen": [
+   0.08994708994708994,
+   NaN
+  ],
+  "open 1: above sign held": [
+   0.08876778999370484,
+   NaN
+  ],
+  "open 1: above sign held, line": [
+   0.08749720720177329,
+   NaN
+  ],
+  "open 1: above sign off": [
+   0.08897379124743661,
+   NaN
+  ],
+  "open 2: seen": [
+   0.07671957671957672,
+   NaN
+  ],
+  "open 2: above sign held": [
+   0.0764080039719637,
+   NaN
+  ],
+  "open 2: above sign held, line": [
+   0.07614986666481409,
+   NaN
+  ],
+  "close 1: seen": [
+   0.005291005291005291,
+   NaN
+  ],
+  "close 1: above sign held": [
+   0.0045397705354136494,
+   NaN
+  ],
+  "close 1: above sign held, line": [
+   0.00441977382226987,
+   NaN
+  ],
+  "close 1: above sign off": [
+   0.004432318632195646,
+   NaN
+  ],
+  "close 2: seen": [
+   0.0026455026455026454,
+   NaN
+  ],
+  "close 2: above sign held": [
+   0.0025349799042655038,
+   NaN
+  ],
+  "close 2: above sign held, line": [
+   0.002121209259972911,
+   NaN
+  ],
+  "order: word": [
+   0.0005328578105651969,
+   NaN
+  ],
+  "order, first fifth left out: word": [
+   0.0005286245422482507,
+   NaN
+  ],
+  "order: last": [
+   0.001160493782918195,
+   NaN
+  ],
+  "order, first fifth left out: last": [
+   0.00030751583996705637,
+   NaN
+  ],
+  "order: first": [
+   0.001355974963424007,
+   NaN
+  ],
+  "order, first fifth left out: first": [
+   0.0016555370023553805,
+   NaN
+  ],
+  "runs of 2 come back": [
+   0.13378114237845554,
+   NaN
+  ],
+  "runs of 3 come back": [
+   0.07781400403664027,
+   NaN
+  ],
+  "entries": 28,
+  "words": 33757,
+  "middle entry, words": 1105.0,
+  "lines an entry": 401.85714285714283,
+  "open 1: share of the top 3": 0.5,
+  "open 1: any word": 0.0008382174602646848,
+  "open 1: sign held": 0.0011792999533851022,
+  "close 1: share of the top 3": 0.17857142857142858,
+  "close 1: any word": 0.0008403675787754197,
+  "close 1: sign held": 0.000751234755591641,
+  "runs of 3 come back, seen": 0.07781400403664027
+ },
+ {
+  "name": "recipes_1390, this half's part",
+  "kind": "recipes",
+  "treatment": "plain",
+  "open 1: seen": [
+   0.746606334841629,
+   0.12351964226584622
+  ],
+  "open 1: above sign held": [
+   0.6193676705286684,
+   0.10020659892309071
+  ],
+  "open 1: above sign held, line": [
+   0.05640363097110501,
+   0.06604544542860663
+  ],
+  "open 1: above sign off": [
+   0.7173219346523327,
+   0.12252212207994088
+  ],
+  "open 2: seen": [
+   0.021116138763197588,
+   0.011591986784748678
+  ],
+  "open 2: above sign held": [
+   0.011449290928985303,
+   0.011178991148919175
+  ],
+  "open 2: above sign held, line": [
+   -0.0025654084477613887,
+   0.012209758143716817
+  ],
+  "close 1: seen": [
+   0.5633484162895928,
+   0.11664067132181026
+  ],
+  "close 1: above sign held": [
+   0.3838248416601039,
+   0.09703681062454543
+  ],
+  "close 1: above sign held, line": [
+   0.45532672227185017,
+   0.10761990193592623
+  ],
+  "close 1: above sign off": [
+   0.5309729516379569,
+   0.11585694261591613
+  ],
+  "close 2: seen": [
+   0.2850678733031674,
+   0.08584021995723387
+  ],
+  "close 2: above sign held": [
+   0.27535275288095357,
+   0.08217007302735686
+  ],
+  "close 2: above sign held, line": [
+   0.2801164883405224,
+   0.08399877562363967
+  ],
+  "order: word": [
+   0.09255929194718118,
+   0.02156736427604158
+  ],
+  "order, first fifth left out: word": [
+   0.07512290486433412,
+   0.015708207619994693
+  ],
+  "order: last": [
+   0.021435283198406232,
+   0.008024448050957665
+  ],
+  "order, first fifth left out: last": [
+   0.01353345140077332,
+   0.0071691129912807815
+  ],
+  "order: first": [
+   0.018696397984335943,
+   0.008494463233146088
+  ],
+  "order, first fifth left out: first": [
+   0.011935273193761694,
+   0.006935160921620828
+  ],
+  "runs of 2 come back": [
+   0.25221646516983304,
+   0.021867858640198037
+  ],
+  "runs of 3 come back": [
+   0.20439367311072057,
+   0.02730737459395013
+  ],
+  "entries": 52,
+  "words": 3267,
+  "middle entry, words": 51.5,
+  "lines an entry": 10.942307692307692,
+  "open 1: share of the top 3": 0.9038461538461539,
+  "open 1: any word": 0.027046136604919575,
+  "open 1: sign held": 0.1272386643129606,
+  "close 1: share of the top 3": 0.8461538461538461,
+  "close 1: any word": 0.0274547300351011,
+  "close 1: sign held": 0.17952357462948884,
+  "runs of 3 come back, seen": 0.22144112478031636
+ },
+ {
+  "name": "recipes_1381, this half's part",
+  "kind": "recipes",
+  "treatment": "plain",
+  "open 1: seen": [
+   0.31916971916971915,
+   0.06995168298895335
+  ],
+  "open 1: above sign held": [
+   0.2542282292903318,
+   0.07247954316463057
+  ],
+  "open 1: above sign held, line": [
+   -0.05103785103785108,
+   0.2228756779710523
+  ],
+  "open 1: above sign off": [
+   0.2883319609082711,
+   0.07385559859612054
+  ],
+  "open 2: seen": [
+   0.010012210012210013,
+   0.003190742835001284
+  ],
+  "open 2: above sign held": [
+   0.0041395877407333845,
+   0.0057646870815895685
+  ],
+  "open 2: above sign held, line": [
+   0.010012210012210013,
+   0.003190742835001284
+  ],
+  "close 1: seen": [
+   0.3294261294261294,
+   0.053479859586262384
+  ],
+  "close 1: above sign held": [
+   0.2880112552263663,
+   0.05803017423404795
+  ],
+  "close 1: above sign held, line": [
+   0.3042927243691188,
+   0.0588895200905728
+  ],
+  "close 1: above sign off": [
+   0.2882653150610594,
+   0.05306625236105864
+  ],
+  "close 2: seen": [
+   0.17509157509157508,
+   0.029000323820388037
+  ],
+  "close 2: above sign held": [
+   0.16823952441496254,
+   0.028712996383896003
+  ],
+  "close 2: above sign held, line": [
+   0.16550800498967383,
+   0.028499187894374833
+  ],
+  "order: word": [
+   0.09045168961384695,
+   0.020120060311853014
+  ],
+  "order, first fifth left out: word": [
+   0.08128848471349709,
+   0.01798758842994999
+  ],
+  "order: last": [
+   0.02907786229784513,
+   0.0046494399688115735
+  ],
+  "order, first fifth left out: last": [
+   0.02263333873873522,
+   0.0048145953819487
+  ],
+  "order: first": [
+   0.033538898699956014,
+   0.005299891065979802
+  ],
+  "order, first fifth left out: first": [
+   0.025443097345963325,
+   0.005611716864416186
+  ],
+  "runs of 2 come back": [
+   0.21677367576243978,
+   0.018451512180447157
+  ],
+  "runs of 3 come back": [
+   0.17831882480957562,
+   0.01665762809557054
+  ],
+  "entries": 91,
+  "words": 5300,
+  "middle entry, words": 50.0,
+  "lines an entry": 9.593406593406593,
+  "open 1: share of the top 3": 0.8351648351648352,
+  "open 1: any word": 0.037975452506134516,
+  "open 1: sign held": 0.06494148987938735,
+  "close 1: share of the top 3": 0.8351648351648352,
+  "close 1: any word": 0.03818077184737865,
+  "close 1: sign held": 0.04141487419976311,
+  "runs of 3 come back, seen": 0.21300326441784548
+ }
+]

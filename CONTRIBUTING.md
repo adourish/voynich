@@ -44,13 +44,14 @@ as a test if nobody has used them to get an idea.
 5. **Use more books.** We have one book for each language. A second one would show how much depends on the book.
 6. **Encipher a poem three ways:** in its own lines, cut anywhere, and scrambled. Does the tie stop at line ends only when
    the lines are kept?
-7. **Use measured gaps from the page photos** instead of the typist's guess. `SEARCH.md` lists free data. It covers the
-   held-back pages too, so drop those rows before you look at anything.
-
+7. **Look at the gaps by eye.** `GAPS.md` lists ten places where the typist and the ink disagree. Are they one word or two?
 8. **Count the leaves and petals** on the open plant pages, then compare the counts with the text. The rules and a ten-page
    trial are in `counts/`, and the four comparisons to make are in `IMAGES.md`.
-9. **Try numbers.** Make texts out of data, such as Roman numeral amounts, a running count, a calendar table and a code
-   where numbers stand for words. Do any land near the book? We haven't tested this.
+9. **Build a number code in the book's own sign order.** Plain numbers don't fit (`NUMBERS.md`), but this version is still
+   open.
+10. **Try a code with many spellings for each word.** It could hide the set phrases that recipes have (`RECIPES.md`).
+11. **Explain a new habit.** A line tends not to start with the same sign as the line above (`IDEAS.md`, part 5). Is it known? What
+    causes it?
 
 ## Running the steps again
 
