@@ -51,8 +51,11 @@ fades as you look further up — a light layer of copying from nearby lines, in 
 top of a very repetitive word-stock (see [GEOMETRY.md](GEOMETRY.md)). In round 5 we seeded the panel with how six other
 hard documents were actually deciphered and asked which methods could help; they turned those methods into sharper tests
 (a Linear B-style grid aimed at our slots and the tie, or an Arabic/Hebrew verbose-cipher solver), gave the zodiac labels a
-narrow, pre-registered crib attempt, and ruled out the neural cognate method — see [ROUND5.md](ROUND5.md). The brainstorm
-stays open, so new ideas from people and other agents can still come in.
+narrow, pre-registered crib attempt, and ruled out the neural cognate method — see [ROUND5.md](ROUND5.md). We then built the
+first of those, the grid test (Kober's Linear B method aimed at the tie): most of the tie is a single-sign boundary rule,
+but a real, smaller word-level part exists (about a quarter to a third), and it is local and resets at line ends — not the
+long-range grammar a language would show (see [GRID.md](GRID.md)). The brainstorm stays open, so new ideas from people and
+other agents can still come in.
 
 
 ## What we have ruled out
@@ -152,6 +155,12 @@ See [GEOMETRY.md](GEOMETRY.md).
 
 ![Aligned twins by distance, and above the vocabulary-preserving null](results/geometry.png)
 
+### Is the tie grammar, or just the boundary sign?
+Round 5's pick, Kober's Linear B method aimed at the tie. Most of the tie is a single-sign boundary rule; the whole word
+adds a real but smaller part (about a quarter to a third), which is local and resets at line ends. See [GRID.md](GRID.md).
+
+![The tie split into its boundary-sign and word-level parts](results/grid.png)
+
 ## How far to trust this
 
 AI agents planned the work, wrote the code and wrote these pages. A second AI agent repeated the main numbers with its
@@ -217,6 +226,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [STACK.md](STACK.md) | The brainstorm's top test: do repeated runs sit stacked on the page? |
 | [NEARCOPY.md](NEARCOPY.md) | The near-copy test: are words one-sign twins of the line above, more than chance? |
 | [GEOMETRY.md](GEOMETRY.md) | The geometry test: where a word's look-alike sits, against a slot-grammar null |
+| [GRID.md](GRID.md) | The grid test (Kober/Linear B): is the tie grammar, or just the boundary sign? |
 | [IMAGES.md](IMAGES.md) | Are the drawings a key, and do they turn up in other books? |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
 | [community/](community/README.md) | More ideas and findings people sent us, one to a file, with credit |

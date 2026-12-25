@@ -27,6 +27,8 @@ So far, five rounds:
    Copiale cipher, the Zodiac Z340, an MIT neural method, and the Indus entropy tests) and asked which could help here. They
    turned the methods into tests, not a decode: port Kober's grid or a verbose-cipher solver aimed at our slots and tie, try
    the zodiac labels as a crib with a held-out-text gate, and rule out the MIT cognate method. See [ROUND5.md](ROUND5.md).
+   The first of these, the grid test, has now been run: most of the tie is a single-sign boundary rule, with a real but
+   smaller word-level part (about a quarter to a third) that is local and resets at line ends. See [GRID.md](GRID.md).
 
 **Where we are:** the top test — stacked repeats — has been run (a modest yes, strongest in Currier A; see
 [STACK.md](STACK.md)), and so has round 3's pick, the near-copy test, which came back weak (see [NEARCOPY.md](NEARCOPY.md)).

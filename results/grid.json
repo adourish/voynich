@@ -1,0 +1,108 @@
+{
+  "settings": {
+    "shuffles": 1000,
+    "seed": 20261225,
+    "statistic": "I(whole word; next first sign) - I(last sign; next first sign), bits"
+  },
+  "groups": [
+    {
+      "group": "Currier B",
+      "same_line_gap1": {
+        "pairs": 16712,
+        "I_word_first_bits": 1.218,
+        "I_lastsign_first_bits": 0.2681,
+        "extra_bits_observed": 0.9498,
+        "extra_bits_null_mean": 0.8538,
+        "extra_above_null_bits": 0.0961,
+        "z": 17.99,
+        "p": 0.000999000999000999
+      },
+      "same_line_gap2": {
+        "pairs": 14724,
+        "I_word_first_bits": 1.0276,
+        "I_lastsign_first_bits": 0.0266,
+        "extra_bits_observed": 1.0009,
+        "extra_bits_null_mean": 0.9691,
+        "extra_above_null_bits": 0.0319,
+        "z": 5.97,
+        "p": 0.000999000999000999
+      },
+      "across_line_break": {
+        "pairs": 1936,
+        "I_word_first_bits": 2.008,
+        "I_lastsign_first_bits": 0.0834,
+        "extra_bits_observed": 1.9246,
+        "extra_bits_null_mean": 1.9039,
+        "extra_above_null_bits": 0.0208,
+        "z": 1.53,
+        "p": 0.06593406593406594
+      }
+    },
+    {
+      "group": "Currier A",
+      "same_line_gap1": {
+        "pairs": 7128,
+        "I_word_first_bits": 1.6469,
+        "I_lastsign_first_bits": 0.1762,
+        "extra_bits_observed": 1.4707,
+        "extra_bits_null_mean": 1.4045,
+        "extra_above_null_bits": 0.0662,
+        "z": 8.12,
+        "p": 0.000999000999000999
+      },
+      "same_line_gap2": {
+        "pairs": 6033,
+        "I_word_first_bits": 1.6081,
+        "I_lastsign_first_bits": 0.0557,
+        "extra_bits_observed": 1.5525,
+        "extra_bits_null_mean": 1.5391,
+        "extra_above_null_bits": 0.0134,
+        "z": 1.51,
+        "p": 0.07192807192807193
+      },
+      "across_line_break": {
+        "pairs": 1015,
+        "I_word_first_bits": 2.1855,
+        "I_lastsign_first_bits": 0.1345,
+        "extra_bits_observed": 2.0511,
+        "extra_bits_null_mean": 2.0332,
+        "extra_above_null_bits": 0.0179,
+        "z": 1.04,
+        "p": 0.16183816183816183
+      }
+    },
+    {
+      "group": "all open pages",
+      "same_line_gap1": {
+        "pairs": 24263,
+        "I_word_first_bits": 1.2626,
+        "I_lastsign_first_bits": 0.2135,
+        "extra_bits_observed": 1.0491,
+        "extra_bits_null_mean": 0.9292,
+        "extra_above_null_bits": 0.1199,
+        "z": 26.87,
+        "p": 0.000999000999000999
+      },
+      "same_line_gap2": {
+        "pairs": 21094,
+        "I_word_first_bits": 1.1039,
+        "I_lastsign_first_bits": 0.0273,
+        "extra_bits_observed": 1.0766,
+        "extra_bits_null_mean": 1.0279,
+        "extra_above_null_bits": 0.0487,
+        "z": 10.6,
+        "p": 0.000999000999000999
+      },
+      "across_line_break": {
+        "pairs": 3033,
+        "I_word_first_bits": 1.9364,
+        "I_lastsign_first_bits": 0.0737,
+        "extra_bits_observed": 1.8627,
+        "extra_bits_null_mean": 1.8331,
+        "extra_above_null_bits": 0.0296,
+        "z": 2.81,
+        "p": 0.003996003996003996
+      }
+    }
+  ]
+}
