@@ -42,8 +42,11 @@ would catch copying-by-eye outright. Their main caution: all our results depend 
 stacked on the page a little more than chance (most of all in Currier A, up to twice chance), but only a little: a modest
 yes, not a smoking gun. It nudges the self-copying idea along without settling it. See [STACK.md](STACK.md). A round-3
 follow-up, the near-copy test, then tempered even that: once you allow for how alike the words already are, the
-copy-from-above signal is small in Currier B and absent in Currier A (see [NEARCOPY.md](NEARCOPY.md)). The brainstorm
-stays open, so new ideas from people and other agents can still come in.
+copy-from-above signal is small in Currier B and absent in Currier A (see [NEARCOPY.md](NEARCOPY.md)). In round 4 all
+thirteen models read that weak result and moved toward "meaningless but structured", and said our nulls were too soft: the
+next test must score any copying against a **slot-grammar null** (fake pages built from the slot-code model), not just a
+word shuffle (see [ROUND4.md](ROUND4.md)). The brainstorm stays open, so new ideas from people and other agents can still
+come in.
 
 
 ## What we have ruled out
@@ -184,6 +187,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [CROSS-MODEL.md](CROSS-MODEL.md) | What other models say: a critique and new tests |
 | [BRAINSTORM.md](BRAINSTORM.md) | Every idea the eight models came up with, in full, with their critiques |
 | [ROUND3.md](ROUND3.md) | The brainstorm seeded with lit1337's Evidence Ledger: the agreed next test and all eight answers |
+| [ROUND4.md](ROUND4.md) | Round 4 on all 13 models: the slot-grammar-null test, and the verdict moving to "structured nonsense" |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
