@@ -171,6 +171,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [STACK.md](STACK.md) | The brainstorm's top test: do repeated runs sit stacked on the page? |
 | [IMAGES.md](IMAGES.md) | Are the drawings a key, and do they turn up in other books? |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
+| [community/](community/README.md) | More ideas and findings people sent us, one to a file, with credit |
 | [graph/](graph/README.md) | A map of everything, linked both ways |
 | [second-look/](second-look/README.md) | A separate look at the tie, done without seeing our results |
 | [counts/](counts/README.md) | A trial: can the petals and leaves be counted? |

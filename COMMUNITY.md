@@ -3,6 +3,8 @@
 Posts on Reddit's r/voynich, read from screenshots and one pasted text on 24 December 2026. We saw the posts, not the replies. We haven't tested
 these ideas unless it says so, and being listed here doesn't mean we think an idea is right or wrong.
 
+Newer ideas and findings, one to a file with credit, are in the [community/](community/README.md) folder.
+
 | Idea | What the post says | Our note |
 |---|---|---|
 | Eclipse cycle | A sun page has 18 flames and 39 small stars. A saros, a cycle of eclipses, lasts about 18 years. Could the stars be eclipses? The writer looked for a match between 1350 and 1500 and found none so far. | Can be checked against a published list of eclipses. From memory, most of these cycles hold about 40 solar eclipses, so 39 alone wouldn't point to one cycle. Many couldn't be seen from Europe. |
