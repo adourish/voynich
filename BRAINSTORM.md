@@ -2,6 +2,30 @@
 
 This is the complete, unedited output of the brainstorm described in [CROSS-MODEL.md](CROSS-MODEL.md): each model's proposed tests, then each model's critique of the whole pool. Models are named; the text is as the models wrote it, lightly trimmed only of empty lines. It is raw AI output, not checked by a person.
 
+## The panel
+
+The brainstorm runs across thirteen AI models, from eight labs:
+
+* Opus 4.8
+* Opus 5.5
+* Sonnet 5.5
+* Fable 5
+* Fable 5.2
+* GPT-5
+* DeepSeek V3.1
+* DeepSeek R1
+* Llama 3.3 70B
+* Grok 4.7
+* Mistral Large
+* Qwen3 235B
+* Gemini 3.1 Pro
+
+Which models ran which round:
+
+* **Round 1 (ideas) and Round 2 (critiques), below:** the first eight — Opus 4.8, Opus 5.5, Sonnet 5.5, Fable 5, Fable 5.2, GPT-5, DeepSeek V3.1, Llama 3.3 70B.
+* **Round 3** (seeded with lit1337's Evidence Ledger, in [ROUND3.md](ROUND3.md)): the same eight.
+* **The last five** — DeepSeek R1, Grok 4.7, Mistral Large, Qwen3 235B, Gemini 3.1 Pro — join from the next round.
+
 ## Round 1 — the ideas each model proposed
 
 ### Opus 4.8 (Anthropic)

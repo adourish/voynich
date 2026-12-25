@@ -61,7 +61,9 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 
 - A cipher with many, changing spellings for each letter, if it also copies earlier words (the one escape left). The
   brainstorm's top test — do repeated runs sit stacked on the page? — gave this a modest yes, strongest in Currier A, not
-  a smoking gun; see [STACK.md](STACK.md).
+  a smoking gun; see [STACK.md](STACK.md). A follow-up, the near-copy test, then tempered it: once you allow for how
+  self-similar the words already are, the "copied from the line above" signal is tiny in Currier B and absent in Currier A;
+  see [NEARCOPY.md](NEARCOPY.md).
 - Why Currier A lines up on the page more than Currier B, while B has the stronger word-to-word tie (new, from STACK.md).
 - Measuring the gaps the typist was unsure of, by eye, on the photos.
 - What makes the tie so strong, and what makes the line-start habit.

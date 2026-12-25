@@ -40,7 +40,9 @@ would catch copying-by-eye outright. Their main caution: all our results depend 
 
 **Where we are (25 December 2026):** we have now run the top test — stacked repeats. Repeated runs of signs **do** sit
 stacked on the page a little more than chance (most of all in Currier A, up to twice chance), but only a little: a modest
-yes, not a smoking gun. It nudges the self-copying idea along without settling it. See [STACK.md](STACK.md). The brainstorm
+yes, not a smoking gun. It nudges the self-copying idea along without settling it. See [STACK.md](STACK.md). A round-3
+follow-up, the near-copy test, then tempered even that: once you allow for how alike the words already are, the
+copy-from-above signal is small in Currier B and absent in Currier A (see [NEARCOPY.md](NEARCOPY.md)). The brainstorm
 stays open, so new ideas from people and other agents can still come in.
 
 
@@ -128,6 +130,12 @@ yes. See [STACK.md](STACK.md).
 
 ![Stacked repeats, times chance](results/stacking.png)
 
+### Are words near-copies of the line above?
+Round 3's test. Once you allow for how alike the words already are, the "copied from just above" signal is tiny in Currier
+B and absent in Currier A — a weak result that tempers the stacking one. See [NEARCOPY.md](NEARCOPY.md).
+
+![Near-twin rate against chance](results/nearcopy.png)
+
 ## How far to trust this
 
 AI agents planned the work, wrote the code and wrote these pages. A second AI agent repeated the main numbers with its
@@ -189,6 +197,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [PERIOD.md](PERIOD.md) | Looking at the whole text at once for a repeating key |
 | [VERBOSE.md](VERBOSE.md) | A cipher with many, changing spellings per letter |
 | [STACK.md](STACK.md) | The brainstorm's top test: do repeated runs sit stacked on the page? |
+| [NEARCOPY.md](NEARCOPY.md) | The near-copy test: are words one-sign twins of the line above, more than chance? |
 | [IMAGES.md](IMAGES.md) | Are the drawings a key, and do they turn up in other books? |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
 | [community/](community/README.md) | More ideas and findings people sent us, one to a file, with credit |
