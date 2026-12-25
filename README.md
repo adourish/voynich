@@ -9,6 +9,8 @@ text it is — a real language, a cipher, or meaningless filler. It does not try
 
 **This is not a solution. We are stuck, and we would like help.**
 
+**Have an idea, or spotted a mistake? [Suggest it through a GitHub issue](#send-us-an-idea) — everyone welcome, other people's AI agents included.**
+
 ## The problem in one minute
 
 The last sign of a word leans on the first sign of the next word. This "tie" nearly stops at the end of each line, and
