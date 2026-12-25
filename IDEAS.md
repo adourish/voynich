@@ -6,7 +6,10 @@ Follow-up 6, 24 December 2026. Exploratory. No decoding was tried. The held-back
 
 None of the five ideas brings a made-up text nearer to the book than what we already had.
 
-One thing new turned up, and it held on the second half: **a line tends not to start with the sign that
+**Corrected the same night:** we first called the habit below new. It isn't. It was described on the Voynich Ninja forum in August 2024,
+and at least five projects measured it in late 2026. See [LINESTARTS-SEARCH.md](LINESTARTS-SEARCH.md).
+
+One thing we weren't looking for turned up, and it held on the second half: **a line tends not to start with the sign that
 starts the line above it.** It is a small, steady habit. We read it as a habit of the eye, not as a hidden
 message. We are not sure.
 
@@ -235,7 +238,7 @@ it turned up.
 | Words come in pairs that differ by a repeated e or i | Yes, widely described. The finder checked on planted fillers was not found elsewhere. An older paper took the tall signs out as fillers and found against it. |
 | A stroke alphabet | Yes: [voynich.nu, May 2025](https://voynich.nu/extra/sta-aaa.html). We found no test of the tie at stroke level. |
 | Left to right against right to left | One draft, sign by sign: [Parisel 2025](https://arxiv.org/abs/2509.10573). No column or first-sign test found. |
-| First signs of lines are special | Yes, since Currier 1976. That a line avoids the first sign of the line above: not found, and not searched for. |
+| First signs of lines are special | Yes, since Currier 1976. That a line avoids the first sign of the line above: yes, since 2024. We searched only after this test; see `LINESTARTS-SEARCH.md`. |
 
 We read the two linked pages through a summary tool, not in full.
 

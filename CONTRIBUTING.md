@@ -50,8 +50,8 @@ as a test if nobody has used them to get an idea.
 9. **Build a number code in the book's own sign order.** Plain numbers don't fit (`NUMBERS.md`), but this version is still
    open.
 10. **Try a code with many spellings for each word.** It could hide the set phrases that recipes have (`RECIPES.md`).
-11. **Explain a new habit.** A line tends not to start with the same sign as the line above (`IDEAS.md`, part 5). Is it known? What
-    causes it?
+11. **Explain a known habit.** A line tends not to start with the same sign as the line above. Others found it first
+    (`LINESTARTS-SEARCH.md`). What causes it, and does it point to a code, to nonsense or to neither?
 
 ## Running the steps again
 
