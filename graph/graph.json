@@ -461,14 +461,17 @@
   {"id": "i-scots", "kind": "idea", "name": "Middle Scots in Anglo-Saxon letters", "text": "The text is a Scots language of the time, written by sound.", "stance": "Not tested on every line. Plain languages look unlikely", "where": ["COMMUNITY.md"], "status": "ok"},
   {"id": "i-soul", "kind": "idea", "name": "The soul's descent", "text": "The bathing pages tell a story of the soul coming down to earth.", "stance": "Not tested. It is about the pictures, not the text", "where": ["COMMUNITY.md"], "status": "ok"},
   {"id": "i-strokes", "kind": "idea", "name": "Signs should be split into pen strokes", "text": "The usual typing alphabet may join or split signs in the wrong places.", "stance": "Not tested by us", "where": ["COMMUNITY.md"], "status": "ok"},
-  {"id": "s-reddit", "kind": "source", "name": "Posts on r/voynich", "text": "Nine posts from a public discussion group. We saw the posts but not the replies.", "source_type": "forum posts", "date": "Read 24 December 2026", "read": "Screenshots of the posts, and one pasted text", "url": "https://www.reddit.com/r/voynich/", "where": ["COMMUNITY.md"]},
+  {"id": "s-reddit", "kind": "source", "name": "Posts on r/voynich", "text": "Ten posts from a public discussion group. We saw the posts but not the replies.", "source_type": "forum posts", "date": "Read 24 December 2026", "read": "Screenshots of the posts, and one pasted text", "url": "https://www.reddit.com/r/voynich/", "where": ["COMMUNITY.md"]},
   {"id": "s-positions", "kind": "source", "name": "Chart of where signs sit in words", "text": "An interactive chart of how often each sign comes at the start, middle or end of a word.", "source_type": "code page", "date": "About November 2026", "read": "A screenshot of the chart", "url": "https://xkortex.github.io/voynich_infographics/pages/word-positions/", "where": ["COMMUNITY.md"]},
   {"id": "f-places", "kind": "finding", "name": "Many signs keep to one place in a word", "text": "Some signs come almost only at the start of a word, and others almost only at the end.", "sure": "fair", "status": "ok", "where": ["COMMUNITY.md"], "found_by": "others", "person_checked": "not known"},
   {"id": "b-aratea", "kind": "book", "name": "Leiden Aratea", "text": "An old book about the stars, with circle diagrams. A reader found later copies of its diagrams like those in the Voynich.", "where": ["COMMUNITY.md"]},
   {"id": "o-strokes", "kind": "task", "name": "Try splitting signs into strokes", "text": "Measure the tie between words again, with signs split into pen strokes.", "where": ["COMMUNITY.md"]},
   {"id": "o-eclipse", "kind": "task", "name": "Check the eclipse idea", "text": "Compare 18 and 39 with a published list of eclipses, and see how often such counts fit by luck.", "where": ["COMMUNITY.md"]},
   {"id": "i-symbols", "kind": "idea", "name": "Each whole word is one symbol", "text": "Signs do not stand for sounds. A group of signs together stands for one meaning, a bit like a Chinese character built from parts.", "stance": "Not tested as such. Weak word order counts against it", "where": ["COMMUNITY.md"], "status": "ok"},
-  {"id": "o-symbols", "kind": "task", "name": "Test words as symbols", "text": "Give each word of a real book its own group of signs, built by rules, and measure it. Then see if look-alike words in the Voynich keep to the same pages.", "where": ["COMMUNITY.md"]}
+  {"id": "o-symbols", "kind": "task", "name": "Test words as symbols", "text": "Give each word of a real book its own group of signs, built by rules, and measure it. Then see if look-alike words in the Voynich keep to the same pages.", "where": ["COMMUNITY.md"]},
+  {"id": "i-romance", "kind": "idea", "name": "Everyday Latin or an early Romance language", "text": "Several signs make one letter, and the text is a Romance language used by people who made medicines.", "stance": "Not tested by us", "where": ["COMMUNITY.md"], "status": "ok"},
+  {"id": "s-allen", "kind": "source", "name": "Ryan Allen's Voynich research pages", "text": "A public list of tests on the book, including other people's proposed solutions. It keeps 40 pages aside for a last check.", "source_type": "code page", "date": "Read 24 December 2026", "read": "The opening of a few pages", "url": "https://ryanallen.com/voynich/candidates.html", "where": ["COMMUNITY.md"]},
+  {"id": "o-scramble", "kind": "task", "name": "Try readings on scrambled words", "text": "Give any proposed reading the same words in random order. If that reads just as well, the reading does not come from the book.", "where": ["COMMUNITY.md"]}
  ],
  "links": [
   {"from": "i-language", "type": "explains", "to": "q-main", "why": "One of the main answers people give."},
@@ -1305,6 +1308,11 @@
   {"from": "i-symbols", "type": "found by", "to": "s-reddit", "why": "Suggested in a post there."},
   {"from": "f-order-weak", "type": "argues against", "to": "i-symbols", "why": "Real words in real order should still show it."},
   {"from": "f-letters", "type": "argues against", "to": "i-symbols", "why": "Free choice of signs would make them harder to guess."},
-  {"from": "o-symbols", "type": "still open", "to": "i-symbols", "why": "Nobody here has tested it."}
+  {"from": "o-symbols", "type": "still open", "to": "i-symbols", "why": "Nobody here has tested it."},
+  {"from": "i-romance", "type": "explains", "to": "q-main", "why": "A real language, with several signs for a letter."},
+  {"from": "i-romance", "type": "found by", "to": "s-reddit", "why": "Suggested in a post there, with an app."},
+  {"from": "o-scramble", "type": "still open", "to": "i-romance", "why": "The simplest fair test of the app."},
+  {"from": "o-scramble", "type": "still open", "to": "i-scots", "why": "The same test fits this reading."},
+  {"from": "d-glyphmap", "type": "found by", "to": "s-allen", "why": "The glyph map is part of this project."}
  ]
 }
