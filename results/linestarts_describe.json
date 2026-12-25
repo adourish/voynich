@@ -1,0 +1,2424 @@
+{
+ "A": {
+  "signs": {
+   "pairs": 767,
+   "each sign under itself": [
+    {
+     "sign": "o",
+     "lines starting with it": 184,
+     "seen": 3,
+     "expected": 26.4035,
+     "shuffled, middle 95 of 100": [
+      19.0,
+      34.0
+     ],
+     "ratio": 0.11362130020641202,
+     "chance of so few": 0.0004997501249375312,
+     "first half: seen, expected": [
+      3,
+      17.638499999999883
+     ],
+     "second half: seen, expected": [
+      0,
+      8.764999999999933
+     ]
+    },
+    {
+     "sign": "d",
+     "lines starting with it": 165,
+     "seen": 14,
+     "expected": 22.145,
+     "shuffled, middle 95 of 100": [
+      15.975000000000001,
+      29.0
+     ],
+     "ratio": 0.6321968841724994,
+     "chance of so few": 0.01249375312343828,
+     "first half: seen, expected": [
+      11,
+      12.125000000000039
+     ],
+     "second half: seen, expected": [
+      3,
+      10.019999999999968
+     ]
+    },
+    {
+     "sign": "y",
+     "lines starting with it": 164,
+     "seen": 12,
+     "expected": 21.452,
+     "shuffled, middle 95 of 100": [
+      15.0,
+      28.0
+     ],
+     "ratio": 0.5593884020137982,
+     "chance of so few": 0.00399800099950025,
+     "first half: seen, expected": [
+      10,
+      13.509999999999978
+     ],
+     "second half: seen, expected": [
+      2,
+      7.941999999999914
+     ]
+    },
+    {
+     "sign": "q",
+     "lines starting with it": 134,
+     "seen": 2,
+     "expected": 12.4995,
+     "shuffled, middle 95 of 100": [
+      7.975000000000001,
+      18.0
+     ],
+     "ratio": 0.16000640025601026,
+     "chance of so few": 0.0004997501249375312,
+     "first half: seen, expected": [
+      1,
+      8.989499999999936
+     ],
+     "second half: seen, expected": [
+      1,
+      3.50999999999993
+     ]
+    },
+    {
+     "sign": "s",
+     "lines starting with it": 81,
+     "seen": 10,
+     "expected": 8.2005,
+     "shuffled, middle 95 of 100": [
+      5.0,
+      12.0
+     ],
+     "ratio": 1.2194378391561491,
+     "chance of so few": 0.8865567216391804,
+     "first half: seen, expected": [
+      8,
+      5.836999999999973
+     ],
+     "second half: seen, expected": [
+      2,
+      2.363499999999957
+     ]
+    },
+    {
+     "sign": "sh",
+     "lines starting with it": 72,
+     "seen": 3,
+     "expected": 5.0075,
+     "shuffled, middle 95 of 100": [
+      2.0,
+      8.0
+     ],
+     "ratio": 0.5991013479780329,
+     "chance of so few": 0.18690654672663667,
+     "first half: seen, expected": [
+      1,
+      3.098999999999944
+     ],
+     "second half: seen, expected": [
+      2,
+      1.9084999999999421
+     ]
+    },
+    {
+     "sign": "t",
+     "lines starting with it": 59,
+     "seen": 1,
+     "expected": 4.245,
+     "shuffled, middle 95 of 100": [
+      1.0,
+      8.0
+     ],
+     "ratio": 0.23557126030624262,
+     "chance of so few": 0.0544727636181909,
+     "first half: seen, expected": [
+      1,
+      3.0579999999999505
+     ],
+     "second half: seen, expected": [
+      0,
+      1.186999999999964
+     ]
+    },
+    {
+     "sign": "ch",
+     "lines starting with it": 41,
+     "seen": 0,
+     "expected": 2.271,
+     "shuffled, middle 95 of 100": [
+      0.0,
+      5.0
+     ],
+     "ratio": 0.0,
+     "chance of so few": 0.06496751624187906,
+     "first half: seen, expected": [
+      0,
+      0.0
+     ],
+     "second half: seen, expected": [
+      0,
+      2.2709999999999555
+     ]
+    }
+   ],
+   "pairs of signs": [
+    {
+     "line above starts": "o",
+     "line starts": "q",
+     "seen": 54,
+     "expected": 28.3595,
+     "shuffled, middle 95 of 100": [
+      20.0,
+      36.0
+     ],
+     "pull": 6.248901530135337,
+     "the other way round: seen, expected": [
+      29,
+      28.225
+     ],
+     "first half: seen less expected": 16.164000000000094,
+     "second half: seen less expected": 9.47649999999998
+    },
+    {
+     "line above starts": "q",
+     "line starts": "ch",
+     "seen": 15,
+     "expected": 7.4145,
+     "shuffled, middle 95 of 100": [
+      3.0,
+      12.0
+     ],
+     "pull": 3.2719564360860027,
+     "the other way round: seen, expected": [
+      10,
+      7.471
+     ],
+     "first half: seen less expected": 1.5170000000000399,
+     "second half: seen less expected": 6.068500000000037
+    },
+    {
+     "line above starts": "d",
+     "line starts": "sh",
+     "seen": 17,
+     "expected": 9.0745,
+     "shuffled, middle 95 of 100": [
+      4.0,
+      14.0
+     ],
+     "pull": 3.2315484272873394,
+     "the other way round: seen, expected": [
+      6,
+      9.0065
+     ],
+     "first half: seen less expected": 2.4320000000000483,
+     "second half: seen less expected": 5.4935000000000525
+    },
+    {
+     "line above starts": "y",
+     "line starts": "q",
+     "seen": 8,
+     "expected": 16.534,
+     "shuffled, middle 95 of 100": [
+      10.0,
+      23.0
+     ],
+     "pull": -2.5650834887691083,
+     "the other way round: seen, expected": [
+      24,
+      16.582
+     ],
+     "first half: seen less expected": -6.105500000000056,
+     "second half: seen less expected": -2.428499999999966
+    },
+    {
+     "line above starts": "o",
+     "line starts": "t",
+     "seen": 14,
+     "expected": 8.0615,
+     "shuffled, middle 95 of 100": [
+      4.0,
+      13.0
+     ],
+     "pull": 2.5299508554525545,
+     "the other way round: seen, expected": [
+      13,
+      8.133
+     ],
+     "first half: seen less expected": 1.4025000000000407,
+     "second half: seen less expected": 4.5360000000000404
+    },
+    {
+     "line above starts": "s",
+     "line starts": "o",
+     "seen": 4,
+     "expected": 10.808,
+     "shuffled, middle 95 of 100": [
+      6.0,
+      16.0
+     ],
+     "pull": -2.517489814449841,
+     "the other way round: seen, expected": [
+      17,
+      10.7935
+     ],
+     "first half: seen less expected": -3.6699999999999697,
+     "second half: seen less expected": -3.1379999999999386
+    },
+    {
+     "line above starts": "y",
+     "line starts": "o",
+     "seen": 41,
+     "expected": 30.675,
+     "shuffled, middle 95 of 100": [
+      23.0,
+      39.0
+     ],
+     "pull": 2.4586556697257445,
+     "the other way round: seen, expected": [
+      26,
+      30.5945
+     ],
+     "first half: seen less expected": 7.781999999999872,
+     "second half: seen less expected": 2.543000000000081
+    },
+    {
+     "line above starts": "y",
+     "line starts": "d",
+     "seen": 35,
+     "expected": 25.349,
+     "shuffled, middle 95 of 100": [
+      18.0,
+      33.0
+     ],
+     "pull": 2.4557809219211593,
+     "the other way round: seen, expected": [
+      18,
+      25.3085
+     ],
+     "first half: seen less expected": 6.388000000000096,
+     "second half: seen less expected": 3.2630000000000283
+    },
+    {
+     "line above starts": "q",
+     "line starts": "sh",
+     "seen": 16,
+     "expected": 9.9395,
+     "shuffled, middle 95 of 100": [
+      5.0,
+      15.0
+     ],
+     "pull": 2.386904361564891,
+     "the other way round: seen, expected": [
+      7,
+      9.842
+     ],
+     "first half: seen less expected": 1.7555000000000343,
+     "second half: seen less expected": 4.305000000000067
+    },
+    {
+     "line above starts": "q",
+     "line starts": "y",
+     "seen": 24,
+     "expected": 16.582,
+     "shuffled, middle 95 of 100": [
+      10.0,
+      23.0
+     ],
+     "pull": 2.237091570234332,
+     "the other way round: seen, expected": [
+      8,
+      16.534
+     ],
+     "first half: seen less expected": 5.878000000000009,
+     "second half: seen less expected": 1.5400000000000311
+    },
+    {
+     "line above starts": "o",
+     "line starts": "s",
+     "seen": 17,
+     "expected": 10.7935,
+     "shuffled, middle 95 of 100": [
+      5.0,
+      16.0
+     ],
+     "pull": 2.212960772846304,
+     "the other way round: seen, expected": [
+      4,
+      10.808
+     ],
+     "first half: seen less expected": 2.3360000000000474,
+     "second half: seen less expected": 3.870500000000063
+    },
+    {
+     "line above starts": "t",
+     "line starts": "o",
+     "seen": 13,
+     "expected": 8.133,
+     "shuffled, middle 95 of 100": [
+      4.0,
+      13.0
+     ],
+     "pull": 2.07883071187088,
+     "the other way round: seen, expected": [
+      14,
+      8.0615
+     ],
+     "first half: seen less expected": 5.331000000000031,
+     "second half: seen less expected": -0.46399999999995556
+    },
+    {
+     "line above starts": "d",
+     "line starts": "q",
+     "seen": 26,
+     "expected": 18.761,
+     "shuffled, middle 95 of 100": [
+      12.0,
+      26.0
+     ],
+     "pull": 2.043751220298272,
+     "the other way round: seen, expected": [
+      13,
+      18.718
+     ],
+     "first half: seen less expected": 2.9634999999999714,
+     "second half: seen less expected": 4.27550000000004
+    },
+    {
+     "line above starts": "sh",
+     "line starts": "o",
+     "seen": 19,
+     "expected": 13.1745,
+     "shuffled, middle 95 of 100": [
+      7.0,
+      19.0
+     ],
+     "pull": 1.9889030485518582,
+     "the other way round: seen, expected": [
+      13,
+      13.217
+     ],
+     "first half: seen less expected": 0.4365000000000743,
+     "second half: seen less expected": 5.389000000000026
+    },
+    {
+     "line above starts": "y",
+     "line starts": "s",
+     "seen": 7,
+     "expected": 12.3785,
+     "shuffled, middle 95 of 100": [
+      7.0,
+      18.0
+     ],
+     "pull": -1.92565914359669,
+     "the other way round: seen, expected": [
+      10,
+      12.4945
+     ],
+     "first half: seen less expected": -5.0649999999999356,
+     "second half: seen less expected": -0.3134999999999737
+    },
+    {
+     "line above starts": "d",
+     "line starts": "y",
+     "seen": 18,
+     "expected": 25.3085,
+     "shuffled, middle 95 of 100": [
+      18.0,
+      33.0
+     ],
+     "pull": -1.9066376655926909,
+     "the other way round: seen, expected": [
+      35,
+      25.349
+     ],
+     "first half: seen less expected": -5.600499999999913,
+     "second half: seen less expected": -1.707999999999961
+    },
+    {
+     "line above starts": "s",
+     "line starts": "q",
+     "seen": 15,
+     "expected": 10.121,
+     "shuffled, middle 95 of 100": [
+      5.0,
+      15.0
+     ],
+     "pull": 1.8507955400017435,
+     "the other way round: seen, expected": [
+      11,
+      10.0265
+     ],
+     "first half: seen less expected": 4.460000000000043,
+     "second half: seen less expected": 0.41900000000006443
+    },
+    {
+     "line above starts": "sh",
+     "line starts": "y",
+     "seen": 14,
+     "expected": 9.363,
+     "shuffled, middle 95 of 100": [
+      5.0,
+      14.024999999999864
+     ],
+     "pull": 1.82437063053319,
+     "the other way round: seen, expected": [
+      8,
+      9.408
+     ],
+     "first half: seen less expected": 2.1785000000000325,
+     "second half: seen less expected": 2.4585000000000576
+    },
+    {
+     "line above starts": "q",
+     "line starts": "d",
+     "seen": 13,
+     "expected": 18.718,
+     "shuffled, middle 95 of 100": [
+      12.0,
+      26.0
+     ],
+     "pull": -1.5995124605066344,
+     "the other way round: seen, expected": [
+      26,
+      18.761
+     ],
+     "first half: seen less expected": -2.0225000000000364,
+     "second half: seen less expected": -3.695499999999954
+    },
+    {
+     "line above starts": "o",
+     "line starts": "d",
+     "seen": 19,
+     "expected": 24.471,
+     "shuffled, middle 95 of 100": [
+      17.0,
+      32.0
+     ],
+     "pull": -1.4097819189820409,
+     "the other way round: seen, expected": [
+      22,
+      24.4925
+     ],
+     "first half: seen less expected": -6.27049999999991,
+     "second half: seen less expected": 0.7995000000000498
+    },
+    {
+     "line above starts": "d",
+     "line starts": "t",
+     "seen": 15,
+     "expected": 11.3665,
+     "shuffled, middle 95 of 100": [
+      6.0,
+      17.0
+     ],
+     "pull": 1.3469258038628358,
+     "the other way round: seen, expected": [
+      9,
+      11.426
+     ],
+     "first half: seen less expected": 1.7595000000000303,
+     "second half: seen less expected": 1.8740000000000192
+    },
+    {
+     "line above starts": "t",
+     "line starts": "y",
+     "seen": 14,
+     "expected": 10.6585,
+     "shuffled, middle 95 of 100": [
+      6.0,
+      16.0
+     ],
+     "pull": 1.2489622934128481,
+     "the other way round: seen, expected": [
+      10,
+      10.705
+     ],
+     "first half: seen less expected": 1.9075000000000415,
+     "second half: seen less expected": 1.4340000000000446
+    },
+    {
+     "line above starts": "sh",
+     "line starts": "d",
+     "seen": 6,
+     "expected": 9.0065,
+     "shuffled, middle 95 of 100": [
+      4.0,
+      14.0
+     ],
+     "pull": -1.2143676245532973,
+     "the other way round: seen, expected": [
+      17,
+      9.0745
+     ],
+     "first half: seen less expected": -0.5294999999999517,
+     "second half: seen less expected": -2.4769999999999515
+    },
+    {
+     "line above starts": "o",
+     "line starts": "ch",
+     "seen": 3,
+     "expected": 5.2585,
+     "shuffled, middle 95 of 100": [
+      2.0,
+      9.0
+     ],
+     "pull": -1.2024738537012791,
+     "the other way round: seen, expected": [
+      6,
+      5.1655
+     ],
+     "first half: seen less expected": 0.44750000000004797,
+     "second half: seen less expected": -2.705999999999935
+    }
+   ],
+   "pairs of different signs with 5 or more expected": 42,
+   "of those, outside the shuffled band": 11,
+   "one-way share": {
+    "seen": 0.6421636615811374,
+    "shuffled mean": 0.5881949996660605,
+    "above shuffles": 0.053968661915076876,
+    "shuffled, middle 95 of 100": [
+     0.5673613445192333,
+     0.6119533411967517
+    ],
+    "chance of so much": 0.0004997501249375312
+   },
+   "different signs of one family, share of different-sign pairs": {
+    "seen": 0.12343966712898752,
+    "shuffled mean": 0.13880619915360493,
+    "shuffled, middle 95 of 100": [
+     0.11869246843282452,
+     0.15923212289759417
+    ],
+    "chance of so few": 0.05847076461769116
+   }
+  },
+  "how much of the line start": {
+   "first sign": {
+    "pairs": 767,
+    "seen": 0.05997392438070404,
+    "expected": 0.13437150761975947,
+    "shortfall": 0.07439758323905542,
+    "ratio": 0.4463291767955487,
+    "shortfall range": [
+     0.05578635658062085,
+     0.09300880989748998
+    ],
+    "ratio range": [
+     0.310163764539661,
+     0.5824945890514364
+    ],
+    "seen range": [
+     0.03977235041488621,
+     0.08017549834652188
+    ],
+    "shuffled, middle 95 of 100": [
+     0.11473272490221642,
+     0.15514993481095177
+    ],
+    "shuffled mean": 0.13442698826597133,
+    "in spreads": -7.128205548098599,
+    "chance of so few": 0.0004997501249375312,
+    "chance of so many": 1.0,
+    "tie among different-sign pairs, above shuffles": 0.08313937977348829,
+    "that tie, shuffled spread": 0.015563911141199805,
+    "that tie, chance": 0.0004997501249375312,
+    "tie, bits": 0.34371548815312014
+   },
+   "first two signs": {
+    "pairs": 767,
+    "seen": 0.01564537157757497,
+    "expected": 0.04811487436016227,
+    "shortfall": 0.0324695027825873,
+    "ratio": 0.3251670462747563,
+    "shortfall range": [
+     0.023520399705536224,
+     0.04141860585963837
+    ],
+    "ratio range": [
+     0.15708338101382047,
+     0.4932507115356921
+    ],
+    "seen range": [
+     0.006949923887652806,
+     0.02434081926749713
+    ],
+    "shuffled, middle 95 of 100": [
+     0.035202086049543675,
+     0.061277705345501955
+    ],
+    "shuffled mean": 0.04821186440677966,
+    "in spreads": -5.009440931761429,
+    "chance of so few": 0.0004997501249375312,
+    "chance of so many": 1.0
+   },
+   "first word": {
+    "pairs": 767,
+    "seen": 0.001303780964797914,
+    "expected": 0.003400344871093914,
+    "shortfall": 0.002096563906296,
+    "ratio": 0.383426097711812,
+    "shortfall range": [
+     -0.0010477150563906546,
+     0.005240842868982655
+    ],
+    "ratio range": [
+     -0.4087968844616163,
+     1.1756490798852404
+    ],
+    "seen range": [
+     -0.0012579221503364693,
+     0.003865484079932297
+    ],
+    "shuffled, middle 95 of 100": [
+     0.0,
+     0.007822685788787484
+    ],
+    "shuffled mean": 0.0034647979139504565,
+    "in spreads": -1.1461894347874444,
+    "chance of so few": 0.2128935532233883,
+    "chance of so many": 0.9500249875062469
+   },
+   "second sign": {
+    "pairs": 767,
+    "seen": 0.16297262059973924,
+    "expected": 0.19805944170135129,
+    "shortfall": 0.035086821101612035,
+    "ratio": 0.8228470160260345,
+    "shortfall range": [
+     0.01742262540764273,
+     0.05275101679558134
+    ],
+    "ratio range": [
+     0.729800743492831,
+     0.915893288559238
+    ],
+    "seen range": [
+     0.13199924335859498,
+     0.1939459978408835
+    ],
+    "shuffled, middle 95 of 100": [
+     0.1773142112125163,
+     0.21903520208604954
+    ],
+    "shuffled mean": 0.19818578878748372,
+    "in spreads": -3.260279014279794,
+    "chance of so few": 0.0004997501249375312,
+    "chance of so many": 1.0
+   },
+   "family": {
+    "pairs": 767,
+    "seen": 0.1760104302477184,
+    "expected": 0.25469840861628146,
+    "shortfall": 0.0786879783685631,
+    "ratio": 0.6910542990980706,
+    "shortfall range": [
+     0.05786095263312119,
+     0.09951500410400502
+    ],
+    "ratio range": [
+     0.6025728768581601,
+     0.7795357213379811
+    ],
+    "seen range": [
+     0.14372760997056927,
+     0.20829325052486752
+    ],
+    "shuffled, middle 95 of 100": [
+     0.22946544980443284,
+     0.2790091264667536
+    ],
+    "shuffled mean": 0.25458279009126467,
+    "in spreads": -6.44869085987104,
+    "chance of so few": 0.0004997501249375312,
+    "chance of so many": 1.0
+   },
+   "first word less its first sign": {
+    "pairs": 731,
+    "seen": 0.005471956224350205,
+    "expected": 0.014975608415299609,
+    "shortfall": 0.009503652190949403,
+    "ratio": 0.36539124639235776,
+    "shortfall range": [
+     0.002298958517791466,
+     0.01670834586410734
+    ],
+    "ratio range": [
+     0.014957257518162514,
+     0.7158252352665531
+    ],
+    "seen range": [
+     0.00044996548538677773,
+     0.010493946963313633
+    ],
+    "shuffled, middle 95 of 100": [
+     0.008207934336525308,
+     0.023255813953488372
+    ],
+    "shuffled mean": 0.015039671682626538,
+    "in spreads": -2.579431161108958,
+    "chance of so few": 0.001999000499750125,
+    "chance of so many": 1.0
+   },
+   "last sign": {
+    "pairs": 767,
+    "seen": 0.22816166883963493,
+    "expected": 0.23566579635181972,
+    "shortfall": 0.007504127512184794,
+    "ratio": 0.9681577571783813,
+    "shortfall range": [
+     -0.014102592717072909,
+     0.029110847741442496
+    ],
+    "ratio range": [
+     0.8770239144793028,
+     1.0592915998774597
+    ],
+    "seen range": [
+     0.19980302446254994,
+     0.2565203132167199
+    ],
+    "shuffled, middle 95 of 100": [
+     0.21251629726205998,
+     0.25684485006518903
+    ],
+    "shuffled mean": 0.23540938722294652,
+    "in spreads": -0.631124058474352,
+    "chance of so few": 0.2818590704647676,
+    "chance of so many": 0.7551224387806097
+   },
+   "second word, first sign": {
+    "pairs": 763,
+    "seen": 0.17169069462647443,
+    "expected": 0.17823756677835492,
+    "shortfall": 0.006546872151880466,
+    "ratio": 0.9632688424207353,
+    "shortfall range": [
+     -0.011955038126484942,
+     0.025048782430245872
+    ],
+    "ratio range": [
+     0.8601830922786752,
+     1.0663545925627953
+    ],
+    "seen range": [
+     0.1445611695038274,
+     0.19882021974912145
+    ],
+    "shuffled, middle 95 of 100": [
+     0.15858453473132372,
+     0.19921363040629095
+    ],
+    "shuffled mean": 0.17842726081258192,
+    "in spreads": -0.654586423538497,
+    "chance of so few": 0.2768615692153923,
+    "chance of so many": 0.7641179410294853
+   },
+   "last word, first sign": {
+    "pairs": 763,
+    "seen": 0.17300131061598953,
+    "expected": 0.1712372538985164,
+    "shortfall": -0.001764056717473109,
+    "ratio": 1.0103018278868137,
+    "shortfall range": [
+     -0.020468776108512256,
+     0.01694066267356604
+    ],
+    "ratio range": [
+     0.9004186709838726,
+     1.1201849847897547
+    ],
+    "seen range": [
+     0.14604236699437062,
+     0.19996025423760844
+    ],
+    "shuffled, middle 95 of 100": [
+     0.15072083879423329,
+     0.1913499344692005
+    ],
+    "shuffled mean": 0.17125688073394496,
+    "in spreads": 0.16955835145084497,
+    "chance of so few": 0.6031984007996002,
+    "chance of so many": 0.45177411294352826
+   }
+  },
+  "extra sign in front": {
+   "share of lines whose first word less its first sign is a known word": 0.7438370846730975,
+   "lower line has one": {
+    "pairs": 567,
+    "seen": 0.06172839506172839,
+    "expected": 0.13445609119830515,
+    "shortfall": 0.07272769613657676,
+    "ratio": 0.45909705177050764,
+    "shortfall range": [
+     0.05015544226571014,
+     0.09529995000744337
+    ],
+    "ratio range": [
+     0.2895722231944286,
+     0.6286218803465866
+    ],
+    "seen range": [
+     0.036996901152048456,
+     0.08645988897140833
+    ]
+   },
+   "lower line has none": {
+    "pairs": 200,
+    "seen": 0.055,
+    "expected": 0.13413171317458245,
+    "shortfall": 0.07913171317458245,
+    "ratio": 0.41004471424601424,
+    "shortfall range": [
+     0.045331524573052305,
+     0.11293190177611259
+    ],
+    "ratio range": [
+     0.17167508728724348,
+     0.648414341204785
+    ],
+    "seen range": [
+     0.022460058902779648,
+     0.08753994109722035
+    ]
+   },
+   "both lines have one": {
+    "pairs": 424,
+    "seen": 0.0589622641509434,
+    "expected": 0.12217847142375445,
+    "shortfall": 0.06321620727281105,
+    "ratio": 0.482591273764125,
+    "shortfall range": [
+     0.042397461277247084,
+     0.08403495326837501
+    ],
+    "ratio range": [
+     0.3030971514880501,
+     0.6620853960401998
+    ],
+    "seen range": [
+     0.03333793353212712,
+     0.08458659476975967
+    ],
+    "shuffled, middle 95 of 100": [
+     0.09899764150943396,
+     0.14622641509433962
+    ],
+    "shuffled mean": 0.12230778301886792,
+    "in spreads": -5.091855235903821,
+    "chance of so few": 0.0004997501249375312,
+    "chance of so many": 1.0
+   },
+   "neither line has one": {
+    "pairs": 43,
+    "seen": 0.09302325581395349,
+    "expected": 0.040753045404208196,
+    "shortfall": -0.05227021040974529,
+    "ratio": 2.282608695652174,
+    "shortfall range": [
+     -0.11043382354991316,
+     0.0058934027304225825
+    ],
+    "ratio range": [
+     1.1906448868699195,
+     3.374572504434428
+    ],
+    "seen range": [
+     -0.005345905976515755,
+     0.19139241760442272
+    ],
+    "shuffled, middle 95 of 100": [
+     0.0,
+     0.09302325581395349
+    ],
+    "shuffled mean": 0.04069767441860465,
+    "in spreads": 2.198393859357142,
+    "chance of so few": 0.9965017491254373,
+    "chance of so many": 0.046476761619190406
+   }
+  },
+  "first sign and the rest of its line": {
+   "words": 5869,
+   "bits above shuffles": 0.0037502945531210433,
+   "shuffled spread": 0.003511056557304707,
+   "in spreads": 1.068138462571503,
+   "chance": 0.13572854291417166
+  },
+  "words above each other, by count from the left": {
+   "same first sign": {
+    "pairs": 3379,
+    "seen": 0.15093222846996152,
+    "expected": 0.1559082252391665,
+    "shortfall": 0.004975996769204979,
+    "ratio": 0.9680838085253571,
+    "shortfall range": [
+     -0.004842386657820686,
+     0.014794380196230644
+    ],
+    "ratio range": [
+     0.9053429286923621,
+     1.0308246883583523
+    ],
+    "seen range": [
+     0.13852327414151286,
+     0.16334118279841017
+    ]
+   },
+   "same word or one change apart": {
+    "pairs": 3379,
+    "seen": 0.06126072802604321,
+    "expected": 0.061310041963592334,
+    "shortfall": 4.9313937549122654e-05,
+    "ratio": 0.9991956629620575,
+    "shortfall range": [
+     -0.007731087466778172,
+     0.007829715341876417
+    ],
+    "ratio range": [
+     0.8718706619738775,
+     1.1265206639502376
+    ],
+    "seen range": [
+     0.0484194230296318,
+     0.07410203302245462
+    ]
+   }
+  },
+  "near copies from the line above": {
+   "first word of the line": {
+    "same spot above": {
+     "pairs": 767,
+     "seen": 0.02998696219035202,
+     "expected": 0.04066370510479479,
+     "shortfall": 0.010676742914442773,
+     "ratio": 0.7374380202953065,
+     "shortfall range": [
+      -0.00024945908411074663,
+      0.021602944912996292
+     ],
+     "ratio range": [
+      0.47039862317347947,
+      1.0044774174171334
+     ],
+     "seen range": [
+      0.01629059339874321,
+      0.04368333098196083
+     ]
+    },
+    "another spot above": {
+     "pairs": 767,
+     "seen": 0.2046936114732725,
+     "expected": 0.1701784316311181,
+     "shortfall": -0.0345151798421544,
+     "ratio": 1.2028175927544693,
+     "shortfall range": [
+      -0.052090197180364506,
+      -0.016940162503944298
+     ],
+     "ratio range": [
+      1.102629900442588,
+      1.3030052850663507
+     ],
+     "seen range": [
+      0.17266853653977324,
+      0.23671868640677177
+     ]
+    }
+   },
+   "second word of the line": {
+    "same spot above": {
+     "pairs": 763,
+     "seen": 0.07077326343381389,
+     "expected": 0.06519910940653165,
+     "shortfall": -0.00557415402728225,
+     "ratio": 1.0854943277296336,
+     "shortfall range": [
+      -0.0189806830294871,
+      0.0078323749749226
+     ],
+     "ratio range": [
+      0.8755888626346618,
+      1.2953997928246053
+     ],
+     "seen range": [
+      0.05093163880544492,
+      0.09061488806218286
+     ]
+    },
+    "another spot above": {
+     "pairs": 763,
+     "seen": 0.2608125819134993,
+     "expected": 0.2251619436261086,
+     "shortfall": -0.035650638287390735,
+     "ratio": 1.1583333209567164,
+     "shortfall range": [
+      -0.05557240807035206,
+      -0.01572886850442941
+     ],
+     "ratio range": [
+      1.0697823956123704,
+      1.2468842463010623
+     ],
+     "seen range": [
+      0.22602093204649695,
+      0.29560423178050166
+     ]
+    }
+   }
+  },
+  "closeness and lining up": {
+   "pairs measured": 579,
+   "middle distance down (small-letter heights)": 3.0874999999999964,
+   "middle shift sideways": 0.34615384615384615,
+   "lines close": {
+    "pairs": 290,
+    "seen": 0.05862068965517241,
+    "expected": 0.1284693571752292,
+    "shortfall": 0.06984866752005679,
+    "ratio": 0.45630094945688227,
+    "shortfall range": [
+     0.04490188292707377,
+     0.09479545211303982
+    ],
+    "ratio range": [
+     0.27591860325225503,
+     0.6366832956615095
+    ],
+    "seen range": [
+     0.03436609908860243,
+     0.0828752802217424
+    ]
+   },
+   "lines far apart": {
+    "pairs": 289,
+    "seen": 0.05536332179930796,
+    "expected": 0.14510180968902278,
+    "shortfall": 0.08973848788971481,
+    "ratio": 0.3815481138240849,
+    "shortfall range": [
+     0.05557615822724091,
+     0.12390081755218871
+    ],
+    "ratio range": [
+     0.13087338936963588,
+     0.6322228382785339
+    ],
+    "seen range": [
+     0.01698201341790684,
+     0.09374463018070908
+    ]
+   },
+   "starts lined up": {
+    "pairs": 290,
+    "seen": 0.06896551724137931,
+    "expected": 0.13683477916485354,
+    "shortfall": 0.06786926192347421,
+    "ratio": 0.5040057627329685,
+    "shortfall range": [
+     0.04373589926361122,
+     0.09200262458333722
+    ],
+    "ratio range": [
+     0.33026526215473473,
+     0.6777462633112022
+    ],
+    "seen range": [
+     0.04243385037183384,
+     0.09549718411092478
+    ]
+   },
+   "starts shifted": {
+    "pairs": 289,
+    "seen": 0.04498269896193772,
+    "expected": 0.13670744160254855,
+    "shortfall": 0.09172474264061084,
+    "ratio": 0.3290435285353122,
+    "shortfall range": [
+     0.06394373855406067,
+     0.11950574672716101
+    ],
+    "ratio range": [
+     0.13238255801214513,
+     0.5257044990584793
+    ],
+    "seen range": [
+     0.01730507723938611,
+     0.07266032068448933
+    ]
+   },
+   "starts shifted by more than one small-letter height": {
+    "pairs": 44,
+    "seen": 0.09090909090909091,
+    "expected": 0.15206671319111512,
+    "shortfall": 0.0611576222820242,
+    "ratio": 0.5978237380250191,
+    "shortfall range": [
+     -0.026914497894132354,
+     0.14922974245818074
+    ],
+    "ratio range": [
+     -0.07029560633463683,
+     1.2659430823846751
+    ],
+    "seen range": [
+     -0.020528389920287396,
+     0.2023465717384692
+    ]
+   }
+  },
+  "words above each other, by the map": {
+   "same first sign": {
+    "pairs": 2677,
+    "seen": 0.16623085543518865,
+    "expected": 0.16504913185432424,
+    "shortfall": -0.0011817235808644154,
+    "ratio": 1.0071598291223212,
+    "shortfall range": [
+     -0.015284045424718217,
+     0.012920598262989387
+    ],
+    "ratio range": [
+     0.9219278998592393,
+     1.092391758385403
+    ],
+    "seen range": [
+     0.1472436637743856,
+     0.18521804709599168
+    ]
+   },
+   "same word or one change apart": {
+    "pairs": 2677,
+    "seen": 0.05715353007097497,
+    "expected": 0.054136517925274005,
+    "shortfall": -0.003017012145700964,
+    "ratio": 1.0557297044827563,
+    "shortfall range": [
+     -0.01062373717179925,
+     0.004589712880397323
+    ],
+    "ratio range": [
+     0.9148018733892443,
+     1.1966575355762683
+    ],
+    "seen range": [
+     0.0451297887839158,
+     0.06917727135803414
+    ]
+   }
+  }
+ },
+ "B": {
+  "signs": {
+   "pairs": 1228,
+   "each sign under itself": [
+    {
+     "sign": "d",
+     "lines starting with it": 299,
+     "seen": 31,
+     "expected": 43.1235,
+     "shuffled, middle 95 of 100": [
+      35.0,
+      51.024999999999864
+     ],
+     "ratio": 0.7188655837304486,
+     "chance of so few": 0.00399800099950025,
+     "first half: seen, expected": [
+      15,
+      25.303500000000238
+     ],
+     "second half: seen, expected": [
+      16,
+      17.819999999999915
+     ]
+    },
+    {
+     "sign": "y",
+     "lines starting with it": 279,
+     "seen": 31,
+     "expected": 42.3195,
+     "shuffled, middle 95 of 100": [
+      35.0,
+      50.0
+     ],
+     "ratio": 0.7325228322640863,
+     "chance of so few": 0.0029985007496251873,
+     "first half: seen, expected": [
+      14,
+      18.76599999999997
+     ],
+     "second half: seen, expected": [
+      17,
+      23.553500000000188
+     ]
+    },
+    {
+     "sign": "q",
+     "lines starting with it": 244,
+     "seen": 14,
+     "expected": 42.623,
+     "shuffled, middle 95 of 100": [
+      34.0,
+      52.0
+     ],
+     "ratio": 0.32846115946789295,
+     "chance of so few": 0.0004997501249375312,
+     "first half: seen, expected": [
+      8,
+      18.484999999999957
+     ],
+     "second half: seen, expected": [
+      6,
+      24.13800000000015
+     ]
+    },
+    {
+     "sign": "s",
+     "lines starting with it": 234,
+     "seen": 35,
+     "expected": 35.649,
+     "shuffled, middle 95 of 100": [
+      28.0,
+      43.0
+     ],
+     "ratio": 0.9817947207495301,
+     "chance of so few": 0.49225387306346824,
+     "first half: seen, expected": [
+      25,
+      21.58450000000005
+     ],
+     "second half: seen, expected": [
+      10,
+      14.064499999999972
+     ]
+    },
+    {
+     "sign": "o",
+     "lines starting with it": 188,
+     "seen": 11,
+     "expected": 18.025,
+     "shuffled, middle 95 of 100": [
+      13.0,
+      23.0
+     ],
+     "ratio": 0.6102635228848822,
+     "chance of so few": 0.004997501249375313,
+     "first half: seen, expected": [
+      7,
+      11.206500000000013
+     ],
+     "second half: seen, expected": [
+      4,
+      6.818499999999939
+     ]
+    },
+    {
+     "sign": "t",
+     "lines starting with it": 106,
+     "seen": 6,
+     "expected": 7.873,
+     "shuffled, middle 95 of 100": [
+      4.0,
+      12.0
+     ],
+     "ratio": 0.762098310682078,
+     "chance of so few": 0.2413793103448276,
+     "first half: seen, expected": [
+      5,
+      3.674499999999934
+     ],
+     "second half: seen, expected": [
+      1,
+      4.1984999999999335
+     ]
+    },
+    {
+     "sign": "sh",
+     "lines starting with it": 68,
+     "seen": 2,
+     "expected": 2.402,
+     "shuffled, middle 95 of 100": [
+      1.0,
+      4.0
+     ],
+     "ratio": 0.832639467110741,
+     "chance of so few": 0.5702148925537232,
+     "first half: seen, expected": [
+      2,
+      2.1314999999999418
+     ],
+     "second half: seen, expected": [
+      0,
+      0.2705000000000002
+     ]
+    },
+    {
+     "sign": "p",
+     "lines starting with it": 34,
+     "seen": 2,
+     "expected": 2.16,
+     "shuffled, middle 95 of 100": [
+      0.0,
+      5.0
+     ],
+     "ratio": 0.9259259259259258,
+     "chance of so few": 0.6361819090454772,
+     "first half: seen, expected": [
+      1,
+      1.2584999999999615
+     ],
+     "second half: seen, expected": [
+      1,
+      0.901499999999975
+     ]
+    }
+   ],
+   "pairs of signs": [
+    {
+     "line above starts": "q",
+     "line starts": "sh",
+     "seen": 27,
+     "expected": 10.106,
+     "shuffled, middle 95 of 100": [
+      5.0,
+      15.0
+     ],
+     "pull": 6.418998796675221,
+     "the other way round: seen, expected": [
+      11,
+      10.018
+     ],
+     "first half: seen less expected": 7.275000000000039,
+     "second half: seen less expected": 9.619000000000028
+    },
+    {
+     "line above starts": "q",
+     "line starts": "ch",
+     "seen": 23,
+     "expected": 8.2575,
+     "shuffled, middle 95 of 100": [
+      4.0,
+      13.0
+     ],
+     "pull": 6.2947016432050935,
+     "the other way round: seen, expected": [
+      9,
+      8.0995
+     ],
+     "first half: seen less expected": 4.664000000000042,
+     "second half: seen less expected": 10.078500000000036
+    },
+    {
+     "line above starts": "d",
+     "line starts": "q",
+     "seen": 68,
+     "expected": 39.779,
+     "shuffled, middle 95 of 100": [
+      30.0,
+      49.0
+     ],
+     "pull": 5.7258417544006015,
+     "the other way round: seen, expected": [
+      38,
+      39.8485
+     ],
+     "first half: seen less expected": 16.630499999999966,
+     "second half: seen less expected": 11.590499999999992
+    },
+    {
+     "line above starts": "o",
+     "line starts": "q",
+     "seen": 36,
+     "expected": 24.5895,
+     "shuffled, middle 95 of 100": [
+      17.0,
+      32.0
+     ],
+     "pull": 3.0102784567766343,
+     "the other way round: seen, expected": [
+      22,
+      24.707
+     ],
+     "first half: seen less expected": 3.6259999999999692,
+     "second half: seen less expected": 7.784499999999948
+    },
+    {
+     "line above starts": "s",
+     "line starts": "p",
+     "seen": 11,
+     "expected": 5.4885,
+     "shuffled, middle 95 of 100": [
+      2.0,
+      10.0
+     ],
+     "pull": 2.7934119505295025,
+     "the other way round: seen, expected": [
+      5,
+      5.372
+     ],
+     "first half: seen less expected": 2.965000000000072,
+     "second half: seen less expected": 2.546500000000046
+    },
+    {
+     "line above starts": "y",
+     "line starts": "d",
+     "seen": 56,
+     "expected": 42.5895,
+     "shuffled, middle 95 of 100": [
+      33.0,
+      53.0
+     ],
+     "pull": 2.7383203602064277,
+     "the other way round: seen, expected": [
+      37,
+      42.492
+     ],
+     "first half: seen less expected": 3.956500000000073,
+     "second half: seen less expected": 9.453999999999795
+    },
+    {
+     "line above starts": "s",
+     "line starts": "sh",
+     "seen": 3,
+     "expected": 8.8735,
+     "shuffled, middle 95 of 100": [
+      4.0,
+      14.0
+     ],
+     "pull": -2.4314090010416765,
+     "the other way round: seen, expected": [
+      8,
+      8.83
+     ],
+     "first half: seen less expected": -4.281499999999975,
+     "second half: seen less expected": -1.5919999999999384
+    },
+    {
+     "line above starts": "q",
+     "line starts": "t",
+     "seen": 4,
+     "expected": 9.935,
+     "shuffled, middle 95 of 100": [
+      5.0,
+      15.0
+     ],
+     "pull": -2.295156838737156,
+     "the other way round: seen, expected": [
+      7,
+      9.798
+     ],
+     "first half: seen less expected": -2.3639999999999457,
+     "second half: seen less expected": -3.570999999999967
+    },
+    {
+     "line above starts": "s",
+     "line starts": "o",
+     "seen": 11,
+     "expected": 18.932,
+     "shuffled, middle 95 of 100": [
+      12.0,
+      26.0
+     ],
+     "pull": -2.2878296240908544,
+     "the other way round: seen, expected": [
+      21,
+      19.01
+     ],
+     "first half: seen less expected": -3.991499999999993,
+     "second half: seen less expected": -3.940499999999931
+    },
+    {
+     "line above starts": "s",
+     "line starts": "ch",
+     "seen": 1,
+     "expected": 5.0975,
+     "shuffled, middle 95 of 100": [
+      2.0,
+      9.0
+     ],
+     "pull": -2.09811347848244,
+     "the other way round: seen, expected": [
+      4,
+      4.9795
+     ],
+     "first half: seen less expected": -0.8209999999999804,
+     "second half: seen less expected": -3.2764999999999436
+    },
+    {
+     "line above starts": "o",
+     "line starts": "d",
+     "seen": 16,
+     "expected": 23.56,
+     "shuffled, middle 95 of 100": [
+      16.0,
+      31.0
+     ],
+     "pull": -2.0141460485322673,
+     "the other way round: seen, expected": [
+      18,
+      23.5205
+     ],
+     "first half: seen less expected": -4.992999999999967,
+     "second half: seen less expected": -2.5669999999999895
+    },
+    {
+     "line above starts": "q",
+     "line starts": "y",
+     "seen": 34,
+     "expected": 25.7785,
+     "shuffled, middle 95 of 100": [
+      18.0,
+      34.0
+     ],
+     "pull": 2.0123531022817525,
+     "the other way round: seen, expected": [
+      21,
+      25.748
+     ],
+     "first half: seen less expected": 4.8649999999999896,
+     "second half: seen less expected": 3.3564999999999987
+    },
+    {
+     "line above starts": "q",
+     "line starts": "s",
+     "seen": 42,
+     "expected": 33.926,
+     "shuffled, middle 95 of 100": [
+      26.0,
+      43.0
+     ],
+     "pull": 1.834548809541392,
+     "the other way round: seen, expected": [
+      42,
+      33.8835
+     ],
+     "first half: seen less expected": 2.5360000000001257,
+     "second half: seen less expected": 5.53800000000011
+    },
+    {
+     "line above starts": "s",
+     "line starts": "q",
+     "seen": 42,
+     "expected": 33.8835,
+     "shuffled, middle 95 of 100": [
+      25.0,
+      43.0
+     ],
+     "pull": 1.7502895379745902,
+     "the other way round: seen, expected": [
+      42,
+      33.926
+     ],
+     "first half: seen less expected": 0.586000000000098,
+     "second half: seen less expected": 7.53050000000011
+    },
+    {
+     "line above starts": "y",
+     "line starts": "s",
+     "seen": 17,
+     "expected": 23.4455,
+     "shuffled, middle 95 of 100": [
+      16.0,
+      31.0
+     ],
+     "pull": -1.6790605888449355,
+     "the other way round: seen, expected": [
+      23,
+      23.298
+     ],
+     "first half: seen less expected": -4.564499999999958,
+     "second half: seen less expected": -1.880999999999954
+    },
+    {
+     "line above starts": "o",
+     "line starts": "t",
+     "seen": 11,
+     "expected": 7.349,
+     "shuffled, middle 95 of 100": [
+      3.0,
+      12.0
+     ],
+     "pull": 1.6146019969788616,
+     "the other way round: seen, expected": [
+      4,
+      7.4095
+     ],
+     "first half: seen less expected": 4.016500000000034,
+     "second half: seen less expected": -0.36549999999995775
+    },
+    {
+     "line above starts": "t",
+     "line starts": "y",
+     "seen": 19,
+     "expected": 14.1815,
+     "shuffled, middle 95 of 100": [
+      8.0,
+      20.0
+     ],
+     "pull": 1.6048692308340127,
+     "the other way round: seen, expected": [
+      15,
+      14.1775
+     ],
+     "first half: seen less expected": 1.9705000000000439,
+     "second half: seen less expected": 2.8480000000000274
+    },
+    {
+     "line above starts": "t",
+     "line starts": "o",
+     "seen": 4,
+     "expected": 7.4095,
+     "shuffled, middle 95 of 100": [
+      3.0,
+      12.0
+     ],
+     "pull": -1.5797916788539372,
+     "the other way round: seen, expected": [
+      11,
+      7.349
+     ],
+     "first half: seen less expected": -2.053999999999971,
+     "second half: seen less expected": -1.355499999999957
+    },
+    {
+     "line above starts": "o",
+     "line starts": "y",
+     "seen": 37,
+     "expected": 30.723,
+     "shuffled, middle 95 of 100": [
+      23.0,
+      39.0
+     ],
+     "pull": 1.487947552555037,
+     "the other way round: seen, expected": [
+      28,
+      30.865
+     ],
+     "first half: seen less expected": -1.3634999999999398,
+     "second half: seen less expected": 7.640500000000149
+    },
+    {
+     "line above starts": "d",
+     "line starts": "o",
+     "seen": 18,
+     "expected": 23.5205,
+     "shuffled, middle 95 of 100": [
+      16.0,
+      31.0
+     ],
+     "pull": -1.4292713033046152,
+     "the other way round: seen, expected": [
+      16,
+      23.56
+     ],
+     "first half: seen less expected": -5.095500000000007,
+     "second half: seen less expected": -0.42499999999999005
+    },
+    {
+     "line above starts": "y",
+     "line starts": "sh",
+     "seen": 13,
+     "expected": 9.663,
+     "shuffled, middle 95 of 100": [
+      5.0,
+      15.0
+     ],
+     "pull": 1.2860867121482227,
+     "the other way round: seen, expected": [
+      8,
+      9.6495
+     ],
+     "first half: seen less expected": 4.295500000000031,
+     "second half: seen less expected": -0.9584999999999662
+    },
+    {
+     "line above starts": "p",
+     "line starts": "d",
+     "seen": 3,
+     "expected": 5.4095,
+     "shuffled, middle 95 of 100": [
+      2.0,
+      9.0
+     ],
+     "pull": -1.2710112345899822,
+     "the other way round: seen, expected": [
+      5,
+      5.2925
+     ],
+     "first half: seen less expected": -0.914499999999935,
+     "second half: seen less expected": -1.4949999999999513
+    },
+    {
+     "line above starts": "d",
+     "line starts": "l",
+     "seen": 9,
+     "expected": 6.512,
+     "shuffled, middle 95 of 100": [
+      3.0,
+      11.0
+     ],
+     "pull": 1.2307099398304506,
+     "the other way round: seen, expected": [
+      4,
+      6.427
+     ],
+     "first half: seen less expected": 1.9835000000000513,
+     "second half: seen less expected": 0.5045000000000708
+    },
+    {
+     "line above starts": "y",
+     "line starts": "q",
+     "seen": 21,
+     "expected": 25.748,
+     "shuffled, middle 95 of 100": [
+      18.0,
+      34.0
+     ],
+     "pull": -1.2016404526606785,
+     "the other way round: seen, expected": [
+      34,
+      25.7785
+     ],
+     "first half: seen less expected": -1.9860000000000397,
+     "second half: seen less expected": -2.762000000000018
+    }
+   ],
+   "pairs of different signs with 5 or more expected": 53,
+   "of those, outside the shuffled band": 10,
+   "one-way share": {
+    "seen": 0.6177007299270073,
+    "shuffled mean": 0.5770653807779115,
+    "above shuffles": 0.040635349149095834,
+    "shuffled, middle 95 of 100": [
+     0.5603093785371022,
+     0.5944130010696135
+    ],
+    "chance of so much": 0.0004997501249375312
+   },
+   "different signs of one family, share of different-sign pairs": {
+    "seen": 0.13777372262773724,
+    "shuffled mean": 0.1431572614013578,
+    "shuffled, middle 95 of 100": [
+     0.12790641771019678,
+     0.15880811602849493
+    ],
+    "chance of so few": 0.24987506246876562
+   }
+  },
+  "how much of the line start": {
+   "first sign": {
+    "pairs": 1228,
+    "seen": 0.10749185667752444,
+    "expected": 0.15975415696030787,
+    "shortfall": 0.05226230028278344,
+    "ratio": 0.6728579632781111,
+    "shortfall range": [
+     0.037953213172601814,
+     0.06657138739296507
+    ],
+    "ratio range": [
+     0.5780562478861809,
+     0.7676596786700413
+    ],
+    "seen range": [
+     0.08740816012413194,
+     0.12757555323091693
+    ],
+    "shuffled, middle 95 of 100": [
+     0.14413680781758959,
+     0.1758957654723127
+    ],
+    "shuffled mean": 0.1597345276872964,
+    "in spreads": -6.540258835534437,
+    "chance of so few": 0.0004997501249375312,
+    "chance of so many": 1.0,
+    "tie among different-sign pairs, above shuffles": 0.074129379829866,
+    "that tie, shuffled spread": 0.01060122843021933,
+    "that tie, chance": 0.0004997501249375312,
+    "tie, bits": 0.19640331656758114
+   },
+   "first two signs": {
+    "pairs": 1228,
+    "seen": 0.04723127035830619,
+    "expected": 0.07642655073959588,
+    "shortfall": 0.029195280381289684,
+    "ratio": 0.6179955774693376,
+    "shortfall range": [
+     0.01704047366539429,
+     0.04135008709718508
+    ],
+    "ratio range": [
+     0.4767579930946467,
+     0.7592331618440286
+    ],
+    "seen range": [
+     0.03549433518907391,
+     0.05896820552753847
+    ],
+    "shuffled, middle 95 of 100": [
+     0.06596091205211727,
+     0.08713355048859935
+    ],
+    "shuffled mean": 0.07643811074918569,
+    "in spreads": -5.243934676911327,
+    "chance of so few": 0.0004997501249375312,
+    "chance of so many": 1.0
+   },
+   "first word": {
+    "pairs": 1228,
+    "seen": 0.008957654723127036,
+    "expected": 0.012934198941791283,
+    "shortfall": 0.0039765442186642476,
+    "ratio": 0.6925558175995143,
+    "shortfall range": [
+     -0.00040478986692156754,
+     0.008357878304250062
+    ],
+    "ratio range": [
+     0.34735622215658496,
+     1.0377554130424438
+    ],
+    "seen range": [
+     0.0031656322360703523,
+     0.01474967721018372
+    ],
+    "shuffled, middle 95 of 100": [
+     0.008143322475570033,
+     0.017915309446254073
+    ],
+    "shuffled mean": 0.0129849348534202,
+    "in spreads": -1.578773081556344,
+    "chance of so few": 0.06896551724137931,
+    "chance of so many": 0.9630184907546226
+   },
+   "second sign": {
+    "pairs": 1228,
+    "seen": 0.20358306188925082,
+    "expected": 0.20824477053912413,
+    "shortfall": 0.004661708649873325,
+    "ratio": 0.9776142822803923,
+    "shortfall range": [
+     -0.014383144299463486,
+     0.023706561599210137
+    ],
+    "ratio range": [
+     0.8860312709161807,
+     1.0691972936446037
+    ],
+    "seen range": [
+     0.17776205095211997,
+     0.22940407282638167
+    ],
+    "shuffled, middle 95 of 100": [
+     0.19216205211726384,
+     0.2255700325732899
+    ],
+    "shuffled mean": 0.20837052117263846,
+    "in spreads": -0.56945681667948,
+    "chance of so few": 0.2988505747126437,
+    "chance of so many": 0.7346326836581709
+   },
+   "family": {
+    "pairs": 1228,
+    "seen": 0.2304560260586319,
+    "expected": 0.2801707782066482,
+    "shortfall": 0.04971475214801628,
+    "ratio": 0.8225555410659291,
+    "shortfall range": [
+     0.032265262045560544,
+     0.06716424225047202
+    ],
+    "ratio range": [
+     0.7541470108616354,
+     0.8909640712702228
+    ],
+    "seen range": [
+     0.19701939405172397,
+     0.26389265806553985
+    ],
+    "shuffled, middle 95 of 100": [
+     0.26221498371335505,
+     0.2980456026058632
+    ],
+    "shuffled mean": 0.2800268729641694,
+    "in spreads": -5.327210917795735,
+    "chance of so few": 0.0004997501249375312,
+    "chance of so many": 1.0
+   },
+   "first word less its first sign": {
+    "pairs": 1137,
+    "seen": 0.03430079155672823,
+    "expected": 0.03647690414519711,
+    "shortfall": 0.002176112588468879,
+    "ratio": 0.9403427281052467,
+    "shortfall range": [
+     -0.005396768055501143,
+     0.009748993232438902
+    ],
+    "ratio range": [
+     0.7319345250860383,
+     1.148750931124455
+    ],
+    "seen range": [
+     0.022913952160902626,
+     0.045687630952553834
+    ],
+    "shuffled, middle 95 of 100": [
+     0.029023746701846966,
+     0.04397537379067722
+    ],
+    "shuffled mean": 0.03656552330694811,
+    "in spreads": -0.5662504093577889,
+    "chance of so few": 0.32033983008495753,
+    "chance of so many": 0.7486256871564217
+   },
+   "last sign": {
+    "pairs": 1228,
+    "seen": 0.2776872964169381,
+    "expected": 0.2693211648102676,
+    "shortfall": -0.008366131606670551,
+    "ratio": 1.0310637732929915,
+    "shortfall range": [
+     -0.0239591707776262,
+     0.007226907564285101
+    ],
+    "ratio range": [
+     0.9725014340943288,
+     1.0896261124916542
+    ],
+    "seen range": [
+     0.24940236503404817,
+     0.3059722277998281
+    ],
+    "shuffled, middle 95 of 100": [
+     0.252442996742671,
+     0.28583061889250816
+    ],
+    "shuffled mean": 0.26922068403908794,
+    "in spreads": 1.002014524457595,
+    "chance of so few": 0.8480759620189905,
+    "chance of so many": 0.1714142928535732
+   },
+   "second word, first sign": {
+    "pairs": 1213,
+    "seen": 0.21022258862324814,
+    "expected": 0.192297513329354,
+    "shortfall": -0.017925075293894154,
+    "ratio": 1.0932153254794996,
+    "shortfall range": [
+     -0.03413140016231475,
+     -0.0017187504254735607
+    ],
+    "ratio range": [
+     1.0086017333992252,
+     1.177828917559774
+    ],
+    "seen range": [
+     0.18442336214307642,
+     0.23602181510341985
+    ],
+    "shuffled, middle 95 of 100": [
+     0.17642209398186315,
+     0.20774938169826876
+    ],
+    "shuffled mean": 0.1923046166529266,
+    "in spreads": 2.1674974500246473,
+    "chance of so few": 0.9855072463768116,
+    "chance of so many": 0.018490754622688656
+   },
+   "last word, first sign": {
+    "pairs": 1213,
+    "seen": 0.1755976916735367,
+    "expected": 0.1680371958569182,
+    "shortfall": -0.0075604958166184955,
+    "ratio": 1.044992989665551,
+    "shortfall range": [
+     -0.026562552531721444,
+     0.011441560898484453
+    ],
+    "ratio range": [
+     0.9325059396992337,
+     1.1574800396318683
+    ],
+    "seen range": [
+     0.14843919996211843,
+     0.20275618338495496
+    ],
+    "shuffled, middle 95 of 100": [
+     0.15251442704039572,
+     0.1838417147568013
+    ],
+    "shuffled mean": 0.16807708161582852,
+    "in spreads": 0.9506809004718102,
+    "chance of so few": 0.8480759620189905,
+    "chance of so many": 0.17691154422788605
+   }
+  },
+  "extra sign in front": {
+   "share of lines whose first word less its first sign is a known word": 0.7993808049535603,
+   "lower line has one": {
+    "pairs": 989,
+    "seen": 0.11526794742163801,
+    "expected": 0.16208440040206276,
+    "shortfall": 0.04681645298042475,
+    "ratio": 0.7111600322776717,
+    "shortfall range": [
+     0.031538057789024763,
+     0.062094848171824736
+    ],
+    "ratio range": [
+     0.6116520322288382,
+     0.8106680323265051
+    ],
+    "seen range": [
+     0.09364411583630625,
+     0.13689177900696978
+    ]
+   },
+   "lower line has none": {
+    "pairs": 239,
+    "seen": 0.07531380753138076,
+    "expected": 0.15011143409882016,
+    "shortfall": 0.07479762656743941,
+    "ratio": 0.5017193259362293,
+    "shortfall range": [
+     0.04343248351812021,
+     0.1061627696167586
+    ],
+    "ratio range": [
+     0.27994822349247483,
+     0.7234904283799837
+    ],
+    "seen range": [
+     0.03650693679858344,
+     0.11412067826417807
+    ]
+   },
+   "both lines have one": {
+    "pairs": 805,
+    "seen": 0.12049689440993788,
+    "expected": 0.17625072528251193,
+    "shortfall": 0.055753830872574024,
+    "ratio": 0.6836675095480809,
+    "shortfall range": [
+     0.03938129725125372,
+     0.07212636449389433
+    ],
+    "ratio range": [
+     0.5872853469844836,
+     0.7800496721116781
+    ],
+    "seen range": [
+     0.09633657877261612,
+     0.14465721004725965
+    ],
+    "shuffled, middle 95 of 100": [
+     0.1565217391304348,
+     0.19627329192546583
+    ],
+    "shuffled mean": 0.1758167701863354,
+    "in spreads": -5.393346368860109,
+    "chance of so few": 0.0004997501249375312,
+    "chance of so many": 1.0
+   },
+   "neither line has one": {
+    "pairs": 64,
+    "seen": 0.109375,
+    "expected": 0.14913194444444444,
+    "shortfall": 0.03975694444444444,
+    "ratio": 0.7334109429569267,
+    "shortfall range": [
+     0.002453984460337802,
+     0.07705990442855108
+    ],
+    "ratio range": [
+     0.4460109611562245,
+     1.0208109247576287
+    ],
+    "seen range": [
+     0.02653194312576586,
+     0.19221805687423416
+    ],
+    "shuffled, middle 95 of 100": [
+     0.109375,
+     0.203125
+    ],
+    "shuffled mean": 0.148671875,
+    "in spreads": -1.512270798164245,
+    "chance of so few": 0.10794602698650675,
+    "chance of so many": 0.9780109945027486
+   }
+  },
+  "first sign and the rest of its line": {
+   "words": 13210,
+   "bits above shuffles": 0.0032646885263574177,
+   "shuffled spread": 0.0016472218642822724,
+   "in spreads": 1.9819361296420794,
+   "chance": 0.033932135728542916
+  },
+  "words above each other, by count from the left": {
+   "same first sign": {
+    "pairs": 7834,
+    "seen": 0.18611182027061526,
+    "expected": 0.17793086586149257,
+    "shortfall": -0.008180954409122709,
+    "ratio": 1.045978275716879,
+    "shortfall range": [
+     -0.01627659769939475,
+     -8.531111885066653e-05
+    ],
+    "ratio range": [
+     1.0009725611727889,
+     1.090983990260969
+    ],
+    "seen range": [
+     0.17342240817397733,
+     0.1988012323672532
+    ]
+   },
+   "same word or one change apart": {
+    "pairs": 7834,
+    "seen": 0.06331376053101864,
+    "expected": 0.06040955814172861,
+    "shortfall": -0.0029042023892900245,
+    "ratio": 1.0480752132382163,
+    "shortfall range": [
+     -0.008612915735234625,
+     0.0028045109566545772
+    ],
+    "ratio range": [
+     0.9530832287973869,
+     1.1430671976790456
+    ],
+    "seen range": [
+     0.05550134387612707,
+     0.07112617718591022
+    ]
+   }
+  },
+  "near copies from the line above": {
+   "first word of the line": {
+    "same spot above": {
+     "pairs": 1228,
+     "seen": 0.05211726384364821,
+     "expected": 0.05741548702495568,
+     "shortfall": 0.00529822318130747,
+     "ratio": 0.9077213578454086,
+     "shortfall range": [
+      -0.003551183714102355,
+      0.014147630076717295
+     ],
+     "ratio range": [
+      0.7540058031367143,
+      1.061436912554103
+     ],
+     "seen range": [
+      0.03913887803507732,
+      0.0650956496522191
+     ]
+    },
+    "another spot above": {
+     "pairs": 1228,
+     "seen": 0.248371335504886,
+     "expected": 0.22112178050314618,
+     "shortfall": -0.027249555001739797,
+     "ratio": 1.1232332470357984,
+     "shortfall range": [
+      -0.04586451576042312,
+      -0.00863459424305647
+     ],
+     "ratio range": [
+      1.03904645493115,
+      1.2074200391404468
+     ],
+     "seen range": [
+      0.21907028785571894,
+      0.27767238315405307
+     ]
+    }
+   },
+   "second word of the line": {
+    "same spot above": {
+     "pairs": 1214,
+     "seen": 0.08896210873146623,
+     "expected": 0.07869748792982877,
+     "shortfall": -0.010264620801637462,
+     "ratio": 1.1304313653669604,
+     "shortfall range": [
+      -0.022072404299049473,
+      0.0015431626957745498
+     ],
+     "ratio range": [
+      0.9817882833096078,
+      1.279074447424313
+     ],
+     "seen range": [
+      0.06872410924507626,
+      0.10920010821785621
+     ]
+    },
+    "another spot above": {
+     "pairs": 1214,
+     "seen": 0.34596375617792424,
+     "expected": 0.30786220790964247,
+     "shortfall": -0.038101548268281736,
+     "ratio": 1.123761693671295,
+     "shortfall range": [
+      -0.0588021579709945,
+      -0.01740093856556897
+     ],
+     "ratio range": [
+      1.0549222800229734,
+      1.1926011073196168
+     ],
+     "seen range": [
+      0.31559053556320954,
+      0.37633697679263894
+     ]
+    }
+   }
+  },
+  "closeness and lining up": {
+   "pairs measured": 891,
+   "middle distance down (small-letter heights)": 2.7325000000000044,
+   "middle shift sideways": 0.47619047619047616,
+   "lines close": {
+    "pairs": 446,
+    "seen": 0.09417040358744394,
+    "expected": 0.15660362762921812,
+    "shortfall": 0.06243322404177416,
+    "ratio": 0.601329643591693,
+    "shortfall range": [
+     0.04174228225321488,
+     0.08312416583033344
+    ],
+    "ratio range": [
+     0.45926896328971023,
+     0.7433903238936759
+    ],
+    "seen range": [
+     0.06552886376608016,
+     0.12281194340880772
+    ]
+   },
+   "lines far apart": {
+    "pairs": 445,
+    "seen": 0.1393258426966292,
+    "expected": 0.15977698078097122,
+    "shortfall": 0.020451138084342003,
+    "ratio": 0.8720019743496265,
+    "shortfall range": [
+     -0.009380119626809045,
+     0.050282395795493054
+    ],
+    "ratio range": [
+     0.6892732430822266,
+     1.0547307056170263
+    ],
+    "seen range": [
+     0.10762235851040722,
+     0.1710293268828512
+    ]
+   },
+   "starts lined up": {
+    "pairs": 452,
+    "seen": 0.14380530973451328,
+    "expected": 0.1617756425216249,
+    "shortfall": 0.017970332787111624,
+    "ratio": 0.8889181800980361,
+    "shortfall range": [
+     -0.010711454967782474,
+     0.04665212054200572
+    ],
+    "ratio range": [
+     0.7103405631759221,
+     1.0674957970201502
+    ],
+    "seen range": [
+     0.10978898925313696,
+     0.1778216302158896
+    ]
+   },
+   "starts shifted": {
+    "pairs": 439,
+    "seen": 0.0888382687927107,
+    "expected": 0.15449517984143277,
+    "shortfall": 0.06565691104872207,
+    "ratio": 0.5750229158210016,
+    "shortfall range": [
+     0.04222938810564558,
+     0.08908443399179855
+    ],
+    "ratio range": [
+     0.42280485713223936,
+     0.7272409745097639
+    ],
+    "seen range": [
+     0.06046433360555277,
+     0.11721220397986863
+    ]
+   },
+   "starts shifted by more than one small-letter height": {
+    "pairs": 184,
+    "seen": 0.09782608695652174,
+    "expected": 0.15105960938582672,
+    "shortfall": 0.053233522429304986,
+    "ratio": 0.6475992315501138,
+    "shortfall range": [
+     0.013898602777640386,
+     0.09256844208096959
+    ],
+    "ratio range": [
+     0.39203718836946677,
+     0.9031612747307608
+    ],
+    "seen range": [
+     0.05390980974415529,
+     0.1417423641688882
+    ]
+   }
+  },
+  "words above each other, by the map": {
+   "same first sign": {
+    "pairs": 6005,
+    "seen": 0.2031640299750208,
+    "expected": 0.196180185805498,
+    "shortfall": -0.006983844169522804,
+    "ratio": 1.0355991311805919,
+    "shortfall range": [
+     -0.018023469566307064,
+     0.004055781227261457
+    ],
+    "ratio range": [
+     0.9803066505131431,
+     1.0908916118480405
+    ],
+    "seen range": [
+     0.18419538799738558,
+     0.22213267195265604
+    ]
+   },
+   "same word or one change apart": {
+    "pairs": 6005,
+    "seen": 0.05678601165695254,
+    "expected": 0.05398681852886681,
+    "shortfall": -0.0027991931280857267,
+    "ratio": 1.0518495663268062,
+    "shortfall range": [
+     -0.008777285174681822,
+     0.003178898918510369
+    ],
+    "ratio range": [
+     0.941191817833011,
+     1.1625073148206013
+    ],
+    "seen range": [
+     0.04798172144690244,
+     0.06559030186700264
+    ]
+   }
+  }
+ }
+}

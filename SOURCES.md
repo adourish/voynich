@@ -89,7 +89,7 @@ Check with `python src/checksums.py --check`.
 | Licence | Creative Commons BY 4.0. Credit as its README asks: "Ryan Allen, Voynich glyph map, ryanallen.com/voynich" |
 | SHA-256 of the download | `d0b9bf0b7b12f2a62848a83b0c0127555a6d0f0e4b20728249f2d51c1908b02e` |
 | Its own sources | Transliteration: Zandbergen-Landini ZL 3b (CC0), voynich.nu. Word boxes: the Voynichese project (Apache 2.0), fitted to Yale's images. Images: Beinecke MS 408, Beinecke Rare Book and Manuscript Library, Yale University (no image is in the map). Tracers named in its README: nablator, christopear, Shlomo1, EMZS, powder9 |
-| Where it is | Outside this repository, in `C:\projects\voynich-gaps\open`. The held-back leaves were cut out of it before follow-up 7 began; this project never saw the full download |
+| Where it is | Outside this repository, in a sibling folder `voynich-gaps/open` (set `VOYNICH_GAPS` to point elsewhere). It is not included here. The held-back leaves were cut out of it before follow-up 7 began; this project never saw the full download |
 | Kept here | Only `results/gaps_table.csv`: one measured width for each gap between words (page, word ids, width), with the credit in its first line. No ink, box or letter data is copied in |
 | Trust | Most of it is machine-placed. On our open leaves a person checked 385 of 23,029 words. `GAPS.md` says how far the rest can be trusted |
 
@@ -108,7 +108,7 @@ The cut-down copy we worked from (after the held-back leaves were removed):
 | Text | The Forme of Cury, a roll of English cookery compiled about 1390, with an older roll of 1381 printed after it; the printed edition of 1780 |
 | From | Project Gutenberg ebook 8102, https://www.gutenberg.org/ebooks/8102 |
 | Terms | Public domain in the USA. Project Gutenberg's own terms are kept inside the raw file. Do not share the raw file without them |
-| Raw file | `data/raw/pg8102.txt`, 310,681 bytes, SHA-256 `87d1a2819214526a7410c8b864f39a217e9bf93816a26736e01e8df25447c7eb`. Not downloaded by this step: it was handed over as `C:\projects\voynich-gaps\recipe\forme-of-cury-pg8102.txt` and copied unchanged |
+| Raw file | `data/raw/pg8102.txt`, 310,681 bytes, SHA-256 `87d1a2819214526a7410c8b864f39a217e9bf93816a26736e01e8df25447c7eb`. Copied unchanged into `data/raw/` from the download |
 | Cut by | `src/recipes_make.py`. No cleaned copy is kept; the cutter reads the raw file each time |
 
 How it is cut:

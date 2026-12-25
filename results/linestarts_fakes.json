@@ -1,0 +1,130 @@
+{
+ "A, a: signs by place only": {
+  "texts": 200,
+  "way 1 shortfall, mean": -0.0022933057058334,
+  "way 1 shortfall, middle 95 of 100": [
+   -0.02112539852644453,
+   0.01603988232534894
+  ],
+  "way 1 flags a habit at the 1-in-20 mark, share of texts": 0.025,
+  "way 2 shortfall, mean": 5.7155775177114756e-05,
+  "way 2 range clear of zero, share of texts": 0.05,
+  "way 4 shortfall, mean": -0.0014355171664493652,
+  "way 4 range clear of zero, share of texts": 0.01,
+  "ratio 1 line apart, mean": 1.015985420102414,
+  "ratio 2 lines apart, mean": 1.0099657967942894,
+  "ratio 3 lines apart, mean": 0.9885403219993409
+ },
+ "A, b: each paragraph has favourites": {
+  "texts": 200,
+  "way 1 shortfall, mean": 0.0007766815259117585,
+  "way 1 shortfall, middle 95 of 100": [
+   -0.023000558296125344,
+   0.02293906497407838
+  ],
+  "way 1 flags a habit at the 1-in-20 mark, share of texts": 0.05,
+  "way 2 shortfall, mean": -0.029758104627414513,
+  "way 2 range clear of zero, share of texts": 0.0,
+  "way 4 shortfall, mean": 0.0009660202086049394,
+  "way 4 range clear of zero, share of texts": 0.045,
+  "ratio 1 line apart, mean": 0.9957463624005123,
+  "ratio 2 lines apart, mean": 1.0111809582326696,
+  "ratio 3 lines apart, mean": 0.9846183009020948
+ },
+ "A, c: two kinds of line take turns": {
+  "texts": 200,
+  "way 1 shortfall, mean": 0.015316766934893035,
+  "way 1 shortfall, middle 95 of 100": [
+   -0.0020502541998686018,
+   0.03127447406953752
+  ],
+  "way 1 flags a habit at the 1-in-20 mark, share of texts": 0.5,
+  "way 2 shortfall, mean": 0.01007624504670664,
+  "way 2 range clear of zero, share of texts": 0.175,
+  "way 4 shortfall, mean": 0.012340694263363759,
+  "way 4 range clear of zero, share of texts": 0.34,
+  "ratio 1 line apart, mean": 0.8686088205054584,
+  "ratio 2 lines apart, mean": 1.1450221690588929,
+  "ratio 3 lines apart, mean": 0.8680584358187241
+ },
+ "A, d: a planted habit": {
+  "texts": 200,
+  "way 1 shortfall, mean": 0.036686573353618905,
+  "way 1 shortfall, middle 95 of 100": [
+   0.018097393232137566,
+   0.05349550842112208
+  ],
+  "way 1 flags a habit at the 1-in-20 mark, share of texts": 0.97,
+  "way 2 shortfall, mean": 0.05092523440956441,
+  "way 2 range clear of zero, share of texts": 1.0,
+  "way 4 shortfall, mean": 0.029069290525858323,
+  "way 4 range clear of zero, share of texts": 0.915,
+  "ratio 1 line apart, mean": 0.7058126007659792,
+  "ratio 2 lines apart, mean": 1.1321071313900808,
+  "ratio 3 lines apart, mean": 1.0784409935345336
+ },
+ "B, a: signs by place only": {
+  "texts": 200,
+  "way 1 shortfall, mean": -0.0035780958807442673,
+  "way 1 shortfall, middle 95 of 100": [
+   -0.017850581919087474,
+   0.011846201667187946
+  ],
+  "way 1 flags a habit at the 1-in-20 mark, share of texts": 0.015,
+  "way 2 shortfall, mean": 7.948544109781852e-05,
+  "way 2 range clear of zero, share of texts": 0.02,
+  "way 4 shortfall, mean": -0.0015698798859934875,
+  "way 4 range clear of zero, share of texts": 0.01,
+  "ratio 1 line apart, mean": 1.0232792961187493,
+  "ratio 2 lines apart, mean": 1.0373628019923118,
+  "ratio 3 lines apart, mean": 1.020840308829249
+ },
+ "B, b: each paragraph has favourites": {
+  "texts": 200,
+  "way 1 shortfall, mean": -0.0004193607231674777,
+  "way 1 shortfall, middle 95 of 100": [
+   -0.01432070418731961,
+   0.01578282517884432
+  ],
+  "way 1 flags a habit at the 1-in-20 mark, share of texts": 0.035,
+  "way 2 shortfall, mean": -0.037911997544158485,
+  "way 2 range clear of zero, share of texts": 0.0,
+  "way 4 shortfall, mean": 0.0002191910966340935,
+  "way 4 range clear of zero, share of texts": 0.03,
+  "ratio 1 line apart, mean": 1.0021584707560889,
+  "ratio 2 lines apart, mean": 1.0081140561276047,
+  "ratio 3 lines apart, mean": 1.006778704651199
+ },
+ "B, c: two kinds of line take turns": {
+  "texts": 200,
+  "way 1 shortfall, mean": 0.0241035192182478,
+  "way 1 shortfall, middle 95 of 100": [
+   0.01191878297489943,
+   0.03593169535694967
+  ],
+  "way 1 flags a habit at the 1-in-20 mark, share of texts": 0.97,
+  "way 2 shortfall, mean": 0.015178212918230969,
+  "way 2 range clear of zero, share of texts": 0.51,
+  "way 4 shortfall, mean": 0.02181104098805646,
+  "way 4 range clear of zero, share of texts": 0.975,
+  "ratio 1 line apart, mean": 0.78711372364573,
+  "ratio 2 lines apart, mean": 1.2853212225015989,
+  "ratio 3 lines apart, mean": 0.7939610231099438
+ },
+ "B, d: a planted habit": {
+  "texts": 200,
+  "way 1 shortfall, mean": 0.03523638644840859,
+  "way 1 shortfall, middle 95 of 100": [
+   0.02058472891968251,
+   0.050268602498651616
+  ],
+  "way 1 flags a habit at the 1-in-20 mark, share of texts": 0.995,
+  "way 2 shortfall, mean": 0.05572883679280593,
+  "way 2 range clear of zero, share of texts": 1.0,
+  "way 4 shortfall, mean": 0.02879835097719869,
+  "way 4 range clear of zero, share of texts": 0.98,
+  "ratio 1 line apart, mean": 0.7272364515333549,
+  "ratio 2 lines apart, mean": 1.158508260010509,
+  "ratio 3 lines apart, mean": 1.0788334159237285
+ }
+}

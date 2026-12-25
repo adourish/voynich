@@ -54,14 +54,14 @@ Full write-up, tables and picture: `NUMBERS.md`. In short:
 
 ## What changed from the first version, and why
 
-Three follow-up checks were written into the plan before they were run. They are
+You said yes to three follow-up checks. They were written into the plan before they were run. They are
 follow-ups, not clean tests, because the ideas came from looking at the first results.
 
 | Check | Answer | What it changes |
 |---|---|---|
 | 1. A cipher whose lines end at the end of a word | The leak across line ends shrinks to about a fifth, but the book is still just outside this maker's range. | Hint 1 below is much weaker. By the mark we set, it has not gone. |
 | 2. Step 5 again, unsure spaces ignored, fairer line-end figure, all 15 makers fitted again | Nothing passed, in Currier A or B. | The near-miss in step 5 did not turn into a pass. |
-| 3. Timm and Schinner's own program | Not run: it needs Java, which was not installed. We measured the sample text the authors publish instead. | Their program gets the letters right, which our stand-in did not. It makes almost no join between words. |
+| 3. Timm and Schinner's own program | Not run: it needs Java, which is not on this laptop. We measured the sample text the authors publish instead. | Their program gets the letters right, which our stand-in did not. It makes almost no join between words. |
 
 Three things in the first version were wrong or too strong:
 
@@ -319,7 +319,7 @@ passes" (5%) did not happen, as expected. N1 failed, as predicted.
 
 ### Follow-up 3. Timm and Schinner's own program
 
-- The program was not run. It is Java, Java was not installed, and we installed nothing and ran no
+- The program was not run. It is Java, Java is not on this laptop, and we installed nothing and ran no
   prebuilt file. Address, version and licence are in `SOURCES.md`.
 - We did not rebuild it. The source is large, with big built-in tables, and we have only outlines of the
   method. A partial rebuild would be one more stand-in of ours.
@@ -591,3 +591,26 @@ Full write-up: `IDEAS.md`. Picture: `results/ideas.png`. Plan and claims: `PLAN.
   signs of lines.
 - Five of seven claims held on the second half. The two misses: look-alike words in Currier A did not fade
   with distance as claimed, and a small tie showed up for words read right to left in Currier B.
+
+## Follow-up 9: what makes a line avoid the first sign of the line above (24 December 2026)
+
+Full write-up: `LINESTARTS.md`. Picture: `results/linestarts.png`. Plan and kill marks: `PLAN.md`,
+"Follow-up 9". Who found the habit first: `LINESTARTS-SEARCH.md`.
+
+- The habit is not new. It was described on a forum in August 2024 and measured by several projects in late
+  2026. The line above in follow-up 6 that calls it new is out of date.
+- This was not a clean test of whether it exists: both halves of the open leaves had been used already.
+- It survived the attempts to kill it. All open leaves: lines start like the line right above 6.0% of the
+  time in Currier A where 13.4% is expected, and 10.7% in Currier B where 16.0% is expected. Paragraph-first
+  lines, tall signs, drawings, labels, short lines, the way signs are cut, the second typed copy, single
+  pages and scribes do not explain it. It is weak in the star pages.
+- One kill mark was met by the letter, by a check that turned out badly made. `LINESTARTS.md` says why we
+  set it aside.
+- It is two habits: the start of the line above is avoided (`o` and `q` most, `s` not at all), and starts
+  follow a one-way order (`o` or `d`, then `q`, then `ch` or `sh`). Only the first sign and only the line
+  right above. Words above each other in mid-line are not avoided.
+- No text we hold shows it: not the published copy-and-change sample, verse, recipes, the plant list or our
+  own makers.
+- On code against nonsense it says little. It speaks against a cipher that changes its key at each line and
+  against line starts copied from the line above. A real cipher whose clerk avoids repeats makes it as well
+  as a plain writer does.

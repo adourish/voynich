@@ -359,7 +359,7 @@ Code: `src/followup.py`. Same limits as before: open pages only, no decoding.
 
 - **What we found before any run:** the authors publish their program at
   https://github.com/TorstenTimm/SelfCitationTextgenerator (MIT licence; commit `a6ede22` of 29 November
-  2019). It is Java source and a prebuilt Java file. Java was not installed, and we chose to install
+  2019). It is Java source and a prebuilt Java file. Java is not on this laptop, and we were told to install
   nothing and run no prebuilt files. So **the program itself was not run.**
 - **Rebuild:** not done. The source is about 400,000 characters with large built-in tables, and we have only
   outlines of the method, not the full paper. A partial rebuild would be one more stand-in of ours.
@@ -399,7 +399,7 @@ A separate agent, not told the results, checks the main finding of each follow-u
   corrected line-end value, still none. Predictions: "T3a passes in B" (65%) wrong; "T3a passes in both" (40%)
   wrong; "a real-message maker passes both" (15%) did not happen; "N3 passes" (5%) did not happen; N1 failed
   as predicted.
-- **Follow-up 3.** The program was not run (no Java, nothing installed). No rebuild. The authors'
+- **Follow-up 3.** The program was not run (no Java on this laptop, nothing installed). No rebuild. The authors'
   published sample text was measured in blocks instead. It fails the mark, because its join is near zero
   (0.008), as predicted. It fits on M1, as predicted. It does not fit on M10 (prediction, 50%: wrong).
 - **Second look.** A separate agent agreed on all three with its own code (`check2/`). It added that Italian
@@ -1377,3 +1377,261 @@ and 0.53; shape parts 0.80 and 0.62; stroke families 0.62 and 0.66; curve or lin
 is a tie about a fifth as strong as a real text spelt down the margin gave in the planted check (0.45 to
 0.74 bits). It reaches one line only. We cannot rule out a hidden text spelt with a many-signs cipher, and
 say so.
+
+## Follow-up 9. What makes a line avoid the first sign of the line above?
+
+Written 24 December 2026, before any of the new checks was run. Exploratory. No decoding. The held-back
+leaves stay shut. Code: `src/linestarts_*.py`, all new files. Write-up: `LINESTARTS.md`.
+
+**The finding being followed up** (follow-up 6, `IDEAS.md`): a line tends not to start with the sign that
+starts the line above. Seen 8% against 14% dealt (Currier A) and 12% against 15% (Currier B) on the first
+half; 3% against 11% and 9% against 15% on the second half.
+
+**Frankly: this is not a clean test of whether it exists.** Both halves of the open leaves have been used for
+it. Everything here is run on all open leaves together, with each half shown beside it. Whatever comes out
+is a description and an attempt to break the finding, not a fresh confirmation. A clean test would need the
+held-back leaves, and they are not touched here.
+
+**Words used.** A "pair" is a line and the line right below it in the same paragraph. The paragraph's first
+line is left out, as before, because it is a special line. "Seen" is the share of pairs where both lines
+start with the same sign. "Expected" is that share worked out with no habit between the lines. "Shortfall"
+is expected less seen, in points of a percent. "Ratio" is seen divided by expected; 1.00 means no habit.
+Ranges: give or take 1.96 standard errors, found by leaving out one page at a time; for a comparison with
+shuffles, the band that holds 95 of 100 shuffles. Each shuffle count is 2,000.
+
+### Part 1. Try to kill it
+
+The expected rate is worked out in four ways that do not lean on each other:
+
+1. *Shuffle inside the paragraph.* The lines of a paragraph (its first line stays) are put in a random
+   order. The exact answer is also worked out with a formula, to check the shuffle program.
+2. *Other paragraphs, same place.* The lower line of each pair is swapped for a line from anywhere in the
+   same Currier language that stands at the same place: same section, same count from the paragraph's top
+   (1, 2, 3, 4 to 5, 6 to 9, 10 or more) and the same yes or no for "last line of its paragraph". This holds
+   still how signs are used from top to bottom. It drops what one paragraph has in common, so it should give
+   a lower expected rate and is the harder test.
+3. *No shuffle at all.* The seen rate one line apart is set beside the seen rate two, three and four lines
+   apart in the same paragraphs.
+4. *Small shuffle.* Lines are shuffled only inside blocks of four neighbouring lines of a paragraph. This
+   holds still any slow change down the paragraph or the page.
+
+Is the program fooling us? Before the book is scored, the whole program is run on made-up first signs with
+no habit between lines: (a) signs drawn by place in the paragraph only; (b) signs drawn with each paragraph
+having its own favourites; (c) two kinds of line taking turns, as a split line would give; (d) a planted
+habit, to see that it is found. 200 texts of each kind on the book's own layout.
+
+Dull causes, each tested by taking it away and measuring again (Currier A and B apart):
+
+| Dull cause | The check |
+|---|---|
+| Paragraph-first lines and tall signs | Also leave out the second line of each paragraph; leave out every pair where either line starts with a tall sign (k, t, p, f and their bench forms); break a paragraph at every line that starts with p or f, in case a paragraph mark is missing; leave out the last line of each paragraph |
+| The shuffle | Ways 1 to 4 above, and the made-up texts |
+| Lines split by drawings | Leave out pairs where either line has a drawing in it; use only pages with no such line; with the glyph map, keep only pairs whose starts stand under each other (see part 2) |
+| Labels or titles in the text | Keep only plain paragraph lines (type P0 that carry on from the line before), and break the paragraph wherever another type of line stood |
+| Page and paragraph lengths | The result for paragraphs of 3 to 5, 6 to 9, and 10 or more lines; and for the top, middle and bottom third of the page |
+| How signs are cut | The first typed character alone (so ch, sh and the bench forms of tall signs all count as their first stroke); tall signs lumped into one; ch and sh lumped into one |
+| The typed copy | The same on the second typed copy (Takahashi), with the same paragraphs |
+| A few pages or one scribe | Each scribe and each section alone; the share of pages with a shortfall; the result with the five pages that add most taken out |
+| Choices made while searching | Counted, below and in the write-up |
+
+**What would count as killed** (fixed now):
+
+- K1. With any one dull cause taken away, the shortfall is gone in both Currier languages: its range holds
+  zero in both, or it falls under a third of the plain shortfall in both. Gone in one language only counts
+  as "weakened there".
+- K2. The made-up texts with no habit (kinds a and b) show, on average, half the book's shortfall or more, or
+  flag a habit more than 1 time in 10 at the 1-in-20 mark. Then the program makes it.
+- K3. Ways 1, 2 and 4 disagree with each other by more than the shortfall itself, or way 2 or way 4 leaves a
+  range that holds zero in both Currier languages.
+- K4. The second typed copy shows under half the shortfall in both Currier languages.
+- K5. With the five pages that add most taken out, the range holds zero in both Currier languages; or only
+  one scribe shows it.
+- K6. The rate two lines apart is as low as the rate one line apart (ranges overlap and both are under the
+  expected rate), and three lines apart is low again: then it is two kinds of line taking turns, a matter of
+  layout, not a habit of looking at the line above.
+
+If none of these is met we say "it survived these checks", and no more than that.
+
+**Choices already made before this follow-up** (to be counted in the write-up): follow-up 6 tried 12 readings
+in each Currier language on the first half; one stood out; the closer look then chose to leave the
+paragraph's first line out, to shuffle inside paragraphs, to count "same sign" beside the tie in bits, and
+to look 1, 2 and 3 lines apart. The claim was then written down and held on the second half. Every check
+run here is counted as well.
+
+### Part 2. Describe it
+
+All on the open leaves together, Currier A and B apart, halves beside each other.
+
+- *Which signs.* For each common first sign: how often it follows itself, seen against expected. For each
+  pair of different signs: seen against shuffled, and whether both halves agree in direction.
+- *How much of the line start.* The same test for: the first two signs; the whole first word; the second
+  sign alone; the first sign with look-alike signs lumped (families fixed here: k t p f; ch sh; the four
+  bench forms of tall signs; o a y; d s; l r; q alone); and, among pairs with different signs, whether signs
+  of one family follow each other less than shuffled.
+- *A first sign put in front?* Line-first words often look like a usual word with one more sign in front.
+  The test is run apart for lines whose first word, with its first sign taken off, is a word seen elsewhere
+  in the same Currier language, and for the other lines.
+- *Closeness and lining up.* From the glyph map (Ryan Allen, CC BY 4.0, held-back leaves already cut out):
+  where each line's first word starts, and how far below the line above it stands, in small-letter heights.
+  Pairs are cut at the middle value into "close" and "far apart", and into "starts lined up" and "starts
+  shifted", and the ratio is given for each.
+- *Other places.* The same test for the last sign of lines; the first sign of the second word; the first
+  sign of the last word; and for words that stand above each other in mid-line, by count from the left and,
+  with the map, by which word really stands above (most overlap sideways). For mid-line words the shuffle
+  is inside the lower line (first and last word stay).
+- *Near copies.* Is the first word of a line the same as, or one change away from, a word of the line
+  above? Counted apart for the first word above ("the same spot") and for the other words above, each
+  against lines shuffled inside the paragraph. The same for the second word of the line, for scale.
+
+### Part 3. Texts whose own lines we hold
+
+The same test (way 1, way 3), first letter or first sign of each line:
+
+| Text | Lines | Are the line ends original? |
+|---|---|---|
+| The published copy-and-change sample | Its own 1,200 lines. It marks no paragraphs, so a new paragraph is taken to start after a line under 40 characters; also run as one block with way 4 | Yes, the program's own |
+| Finnish verse | Verse lines, a block of verse is a paragraph | Yes |
+| Recipes, one step a line | Follow-up 8's cut at the edition's points | No: ours, from the printed points |
+| Plant list by entry | One entry a line, ten entries a paragraph | The entries are original; lines inside an entry are not used |
+| Our own makers | Fresh lines on the book's layout: the copy maker and table maker of step 2, and the two tie makers of follow-up 4 (their 10 kept settings each) | Fresh |
+| Prose books poured into the book's lines | For scale only | No |
+
+**Predictions.** None of them shows a shortfall. Verse, recipes and the plant list start neighbouring lines
+alike more than chance (ratio above 1). Our step-2 copy maker copies the word above, so it is above 1 too.
+The published sample and the tie makers sit near 1. If that is right, the habit is a mark that every maker
+of the text must match, and none we hold does.
+
+### Part 4. Code against nonsense
+
+Three causes, the smallest text for each, all on the book's own lines (Currier A and B layouts):
+
+- *W, a writer who avoids looking repetitive.* The book's own lines, put in a random order inside each
+  paragraph so no habit is left. Then, going down, where a line would start like the line above, the writer
+  with a set chance changes the start: either takes the first word of a later line of the paragraph, or
+  swaps the line's first word with a later word of the same line. Knobs: the chance, and which of the two.
+- *K, a cipher that changes its key at each line.* A Latin or Italian book in the book's lines; each line is
+  written with one of a small set of sign tables. Knobs: how many tables (2 to 8), taken in turn or by
+  chance but never the same twice running, starting again at each page, each paragraph or never, tables
+  unrelated or shifted copies of one table, and which book.
+- *C, copying from the line above.* A copy-and-change text where the first word of a line is, with a set
+  chance, a changed copy of a word in the line above. Knobs: that chance, the chance that the change falls
+  on the first sign, and whether the word copied is the first word above or another one.
+
+Equal tries: 20 settings for each, drawn by chance from these ranges with a fixed seed, 3 texts for each
+setting. Nothing is tuned after a score.
+
+Scored against the book on six numbers: the ratio one line apart (s1), two lines apart (s2) and three
+lines apart (s3); the tie in bits among pairs with different signs, above shuffles (s4); how much more often
+than shuffled the first words are the same or one change apart, in points (s5); and the ratio for the first
+sign of the second words (s6). Each gap is divided by the book's own range (1.96 standard errors); a gap of
+1 or less is a hit; the distance is the root mean square of the six. Reported for each cause: its best
+setting, and the middle and spread over all 20.
+
+**What each predicts** (written before looking; s1 and s5 on the book are already known from follow-up 6,
+s2 and s3 partly, s4 and s6 are not):
+
+| | s1, one line | s2, two lines | s3, three lines | s4, other pairs | s5, first words alike | s6, second words |
+|---|---|---|---|---|---|---|
+| W, writer avoids | Anything from 1 down, by the knob | A little above 1 (about 1.1 to 1.2), because the sign two lines up is free again | About 1 | About 0 | About 0 | About 1 |
+| K, key by line | Under 1 only with few tables | Not 1: far above 1 with two tables, under 1 with tables in turn, a peak where the same table comes back | Not 1 | May be above 0 with shifted tables | About 0 | Under 1, like s1: the whole line changes, not only its start |
+| C, copy from above | Under 1 only if the change falls on the first sign; otherwise above 1 | Unsure | About 1 | About 0 | Well above 0: the rest of the word is still the copy | About 1 |
+
+For code against nonsense, each result would say:
+
+- W fits best: little. A cipher clerk and a writer of nonsense can both dislike starting two lines alike. It
+  would say one thing: the first sign of a line was partly free to choose, so it is not fully fixed by a
+  message. A code can leave that freedom (several signs for one letter, signs that mean nothing, or the
+  choice of where to break the line), so it does not rule a code out.
+- K fits best: that would point to a code, and would be the most interesting result.
+- C fits best: that would point to copy-and-change writing, which follow-up 4 could not tell from a cipher
+  that looks at what was just written.
+- None fits: the habit is a mark we cannot yet make.
+
+**Our guess before starting.** The finding survives the kill checks: 70%. It is killed or cut to under half
+by a dull cause: 30% (most likely by lines split by drawings in Currier A, or by the harder expected rate of
+way 2). If it survives: W fits best 60%, K 15%, C 5%, none 20%. Closeness and lining up: a little stronger
+where lines stand close and starts line up, 55%. Most likely single result: it survives, it is only the
+first sign, mid-line words above each other are alike more often than chance (not less), no text we hold
+shows it, and it says nothing clear on code against nonsense.
+
+### Follow-up 9, extras added 24 December 2026, late (before any check was run on the book)
+
+The search (`LINESTARTS-SEARCH.md`) shows the habit is **not new**: described on a forum in August 2024 and
+measured by at least five projects in November and December 2026, with rates close to ours and a reach of
+one line. So the weight moves from "does it exist" to "what makes it". Part 4 gets the most care. These
+extras come from that search. None of the code had been run on the book when they were written.
+
+More dull causes, same kill marks as K1:
+
+| Dull cause | The check |
+|---|---|
+| Two kinds of line taking turns | Besides K6: leave out short lines (the last line of each paragraph, and any line with under half the middle word count of its paragraph), and measure again |
+| Only `o` and `q` doing the work | The figure sign by sign; again with every pair left out where either line starts with `q`; the same for `o`; the same for both |
+| Lines that break only between words | Prose books poured into the book's lines (part 3) show what line breaks between words give with no habit. Others report 0.87 to 0.94 for this; that is their number |
+| An extra sign in front of the first word | Part 2 already splits the lines by it. Added: the same test with the first sign taken off wherever the rest is a known word, so those lines are compared by the sign that would have come first |
+| One section carrying it | Each section alone (already planned), with the star pages named. Others report them weak |
+
+If the shortfall is gone without `o` and `q` in both Currier languages, we do not call it killed. We call it
+"a rule about `o` and `q`, not a general habit", and say so.
+
+Added to part 2: *one-way order.* Others report that `o` then `q` is common and `q` then `o` is not. For each
+two different signs x and y: how often x stands above y against y above x. One number sums it up, "one-way
+share": of all pairs with two different signs, the share that go in the commoner direction of their two
+signs, less the same share after shuffling inside the paragraph.
+
+Added to part 4, because a plain wish to avoid repeats cannot make a one-way order:
+
+- A seventh score, s7: the one-way share above shuffles. The distance is reported on the six numbers as
+  planned and on all seven.
+- A fourth cause, *R, a round*: the writer goes through line starts in a set order, as one of the other
+  projects suggests ("a procedure that moves on each line"). Smallest text: the book's lines shuffled inside
+  each paragraph as for W; then, going down, with a set chance the writer takes for the next line a later
+  line of the paragraph whose first sign is the next kind in the round after the kind above. Knobs: the
+  chance; the round (three taken from what others report, not from our counts: `d o`, then `q`, then
+  `y ch sh`; or `k y d ch o q s sh` one by one; or a round of the eight commonest first signs in an order
+  drawn by chance). The same 20 settings and 3 texts as the others.
+
+| | s1 | s2 | s3 | s4 | s5 | s6 | s7, one-way |
+|---|---|---|---|---|---|---|---|
+| W, writer avoids | by the knob | a little above 1 | about 1 | about 0 | about 0 | about 1 | about 0 |
+| K, key by line | under 1 with few tables | not 1 | not 1 | maybe above 0 | about 0 | under 1 | about 0 with unrelated tables; above 0 with tables in turn |
+| C, copy from above | under 1 only if the change hits the first sign | unsure | about 1 | about 0 | well above 0 | about 1 | about 0 |
+| R, a round | under 1 | under 1 for a long round, above 1 for a round of two or three kinds | not 1 | well above 0 | about 0 | about 1 | well above 0 |
+
+What R would say on code against nonsense if it fits best: a set order of line starts is a procedure. It
+could be a key that moves on with each line (code), or a writer's routine for filling the margin
+(nonsense or not). By itself it would not settle it; what would help is whether the rest of the line changes
+with the kind of line start. So one more number is taken for the book only, not scored: how much the first
+sign of the line tells about the signs of the other words of that line, above a shuffle of first words
+among lines of the same paragraph.
+
+Our guess, updated: W fits best 40%, R 25%, K 10%, C 5%, none 20%.
+
+Numbers reported by others are quoted as theirs and are not rerun.
+
+### Follow-up 9, extras added after the first runs (24 December 2026, night)
+
+Written after parts 1 to 4 had been run once and their numbers seen. So these are after-the-fact checks.
+They are marked as such in the write-up and count for less.
+
+- *The "extra sign in front" check was badly made.* It took a first sign as "extra" when the rest of the word
+  is a word seen anywhere in the same Currier language. That turned out true for 74% (A) and 80% (B) of all
+  lines, so the check was nearly the same as testing the second sign. By the letter of mark K1 it was met
+  (the range held zero in both languages), and we report that. A tighter rule is tried once: the first sign
+  counts as extra only when the whole word is never seen away from a line start in that Currier language and
+  the rest is seen at least twice. Same test, same mark.
+- *Closeness and lining up, inside each page.* The first cut (one middle value for all of a Currier language)
+  mixes sections that differ in both layout and strength. Run once more with the middle value taken page by
+  page.
+- *Two more makers, same 20 settings and 3 texts each, same scores.* None of the four fits all seven numbers:
+  W makes the rate and the reach but no one-way order; R makes the order but not the rate. So:
+  - *WR, a writer with two habits*: from the lines of the paragraph not yet used, the next line is drawn with
+    weights: times (1 less `avoid`) if it starts like the line above, times 2 to the power `pull` if its
+    start is the next kind in the round. Knobs: `avoid` 0.1 to 1, `pull` 0 to 2, the round as for R.
+  - *VW, a real cipher whose clerk avoids repeats*: a Latin or Italian book in the book's lines, each letter
+    with 2 to 4 signs of its own. For the first letter of a line the clerk, with a set chance, takes another
+    of that letter's signs if the first choice would repeat the sign above. The message can still be read
+    back. Knobs: signs a letter, the chance, the book.
+  Prediction: WR can hit all seven with some setting. VW behaves like W (rate and reach yes, order no). If
+  both are right, the habit can be made as well by a cipher clerk as by a writer of nonsense, and the scores
+  cannot tell them apart.

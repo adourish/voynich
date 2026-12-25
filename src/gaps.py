@@ -38,7 +38,8 @@ import numpy as np
 
 from loader import ROOT, glyphs, held_back_leaves, leaf_of, load
 
-MAP = Path("C:/projects/voynich-gaps/open")
+import os
+MAP = Path(os.environ.get("VOYNICH_GAPS", Path(__file__).resolve().parent.parent.parent / "voynich-gaps" / "open"))
 SPLIT = ROOT / "data/tie_split.json"
 WORK = ROOT / "work"
 CHECK_LOG = ROOT / "logs/gaps_check_half_access.log"
