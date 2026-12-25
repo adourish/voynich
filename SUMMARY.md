@@ -28,7 +28,7 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 | Recipes or remedies | Against 286 real recipes from about 1390 | Ruled out: the book hardly repeats itself | [RECIPES.md](RECIPES.md) |
 | Shortened Latin | Built by the scribes' own rules | Ruled out: letters get harder, not easier | [IDEAS.md](IDEAS.md) |
 | Each word is one symbol (like a Chinese character) | Free, and built from parts | No nearer: no tie, word shape too stiff | [IDEAS.md](IDEAS.md) |
-| A code with many, changing spellings per letter | Being tested now | Open | [VERBOSE.md](VERBOSE.md) |
+| A code with many, changing spellings per letter | Being tested now | Open | results coming |
 
 ## How was it written?
 
