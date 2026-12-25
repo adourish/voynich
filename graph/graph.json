@@ -18,7 +18,8 @@
    "SOURCES.md": "../SOURCES.md",
    "TRIED.csv": "../TRIED.csv",
    "second look report": "../second-look/REPORT.md",
-   "petal counting trial": "../counts/README.md"
+   "petal counting trial": "../counts/README.md",
+   "COMMUNITY.md": "../COMMUNITY.md"
   }
  },
  "nodes": [
@@ -455,7 +456,19 @@
   {"id": "o-v101", "kind": "task", "name": "Repeat with another way of splitting signs", "text": "Claston's typed copy splits signs differently. It would be a good later check.", "where": ["KNOWN.md"]},
   {"id": "o-decode", "kind": "task", "name": "Try to read it, ignoring the spaces", "text": "The plan allows this only if a cipher maker with a real message passes. None did, so it was not started.", "where": ["PLAN.md"]},
   {"id": "o-lasttest", "kind": "task", "name": "The last test, on the held-back pages", "text": "56 pages are kept shut. One try for each idea, and only after it has passed on the open pages.", "where": ["PLAN.md"]},
-  {"id": "o-yale", "kind": "task", "name": "Ask Yale before showing any photo", "text": "Yale's page says use may be subject to copyright law or other terms.", "where": ["IMAGES.md"]}
+  {"id": "o-yale", "kind": "task", "name": "Ask Yale before showing any photo", "text": "Yale's page says use may be subject to copyright law or other terms.", "where": ["IMAGES.md"]},
+  {"id": "i-eclipse", "kind": "idea", "name": "Eclipse cycles", "text": "A sun page has 18 flames and 39 stars. They may stand for a cycle of eclipses that lasts about 18 years.", "stance": "Not tested. The person who suggested it found no match so far", "where": ["COMMUNITY.md"], "status": "ok"},
+  {"id": "i-scots", "kind": "idea", "name": "Middle Scots in Anglo-Saxon letters", "text": "The text is a Scots language of the time, written by sound.", "stance": "Not tested on every line. Plain languages look unlikely", "where": ["COMMUNITY.md"], "status": "ok"},
+  {"id": "i-soul", "kind": "idea", "name": "The soul's descent", "text": "The bathing pages tell a story of the soul coming down to earth.", "stance": "Not tested. It is about the pictures, not the text", "where": ["COMMUNITY.md"], "status": "ok"},
+  {"id": "i-strokes", "kind": "idea", "name": "Signs should be split into pen strokes", "text": "The usual typing alphabet may join or split signs in the wrong places.", "stance": "Not tested by us", "where": ["COMMUNITY.md"], "status": "ok"},
+  {"id": "s-reddit", "kind": "source", "name": "Posts on r/voynich", "text": "Nine posts from a public discussion group. We saw the posts but not the replies.", "source_type": "forum posts", "date": "Read 24 December 2026", "read": "Screenshots of the posts, and one pasted text", "url": "https://www.reddit.com/r/voynich/", "where": ["COMMUNITY.md"]},
+  {"id": "s-positions", "kind": "source", "name": "Chart of where signs sit in words", "text": "An interactive chart of how often each sign comes at the start, middle or end of a word.", "source_type": "code page", "date": "About November 2026", "read": "A screenshot of the chart", "url": "https://xkortex.github.io/voynich_infographics/pages/word-positions/", "where": ["COMMUNITY.md"]},
+  {"id": "f-places", "kind": "finding", "name": "Many signs keep to one place in a word", "text": "Some signs come almost only at the start of a word, and others almost only at the end.", "sure": "fair", "status": "ok", "where": ["COMMUNITY.md"], "found_by": "others", "person_checked": "not known"},
+  {"id": "b-aratea", "kind": "book", "name": "Leiden Aratea", "text": "An old book about the stars, with circle diagrams. A reader found later copies of its diagrams like those in the Voynich.", "where": ["COMMUNITY.md"]},
+  {"id": "o-strokes", "kind": "task", "name": "Try splitting signs into strokes", "text": "Measure the tie between words again, with signs split into pen strokes.", "where": ["COMMUNITY.md"]},
+  {"id": "o-eclipse", "kind": "task", "name": "Check the eclipse idea", "text": "Compare 18 and 39 with a published list of eclipses, and see how often such counts fit by luck.", "where": ["COMMUNITY.md"]},
+  {"id": "i-symbols", "kind": "idea", "name": "Each whole word is one symbol", "text": "Signs do not stand for sounds. A group of signs together stands for one meaning, a bit like a Chinese character built from parts.", "stance": "Not tested as such. Weak word order counts against it", "where": ["COMMUNITY.md"], "status": "ok"},
+  {"id": "o-symbols", "kind": "task", "name": "Test words as symbols", "text": "Give each word of a real book its own group of signs, built by rules, and measure it. Then see if look-alike words in the Voynich keep to the same pages.", "where": ["COMMUNITY.md"]}
  ],
  "links": [
   {"from": "i-language", "type": "explains", "to": "q-main", "why": "One of the main answers people give."},
@@ -1268,6 +1281,30 @@
   {"from": "o-yale", "type": "uses", "to": "s-yale", "why": "Yale's own page."},
   {"from": "d-lightphotos", "type": "found by", "to": "s-davis2024", "why": "Linked from this post."},
   {"from": "d-photos", "type": "found by", "to": "s-yale", "why": "Yale's own viewer."},
-  {"from": "d-stars", "type": "found by", "to": "s-startails", "why": "Linked in this thread."}
+  {"from": "d-stars", "type": "found by", "to": "s-startails", "why": "Linked in this thread."},
+  {"from": "i-eclipse", "type": "explains", "to": "q-counts", "why": "A meaning for two of the counts."},
+  {"from": "i-eclipse", "type": "found by", "to": "s-reddit", "why": "Suggested in a post there."},
+  {"from": "o-eclipse", "type": "still open", "to": "i-eclipse", "why": "Nobody here has checked it."},
+  {"from": "i-scots", "type": "explains", "to": "q-main", "why": "One more language people have read into it."},
+  {"from": "i-scots", "type": "found by", "to": "s-reddit", "why": "Suggested in a post there."},
+  {"from": "f-notplain", "type": "argues against", "to": "i-scots", "why": "A plain language written letter for letter looks unlikely."},
+  {"from": "i-scots", "type": "uses", "to": "p-f2r", "why": "The reading is of the first lines of this page."},
+  {"from": "i-soul", "type": "explains", "to": "q-pictures", "why": "It gives the bathing pictures a story."},
+  {"from": "i-soul", "type": "found by", "to": "s-reddit", "why": "Suggested in a post there."},
+  {"from": "i-soul", "type": "uses", "to": "p-bathing", "why": "It reads these pictures."},
+  {"from": "i-strokes", "type": "explains", "to": "q-tie", "why": "The tie could look different if signs were split differently."},
+  {"from": "i-strokes", "type": "found by", "to": "s-reddit", "why": "Suggested in a post there."},
+  {"from": "o-strokes", "type": "still open", "to": "i-strokes", "why": "We have only tried other splits, not strokes."},
+  {"from": "f-places", "type": "found by", "to": "s-positions", "why": "The chart shows it."},
+  {"from": "s-positions", "type": "found by", "to": "s-reddit", "why": "Shared in a post there."},
+  {"from": "f-places", "type": "supports", "to": "i-parts", "why": "Fixed places fit words built from parts."},
+  {"from": "b-aratea", "type": "found by", "to": "s-reddit", "why": "A reader noticed it."},
+  {"from": "b-aratea", "type": "looks like", "to": "p-rings", "why": "Both have figures set around circles."},
+  {"from": "d-glyphmap", "type": "found by", "to": "s-reddit", "why": "The maker asks for helpers there."},
+  {"from": "i-symbols", "type": "explains", "to": "q-main", "why": "A real message, written in signs for meanings instead of sounds."},
+  {"from": "i-symbols", "type": "found by", "to": "s-reddit", "why": "Suggested in a post there."},
+  {"from": "f-order-weak", "type": "argues against", "to": "i-symbols", "why": "Real words in real order should still show it."},
+  {"from": "f-letters", "type": "argues against", "to": "i-symbols", "why": "Free choice of signs would make them harder to guess."},
+  {"from": "o-symbols", "type": "still open", "to": "i-symbols", "why": "Nobody here has tested it."}
  ]
 }

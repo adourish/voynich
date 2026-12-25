@@ -32,7 +32,7 @@ What makes the tie so strong? If you know, or know who has already explained it,
 
 ## See it all on a map
 
-[graph/overview.png](graph/overview.png) shows the main ideas, and what counts for and against each. The full map links 434 things: questions,
+[graph/overview.png](graph/overview.png) shows the main ideas, and what counts for and against each. The full map links over 440 things: questions,
 ideas, findings, tests, sources and look-alike books, failures included. To use it, download the project and open
 `graph/index.html` in a browser. [graph/README.md](graph/README.md) explains how to read it and add to it.
 
@@ -66,6 +66,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
 | [SEARCH.md](SEARCH.md) | A deeper search on the tie between words |
 | [graph/](graph/README.md) | A map of everything, linked together |
+| [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
 | [TIE.md](TIE.md) | What makes the tie between words |
 | [IMAGES.md](IMAGES.md) | Are the drawings a key, and do they turn up in other books? |
 | [second-look/](second-look/README.md) | A separate look at the tie, done without seeing our results |
