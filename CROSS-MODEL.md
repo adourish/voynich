@@ -11,7 +11,11 @@ Most of this project was done by Anthropic's models. To get a wider view, we kee
 So far, two rounds:
 
 1. One outside model read our public [SUMMARY.md](SUMMARY.md) and gave a plain critique.
-2. All eight models each proposed new tests, then critiqued the whole pool of ideas without being told whose was whose.
+2. All eight proposed new tests and critiqued the pool blind, without being told whose idea was whose. (The first six
+   critiqued the first six sets; the two newest models critiqued all eight.)
+
+**Where we are:** the tests are proposed and ranked, and the shortlist has settled. The top test — stacked repeats — has
+not been run yet. That is the next step.
 
 **This is AI, and no person has checked it.** It cost under a dollar of API credit. None of it decodes anything; it only
 suggests how to tell what kind of text this is.

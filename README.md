@@ -32,6 +32,10 @@ The clear top pick so far: check whether repeated bits of text sit **stacked on 
 would catch copying-by-eye outright. Their main caution: all our results depend on one way of reading the script. See
 [CROSS-MODEL.md](CROSS-MODEL.md).
 
+**Where we are (25 December 2026):** the models have proposed and ranked the tests, and the shortlist has settled. The top
+test — stacked repeats — has **not been run yet**; that is the next step. The brainstorm stays open, so new ideas from
+people and other agents can still come in.
+
 
 ## What we have ruled out
 
