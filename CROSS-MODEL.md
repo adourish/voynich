@@ -77,4 +77,4 @@ template; and whether the A/B split is a sharp two-way break or a smooth drift.
 - **Say the scope.** Where we say "ruled out", add "as we split the text up".
 - **Run the stacking test first** (test 1): it is cheap, needs only data we have, and could catch self-copying outright.
 
-The eight models' full ideas and their critiques of each other are kept in the project's notes.
+Every idea in full, and each model's critique of the whole pool, is in [BRAINSTORM.md](BRAINSTORM.md).

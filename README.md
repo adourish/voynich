@@ -30,7 +30,7 @@ The eight:
 
 The clear top pick so far: check whether repeated bits of text sit **stacked on top of each other** on the page, which
 would catch copying-by-eye outright. Their main caution: all our results depend on one way of reading the script. See
-[CROSS-MODEL.md](CROSS-MODEL.md).
+[CROSS-MODEL.md](CROSS-MODEL.md), and [BRAINSTORM.md](BRAINSTORM.md) for every idea in full.
 
 **Where we are (25 December 2026):** we have now run the top test — stacked repeats. Repeated runs of signs **do** sit
 stacked on the page a little more than chance (most of all in Currier A, up to twice chance), but only a little: a modest
@@ -155,6 +155,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [SUMMARY.md](SUMMARY.md) | Every idea tried, and where it stands |
 | [RESULTS.md](RESULTS.md) | The answer, the tables, and what failed |
 | [CROSS-MODEL.md](CROSS-MODEL.md) | What other models say: a critique and new tests |
+| [BRAINSTORM.md](BRAINSTORM.md) | Every idea the eight models came up with, in full, with their critiques |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
