@@ -38,7 +38,7 @@ lean at all.
 
 | Statement | How sure | Why |
 |---|---|---|
-| It is not a plain language, written letter for letter | Very sure, about 19 in 20 | Its letters are far easier to guess than in any of five old books, and its words join in a way none of them do. Others found the same. |
+| It is not a plain language, written letter for letter | Very sure, about 19 in 20 | Its letters are far easier to guess than in any of five old books, and its words join in a way none of those five do. Others found the same. |
 | Cipher or nonsense | Cannot tell | Our tools failed their own entry test (step 2). They cannot spot nonsense made by a method they have not seen. |
 | If we must lean | Barely, to "no running message": a bit over 5 in 10 | Three hints, below. The first is now weak. |
 | The spaces are a simple pen habit | Not shown, twice | No text maker passed, in step 5 or in the follow-up. |
@@ -67,7 +67,10 @@ How to read it:
 - Left to right: how hard the next letter is to guess. The book is far to the left, with the ciphers that turn
   one letter into several signs.
 - Bottom to top: how much the end of one word tells you about the start of the next. The Currier B pages sit well
-  above every language, cipher and nonsense text with ordinary spaces. The Currier A pages only just do.
+  above the five ordinary books, and every cipher and nonsense text with ordinary spaces. The Currier A pages only
+  just do. One real text is higher than both: a Latin plant list from 1753, at 0.35. It is a list, not prose, so it was
+  kept out of the five books and is not in the picture. Its tie carries on over the line end (M4 is 1.00), but we cut
+  its lines ourselves, so that says nothing about how a list with real line ends would behave. We have not tested that.
 - The hollow marks are our fakes with spaces put in by a pen habit. They reach the book's height or go past it.
   But they miss on other counts (step 5).
 - The square with a white edge, bottom left, is the sample text from the published copy-and-change program.
