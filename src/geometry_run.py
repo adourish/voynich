@@ -118,6 +118,54 @@ def positional_model(pages, lang):
     return positional_model_from_words(gen())
 
 
+def freq_model(pages, lang):
+    """Per hand: length -> (words, weights), each word a tuple of signs, weight = how often it occurs.
+    This null keeps the real word-stock and its frequencies, so the level of repetition matches the book."""
+    from collections import Counter
+    bylen = defaultdict(Counter)
+    for p in pages:
+        if lang != "*" and p.language != lang:
+            continue
+        for line in p.lines:
+            if not line.kind or line.kind[0] != "P":
+                continue
+            for w in line.words:
+                g = glyphs(w)
+                if g:
+                    bylen[len(g)][tuple(g)] += 1
+    out = {}
+    for n, c in bylen.items():
+        out[n] = (list(c.keys()), list(c.values()))
+    return out
+
+
+def make_freq_word(n, fmodel, rng):
+    words, weights = fmodel.get(n, (None, None))
+    if not words:
+        # nearest available length
+        for d in range(1, max(fmodel) + 1 if fmodel else 1):
+            for nn in (n - d, n + d):
+                if nn in fmodel:
+                    words, weights = fmodel[nn]
+                    break
+            if words:
+                break
+    return list(rng.choices(words, weights)[0])
+
+
+def freq_null_lines(lines, fmodel, rng):
+    """Same layout; every word replaced by a real word of the same length, drawn by frequency."""
+    new = []
+    for row in lines:
+        nr, col = [], 0
+        for (word, _c) in row:
+            g = make_freq_word(len(word), fmodel, rng)
+            nr.append((g, col))
+            col += len(g)
+        new.append(nr)
+    return new
+
+
 def make_word(n, model, rng):
     bylen, byslot, allsigns = model
     out = []
@@ -172,7 +220,7 @@ def summarise(by_gap):
     return near, far / far_lines
 
 
-def analyse(pages, name, model):
+def analyse(pages, name, model, fmodel):
     rng = random.Random(SEED)
     page_lines_all = [pl for p in pages if len(pl := page_lines(p)) >= 2]
 
@@ -182,7 +230,7 @@ def analyse(pages, name, model):
             obs[d] += v
     obs_near, obs_far = summarise(obs)
 
-    slot_near, shuf_near = [], []
+    slot_near, shuf_near, freq_near = [], [], []
     for _ in range(DRAWS):
         s = defaultdict(int)
         for lines in page_lines_all:
@@ -195,6 +243,12 @@ def analyse(pages, name, model):
             for d, v in aligned_by_gap(shuffle_null_lines(lines, rng)).items():
                 s[d] += v
         shuf_near.append(s.get(NEAR, 0))
+    for _ in range(DRAWS):
+        s = defaultdict(int)
+        for lines in page_lines_all:
+            for d, v in aligned_by_gap(freq_null_lines(lines, fmodel, rng)).items():
+                s[d] += v
+        freq_near.append(s.get(NEAR, 0))
 
     def z(obsv, null):
         m = sum(null) / len(null)
@@ -211,6 +265,7 @@ def analyse(pages, name, model):
         "near_over_far": round(obs_near / obs_far, 2) if obs_far else None,
         "vs_slot_null": z(obs_near, slot_near),
         "vs_shuffle_null": z(obs_near, shuf_near),
+        "vs_freq_null": z(obs_near, freq_near),
         "by_gap": {str(d): obs.get(d, 0) for d in range(1, D + 1)},
     }
 
@@ -222,9 +277,13 @@ def main():
     mA = positional_model(pages, "A")
     mB = positional_model(pages, "B")
     mAll = positional_model(pages, "*")
+    fA = freq_model(pages, "A")
+    fB = freq_model(pages, "B")
+    fAll = freq_model(pages, "*")
     out = {
         "settings": {"col": COL, "lines_up": D, "near": NEAR, "far": list(FAR), "draws": DRAWS, "seed": SEED},
-        "groups": [analyse(B, "Currier B", mB), analyse(A, "Currier A", mA), analyse(pages, "all open pages", mAll)],
+        "groups": [analyse(B, "Currier B", mB, fB), analyse(A, "Currier A", mA, fA),
+                   analyse(pages, "all open pages", mAll, fAll)],
     }
     RESULTS.mkdir(exist_ok=True)
     (RESULTS / "geometry.json").write_text(json.dumps(out, indent=2), encoding="utf-8")
@@ -234,9 +293,10 @@ def main():
         print(f"{g['group']}  ({g['pages']} pages)")
         print(f"  aligned twins one line up: {g['aligned_near']}   far-line average: {g['aligned_far_per_line']}   "
               f"near/far: {g['near_over_far']}")
-        s, h = g["vs_slot_null"], g["vs_shuffle_null"]
-        print(f"  vs slot-grammar null: x{s['ratio']}  z {s['z']}  p {s['p']:.4f}")
-        print(f"  vs position shuffle : x{h['ratio']}  z {h['z']}  p {h['p']:.4f}")
+        s, h, fq = g["vs_slot_null"], g["vs_shuffle_null"], g["vs_freq_null"]
+        print(f"  vs slot-grammar null (independent slots): x{s['ratio']}  z {s['z']}  p {s['p']:.4f}")
+        print(f"  vs position+length shuffle (clean)      : x{h['ratio']}  z {h['z']}  p {h['p']:.4f}")
+        print(f"  vs frequency-matched null (lexicon kept): x{fq['ratio']}  z {fq['z']}  p {fq['p']:.4f}")
         print(f"  by lines up: " + "  ".join(f"{d}:{g['by_gap'][d]}" for d in map(str, range(1, D + 1))) + "\n")
 
 

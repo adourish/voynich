@@ -40,22 +40,24 @@ def main():
     ax1.set_title("Aligned twins fade as you look further up", color=INK, fontsize=10)
     ax1.legend(facecolor=GROUND, edgecolor=GREY, labelcolor=INK, fontsize=8)
 
-    # Panel 2: one-line-up count, times the vocabulary-preserving (position+length) null
+    # Panel 2: one-line-up count against two vocabulary-keeping nulls (the slot null is left out: see text)
     names = [g["group"] for g in groups]
-    ratios = [g["vs_shuffle_null"]["ratio"] for g in groups]
-    cols = [STYLE[n][0] for n in names]
-    x = range(len(groups))
-    ax2.bar(list(x), ratios, 0.55, color=cols)
+    freq = [g["vs_freq_null"]["ratio"] for g in groups]
+    shuf = [g["vs_shuffle_null"]["ratio"] for g in groups]
+    x = list(range(len(groups)))
+    w = 0.34
+    ax2.bar([i - w / 2 for i in x], freq, w, color=YELLOW, label="word-stock kept (looser)")
+    ax2.bar([i + w / 2 for i in x], shuf, w, color=CYAN, label="word-stock + layout kept (strict floor)")
     ax2.axhline(1.0, color=GREY, linestyle="--", linewidth=1)
-    for i, g in enumerate(groups):
-        if g["vs_shuffle_null"]["p"] < 0.01:
-            ax2.text(i, ratios[i] + 0.02, "*", color=YELLOW, ha="center", fontsize=16, fontweight="bold")
-        ax2.text(i, 0.05, f"x{ratios[i]}", color=GROUND, ha="center", fontsize=9, fontweight="bold")
-    ax2.set_xticks(list(x))
+    for i in x:
+        ax2.text(i - w / 2, freq[i] + 0.03, f"x{freq[i]}", color=INK, ha="center", fontsize=8)
+        ax2.text(i + w / 2, shuf[i] + 0.03, f"x{shuf[i]}", color=INK, ha="center", fontsize=8)
+    ax2.set_xticks(x)
     ax2.set_xticklabels(names, color=INK, fontsize=9)
     ax2.set_ylabel("one-line-up aligned twins, times chance", color=INK, fontsize=9)
-    ax2.set_ylim(0, 1.45)
-    ax2.set_title("Above the vocabulary-preserving null  (dashed = chance)", color=INK, fontsize=10)
+    ax2.set_ylim(0, 2.25)
+    ax2.set_title("Above two vocabulary-keeping nulls  (dashed = chance)", color=INK, fontsize=10)
+    ax2.legend(facecolor=GROUND, edgecolor=GREY, labelcolor=INK, fontsize=7.5, loc="upper right")
 
     fig.tight_layout()
     fig.savefig(RESULTS / "geometry.png", dpi=130, facecolor=GROUND)
