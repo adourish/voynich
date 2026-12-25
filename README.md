@@ -19,7 +19,7 @@ The full answer, with what failed, is in [RESULTS.md](RESULTS.md).
 ## The problem we're stuck on
 
 The last sign of a word is tied to the first sign of the next word. The tie stops at the end of the line. In the
-real books we measured, the tie is weaker and carries on over the line end. No code or nonsense we tried copies all of it.
+five ordinary books we measured, the tie is weaker and carries on over the line end. No code or nonsense we tried copies all of it.
 
 What could cause it? If you know, or know who has already explained it, please open an issue.
 
