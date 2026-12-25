@@ -14,7 +14,7 @@ Most of this project was done by Anthropic's models. To get a wider view, we kee
 
 (Rounds 1-3 below were run before the last five joined.)
 
-So far, four rounds:
+So far, five rounds:
 
 1. One outside model read our public [SUMMARY.md](SUMMARY.md) and gave a plain critique.
 2. All eight proposed new tests and critiqued the pool blind, without being told whose idea was whose. (The first six
@@ -23,6 +23,10 @@ So far, four rounds:
    test again, with near-unanimous agreement. See [ROUND3.md](ROUND3.md).
 4. All thirteen (the full panel) read the near-copy result and the Currier A versus B disagreement and proposed the test to
    settle it, moving as one toward "meaningless but structured". See [ROUND4.md](ROUND4.md).
+5. All thirteen were seeded with how six *other* documents were actually deciphered (Linear B, the Rosetta Stone, the
+   Copiale cipher, the Zodiac Z340, an MIT neural method, and the Indus entropy tests) and asked which could help here. They
+   turned the methods into tests, not a decode: port Kober's grid or a verbose-cipher solver aimed at our slots and tie, try
+   the zodiac labels as a crib with a held-out-text gate, and rule out the MIT cognate method. See [ROUND5.md](ROUND5.md).
 
 **Where we are:** the top test — stacked repeats — has been run (a modest yes, strongest in Currier A; see
 [STACK.md](STACK.md)), and so has round 3's pick, the near-copy test, which came back weak (see [NEARCOPY.md](NEARCOPY.md)).

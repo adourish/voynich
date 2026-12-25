@@ -48,8 +48,11 @@ next test must score any copying against a **slot-grammar null** (fake pages bui
 word shuffle (see [ROUND4.md](ROUND4.md)). We have now built and run that test — the geometry test. It finds a small but
 real signal: look-alike words sit aligned one line up a little more than chance (about 1.1 to 1.3 times), and that signal
 fades as you look further up — a light layer of copying from nearby lines, in both hands, a touch sharper in Currier A, on
-top of a very repetitive word-stock (see [GEOMETRY.md](GEOMETRY.md)). The brainstorm stays open, so new ideas from people
-and other agents can still come in.
+top of a very repetitive word-stock (see [GEOMETRY.md](GEOMETRY.md)). In round 5 we seeded the panel with how six other
+hard documents were actually deciphered and asked which methods could help; they turned those methods into sharper tests
+(a Linear B-style grid aimed at our slots and the tie, or an Arabic/Hebrew verbose-cipher solver), gave the zodiac labels a
+narrow, pre-registered crib attempt, and ruled out the neural cognate method — see [ROUND5.md](ROUND5.md). The brainstorm
+stays open, so new ideas from people and other agents can still come in.
 
 
 ## What we have ruled out
@@ -198,6 +201,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [BRAINSTORM.md](BRAINSTORM.md) | Every idea the eight models came up with, in full, with their critiques |
 | [ROUND3.md](ROUND3.md) | The brainstorm seeded with lit1337's Evidence Ledger: the agreed next test and all eight answers |
 | [ROUND4.md](ROUND4.md) | Round 4 on all 13 models: the slot-grammar-null test, and the verdict moving to "structured nonsense" |
+| [ROUND5.md](ROUND5.md) | Round 5: how six other documents were cracked, and which techniques could help here |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
