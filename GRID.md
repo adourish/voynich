@@ -56,10 +56,29 @@ the reverse: the boundary sign dominates, and the word-level part is a local add
 So, like the stacking, near-copy and geometry tests, the grid test leaves us with a tightly structured text whose structure
 is mostly mechanical and local, with thin real signals on top — not a readable language, and not pure noise.
 
+## Follow-up: is the word-level part just a two-sign rule?
+
+The word-level slice above could be carried by the **second-to-last sign** alone — a two-sign boundary rule — rather than by
+the wider word. We split it into three layers for the next word on a line: the last sign; what the second-to-last sign adds
+on top; and what the rest of the word (everything before the last two signs) adds on top of that. Each extra layer is read
+against its own permutation null (500 shuffles).
+
+| Group | last sign | 2nd-last sign adds | rest of the word adds |
+|---|---|---|---|
+| Currier B | 0.27 bits | 0.035 (z 20) | **0.065** (z 13) |
+| Currier A | 0.18 bits | 0.052 (z 14) | 0.030 (z 4) |
+| All open pages | 0.21 bits | 0.050 (z 36) | **0.078** (z 18) |
+
+It is **not** just a two-sign rule. The signs before the last two still carry real information about the next word's first
+sign (all p around 0.002). The two hands differ: in Currier B the wider word adds more than the second-to-last sign does
+(0.065 versus 0.035), so B has genuine beyond-the-boundary structure; in Currier A it is the other way round (0.030 versus
+0.052), so A's word-level part is more of a two-sign boundary effect. This fits B being the richer hand, with the stronger
+tie. The code is `src/grid_twosign_run.py`.
+
 ## Caveats
 
-- "The whole word adds X" means beyond its last sign. Some of that word-level part may be a **two-sign** boundary rule (the
-  last two signs), not full word identity — a cleaner follow-up would test the last two signs as the predictor.
+- "The whole word adds X" means beyond its last sign. The follow-up above shows this is genuinely wider-word structure, not
+  only a two-sign rule — most clearly in Currier B.
 - The measure predicts only the next word's **first sign**, which is what the tie is about; it is not a full grammar probe.
 - Information is in bits, debiased against the permutation null; raw (undebiased) figures are higher and should not be used.
 - AI wrote and ran this, and no person has checked it.

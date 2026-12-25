@@ -1,0 +1,41 @@
+{
+  "settings": {
+    "shuffles": 500,
+    "seed": 20261225
+  },
+  "groups": [
+    {
+      "group": "Currier B",
+      "pairs": 16712,
+      "boundary_last_sign_bits": 0.2681,
+      "second_last_adds_bits": 0.0348,
+      "second_last_z": 20.03,
+      "second_last_p": 0.001996007984031936,
+      "rest_of_word_adds_bits": 0.0647,
+      "rest_z": 13.28,
+      "rest_p": 0.001996007984031936
+    },
+    {
+      "group": "Currier A",
+      "pairs": 7128,
+      "boundary_last_sign_bits": 0.1762,
+      "second_last_adds_bits": 0.0524,
+      "second_last_z": 13.91,
+      "second_last_p": 0.001996007984031936,
+      "rest_of_word_adds_bits": 0.0298,
+      "rest_z": 3.83,
+      "rest_p": 0.001996007984031936
+    },
+    {
+      "group": "all open pages",
+      "pairs": 24263,
+      "boundary_last_sign_bits": 0.2135,
+      "second_last_adds_bits": 0.0501,
+      "second_last_z": 35.6,
+      "second_last_p": 0.001996007984031936,
+      "rest_of_word_adds_bits": 0.0782,
+      "rest_z": 18.34,
+      "rest_p": 0.001996007984031936
+    }
+  ]
+}
