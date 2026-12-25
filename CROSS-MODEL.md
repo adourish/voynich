@@ -8,14 +8,19 @@ Most of this project was done by Anthropic's models. To get a wider view, we kee
 - **DeepSeek:** DeepSeek V3.1
 - **Meta:** Llama 3.3 70B
 
-So far, two rounds:
+So far, three rounds:
 
 1. One outside model read our public [SUMMARY.md](SUMMARY.md) and gave a plain critique.
 2. All eight proposed new tests and critiqued the pool blind, without being told whose idea was whose. (The first six
    critiqued the first six sets; the two newest models critiqued all eight.)
+3. All eight read a digest of a much larger outside audit (Reddit user lit1337's Evidence Ledger) and proposed the next
+   test again, with near-unanimous agreement. See [ROUND3.md](ROUND3.md).
 
-**Where we are:** the top test — stacked repeats — has now been run. Repeated runs do sit stacked a little more than
-chance (most of all in Currier A), but only a little: a modest yes, not a smoking gun. See [STACK.md](STACK.md).
+**Where we are:** the top test — stacked repeats — has been run. Repeated runs do sit stacked a little more than
+chance (most of all in Currier A), but only a little: a modest yes, not a smoking gun. See [STACK.md](STACK.md). In round 3
+all eight models agreed on the next test: a **near-copy test** — for each word, find the closest earlier word a line or
+three above that differs by one sign, then see whether near-copies fade with distance and which part of the word the
+change falls in. It tells self-copying apart from lit1337's slot-code model and from a plain cipher. See [ROUND3.md](ROUND3.md).
 
 **This is AI, and no person has checked it.** It cost under a dollar of API credit. None of it decodes anything; it only
 suggests how to tell what kind of text this is.

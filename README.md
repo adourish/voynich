@@ -169,6 +169,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [RESULTS.md](RESULTS.md) | The answer, the tables, and what failed |
 | [CROSS-MODEL.md](CROSS-MODEL.md) | What other models say: a critique and new tests |
 | [BRAINSTORM.md](BRAINSTORM.md) | Every idea the eight models came up with, in full, with their critiques |
+| [ROUND3.md](ROUND3.md) | The brainstorm seeded with lit1337's Evidence Ledger: the agreed next test and all eight answers |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
