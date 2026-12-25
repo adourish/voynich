@@ -59,7 +59,10 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 
 ## Still open
 
-- A cipher with many, changing spellings for each letter, if it also copies earlier words (the one escape left).
+- A cipher with many, changing spellings for each letter, if it also copies earlier words (the one escape left). The
+  brainstorm's top test — do repeated runs sit stacked on the page? — gave this a modest yes, strongest in Currier A, not
+  a smoking gun; see [STACK.md](STACK.md).
+- Why Currier A lines up on the page more than Currier B, while B has the stronger word-to-word tie (new, from STACK.md).
 - Measuring the gaps the typist was unsure of, by eye, on the photos.
 - What makes the tie so strong, and what makes the line-start habit.
 - Whether the tie is even real, or an accident of where the spaces fall (see [CROSS-MODEL.md](CROSS-MODEL.md)).

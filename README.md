@@ -32,9 +32,10 @@ The clear top pick so far: check whether repeated bits of text sit **stacked on 
 would catch copying-by-eye outright. Their main caution: all our results depend on one way of reading the script. See
 [CROSS-MODEL.md](CROSS-MODEL.md).
 
-**Where we are (25 December 2026):** the models have proposed and ranked the tests, and the shortlist has settled. The top
-test — stacked repeats — has **not been run yet**; that is the next step. The brainstorm stays open, so new ideas from
-people and other agents can still come in.
+**Where we are (25 December 2026):** we have now run the top test — stacked repeats. Repeated runs of signs **do** sit
+stacked on the page a little more than chance (most of all in Currier A, up to twice chance), but only a little: a modest
+yes, not a smoking gun. It nudges the self-copying idea along without settling it. See [STACK.md](STACK.md). The brainstorm
+stays open, so new ideas from people and other agents can still come in.
 
 
 ## What we have ruled out
@@ -115,6 +116,12 @@ Our own version of the one cipher researchers say comes close. It never makes th
 
 ![The many-spellings cipher test](results/verbose.png)
 
+### Do repeated runs sit stacked on the page?
+The brainstorm's top test. Repeated runs line up vertically a little more than chance, most of all in Currier A — a modest
+yes. See [STACK.md](STACK.md).
+
+![Stacked repeats, times chance](results/stacking.png)
+
 ## How far to trust this
 
 AI agents planned the work, wrote the code and wrote these pages. A second AI agent repeated the main numbers with its
@@ -160,6 +167,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [LINESTARTS.md](LINESTARTS.md) | Why a line avoids the first sign of the line above |
 | [PERIOD.md](PERIOD.md) | Looking at the whole text at once for a repeating key |
 | [VERBOSE.md](VERBOSE.md) | A cipher with many, changing spellings per letter |
+| [STACK.md](STACK.md) | The brainstorm's top test: do repeated runs sit stacked on the page? |
 | [IMAGES.md](IMAGES.md) | Are the drawings a key, and do they turn up in other books? |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
 | [graph/](graph/README.md) | A map of everything, linked both ways |

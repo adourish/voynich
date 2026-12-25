@@ -1,0 +1,136 @@
+{
+  "settings": {
+    "rows": 1,
+    "cols": 1,
+    "shuffles": 2000,
+    "seed": 20261225
+  },
+  "groups": [
+    {
+      "group": "Currier B",
+      "pages": 66,
+      "by_length": [
+        {
+          "length": 5,
+          "pages_used": 66,
+          "repeated_runs": 10427,
+          "run_places": 39991,
+          "stacked": 640,
+          "shuffled_mean": 557.92,
+          "shuffled_sd": 22.201,
+          "z": 3.7,
+          "ratio": 1.15,
+          "p_value": 0.0004997501249375312
+        },
+        {
+          "length": 6,
+          "pages_used": 66,
+          "repeated_runs": 8090,
+          "run_places": 26664,
+          "stacked": 302,
+          "shuffled_mean": 261.32,
+          "shuffled_sd": 15.181,
+          "z": 2.68,
+          "ratio": 1.16,
+          "p_value": 0.004497751124437781
+        },
+        {
+          "length": 7,
+          "pages_used": 66,
+          "repeated_runs": 5681,
+          "run_places": 16796,
+          "stacked": 136,
+          "shuffled_mean": 122.94,
+          "shuffled_sd": 10.707,
+          "z": 1.22,
+          "ratio": 1.11,
+          "p_value": 0.12593703148425786
+        }
+      ]
+    },
+    {
+      "group": "Currier A",
+      "pages": 84,
+      "by_length": [
+        {
+          "length": 5,
+          "pages_used": 84,
+          "repeated_runs": 2555,
+          "run_places": 6820,
+          "stacked": 155,
+          "shuffled_mean": 111.2,
+          "shuffled_sd": 9.952,
+          "z": 4.4,
+          "ratio": 1.39,
+          "p_value": 0.0004997501249375312
+        },
+        {
+          "length": 6,
+          "pages_used": 81,
+          "repeated_runs": 1394,
+          "run_places": 3330,
+          "stacked": 63,
+          "shuffled_mean": 41.64,
+          "shuffled_sd": 6.25,
+          "z": 3.42,
+          "ratio": 1.51,
+          "p_value": 0.001999000499750125
+        },
+        {
+          "length": 7,
+          "pages_used": 69,
+          "repeated_runs": 638,
+          "run_places": 1425,
+          "stacked": 33,
+          "shuffled_mean": 16.17,
+          "shuffled_sd": 3.765,
+          "z": 4.47,
+          "ratio": 2.04,
+          "p_value": 0.0004997501249375312
+        }
+      ]
+    },
+    {
+      "group": "all open pages",
+      "pages": 171,
+      "by_length": [
+        {
+          "length": 5,
+          "pages_used": 159,
+          "repeated_runs": 13088,
+          "run_places": 47059,
+          "stacked": 797,
+          "shuffled_mean": 672.0,
+          "shuffled_sd": 24.316,
+          "z": 5.14,
+          "ratio": 1.19,
+          "p_value": 0.0004997501249375312
+        },
+        {
+          "length": 6,
+          "pages_used": 154,
+          "repeated_runs": 9532,
+          "run_places": 30098,
+          "stacked": 365,
+          "shuffled_mean": 303.74,
+          "shuffled_sd": 17.018,
+          "z": 3.6,
+          "ratio": 1.2,
+          "p_value": 0.0004997501249375312
+        },
+        {
+          "length": 7,
+          "pages_used": 141,
+          "repeated_runs": 6339,
+          "run_places": 18263,
+          "stacked": 169,
+          "shuffled_mean": 138.99,
+          "shuffled_sd": 11.32,
+          "z": 2.65,
+          "ratio": 1.22,
+          "p_value": 0.005497251374312844
+        }
+      ]
+    }
+  ]
+}
