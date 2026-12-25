@@ -1,0 +1,69 @@
+# What we have tried, and where it stands
+
+A plain list of every idea this project has tested, newest at the bottom of each group, so you can see at a glance what is
+ruled out and what is still open. The full numbers are in the files named. Every "try" is also a row in
+[TRIED.csv](TRIED.csv), failures included.
+
+**The short of it:** it does not look like a plain language; we cannot tell a code from nonsense; nothing we built matches
+the manuscript on everything. AI did all of this, and no person has checked it. It is not solved.
+
+## How to read the verdict
+
+- **Ruled out** means a made-up text of that kind misses the manuscript on measures it was not fitted to, on pages kept
+  back for the check. It is our judgement, not proof.
+- **No nearer** means it lands no closer than things we already had.
+- **Open** means we could not rule it out.
+- "The tie" is the way the last sign of a word leans on the first sign of the next. It is the hardest thing to copy.
+
+## What kind of text is it?
+
+| Idea | What we did | Verdict | Where |
+|---|---|---|---|
+| A plain language, letter for letter | Ten measures against five old books and 311 languages | Ruled out, about 19 in 20 | [RESULTS.md](RESULTS.md) |
+| A simple one-sign-per-letter code | The letters stay too easy to guess | Ruled out | [KNOWN.md](KNOWN.md) |
+| A many-signs-per-letter code, fixed | Built it, fitted it, scored it | No nearer: misses the tie and split words | [RESULTS.md](RESULTS.md) |
+| Copy-and-change nonsense | Our stand-in, and the authors' own sample | No single maker fits everything | [RESULTS.md](RESULTS.md) |
+| A table and a card with holes | Built it, scored it | Worse than copying | [KNOWN.md](KNOWN.md) |
+| Numbers or data (16 kinds) | Counts, lists, star tables, accounts, number codes | Ruled out for plain numbers; a number code is open | [NUMBERS.md](NUMBERS.md) |
+| Recipes or remedies | Against 286 real recipes from about 1390 | Ruled out: the book hardly repeats itself | [RECIPES.md](RECIPES.md) |
+| Shortened Latin | Built by the scribes' own rules | Ruled out: letters get harder, not easier | [IDEAS.md](IDEAS.md) |
+| Each word is one symbol (like a Chinese character) | Free, and built from parts | No nearer: no tie, word shape too stiff | [IDEAS.md](IDEAS.md) |
+| A code with many, changing spellings per letter | Being tested now | Open | [VERBOSE.md](VERBOSE.md) |
+
+## How was it written?
+
+| Idea | What we did | Verdict | Where |
+|---|---|---|---|
+| A pen habit put the spaces in | 15 kinds of fake, 9,000 settings | Did not pass, twice | [RESULTS.md](RESULTS.md) |
+| The "words" are pieces of longer words | Measured the real gaps on the photos | Clear spaces are real; only unsure spaces may join pieces | [GAPS.md](GAPS.md) |
+| Fillers (signs with no meaning) | Took out q and others, measured what was left | q is not a filler | [IDEAS.md](IDEAS.md) |
+| A different way to split the signs (pen strokes) | Two stroke mappings | No: does not explain the tie | [IDEAS.md](IDEAS.md) |
+| Read another way (columns, backwards, mirror) | Six reading orders | No hidden order found | [IDEAS.md](IDEAS.md) |
+| A repeating key, found by a peak over all the text | Autocorrelation, index of coincidence, Kasiski | No repeating key of any length up to a page | [PERIOD.md](PERIOD.md) |
+
+## Habits we measured (true of the book, whatever it is)
+
+| Habit | What we found | Where |
+|---|---|---|
+| The tie between neighbouring words | Real; at least two parts; stronger the closer the words stand | [TIE.md](TIE.md), [GAPS.md](GAPS.md) |
+| The tie stops at a line end | Nearly; verse does the same, so it is not a sign of nonsense | [SEARCH.md](SEARCH.md) |
+| A line avoids the first sign of the line above | Real; others found it first; cause unsettled | [LINESTARTS.md](LINESTARTS.md) |
+
+## The drawings
+
+| Idea | Verdict | Where |
+|---|---|---|
+| The drawings, labels or counts are a key | Nothing found says yes | [IMAGES.md](IMAGES.md) |
+| The same pictures appear in other books | Similar ones do; no copied source found | [IMAGES.md](IMAGES.md) |
+| Petals and leaves can be counted | A ten-page trial says yes for leaves | [counts/](counts/README.md) |
+
+## Still open
+
+- A code with many, changing spellings for each letter (being tested).
+- A number code that uses the manuscript's own order of signs.
+- Measuring the gaps the typist was unsure of, by eye, on the photos.
+- What makes the tie so strong, and what makes the line-start habit.
+
+## Ideas from other people
+
+See [COMMUNITY.md](COMMUNITY.md) for ideas we were sent, with notes on how to test each one.

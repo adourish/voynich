@@ -60,10 +60,15 @@ You need Python 3.11 or later.
 
 All the tests should pass, in about a minute. To carry on the work, read [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## What we have tried
+
+[SUMMARY.md](SUMMARY.md) is a plain list of every idea tested and where it stands.
+
 ## What's here
 
 | File | What it is |
 |---|---|
+| [SUMMARY.md](SUMMARY.md) | Every idea tried, and where it stands |
 | [RESULTS.md](RESULTS.md) | The answer, the tables, and what failed |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
