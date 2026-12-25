@@ -1635,3 +1635,208 @@ They are marked as such in the write-up and count for less.
   Prediction: WR can hit all seven with some setting. VW behaves like W (rate and reach yes, order no). If
   both are right, the habit can be made as well by a cipher clerk as by a writer of nonsense, and the scores
   cannot tell them apart.
+
+## Follow-up 10. Is there a repeating period in the text?
+
+Written 24 to 25 December 2026, before any of it was run on the book. Exploratory. No decoding. The held-back
+leaves stay shut. Code: `src/period_*.py`, all new files. Write-up: `PERIOD.md`.
+
+**The question.** A repeating-key cipher is broken by looking at the whole text at once: the text matches a
+shifted copy of itself best when the shift is a whole number of key lengths. If the writer of the book changed
+a key, a table or any other state on a cycle (every N signs, every N words, every line, every page, every
+gathering of leaves), the same thing should show here as a peak. Is there one?
+
+This is the classical method only: counting matches at each shift (the "index of coincidence", also called
+autocorrelation), a Fourier transform (a way to find regular beats) of that curve, and the Kasiski idea
+(note the gaps between repeated runs of signs). No quantum computer is used or claimed. The shared idea is
+only "one peak over all the data".
+
+**Words used.**
+
+- *Stream*: the text read one way, as a row of symbols. Five streams: every sign; the first sign of each
+  word; the last sign of each word; the whole word; the word's length. Each is taken twice: with `ch`, `sh`
+  and the tall bench signs as one sign each, and with every typed letter alone.
+- *Offset*: how far a copy of the stream is shifted, in signs or in words.
+- *Match rate*: the share of places where the stream and its shifted copy show the same symbol.
+- *Clock*: which pairs of places are compared. "Page clock": any two places on one page, up to 400 signs or
+  120 words apart. "Line clock": two places in one line, up to 60 signs or 12 words apart. Pairs never cross
+  from one page to the next, because the leaves of a half do not follow each other in the book.
+- *Near and far*: offsets under 21 signs or 5 words (page clock), under 11 signs or 3 words (line clock), are
+  "near". They hold what next-door words do to each other (the tie, the twin words), which is already known
+  and is not a period. They are shown but kept out of the period tests.
+- *Comb*: for a trial period N, the match rate at the far offsets that are multiples of N, less the match
+  rate at the other far offsets. A true period N gives a positive comb at N. Trial periods: 2 to 120 signs
+  and 2 to 40 words (page clock), 2 to 20 signs and 2 to 5 words (line clock).
+- *Pooled columns*: the classical column test. The stream is dealt into N columns by its place counted from
+  the start of the line, or of the page, and the match rate inside the columns is taken. This also finds a
+  key that starts afresh at each line or page.
+- *Fourier view*: the far part of the match-rate curve is turned into strengths of regular beats, so a
+  period that is not a whole number can show.
+- *Kasiski count*: runs of 4 signs, 7 signs or 2 words that come back on the same page; is the gap between
+  the two places a multiple of N more often than its share? A run that carries on is counted once.
+- *Lines, pages, gatherings*: two lines of a page d lines apart (1 to 10) are compared five ways (signs
+  anywhere in the line; words anywhere; the sign at the same place; the first sign of the word at the same
+  word place, line-first words left out because they are follow-up 9's subject; the whole word at the same
+  word place). A round of N lines (2 to 5) gives a positive comb over d. Pages are compared by their signs
+  and by their words, by distance in pages of the whole book (rounds of 2 to 6) and in leaves (rounds of 2
+  to 4). For gatherings: are two pages of one gathering more alike than two pages of different gatherings
+  about as many leaves apart, inside one section?
+- *Shuffles that keep the layout.* "In the line": the words of each line are dealt out again inside the
+  line; its first and last word stay. "In the page": words are dealt among the same kind of place (line-first,
+  line-last, middle) inside the page. For lines: the lines of a page are dealt out again, paragraph-first
+  lines stay. For pages: leaves trade places with leaves of the same section and size, and a leaf's two sides
+  may swap. A key that steps on with each sign or word cannot survive the first two.
+- *z*: how many shuffle spreads a number stands above the shuffle mean. *Chance*: the share of shuffles whose
+  biggest z, over everything scanned by that method, is as big as the book's biggest. This is how the count
+  of periods and offsets scanned is allowed for: the book's best peak is set against each shuffle's best
+  peak, not against one fixed offset.
+
+**What each idea predicts** (fixed now, before looking):
+
+| | Comb in the line (line clock) | Comb over the page (page clock) | Pooled columns | Kasiski gaps | Lines d apart | Pages |
+|---|---|---|---|---|---|---|
+| Code, key steps with each sign and comes round after N | Peak at N and its multiples if N is under about 20 | Peak at N and all its multiples, as high far out as close by | Peak at N from the page start only if the key starts afresh there | Multiples of N | Nothing special | Nothing |
+| Code, key steps with each word | The same, in the word streams | The same, in the word streams | The same | Multiples of N words | Nothing special | Nothing |
+| Code, key starts afresh each line | Peak at N | Weak or none | Strong, from the line start | Weak | The same place in two lines matches, **however far apart the lines are** | Nothing |
+| Code, a table for each line or page on a round of N | Nothing | Nothing | Nothing | Nothing | Lines N apart more alike than lines N-1 or N+1 apart; lines far more alike inside than between | Pages N apart more alike |
+| A keyed step followed by a step that writes a letter as a varying number of signs | Nothing in signs (the period is no longer a fixed number of signs). A key that steps by the word still shows in the word streams | | | | | |
+| Nonsense by copying nearby words | Nothing | At most a hump near one line's length that fades at two and three lines | Something from the line start if copies keep their place in the line | No multiples | Lines next to each other more alike, **fading with distance** | Nothing regular |
+| Plain language in prose | Nothing | Nothing | Nothing | Nothing | Next-door lines share a few words | Nothing regular |
+| Plain language in verse | Maybe | A beat at the verse line's length | Maybe | Maybe | - | - |
+
+**What would count against a repeating key:**
+
+- No comb, pooled column, Fourier beat or Kasiski count reaches the mark in any stream, while step 1 shows
+  that a key of that kind and strength would have been found. Then we say "no key of at least that strength",
+  not "no key".
+- A peak only at near offsets (next-door words), or only at about one line's length and fading with the
+  number of lines: that is a habit of looking at what was just written, not a key.
+- A peak whose period differs between the two halves, or between the two ways of cutting signs, or that goes
+  away when paragraph-first words or the star pages are left out.
+- A match between lines that fades with distance (copying) instead of staying flat (a key that restarts).
+
+What would count **for** one: the same period N in both halves, with peaks at N, 2N, 3N that do not fade,
+seen by at least two of the four methods, in both shuffles, with and without paragraph-first words.
+
+**Our guess before looking.** No period: 85%. A hump at about one line's length or a place-in-the-line
+effect in the pooled columns (line-shaped, not a key): 50%. Next-door lines more alike than far ones: 80%.
+A round of lines, pages or gatherings: under 5% each. A true repeating key: under 3%.
+
+**What earlier steps already used** (frankly). Both halves of the open leaves have been measured many times,
+but never for this. Things already known that touch it: the tie reaches one word and is nearly gone two
+words away (follow-up 4); it does not depend on place in the line (follow-up 4); look-alike words are
+commoner in the same and next-door lines and fade with distance (follow-up 6); first signs of lines avoid
+the first sign of the line above and show nothing two lines apart (follow-ups 6 and 9); no order was found
+reading down columns (follow-up 6). So "near" effects and "next-door lines" are not fresh. The comb, the
+pooled columns, the Fourier view, the Kasiski count and the rounds of lines and pages have not been run on
+either half before.
+
+### Follow-up 10, step 1: the finder on made-up texts (run before the book)
+
+All on the layout of the first half's Currier B pages (36 pages, 9,416 words); only the layout of the book
+was used, none of its words. 200 shuffles each. A text is "flagged" when the comb, the pooled columns or the
+Fourier view has a chance of 0.0125 or less. Numbers: `results/period_fakes.json`, `results/period_fakes_weak.json`.
+
+| Made-up text | Flagged? | What the finder said |
+|---|---|---|
+| Latin, key steps with each sign, length 3, 7, 12, 31 | 4 of 4 | The planted length each time (comb z 110 to 169) |
+| The same, key afresh each line, length 7 | yes | 7, mostly by the columns from the line start (z 293) |
+| Key steps with each word, length 2 and 5 | 2 of 2 | 2 and 5 (z 105, 141) |
+| Weak keys (only the 3 commonest letters change), by sign and by word | 2 of 2 | 7 and 5 |
+| Key by sign, then each letter written as 1 to 3 signs | yes, but **wrong** | Said 11, not 7 (z 9.5). The period is smeared, as predicted |
+| Key by word, then each letter written as 1 to 3 signs | yes | 5 |
+| A table for each line on a round of 2 or 3 (also weak) | 3 of 3 by the round-of-lines test (z 49 to 59) | 2, 3, 2. The sign streams show nothing, as predicted |
+| A table for each line, no round | not as a round | Lines far more alike inside than between (z 195) |
+| A table for each page on a round of 2 or 4 (also weak) | 6 of 6 at chance 0.02 or less, on the A and B layouts | 2, 4, 2 |
+| A table for each gathering (A layout) | not as a round | Same gathering more alike by 0.037 (0.030 to 0.044); every other text had a range holding zero |
+| Plain Latin, plain Italian, shuffled Latin, six one-table ciphers of Latin | 0 of 9 | - |
+| Plain Finnish verse | **yes** | A beat near 19 to 20 signs. Verse has a real beat. Not a key |
+| Our nonsense by copying, 3 texts | **yes**, 3 of 3 | 11 to 12 words in the page; 5 from the line start. It copies from the same place in the line above. Lines one apart very alike (z 68 to 75), fading |
+| Our nonsense by table and card, 3 texts | **yes**, 3 of 3 | Its table really does come round (every 13 words) |
+| The published copy-and-change sample | no | - |
+
+What step 1 shows:
+
+- The finder finds every planted key, by sign or by word, and gives the right length. It does not flag prose
+  or one-table ciphers. So it works, and step 2 goes ahead.
+- **A flag is not a key.** Verse, a table that comes round and copying from the line above are flagged too.
+  The shape of the peak has to tell them apart (see the marks).
+- **Blind spot, as predicted:** a key that steps by the letter, followed by a step that writes each letter as
+  a varying number of signs, is flagged but its length is not found.
+- **How weak a key is still found** (alphabets differing in one letter only): by sign, found when that letter
+  is 3% of the text or more (comb height 0.09 points of match rate, z 5), missed at 1.4%. By word, found at
+  12%, 8% and 3%, missed at 6% and 1.4%. So "a few percent of the signs" is the floor.
+- The Kasiski count, judged by plain odds, flagged two texts with no period (z 3.9 and 4.4). So it is used
+  only as support, and only from z 5 up.
+- Rounds of pages: texts with no round reached a chance as low as 0.04. Gatherings can only be tested in
+  Currier A (in Currier B a section is nearly one gathering).
+
+### Follow-up 10, step 2: how the book is scored, and the marks (fixed before the book is run)
+
+Runs, for Currier A and B apart, paragraph text only, first half of the open leaves:
+
+- main: signs, shuffle in the line, 1,000 shuffles;
+- letters: every typed letter its own sign, 1,000 shuffles;
+- shuffle in the page, 400; paragraph-first words blanked, 400; star pages left out, 400;
+- lines, pages, gatherings: 1,000 shuffles; once more without the star pages.
+
+Counted: one run scans about 2,500 offsets and periods in 26 views, plus about 280 Kasiski periods.
+
+Marks:
+
+- **A peak**: the comb, the pooled columns or the Fourier view of the main run or the letters run has a
+  chance of 0.004 or less (0.05 shared among 3 methods, 2 Currier languages, 2 ways of cutting). Kasiski
+  from z 5 counts as support only.
+- **A round of lines or pages**: chance 0.0125 or less in its family (0.05 among 2 families, 2 languages).
+- **A peak is read as key-like only if all of these hold**: the same period (or a multiple) is the top
+  answer of at least two methods; its ladder does not fade (the mean z at its multiples in the far half of
+  the offsets is at least half the mean z in the near half, and at least 2); it is still the top answer of
+  its view with z 3 or more under the in-page shuffle, without paragraph-first words and without the star
+  pages; and it comes back on the second half.
+- **It is read as line-shaped** if it sits in the columns from the line start, or at about one line's
+  length, and the match between lines fades with the number of lines apart.
+- **No peak**: we say "no repeating key that changes a few percent of the signs or more, with a period of 2
+  to 120 signs or 2 to 40 words, or a round of 2 to 5 lines or 2 to 6 pages", and we name the blind spot.
+- "Near" offsets, "lines apart" and "line as a unit" are described, not tested: texts with no period show
+  them too.
+
+### Follow-up 10: what the first half showed, and the claims for the second half
+
+Follow-up 10 claims, written before the second half was touched. 25 December 2026. Numbers:
+`results/period_explore_summary.json`. First half: Currier A 44 pages, 4,919 words, 20,556 signs; Currier B
+36 pages, 9,416 words, 43,760 signs.
+
+What the first half showed:
+
+- **No peak.** Chance that shuffles do as well, main run: comb 0.62 (A), 0.42 (B); Fourier 0.58, 0.52; pooled
+  columns 0.049, 0.013. Letters run: comb 0.54, 0.38; Fourier 0.56, 0.35; pooled 0.067, 0.21. The mark was
+  0.004. The biggest comb stood 2.7 to 3.0 spreads up where 95 of 100 shuffles reach 3.7. Kasiski: biggest z
+  3.1 (mark 5).
+- The nearest miss: in Currier B the first signs of words, dealt into 2 columns from the line start (z 4.8,
+  a difference of 0.05 points of match rate). It is line-shaped, tiny, and absent in the letters run.
+- **No round of lines** (chance 0.44 A, 0.99 B) **and no round of pages** (0.42, 0.75).
+- Described: lines next to each other are more alike, and in Currier B this fades with distance ("signs
+  anywhere", in points above shuffles, 1 to 5 lines apart: 0.34, 0.22, 0.17, 0.11, 0.08). In Currier A only
+  one line apart stands out (0.21). Under the in-page shuffle Currier B shows a hump in the last signs of
+  words at 9 to 10 words, one line's length.
+- Gatherings, Currier A only: pages of the same gathering match a little more in their signs, 0.0064
+  (0.0023 to 0.0105) on a usual rate of 0.083. In Currier B there are too few pairs to say.
+
+Claims for the second half, each with its mark:
+
+1. *No peak.* In the main run and the letters run, for Currier A and B, the comb, the pooled columns and the
+   Fourier view all stay above a chance of 0.004, and no Kasiski z reaches 5. Fails if any does.
+2. *No round.* Rounds of lines and rounds of pages stay above a chance of 0.0125 in A and in B.
+3. *Next-door lines are more alike, fading in B.* "Signs anywhere", one line apart, less the shuffle mean,
+   has a range above zero in A and in B; and in B the value one line apart is above the value four lines
+   apart. (Not fresh: follow-up 6 saw look-alike words fade the same way.)
+4. *The near miss does not grow into a peak.* The B columns of 2 from the line start (first sign of word)
+   stay above a chance of 0.004 as a method. If the same view again stands 3 spreads or more up we say
+   "a small place-in-the-line effect, twice seen", no more. Our guess that it is 3 or more again: 40%.
+5. *Gatherings in A.* Same gathering less other gathering, signs: range above zero again. Our guess: 50%.
+   Found after looking, with no mark set before; it counts for little either way.
+6. *One line's length in B under the in-page shuffle.* The best far offset of "last sign of word" is 8 to
+   11 words, with z 3 or more. Our guess: 60%.
+
+If claims 1 and 2 hold we say: no repeating key that changes a few percent of the signs or more, with a period
+of 2 to 120 signs or 2 to 40 words, and no round of 2 to 5 lines or 2 to 6 pages; with the blind spot named.

@@ -614,3 +614,20 @@ Full write-up: `LINESTARTS.md`. Picture: `results/linestarts.png`. Plan and kill
 - On code against nonsense it says little. It speaks against a cipher that changes its key at each line and
   against line starts copied from the line above. A real cipher whose clerk avoids repeats makes it as well
   as a plain writer does.
+
+## Follow-up 10: is there a repeating period? (25 December 2026)
+
+Full write-up: `PERIOD.md`. Picture: `results/period.png`. Plan and claims: `PLAN.md`, "Follow-up 10".
+
+- No. The whole text was set against shifted copies of itself, the way a repeating-key cipher is broken.
+  No period showed: not in signs, single letters or words, not by the line, not by the page.
+- The finder was built on made-up texts first. It found every planted key and gave its length, and left
+  prose alone. It also flags verse and copying from the line above, so a flag alone would not mean a key.
+- Ruled out: a repeating key of 2 to 120 signs or 2 to 40 words that changes a few percent of the signs or
+  more, and a table that comes round after 2 to 5 lines or 2 to 6 pages.
+- Not ruled out: a key under a step that writes letters as a varying number of signs, a key longer than a
+  page, a very weak key. Gatherings could not be tested properly.
+- Next-door lines are a little more alike and this fades with distance, which fits copying or drift, not
+  a key that restarts each line.
+- Four of six claims held on the second half. The two misses were side claims (gatherings in Currier A,
+  and a hump at one line's length).

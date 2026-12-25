@@ -75,6 +75,8 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [NUMBERS.md](NUMBERS.md) | Could it be numbers? |
 | [RECIPES.md](RECIPES.md) | Could it be recipes? |
 | [IDEAS.md](IDEAS.md) | Five more ideas: shortened Latin, word symbols, fillers, pen strokes, reading order |
+| [LINESTARTS.md](LINESTARTS.md) | Why a line avoids the first sign of the line above |
+| [PERIOD.md](PERIOD.md) | Looking at the whole text at once for a repeating key |
 | [TIE.md](TIE.md) | What makes the tie between words |
 | [IMAGES.md](IMAGES.md) | Are the drawings a key, and do they turn up in other books? |
 | [second-look/](second-look/README.md) | A separate look at the tie, done without seeing our results |
