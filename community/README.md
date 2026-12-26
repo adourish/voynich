@@ -14,6 +14,7 @@ says how it relates to our work. An older, shorter list is in [../COMMUNITY.md](
 | [hypnerotomachia-parallels.md](hypnerotomachia-parallels.md) | Worldmaster777 (Reddit) | Imagery parallels with the Hypnerotomachia Poliphili; an Alberti-author idea. |
 | [plant-identifications.md](plant-identifications.md) | Pitiful-Slice-8791 (Reddit) | Naming the plant drawings: knapweed, a fern, violas, bugloss. |
 | [evidence-ledger.md](evidence-ledger.md) | lit1337 (Reddit) | A large pre-registered statistical audit of the manuscript, ~190 rounds, shared as a public spreadsheet. |
+| [evidence-ledger-findings.md](evidence-ledger-findings.md) | lit1337 (Reddit) | The graded findings pulled from that ledger: 223 results (15 "Holds"), with grades and null strength. |
 | [slot-code-model.md](slot-code-model.md) | lit1337 (Reddit) | Every word = front-tag x gallows-hinge x core-ending; a structural lookup-code model. |
 | [same-word-different-images.md](same-word-different-images.md) | dtutubalin (Reddit) | The same word sits by different plants on f99r/f99v — a label that isn't naming things? |
 | [colonial-tl-ligatures.md](colonial-tl-ligatures.md) | FarkYourHouse (Reddit) | A 16th-century colonial "fake script" prop theory; tl-ligature gallows. |

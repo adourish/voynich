@@ -18,3 +18,9 @@ independent replication yet — every result comes from that one project.
 preregistration and grading we do not have. It is a rich source of tests to borrow and of open questions to try. We have
 not checked it, and we should not treat any single "Holds" as settled. We are feeding its open questions and untested
 ideas into our ongoing model brainstorm.
+
+**The graded findings extracted.** A read-only snapshot of the ledger's 223 graded findings — grades, headline numbers
+and null strength — is in [evidence-ledger-findings.md](evidence-ledger-findings.md). Of the 223, only 15 are graded
+"Holds", 135 are Partial Support and 73 Not interpretable; most negatives are underpowered (103 WEAK against 7 STRONG).
+The one large, replicated positive is the paragraph-opener effect: a paragraph's first word is a once-only word far more
+often than a within-page shuffle predicts (0.508 vs 0.149, z +27.9).
