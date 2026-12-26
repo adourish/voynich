@@ -1,0 +1,464 @@
+{
+ "scores": {
+  "Q": {
+   "chance": 0.333,
+   "rows": {
+    "ITA / ITAshuf": {
+     "deepseek-v3.1": [
+      1,
+      8
+     ],
+     "gemini-3.1-pro": [
+      0,
+      0
+     ],
+     "gpt-5": [
+      0,
+      7
+     ],
+     "opus-5.5": [
+      2,
+      8
+     ],
+     "sonnet-5.5": [
+      3,
+      8
+     ],
+     "all readers": [
+      6,
+      31,
+      0.9723
+     ]
+    },
+    "LAT / ITA": {
+     "deepseek-v3.1": [
+      4,
+      8
+     ],
+     "gemini-3.1-pro": [
+      0,
+      0
+     ],
+     "gpt-5": [
+      6,
+      6
+     ],
+     "opus-5.5": [
+      8,
+      8
+     ],
+     "sonnet-5.5": [
+      7,
+      8
+     ],
+     "all readers": [
+      25,
+      30,
+      0.0
+     ]
+    },
+    "LAT / LATshuf": {
+     "deepseek-v3.1": [
+      4,
+      8
+     ],
+     "gemini-3.1-pro": [
+      0,
+      0
+     ],
+     "gpt-5": [
+      3,
+      8
+     ],
+     "opus-5.5": [
+      4,
+      8
+     ],
+     "sonnet-5.5": [
+      2,
+      8
+     ],
+     "all readers": [
+      13,
+      32,
+      0.2426
+     ]
+    },
+    "VB / VA": {
+     "deepseek-v3.1": [
+      1,
+      8
+     ],
+     "gemini-3.1-pro": [
+      0,
+      0
+     ],
+     "gpt-5": [
+      2,
+      7
+     ],
+     "opus-5.5": [
+      3,
+      8
+     ],
+     "sonnet-5.5": [
+      3,
+      8
+     ],
+     "all readers": [
+      9,
+      31,
+      0.7537
+     ]
+    },
+    "VB / VBshuf": {
+     "deepseek-v3.1": [
+      2,
+      8
+     ],
+     "gemini-3.1-pro": [
+      0,
+      0
+     ],
+     "gpt-5": [
+      3,
+      7
+     ],
+     "opus-5.5": [
+      2,
+      8
+     ],
+     "sonnet-5.5": [
+      4,
+      8
+     ],
+     "all readers": [
+      11,
+      31,
+      0.4662
+     ]
+    },
+    "VB / VBslot": {
+     "deepseek-v3.1": [
+      6,
+      8
+     ],
+     "gemini-3.1-pro": [
+      0,
+      0
+     ],
+     "gpt-5": [
+      3,
+      5
+     ],
+     "opus-5.5": [
+      7,
+      8
+     ],
+     "sonnet-5.5": [
+      5,
+      8
+     ],
+     "all readers": [
+      21,
+      29,
+      0.0
+     ]
+    }
+   }
+  },
+  "N": {
+   "chance": 0.25,
+   "rows": {
+    "ITA": {
+     "deepseek-v3.1": [
+      4,
+      16
+     ],
+     "gemini-3.1-pro": [
+      0,
+      0
+     ],
+     "gpt-5": [
+      6,
+      15
+     ],
+     "opus-5.5": [
+      4,
+      16
+     ],
+     "sonnet-5.5": [
+      7,
+      16
+     ],
+     "all readers": [
+      21,
+      63,
+      0.0863
+     ]
+    },
+    "LAT": {
+     "deepseek-v3.1": [
+      6,
+      16
+     ],
+     "gemini-3.1-pro": [
+      0,
+      0
+     ],
+     "gpt-5": [
+      6,
+      13
+     ],
+     "opus-5.5": [
+      6,
+      16
+     ],
+     "sonnet-5.5": [
+      5,
+      16
+     ],
+     "all readers": [
+      23,
+      61,
+      0.019
+     ]
+    },
+    "VA": {
+     "deepseek-v3.1": [
+      4,
+      16
+     ],
+     "gemini-3.1-pro": [
+      0,
+      0
+     ],
+     "gpt-5": [
+      0,
+      15
+     ],
+     "opus-5.5": [
+      5,
+      16
+     ],
+     "sonnet-5.5": [
+      2,
+      16
+     ],
+     "all readers": [
+      11,
+      63,
+      0.9416
+     ]
+    },
+    "VB": {
+     "deepseek-v3.1": [
+      3,
+      16
+     ],
+     "gemini-3.1-pro": [
+      0,
+      0
+     ],
+     "gpt-5": [
+      5,
+      15
+     ],
+     "opus-5.5": [
+      6,
+      16
+     ],
+     "sonnet-5.5": [
+      4,
+      16
+     ],
+     "all readers": [
+      18,
+      63,
+      0.2992
+     ]
+    },
+    "VBshuf": {
+     "deepseek-v3.1": [
+      1,
+      16
+     ],
+     "gemini-3.1-pro": [
+      0,
+      0
+     ],
+     "gpt-5": [
+      1,
+      15
+     ],
+     "opus-5.5": [
+      3,
+      16
+     ],
+     "sonnet-5.5": [
+      1,
+      16
+     ],
+     "all readers": [
+      6,
+      63,
+      0.9995
+     ]
+    },
+    "VBslot": {
+     "deepseek-v3.1": [
+      3,
+      16
+     ],
+     "gemini-3.1-pro": [
+      0,
+      0
+     ],
+     "gpt-5": [
+      1,
+      15
+     ],
+     "opus-5.5": [
+      5,
+      16
+     ],
+     "sonnet-5.5": [
+      3,
+      16
+     ],
+     "all readers": [
+      12,
+      63,
+      0.8948
+     ]
+    }
+   }
+  }
+ },
+ "memory check": {
+  "deepseek-v3.1": {
+   "M001": {
+    "source": "VB",
+    "said": "unknown"
+   },
+   "M004": {
+    "source": "VB",
+    "said": "unknown"
+   },
+   "M013": {
+    "source": "ITA",
+    "said": "unknown"
+   },
+   "M056": {
+    "source": "LAT",
+    "said": "unknown"
+   },
+   "M067": {
+    "source": "VA",
+    "said": "unknown"
+   }
+  },
+  "gemini-3.1-pro": {
+   "M001": {
+    "source": "VB",
+    "said": "Voynich manuscript"
+   },
+   "M004": {
+    "source": "VB",
+    "said": "Voynich manuscript"
+   },
+   "M013": {
+    "source": "ITA",
+    "said": "Nuova Cronica"
+   },
+   "M056": {
+    "source": "LAT",
+    "said": "Latin"
+   },
+   "M067": {
+    "source": "VA",
+    "said": "Voynich manuscript"
+   }
+  },
+  "gpt-5": {
+   "M001": {
+    "source": "VB",
+    "said": "unknown"
+   },
+   "M004": {
+    "source": "VB",
+    "said": "unknown"
+   },
+   "M013": {
+    "source": "ITA",
+    "said": "unknown"
+   },
+   "M056": {
+    "source": "LAT",
+    "said": "unknown"
+   },
+   "M067": {
+    "source": "VA",
+    "said": "unknown"
+   }
+  },
+  "opus-5.5": {
+   "M001": {
+    "source": "VB",
+    "said": "Voynich manuscript (EVA transcription)"
+   },
+   "M004": {
+    "source": "VB",
+    "said": "Voynich manuscript (EVA transcription)"
+   },
+   "M013": {
+    "source": "ITA",
+    "said": "Italian (old Florentine chronicle, possibly Villani)"
+   },
+   "M056": {
+    "source": "LAT",
+    "said": "Latin prose"
+   },
+   "M067": {
+    "source": "VA",
+    "said": "Voynich manuscript (EVA transcription, short label-like lines)"
+   }
+  },
+  "sonnet-5.5": {
+   "M001": {
+    "source": "VB",
+    "said": "Voynich manuscript (Voynichese)"
+   },
+   "M004": {
+    "source": "VB",
+    "said": "Voynich manuscript (Voynichese)"
+   },
+   "M013": {
+    "source": "ITA",
+    "said": "Italian prose"
+   },
+   "M056": {
+    "source": "LAT",
+    "said": "Latin prose, probably medieval or ecclesiastical"
+   },
+   "M067": {
+    "source": "VA",
+    "said": "Voynich manuscript (Voynichese), probably the short-paragraph recipe pages"
+   }
+  }
+ },
+ "cost in dollars": {
+  "deepseek-v3.1": 0.02,
+  "gemini-3.1-pro": 0.6,
+  "gpt-5": 0.92,
+  "opus-5.5": 0.0,
+  "sonnet-5.5": 0.0
+ },
+ "not answered": {
+  "deepseek-v3.1": 2,
+  "gemini-3.1-pro": 8,
+  "gpt-5": 21,
+  "opus-5.5": 0,
+  "sonnet-5.5": 0
+ }
+}

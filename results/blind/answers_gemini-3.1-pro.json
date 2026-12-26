@@ -1,0 +1,20 @@
+{
+ "answers": {
+  "M001": "Voynich manuscript",
+  "M004": "Voynich manuscript",
+  "M013": "Nuova Cronica",
+  "M056": "Latin",
+  "M067": "Voynich manuscript"
+ },
+ "cost": 0.5990719999999999,
+ "failed": [
+  "Q007",
+  "Q015",
+  "Q018",
+  "Q022",
+  "Q028",
+  "Q033",
+  "Q036",
+  "Q038"
+ ]
+}

@@ -66,6 +66,9 @@ The panel was careful here, and most models gave the same reading:
 Every claim a reader makes on the way still gets a normal counted test against a shuffle. Held-back leaves stay unloaded,
 and nothing here assigns a meaning to any word.
 
+**Update:** the qualifying round and pick-the-next-line were run. The readers did not qualify; see
+[BLIND2.md](BLIND2.md).
+
 AI wrote and ran this, and no person has checked it.
 
 ## The 13 answers in full

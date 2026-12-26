@@ -80,6 +80,9 @@ In this order:
 6. **More blind-reading tests.** The panel designed 39 of them in round 9 ([ROUND9.md](ROUND9.md)). First a
    qualifying round (can readers tell swapped Latin from nonsense at all?), then pick-the-next-line, spot-the-fake-line
    and find-the-seam.
+   The first run ([BLIND2.md](BLIND2.md)) did not pass its own check: readers could not tell Latin from shuffled
+   Latin in short passages, so it says nothing yet about the manuscript's lines. It did show that readers spot our
+   slot-table text 7 times in 10.
 7. **Smaller items still owed:** confidence ranges across all tests, a note on how many tests we have run, and a planted
    check for the "not a plain language" claim.
 
