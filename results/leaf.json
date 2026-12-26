@@ -1,0 +1,70 @@
+{
+ "-ain / -aiin": {
+  "two sides of one leaf": {
+   "pairs": 25,
+   "r": 0.659,
+   "p": 0.0005
+  },
+  "back of one leaf and front of the next": {
+   "pairs": 17,
+   "r": 0.56,
+   "p": 0.0115
+  },
+  "two pages apart": {
+   "pairs": 38,
+   "r": 0.232,
+   "p": 0.0495
+  }
+ },
+ "one e / two e": {
+  "two sides of one leaf": {
+   "pairs": 24,
+   "r": 0.556,
+   "p": 0.0015
+  },
+  "back of one leaf and front of the next": {
+   "pairs": 18,
+   "r": 0.369,
+   "p": 0.069
+  },
+  "two pages apart": {
+   "pairs": 36,
+   "r": 0.213,
+   "p": 0.066
+  }
+ },
+ "k / t": {
+  "two sides of one leaf": {
+   "pairs": 34,
+   "r": 0.521,
+   "p": 0.001
+  },
+  "back of one leaf and front of the next": {
+   "pairs": 21,
+   "r": 0.184,
+   "p": 0.2204
+  },
+  "two pages apart": {
+   "pairs": 47,
+   "r": 0.172,
+   "p": 0.094
+  }
+ },
+ "ch / sh": {
+  "two sides of one leaf": {
+   "pairs": 34,
+   "r": 0.663,
+   "p": 0.0005
+  },
+  "back of one leaf and front of the next": {
+   "pairs": 21,
+   "r": 0.496,
+   "p": 0.0145
+  },
+  "two pages apart": {
+   "pairs": 47,
+   "r": 0.307,
+   "p": 0.011
+  }
+ }
+}

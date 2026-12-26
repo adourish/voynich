@@ -51,7 +51,8 @@ measures), but it still misses, and coming close does not tell us whether the bo
   re-uses whole words from the same line and the line above about twice as often as the text-maker
   ([BLIND4.md](BLIND4.md)).
 - **What the page settings are for.** They are mostly not the scribe's identity: two of the four are the same for
-  both main scribes and still swing page by page ([HANDS.md](HANDS.md)). What sets them on each page is open.
+  both main scribes and still swing page by page ([HANDS.md](HANDS.md)). They hold over a short stretch (the two
+  sides of a leaf agree) and then drift. What sets them is open.
 - **Whether Currier A works the same way.** Most results are for Currier B. Our stroke counter does not work in A.
 - **Whether AI readers can judge this text blind.** In two tries they could not pick out the real text
   ([BLIND2.md](BLIND2.md), [BLIND4.md](BLIND4.md)), though the differences they listed were accurate.

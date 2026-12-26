@@ -51,6 +51,28 @@ The one exception is in the last row. Hand 3 uses two e much more than hand 2, a
 differ beyond chance. For that scribe, "two e" looks like a steady personal habit. For hand 2 it still moves page
 by page.
 
+## A follow-up: the two sides of a leaf (27 December 2026)
+
+If a setting is held for a stretch of writing, pages written close together should share it. We compared page rates
+for three kinds of pair in Currier B (`src/leaf_run.py`, `results/leaf.json`).
+
+| Setting | Two sides of one leaf | Back of one leaf and front of the next | Two pages apart |
+|---|---|---|---|
+| `-ain` / `-aiin` | r 0.66 (25 pairs) | r 0.56 (17) | r 0.23 (38) |
+| one e / two e | r 0.56 (24) | r 0.37 (18) | r 0.21 (36) |
+| k / t | r 0.52 (34) | r 0.18 (21) | r 0.17 (47) |
+| ch / sh | r 0.66 (34) | r 0.50 (21) | r 0.31 (47) |
+
+All four same-leaf links are well clear of chance (shuffled pages reach them at most 3 times in 2,000). In all four
+the two sides of a leaf agree most, and the likeness fades as pages get further apart.
+
+**Reading.** A page's settings are not drawn fresh for each page. They hold over a short stretch and drift. That is
+what you would expect if a setting belongs to a sitting of writing, or to a stretch of whatever was being copied.
+
+**Cautions.** With 17 to 34 pairs, the gap between "same leaf" and "next leaf" is not itself clear of chance for any
+one setting; the pattern is that all four point the same way. Pages on held-back leaves are missing, so a few "next"
+pairs skip a leaf. Today's page order is the bound order, which may not be the order of writing.
+
 ## What this means
 
 - The page settings are **not** just scribe identity. For `-ain` / `-aiin` and k / t the two main Currier B scribes
