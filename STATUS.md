@@ -23,7 +23,7 @@ that we now have a fairly sharp picture of how the text was put on the page.
    unrelated words on the page lean the same way ([PAGETAIL.md](PAGETAIL.md)). Currier A barely does this.
 7. **There is a thin layer of copying from nearby lines** ([GEOMETRY.md](GEOMETRY.md), [NEARCOPY.md](NEARCOPY.md)).
 8. **Picture labels do not behave like names** ([LABELREF.md](LABELREF.md)).
-9. **A text-maker with no message gets further than any cipher we built**: 4 of the 7 hard measures on unseen pages
+9. **A text-maker with no message gets further than any cipher we built**: 6 of the 7 hard measures on unseen pages
    ([LINEMAKER.md](LINEMAKER.md)). It is still not a match.
 10. **A cipher with many changing spellings, as we built it, does not fit**, and that "no" has teeth: the same search
    gets close to a cipher we planted ourselves ([POWER.md](POWER.md)).
@@ -76,11 +76,10 @@ In this order:
    ([LINESTARTS.md](LINESTARTS.md)).
 4. **The remaining blind-reading leads:** a rare form running over neighbouring lines, the same word ending lines in a
    row, and hidden paragraph starts inside long bath-section paragraphs.
-5. **Improve the line maker.** The panel's making process is now built as a text-maker with no message
-   ([LINEMAKER.md](LINEMAKER.md)). It hits 4 of the 7 hard measures in Currier B, on pages it never saw as well as on
-   the pages it was fitted on; our best cipher hit 1. It still misses split words, near copies, the period finder and
-   the word-level part of the tie. Next: richer copying, copying from a nearby place, and a word-level tie. Then the
-   same for Currier A.
+5. **Finish the line maker.** The panel's making process is built as a text-maker with no message
+   ([LINEMAKER.md](LINEMAKER.md)). Version 2 hits 6 of the 7 hard measures in Currier B on pages it never saw; our
+   best cipher hit 1. It still misses near copies and is a little too free in word shape. Next: find what makes the
+   book's near copies, tighten word shape, and build the same maker for Currier A.
 6. **More blind-reading tests.** The panel designed 39 of them in round 9 ([ROUND9.md](ROUND9.md)). First a
    qualifying round (can readers tell swapped Latin from nonsense at all?), then pick-the-next-line, spot-the-fake-line
    and find-the-seam.

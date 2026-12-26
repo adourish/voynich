@@ -1,8 +1,8 @@
 # The line maker: the panel's making process, built and scored
 
-**Short answer: a text-maker with no message hits 4 of the 7 hard measures in Currier B, on the half of the pages it was
-fitted on and again on the half it never saw. Our best cipher hit 1.** It still misses split words, near copies and the
-period finder, so it is not a match for the book.
+**Short answer: a text-maker with no message, made line by line, hits 6 of the 7 hard measures in Currier B on pages
+it never saw (version 2, lower down). Version 1 hit 4. Our best cipher hit 1.** It still misses near copies and is a
+little too free in word shape, so it is not a match for the book.
 
 ## What it is
 
@@ -170,3 +170,41 @@ setting was still fitted on the first half only.
   because the fit pushed it to the top of the book's range.
 - All measures: 11 to 14 of 17. Letters and space rule should miss again.
 - If it hits 4 or fewer of the hard seven, version 2 is no better than version 1 on unseen pages.
+
+## Version 2, second half: the result
+
+Run once, after the guess above was published (commit `1200f1a`). Numbers: `results/line2_full_check_B.json`.
+
+| Hard measure | Book, second half (range) | Version 2 | |
+|---|---|---|---|
+| The tie | 0.25 (0.22 to 0.27) | 0.24 to 0.28 | Hit |
+| Tie across line ends | 0.00 (−0.05 to 0.04) | −0.03 to 0.02 | Hit |
+| Words seen once | 0.70 (0.68 to 0.71) | 0.69 to 0.70 | Hit |
+| Slot order | 0.27 (0.23 to 0.27) | 0.24 to 0.27 | Hit |
+| Split words | 0.13 (0.09 to 0.16) | 0.10 to 0.15 | Hit |
+| Period finder | not flagged | not flagged | Hit |
+| Near copies | 0.068 (0.056 to 0.080) | 0.040 to 0.047 | Miss |
+
+**Hard: 6 of 7. All: 12 of 17.** The guess held (5 or 6 of 7, near copies missing). One measure slipped that the guess
+did not name: what the whole first word adds (0.03 to 0.05 against the book's 0.06 to 0.10). The maker learns that part
+of the tie from the first half's common words, and it carries over only partly to other pages.
+
+| Maker (Currier B) | Hard measures hit, of 7, on pages it never saw |
+|---|---|
+| Many-spellings cipher, best of 800 settings | 1 |
+| Line maker, version 1 | 4 |
+| Line maker, version 2 | 6 |
+
+## Where this leaves us
+
+- **A text with no message, made line by line, now meets 6 of our 7 hard measures on unseen Currier B pages.** No cipher
+  we built came close.
+- **It is still not a match.** It misses near copies (the book has about half as many again), its words are a little too
+  free in shape (letters, space rule), and its word order is too flat.
+- **Copying from the line above was not needed.** The fit set it to zero. What mattered was the page's spelling settings,
+  a tie that looks at the whole word before, and a restart on every line.
+- **This does not show the book has no message.** It shows that everything these measures see can be produced without
+  one. A real text or a cipher that happened to have these habits would score the same.
+- **Next:** find what makes the book's near copies (they are not copies of the word above or the word before, or the
+  fit would have used those); tighten word shape; then build the same maker for Currier A, where pages have no clear
+  spelling settings and the result could differ.
