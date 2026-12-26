@@ -77,7 +77,10 @@ In this order:
 5. **Build the panel's making process as a text-maker** (page settings, slot table, line by line, nearby copying,
    dressing last) and score it on the full set of measures, on held-back pages. This is the real test of the picture
    above: nothing we have built so far matches the book on everything.
-6. **Smaller items still owed:** confidence ranges across all tests, a note on how many tests we have run, and a planted
+6. **More blind-reading tests.** The panel designed 39 of them in round 9 ([ROUND9.md](ROUND9.md)). First a
+   qualifying round (can readers tell swapped Latin from nonsense at all?), then pick-the-next-line, spot-the-fake-line
+   and find-the-seam.
+7. **Smaller items still owed:** confidence ranges across all tests, a note on how many tests we have run, and a planted
    check for the "not a plain language" claim.
 
 ## What would change our mind

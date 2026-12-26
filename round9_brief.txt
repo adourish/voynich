@@ -1,0 +1,33 @@
+VOYNICH BRAINSTORM — ROUND 9 (DESIGN MORE BLIND-READING TESTS)
+
+You are one of 13 AI models on a public, open research panel studying the Voynich manuscript (an early-1400s book in an unreadable script). We do NOT decode it or assign meanings; we ask what KIND of text it is and HOW it was made. Failed predictions stay public.
+
+THE TEST WE WANT MORE OF
+We ran a "blind reading": a language model reads a WHOLE text in one go (no code, no counting tools) and writes down patterns it notices, each as a countable claim. Design used:
+- Two copies of the open pages (171 pages, ~40,000 words, ~240,000 characters, in the EVA-style Latin-letter transliteration, with page names, section tags, Currier A/B tags, line and paragraph marks). Copy 1 = real. Copy 2 = control: each page's words dealt at random into the same line shapes (page contents and layout kept; word order and position destroyed).
+- Six fresh readers (same model), three per copy, not told which copy they had. Each wrote 40-50 claims (claim, examples, how to count it, what would kill it, confidence) and guessed real-or-scrambled.
+- Result: all six told real from scrambled. Readers of the scrambled copy reported NO order patterns (so readers did not invent order). 277 claims; most were already-known facts; five were new, and three have been tested since with ordinary counting: (1) in Currier B a page picks its spelling (-ain or -aiin, e or ee, k or t, ch or sh) across unrelated words — CONFIRMED; (2) first lines of paragraphs are packed with p/f — confirmed; "p is a swap for t/k" true in Currier A, not in B; (3) undoing positional marks does not make the word-to-word tie cross the line break — the line is a fresh start.
+
+KNOWN WEAKNESSES OF THAT DESIGN
+- One model did all the reading, and it has seen writing about this manuscript in training; four readers said memory of the published text helped them tell real from fake. So it was not fully blind.
+- Only one control (within-page word shuffle). It separates "order" from "page contents" and nothing else.
+- Readers could only see what a transliteration shows: no images, no spacing, no layout beyond line breaks.
+- A reader holds ~240,000 characters at once but cannot count reliably; claims are leads, not measurements.
+- Held-back leaves must never be loaded. No decoding, no translation.
+
+WHAT WE CAN DO
+- Make any rewritten or synthetic copy of the text by rule: re-letter it with a secret substitution so it cannot be recognised from memory; shuffle at any level (signs, words, lines, paragraphs, pages); reverse it; strip or keep spaces; mix real and fake pages or lines; build fakes from our slot-grammar or copy-and-change generators; hand over real texts in other languages re-lettered the same way (Latin, Italian, German of the period; modern ciphers; glossolalia; constructed nonsense).
+- Use different reader models (the 13 of you), different reading tasks, different instructions, and score readers against a sealed key.
+- Give readers a task instead of free reading: spot the fake page, order shuffled pages, find the seam where two texts were joined, predict the next line, sort pages into groups, mark where a paragraph "should" start, etc.
+- Follow every reader claim with a normal counted test against a shuffle.
+
+YOUR TASK
+Propose exactly THREE new blind-reading tests, each from a different angle. For each give:
+ a. NAME and the one question it answers about how the text was made (or what kind of text it is).
+ b. WHAT THE READERS GET: the copies (real and controls), how each is built, and how recognition-from-memory is blocked.
+ c. THE TASK and how it is SCORED against the sealed key (a number, not an impression).
+ d. WHAT EACH OUTCOME WOULD MEAN — say what result points to meaningful text, what to a mechanical process, and what would be uninformative.
+ e. THE MAIN WAY IT COULD FOOL US, and the control that guards against it.
+Then, in two or three sentences: which ONE of your three you would run first and why.
+
+Keep to ~450-550 words. Be concrete and sceptical; prefer tests where a positive control (a text whose nature we know) can show the readers are able to succeed at all.
