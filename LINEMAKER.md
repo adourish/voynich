@@ -1,0 +1,81 @@
+# The line maker: the panel's making process, built and scored
+
+**Short answer so far (first half of the pages): the line maker hits 4 of the 7 hard measures in Currier B, where our
+best cipher hit 1.** It still misses split words, near copies and the period finder. The score on the second half is
+added at the end, after the guess below was published.
+
+## What it is
+
+In round 8 the 13-model panel described how the text might have been made ([ROUND8.md](ROUND8.md)). This is that
+procedure as a program (`src/line_make.py`). It has **no message**: nothing is enciphered. Everything it knows is counted
+off the first half of the Currier B pages.
+
+1. **Page settings.** Each made page takes the four spelling leanings (`-ain`/`-aiin`, one e or two, k or t, ch or sh) of
+   one real page ([PAGETAIL.md](PAGETAIL.md)).
+2. **Words.** A new word is either a real word, drawn by how common it is, or a word built sign by sign, each sign
+   chosen from what follows the sign before it in real words ([BLIND3.md](BLIND3.md)).
+3. **Reuse.** Sometimes the next word is a word already written on the page.
+4. **Copy.** Sometimes it is the word at the same place in the line above, often with one sign changed.
+5. **The tie.** A few candidate words are made and one is picked by how well its first sign suits the last sign of the
+   word before. This starts afresh on every line ([LINEBREAK.md](LINEBREAK.md)).
+6. **Dressing, last.** A tall sign in front of a paragraph's first word; p or f along its first line; d, y or s in front
+   of other line-first words; an m ending on some line-last words. The rates are counted, not fitted.
+
+Five numbers were fitted on the first half (240 tries, on the same six quick measures used for the cipher search): the
+share of built words 0.63, reuse 0.11, copy from above 0.19, tie strength 1.68, candidates 4. Fit loss 8.0; our best
+cipher reached 28 to 45 ([VERBOSE.md](VERBOSE.md)).
+
+## First half: every measure
+
+Five made texts against the book's own range. "Hit" means the ranges overlap. Script `src/line_run.py`; numbers
+`results/line_full_explore_B.json`.
+
+| Measure | Book (range) | Line maker | |
+|---|---|---|---|
+| **The tie** | 0.26 (0.23 to 0.29) | 0.27 to 0.29 | Hit |
+| **Tie across line ends** | −0.02 (−0.06 to 0.01) | −0.01 to 0.01 | Hit |
+| **Words seen once** | 0.68 (0.67 to 0.70) | 0.68 to 0.69 | Hit |
+| **Slot order** | 0.27 (0.23 to 0.27) | 0.26 | Hit |
+| **Split words** | 0.13 (0.09 to 0.17) | 0.04 to 0.08 | Miss |
+| **Near copies** | 0.064 (0.059 to 0.069) | 0.048 to 0.055 | Miss |
+| **Period finder** | not flagged | flagged | Miss |
+| Share of the tie left at line ends | −0.11 (−0.25 to 0.02) | −0.11 to 0.04 | Hit |
+| Endings of neighbours | 0.014 (0.006 to 0.022) | 0.003 to 0.010 | Hit |
+| Pairs come back | 0.09 (−0.12 to 0.30) | −0.06 to 0.03 | Hit |
+| Signs in a word | 4.65 (4.53 to 4.77) | 4.54 to 4.65 | Hit |
+| Share of the tie in its biggest pair | 0.42 (0.39 to 0.44) | 0.36 to 0.41 | Hit |
+| Letters | 2.00 (1.97 to 2.02) | 2.20 to 2.22 | Miss |
+| Word order | −0.013 (−0.020 to −0.006) | −0.006 to 0.000 | Miss |
+| Space rule | 0.78 (0.76 to 0.79) | 0.72 to 0.74 | Miss |
+| Tie two words away | 0.009 (0.004 to 0.014) | −0.002 to 0.003 | Miss |
+| What the whole first word adds | 0.059 (0.037 to 0.080) | 0.000 to 0.027 | Miss |
+
+The seven in bold are the "hard" measures. **Hard: 4 of 7. All: 9 of 17.**
+
+## What the misses say
+
+- **Split words and near copies:** the maker copies and splits too little. Its copying is one rule (the word above, one
+  sign changed); the book's is richer.
+- **Period finder:** the maker has a repeating beat the book does not have. The likely cause is copying from exactly the
+  same place in the line above.
+- **Letters and space rule:** the built words are a little too free. A chain that looks only one sign back is not the
+  whole rule for word shape.
+- **Tie two words away, and what the whole first word adds:** the maker's tie is only between the last and first sign of
+  neighbours. The book's tie has a real word-level part ([GRID.md](GRID.md)), and this maker does not have it.
+
+## Our guess for the second half, written before it was run
+
+The setting is frozen. On the second half of the Currier B pages, with new page shapes and the book's own ranges there:
+
+- Hard measures hit: **3 to 5 of 7**. The tie, the tie across line ends and words seen once should hit again.
+- Split words, near copies and the period finder should miss again.
+- All measures: 7 to 10 of 17.
+- If it hits 2 or fewer of the hard seven, the first-half score was a fit to that half and the maker is no better than
+  what we had.
+
+## Caveats
+
+- A maker with no message that matches more measures does not show the book has no message. It shows these measures can
+  be met without one.
+- The maker draws real words from the first half. On the second half it must do without that half's own words.
+- AI wrote and ran this, and no person has checked it.
