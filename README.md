@@ -16,8 +16,61 @@ text it is — a real language, a cipher, or meaningless filler. It does not try
 ## The problem in one minute
 
 The last sign of a word leans on the first sign of the next word. This "tie" nearly stops at the end of each line, and
-in Currier B (one of the book's two styles) it is stronger than in any ordinary book we measured. **No text we build can
-copy the tie and match everything else at the same time.** That is what we are stuck on.
+in Currier B (one of the book's two styles) it is stronger than in any ordinary book we measured. For a long time no text we built could
+copy the tie and match everything else at the same time. A line-by-line text-maker now comes close (6 of 7 hard
+measures), but it still misses, and coming close does not tell us whether the book means anything.
+
+## What we know now, and what we do not
+
+*Updated 26 December 2026. More detail on one page: [STATUS.md](STATUS.md).*
+
+**What we know** (as far as our tests go; AI ran them and no person has checked them)
+
+- **It is not a plain language written letter for letter**, and not a one-sign-per-letter code
+  ([RESULTS.md](RESULTS.md), [KNOWN.md](KNOWN.md)).
+- **Words are built from slots:** a front part, a middle and an ending.
+- **Neighbouring words are tied, but only inside a line.** The last sign of a word limits how the next one starts, and
+  the tie stops at the line break. In Latin, Italian and German prose wrapped the same way it carries across
+  ([TIE.md](TIE.md), [LINEBREAK.md](LINEBREAK.md), [UNDRESS.md](UNDRESS.md)).
+- **A word's place changes how it is dressed:** the first word of a paragraph, the first line of a paragraph, the
+  first and last word of a line ([OPENER.md](OPENER.md), [SWAP.md](SWAP.md), [LINESTARTS.md](LINESTARTS.md)).
+- **In Currier B (one of the book's two writing styles) each page has spelling settings**, such as `-ain` or `-aiin`
+  ([PAGETAIL.md](PAGETAIL.md)). **These are in the ink, not a typist's habit:** we counted the strokes from the page
+  photographs ([STROKES.md](STROKES.md)).
+- **A text-maker with no message matches 6 of our 7 hard measures** on pages it never saw
+  ([LINEMAKER.md](LINEMAKER.md)). The best cipher we built matches 1 ([VERBOSE.md](VERBOSE.md), [POWER.md](POWER.md)).
+- **Picture labels do not behave like names** ([LABELREF.md](LABELREF.md)).
+
+**What we do not know**
+
+- **Whether it carries meaning.** A list, verse, or a cipher that starts again on each line would also look like
+  line-by-line text. Nothing here settles it.
+- **How to read any of it.** We do not try, and we give no word a meaning.
+- **Where the book's near copies come from.** It has about half again as many words one sign away from a nearby word
+  as our text-maker makes. They do not come from glancing up the page ([UNDER.md](UNDER.md)).
+- **What the page settings are for.** A scribe's habit and a spelling choice both fit. The test against the five
+  scribe hands is not run yet.
+- **Whether Currier A works the same way.** Most results are for Currier B. Our stroke counter does not work in A.
+- **Whether AI readers can judge this text blind.** In our first try they could not ([BLIND2.md](BLIND2.md)).
+- **How much is chance.** We ran many tests and have not yet corrected for that, and most numbers have no
+  confidence range.
+
+## Every round of the panel
+
+Thirteen AI models from eight labs propose tests, criticise each other and predict results. Each round's page has the
+question, the agreed answer and every model's reply in full.
+
+| Round | What it was about | Tests that came out of it |
+|---|---|---|
+| 1 and 2: [BRAINSTORM.md](BRAINSTORM.md), [CROSS-MODEL.md](CROSS-MODEL.md) | First ideas from eight models, then each one criticising the others blind | Stacked repeats: [STACK.md](STACK.md) |
+| 3: [ROUND3.md](ROUND3.md) | The brainstorm fed with an outside researcher's evidence list | Near copies: [NEARCOPY.md](NEARCOPY.md) |
+| 4: [ROUND4.md](ROUND4.md) | All 13 models; our comparison texts were too soft | Where a look-alike sits: [GEOMETRY.md](GEOMETRY.md) |
+| 5: [ROUND5.md](ROUND5.md) | How six other documents were cracked, and what could carry over | Labels as names: [LABELREF.md](LABELREF.md). The word grid: [GRID.md](GRID.md) |
+| 6: [ROUND6.md](ROUND6.md) | The panel audits our own tests | The grid run again on a second transliteration and a second way of grouping signs: [GRID.md](GRID.md) |
+| 7: [ROUND7.md](ROUND7.md) | The next test, with an outside audit in hand | [OPENER.md](OPENER.md), [LINEBREAK.md](LINEBREAK.md), [POWER.md](POWER.md) |
+| 8: [ROUND8.md](ROUND8.md) | Leads from a blind reading of the whole text ([READING.md](READING.md)) | [SWAP.md](SWAP.md), [PAGETAIL.md](PAGETAIL.md), [UNDRESS.md](UNDRESS.md) |
+| 9: [ROUND9.md](ROUND9.md) | More blind-reading tests | [BLIND2.md](BLIND2.md), [BLIND3.md](BLIND3.md), [LINEMAKER.md](LINEMAKER.md) |
+| 10: [ROUND10.md](ROUND10.md) | Back to the page photographs: is a finding the book's or the typist's? | [STROKES.md](STROKES.md), [UNDER.md](UNDER.md), [INK.md](INK.md) |
 
 ## The brainstorm
 
