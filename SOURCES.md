@@ -126,3 +126,13 @@ How it is cut:
   again before each "and" that has three or more words in front of it.
 - Known flaws, left alone: the edition's points are partly the editor's; four recipes in roll 2 have no title; "&c."
   leaves a stray "c"; a few editor's words inside the text may be left.
+
+## The page photographs (round 10, 26 December 2026)
+
+| What | Detail |
+|---|---|
+| Source | Beinecke MS 408, Beinecke Rare Book and Manuscript Library, Yale University, https://collections.library.yale.edu/catalog/2002046 |
+| How | Full-size pictures from Yale's public image service, listed by its IIIF manifest (IIIF: a common way libraries serve pictures). Program: `src/get_images.py` |
+| What was taken | 161 pictures, 423 MB. The 52 pictures of pages on held-back leaves were skipped and never downloaded |
+| Where they are | `data/images` on the working machine, left out of git. No photograph or cut-out is in this repository |
+| Used for | `STROKES.md` and the other image tests in `ROUND10.md` |

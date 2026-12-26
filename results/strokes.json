@@ -1,0 +1,110 @@
+{
+ "B": {
+  "words measured": 2314,
+  "end run by typed ending (run length: words)": {
+   "typed -ain": {
+    "1": 5,
+    "2": 4,
+    "3": 8,
+    "4": 165,
+    "5": 621,
+    "6": 133,
+    "7": 9
+   },
+   "typed -aiin": {
+    "1": 2,
+    "2": 1,
+    "3": 1,
+    "4": 19,
+    "5": 268,
+    "6": 899,
+    "7": 179
+   }
+  },
+  "mean end run": {
+   "typed -ain": 4.944,
+   "typed -aiin": 5.905
+  },
+  "mean width (band heights)": {
+   "typed i=1": 4.073,
+   "typed i=2": 4.95
+  },
+  "checked by a person: mean end run": {
+   "typed i=1": [
+    4.854,
+    24
+   ],
+   "typed i=2": [
+    5.846,
+    26
+   ]
+  },
+  "commonest end run": {
+   "typed -ain": 5,
+   "typed -aiin": 6
+  },
+  "cut": 5.5,
+  "word-by-word agreement of ink with typed": 0.787,
+  "pages with 15 or more": 41,
+  "page lean, typed against ink (r)": 0.695,
+  "page lean, typed against mean end run (r)": 0.593,
+  "spread of page lean: typed, ink (sd)": [
+   0.214,
+   0.179
+  ]
+ },
+ "A": {
+  "words measured": 821,
+  "end run by typed ending (run length: words)": {
+   "typed -ain": {
+    "1": 0,
+    "2": 1,
+    "3": 0,
+    "4": 12,
+    "5": 39,
+    "6": 52,
+    "7": 31
+   },
+   "typed -aiin": {
+    "1": 0,
+    "2": 1,
+    "3": 0,
+    "4": 3,
+    "5": 27,
+    "6": 304,
+    "7": 351
+   }
+  },
+  "mean end run": {
+   "typed -ain": 5.837,
+   "typed -aiin": 6.797
+  },
+  "mean width (band heights)": {
+   "typed i=1": 4.105,
+   "typed i=2": 5.02
+  },
+  "checked by a person: mean end run": {
+   "typed i=1": [
+    5.0,
+    2
+   ],
+   "typed i=2": [
+    8.75,
+    8
+   ]
+  },
+  "commonest end run": {
+   "typed -ain": 6,
+   "typed -aiin": 6
+  },
+  "cut": 6.0,
+  "word-by-word agreement of ink with typed": 0.619,
+  "pages with 15 or more": 16,
+  "page lean, typed against ink (r)": 0.063,
+  "page lean, typed against mean end run (r)": -0.017,
+  "spread of page lean: typed, ink (sd)": [
+   0.114,
+   0.247
+  ]
+ }
+}

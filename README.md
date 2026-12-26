@@ -250,6 +250,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [BLIND3.md](BLIND3.md) | Round 9 follow-up: what gives our machine-made text away, counted, and a first league of text-makers |
 | [LINEMAKER.md](LINEMAKER.md) | The panel's making process built as a text-maker with no message, and scored on every measure |
 | [ROUND10.md](ROUND10.md) | Round 10: back to the page images. Which findings could be the typists' and not the book's, and the tests to check |
+| [STROKES.md](STROKES.md) | Counting strokes from the page photographs: the `-ain` / `-aiin` page lean in Currier B is in the ink, not the typist |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |

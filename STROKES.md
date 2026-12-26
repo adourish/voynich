@@ -1,0 +1,85 @@
+# Counting the strokes from the ink
+
+Round 10, test 1 ([ROUND10.md](ROUND10.md)). Exploratory. No decoding. Pages on held-back leaves were never downloaded.
+
+## The short answer
+
+**In Currier B (one of the book's two writing styles), the page lean to `-ain` or `-aiin` is in the ink.** A simple
+counter that looks only at the page photographs finds the same pages leaning the same way as the typed files do.
+So this half of the page settings ([PAGETAIL.md](PAGETAIL.md)) is not a typist's habit.
+
+In Currier A the counter is not good enough to say anything. The other stroke-count setting (one e or two) has not
+been checked yet.
+
+## Why this was checked
+
+All 13 panel models named the page spelling settings as the finding most likely to come from the typists and not
+the book. `-ain` and `-aiin` differ by one short upright stroke, and a person typed which it was, by eye.
+
+## What was measured
+
+For every paragraph word that the typed file ends in `-ain` or `-aiin` (3,135 words on the open pages):
+
+1. Cut the end of the word out of Yale's photograph of the page, from the last "a" to the end of the ink.
+2. Mark ink as the pixels clearly darker than the parchment in that cut-out.
+3. Draw level lines through the middle third of the small letters. On each, count the separate runs of ink the line
+   crosses. Take the middle value. One more stroke should give one more crossing. Slanted strokes do not matter.
+
+The typed ending is not used in the count. Programs: `src/strokes_run.py`, `src/strokes_test.py`.
+
+## What came out
+
+**Does the counter work?** In Currier B, yes.
+
+| Typed ending | Words | Commonest ink count | Mean ink count |
+|---|---|---|---|
+| `-ain` | 945 | 5 | 4.94 |
+| `-aiin` | 1,369 | 6 | 5.91 |
+
+The gap is one, as it should be. Word by word, the ink count and the typed ending agree 79% of the time. On the 50
+words a person had checked in the glyph map, the means are 4.85 and 5.85.
+
+**Is the page lean in the ink?** Currier B, the 41 pages with 15 or more of these words:
+
+| Check | Result | Reading |
+|---|---|---|
+| Page lean from typing against page lean from ink | r 0.70 | Shuffled pages reach this 1 time in 2,000 |
+| Spread of the ink page leans | 0.179, against 0.093 expected from the mix of word stems and chance (z 7.6) | Pages differ in the ink alone, with no typed ending used |
+| Same, with page darkness taken out | r 0.68 | Fading does not explain it |
+| Inside one typed ending, does the ink count follow the page lean? | r -0.25 (`-ain`), -0.03 (`-aiin`) | No sign that typists pushed unclear words toward the page's majority |
+
+**Currier A:** word-by-word agreement is only 62%, and the two typed endings share the same commonest count. The
+counter does not separate them there, so the A result (no link, r 0.06) says nothing either way. The typed finding
+was weak in A to begin with.
+
+## What this does and does not show
+
+- It shows the typed `-ain` / `-aiin` page lean in Currier B matches what is on the page.
+- It does not show what the lean is for. A scribe's habit of hand and a spelling choice both fit. The next check is
+  whether the lean follows the five scribe hands.
+- 79% agreement means about one word in five is counted differently from the typing. Most of that is likely the
+  counter (joined or faint strokes), but it has not been split out.
+
+## Limits, said plainly
+
+- **The first counter failed and was replaced.** It summed ink in each pixel column and saw one stroke nearly
+  everywhere. The second one was judged by its agreement with the typed endings, word by word, before the page test
+  was run. The page test was run once.
+- **Where to cut uses the glyph map**, whose letter places are mostly machine-made from the typed reading. Only the
+  place of the last "a" and the band of small letters are taken from it; the count itself is from the photograph.
+- **The dividing line between "short" and "long"** (5.5 crossings) was set from the typed endings.
+- **Not yet done:** the test on made-up cut-outs with a known stroke count that the panel asked for; whether the
+  counts form two clean humps for each stem; the one e / two e setting; Currier A with a better counter.
+- One transliteration and one set of photographs.
+
+## Sources and credit
+
+- **Page photographs:** Beinecke MS 408, Beinecke Rare Book and Manuscript Library, Yale University,
+  https://collections.library.yale.edu/catalog/2002046 . Used for research; no photograph or cut-out is published
+  here.
+- **Word and letter places:** the Voynich glyph map, https://ryanallen.com/voynich/ (CC BY 4.0), which builds on the
+  word boxes of the Voynichese project, https://www.voynichese.com/ .
+- **Typed text:** the Zandbergen-Landini transliteration, https://www.voynich.nu/transcr.html .
+- **Test design:** the 13-model panel in [ROUND10.md](ROUND10.md). Full list of sources: [SOURCES.md](SOURCES.md).
+
+AI wrote and ran this, and no person has checked it.
