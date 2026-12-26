@@ -1,0 +1,30 @@
+
+VOYNICH
+Currier B  (cross 1936 pairs; within cut to the same size)
+   2nd-last sign adds     cross +0.0231 (z 2.88)   within at same size +0.0261 [+0.0100, +0.0440]   ratio 0.887   within draws <= cross: 0.37
+   word beyond last sign  cross +0.0115 (z 0.91)   within at same size +0.0476 [+0.0193, +0.0783]   ratio 0.241   within draws <= cross: 0.005
+   word beyond last two   cross +0.0013 (z 0.12)   within at same size +0.0269 [+0.0001, +0.0586]   ratio 0.049   within draws <= cross: 0.04
+Currier A  (cross 1015 pairs; within cut to the same size)
+   2nd-last sign adds     cross -0.0029 (z -0.22)   within at same size +0.0203 [-0.0049, +0.0474]   ratio -0.142   within draws <= cross: 0.04
+   word beyond last sign  cross +0.0072 (z 0.48)   within at same size +0.0155 [-0.0129, +0.0433]   ratio 0.466   within draws <= cross: 0.305
+   word beyond last two   cross +0.0053 (z 0.49)   within at same size +0.0074 [-0.0171, +0.0339]   ratio 0.714   within draws <= cross: 0.46
+all open pages  (cross 3033 pairs; within cut to the same size)
+   2nd-last sign adds     cross +0.0127 (z 2.07)   within at same size +0.0251 [+0.0113, +0.0399]   ratio 0.507   within draws <= cross: 0.03
+   word beyond last sign  cross +0.0158 (z 1.64)   within at same size +0.0430 [+0.0217, +0.0634]   ratio 0.366   within draws <= cross: 0.01
+   word beyond last two   cross +0.0092 (z 1.08)   within at same size +0.0257 [+0.0050, +0.0466]   ratio 0.356   within draws <= cross: 0.075
+
+CONTROLS (wrapped real prose)
+Latin (1484 travel)  (cross 2001 pairs; within cut to the same size)
+   2nd-last sign adds     cross +0.0473 (z 3.68)   within at same size +0.0315 [+0.0002, +0.0619]   ratio 1.5   within draws <= cross: 0.855
+   word beyond last sign  cross +0.0324 (z 3.32)   within at same size +0.0267 [+0.0063, +0.0468]   ratio 1.214   within draws <= cross: 0.73
+   word beyond last two   cross +0.0147 (z 1.89)   within at same size +0.0184 [+0.0034, +0.0371]   ratio 0.798   within draws <= cross: 0.34
+Italian (1350s chronicle)  (cross 2001 pairs; within cut to the same size)
+   2nd-last sign adds     cross +0.1404 (z 10.72)   within at same size +0.1528 [+0.1177, +0.1824]   ratio 0.919   within draws <= cross: 0.21
+   word beyond last sign  cross +0.1260 (z 9.19)   within at same size +0.1324 [+0.0997, +0.1605]   ratio 0.951   within draws <= cross: 0.325
+   word beyond last two   cross +0.0643 (z 6.67)   within at same size +0.0636 [+0.0433, +0.0835]   ratio 1.011   within draws <= cross: 0.535
+German (1464 building)  (cross 2001 pairs; within cut to the same size)
+   2nd-last sign adds     cross +0.1230 (z 11.65)   within at same size +0.1359 [+0.1079, +0.1603]   ratio 0.905   within draws <= cross: 0.195
+   word beyond last sign  cross +0.3424 (z 24.87)   within at same size +0.3286 [+0.2855, +0.3840]   ratio 1.042   within draws <= cross: 0.745
+   word beyond last two   cross +0.2446 (z 20.47)   within at same size +0.2267 [+0.1910, +0.2676]   ratio 1.079   within draws <= cross: 0.845
+
+[wrote results/linebreak_matched.json]

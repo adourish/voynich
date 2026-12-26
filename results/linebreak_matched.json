@@ -1,0 +1,240 @@
+{
+  "settings": {
+    "subsamples": 200,
+    "shuffles_per_subsample": 100,
+    "shuffles_cross": 1000,
+    "seed": 20261225
+  },
+  "voynich": [
+    {
+      "group": "Currier B",
+      "within_pairs": 16712,
+      "cross_pairs": 1936,
+      "sec": {
+        "cross": 0.0231,
+        "cross_z": 2.88,
+        "within_matched_mean": 0.0261,
+        "within_matched_95": [
+          0.01,
+          0.044
+        ],
+        "share_of_within_draws_at_or_below_cross": 0.37,
+        "ratio": 0.887
+      },
+      "word": {
+        "cross": 0.0115,
+        "cross_z": 0.91,
+        "within_matched_mean": 0.0476,
+        "within_matched_95": [
+          0.0193,
+          0.0783
+        ],
+        "share_of_within_draws_at_or_below_cross": 0.005,
+        "ratio": 0.241
+      },
+      "two": {
+        "cross": 0.0013,
+        "cross_z": 0.12,
+        "within_matched_mean": 0.0269,
+        "within_matched_95": [
+          0.0001,
+          0.0586
+        ],
+        "share_of_within_draws_at_or_below_cross": 0.04,
+        "ratio": 0.049
+      }
+    },
+    {
+      "group": "Currier A",
+      "within_pairs": 7128,
+      "cross_pairs": 1015,
+      "sec": {
+        "cross": -0.0029,
+        "cross_z": -0.22,
+        "within_matched_mean": 0.0203,
+        "within_matched_95": [
+          -0.0049,
+          0.0474
+        ],
+        "share_of_within_draws_at_or_below_cross": 0.04,
+        "ratio": -0.142
+      },
+      "word": {
+        "cross": 0.0072,
+        "cross_z": 0.48,
+        "within_matched_mean": 0.0155,
+        "within_matched_95": [
+          -0.0129,
+          0.0433
+        ],
+        "share_of_within_draws_at_or_below_cross": 0.305,
+        "ratio": 0.466
+      },
+      "two": {
+        "cross": 0.0053,
+        "cross_z": 0.49,
+        "within_matched_mean": 0.0074,
+        "within_matched_95": [
+          -0.0171,
+          0.0339
+        ],
+        "share_of_within_draws_at_or_below_cross": 0.46,
+        "ratio": 0.714
+      }
+    },
+    {
+      "group": "all open pages",
+      "within_pairs": 24263,
+      "cross_pairs": 3033,
+      "sec": {
+        "cross": 0.0127,
+        "cross_z": 2.07,
+        "within_matched_mean": 0.0251,
+        "within_matched_95": [
+          0.0113,
+          0.0399
+        ],
+        "share_of_within_draws_at_or_below_cross": 0.03,
+        "ratio": 0.507
+      },
+      "word": {
+        "cross": 0.0158,
+        "cross_z": 1.64,
+        "within_matched_mean": 0.043,
+        "within_matched_95": [
+          0.0217,
+          0.0634
+        ],
+        "share_of_within_draws_at_or_below_cross": 0.01,
+        "ratio": 0.366
+      },
+      "two": {
+        "cross": 0.0092,
+        "cross_z": 1.08,
+        "within_matched_mean": 0.0257,
+        "within_matched_95": [
+          0.005,
+          0.0466
+        ],
+        "share_of_within_draws_at_or_below_cross": 0.075,
+        "ratio": 0.356
+      }
+    }
+  ],
+  "controls": [
+    {
+      "group": "Latin (1484 travel)",
+      "within_pairs": 16712,
+      "cross_pairs": 2001,
+      "sec": {
+        "cross": 0.0473,
+        "cross_z": 3.68,
+        "within_matched_mean": 0.0315,
+        "within_matched_95": [
+          0.0002,
+          0.0619
+        ],
+        "share_of_within_draws_at_or_below_cross": 0.855,
+        "ratio": 1.5
+      },
+      "word": {
+        "cross": 0.0324,
+        "cross_z": 3.32,
+        "within_matched_mean": 0.0267,
+        "within_matched_95": [
+          0.0063,
+          0.0468
+        ],
+        "share_of_within_draws_at_or_below_cross": 0.73,
+        "ratio": 1.214
+      },
+      "two": {
+        "cross": 0.0147,
+        "cross_z": 1.89,
+        "within_matched_mean": 0.0184,
+        "within_matched_95": [
+          0.0034,
+          0.0371
+        ],
+        "share_of_within_draws_at_or_below_cross": 0.34,
+        "ratio": 0.798
+      }
+    },
+    {
+      "group": "Italian (1350s chronicle)",
+      "within_pairs": 16712,
+      "cross_pairs": 2001,
+      "sec": {
+        "cross": 0.1404,
+        "cross_z": 10.72,
+        "within_matched_mean": 0.1528,
+        "within_matched_95": [
+          0.1177,
+          0.1824
+        ],
+        "share_of_within_draws_at_or_below_cross": 0.21,
+        "ratio": 0.919
+      },
+      "word": {
+        "cross": 0.126,
+        "cross_z": 9.19,
+        "within_matched_mean": 0.1324,
+        "within_matched_95": [
+          0.0997,
+          0.1605
+        ],
+        "share_of_within_draws_at_or_below_cross": 0.325,
+        "ratio": 0.951
+      },
+      "two": {
+        "cross": 0.0643,
+        "cross_z": 6.67,
+        "within_matched_mean": 0.0636,
+        "within_matched_95": [
+          0.0433,
+          0.0835
+        ],
+        "share_of_within_draws_at_or_below_cross": 0.535,
+        "ratio": 1.011
+      }
+    },
+    {
+      "group": "German (1464 building)",
+      "within_pairs": 16712,
+      "cross_pairs": 2001,
+      "sec": {
+        "cross": 0.123,
+        "cross_z": 11.65,
+        "within_matched_mean": 0.1359,
+        "within_matched_95": [
+          0.1079,
+          0.1603
+        ],
+        "share_of_within_draws_at_or_below_cross": 0.195,
+        "ratio": 0.905
+      },
+      "word": {
+        "cross": 0.3424,
+        "cross_z": 24.87,
+        "within_matched_mean": 0.3286,
+        "within_matched_95": [
+          0.2855,
+          0.384
+        ],
+        "share_of_within_draws_at_or_below_cross": 0.745,
+        "ratio": 1.042
+      },
+      "two": {
+        "cross": 0.2446,
+        "cross_z": 20.47,
+        "within_matched_mean": 0.2267,
+        "within_matched_95": [
+          0.191,
+          0.2676
+        ],
+        "share_of_within_draws_at_or_below_cross": 0.845,
+        "ratio": 1.079
+      }
+    }
+  ]
+}

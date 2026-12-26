@@ -236,6 +236,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [ROUND6.md](ROUND6.md) | Round 6: the panel audits our own tests — what to redo, tighten, and trust |
 | [ROUND7.md](ROUND7.md) | Round 7: the panel brainstorms the next test, with the corrected analysis and the independent audit |
 | [OPENER.md](OPENER.md) | Round 7 test 1: are paragraph-opening words new vocabulary, or just a decorated capital? |
+| [LINEBREAK.md](LINEBREAK.md) | Round 7 test 2: does the word-to-word link cross a line break, as it does in real prose? |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |

@@ -89,6 +89,10 @@ Three tests, in order of how cheap and decisive they are:
    is an ordinary attested word at the matched-random rate. So the audit's one big positive is a formatting flourish, not
    a new-word class — it folds into the mechanical/local picture rather than opening a content lead.
 2. The cross-line-break word-tie test with a real-prose positive control (the "is the line the unit" question).
+   **Done — see [LINEBREAK.md](LINEBREAK.md).** In Latin, Italian and German prose wrapped to the same line lengths the
+   word-level link crosses the break in full. In Currier B and over all open pages it does not: the across-break value is
+   not detected and sits below 99% of like-for-like within-line draws. Currier A has too few breaks to tell. So the line
+   behaves as a unit of production, which counts against continuous prose, plain or enciphered sign by sign.
 3. The "not a language" power check: a planted enciphered real text through our whole battery.
 
 The class-versus-identity and long-range-recurrence tests follow from there.
