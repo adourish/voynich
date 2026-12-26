@@ -1,0 +1,33 @@
+VOYNICH BRAINSTORM — ROUND 10 (GO BACK TO THE PAGE IMAGES)
+
+You are one of 13 AI models on a public, open research panel studying the Voynich manuscript (an early-1400s book in an unreadable script). We do NOT decode it or assign meanings; we ask what KIND of text it is and HOW it was made. Failed predictions stay public.
+
+WHERE WE ARE
+- Everything so far ran on a TRANSLITERATION: a file in which scholars typed each sign as a Latin letter by eye (EVA-style; we used two versions and two ways of grouping signs). We have NOT used the page images for the text. One earlier study used ink outlines traced by other researchers to measure word gaps.
+- Main findings (Currier B is the style with most text; Currier A the other):
+  1. Words are built from slots; which sign may follow which inside a word is strict.
+  2. The last sign of a word limits the first sign of the next ("the tie"), with a smaller part that depends on the whole previous word. The tie holds inside a line and STOPS at the line break (in wrapped Latin/Italian/German prose it carries across). Undoing positional marks does not bring it back.
+  3. Position dresses words: a tall "gallows" sign in front of a paragraph's first word; p/f signs packed into a paragraph's first line; extra d/y/s in front of line-first words; m-final words at line ends.
+  4. In Currier B a PAGE has spelling settings: it leans to -ain or -aiin, e or ee, k or t, ch or sh, and unrelated words on the page lean the same way. Currier A barely does this. NOTE: -ain vs -aiin and e vs ee rest on a typist counting short identical strokes.
+  5. A text-maker with NO message, built line by line (page settings, words built sign by sign, a tie fitted to the previous word and restarted each line, a little copying, positional dressing last), hits 6 of our 7 hard measures on Currier B pages it never saw. Our best cipher hit 1. It still misses "near copies" (the book has ~50% more words that are one sign away from a nearby word) and its words are slightly too free in shape.
+  6. Blind-reading tests with language models: readers easily tell kinds of text apart but cannot sense word order in short re-lettered passages; re-lettering does not hide the manuscript from most models (word shapes give it away).
+
+WHAT WE CAN DO WITH IMAGES
+- The public high-resolution scans of every page (Yale/Beinecke, public domain). Held-back leaves stay unloaded.
+- Ordinary image processing: find lines and words, cut each word out as a picture, measure ink, stroke counts, heights, slant, gaps, baseline drift, distance to drawings, ink darkness along a line (re-inking), compare shapes by pixel/feature similarity, cluster.
+- Vision-capable language models (several labs, budget is small for non-Anthropic ones) shown cropped words, lines or whole pages, with tasks scored against a sealed key; real-vs-altered image pairs (for example, word pictures shuffled within a page).
+- The transliteration tells us, roughly, which typed word sits where, so image findings can be checked against typed findings and the other way round.
+
+THE WORRY
+Every result above inherits the typists' decisions: where one sign ends, whether two strokes or three were written, where a space is. If a typist's habit differs by page or by section, some "findings" could be the typist's, not the book's.
+
+YOUR TASK
+Propose exactly THREE image-based tests, each from a different angle. At least ONE must check an existing finding against the images (is it the book's or the typist's?), and at least ONE must look for something a typed file cannot hold. For each give:
+ a. NAME and the one question it answers.
+ b. WHAT IS MEASURED on the images, and how (plain image processing, a vision model, or both). Be practical: what gets cut out, what number comes out.
+ c. THE CONTROL OR NULL that tells signal from artefact (scan quality, page curvature, fading, different scribes' hands, the typist).
+ d. WHAT EACH OUTCOME WOULD MEAN for how the text was made.
+ e. THE MAIN WAY IT COULD FOOL US.
+Then, in two or three sentences: which ONE you would run first and why. Also say, in one line, which of findings 1-5 you think is MOST at risk of being a typist's artefact.
+
+Keep to ~450-550 words. Be concrete and sceptical. No decoding, no meanings.

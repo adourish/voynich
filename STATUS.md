@@ -66,6 +66,11 @@ each line would look like this too.
 
 In this order:
 
+0. **Check our findings against the page images** ([ROUND10.md](ROUND10.md)). So far everything ran on typed
+   transliterations, not the pictures. All 13 models named the page spelling settings as the finding most likely to be
+   a typist's habit, because `-ain` against `-aiin` rests on counting short strokes. First test: count the strokes from
+   the ink ourselves.
+
 1. **Do the page settings follow the scribe hands?** Scholars have split the book among five hands. If a page's
    settings match its hand, they are a scribe's spelling. If they cut across hands, they belong to the making of the
    text.
