@@ -1,0 +1,478 @@
+{
+  "settings": {
+    "shuffles": 1000,
+    "seed": 20261225,
+    "word": "I(word;F) - I(last sign;F)",
+    "two": "I(word;F) - I(last two;F)"
+  },
+  "cells": [
+    {
+      "transliteration": "ZL3b",
+      "grouping": "glyph",
+      "groups": [
+        {
+          "group": "Currier B",
+          "pairs": 16712,
+          "boundary_last_sign_bits": 0.2681,
+          "word": {
+            "corpus": {
+              "observed": 0.9498,
+              "null_mean": 0.8538,
+              "above_null": 0.0961,
+              "z": 17.99,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 0.9498,
+              "null_mean": 0.8753,
+              "above_null": 0.0745,
+              "z": 14.73,
+              "p": 0.000999000999000999
+            }
+          },
+          "two": {
+            "corpus": {
+              "observed": 0.8595,
+              "null_mean": 0.7948,
+              "above_null": 0.0648,
+              "z": 13.3,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 0.8595,
+              "null_mean": 0.8149,
+              "above_null": 0.0446,
+              "z": 9.46,
+              "p": 0.000999000999000999
+            }
+          }
+        },
+        {
+          "group": "Currier A",
+          "pairs": 7128,
+          "boundary_last_sign_bits": 0.1762,
+          "word": {
+            "corpus": {
+              "observed": 1.4707,
+              "null_mean": 1.4045,
+              "above_null": 0.0662,
+              "z": 8.12,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 1.4707,
+              "null_mean": 1.4318,
+              "above_null": 0.0389,
+              "z": 5.23,
+              "p": 0.000999000999000999
+            }
+          },
+          "two": {
+            "corpus": {
+              "observed": 1.2886,
+              "null_mean": 1.2587,
+              "above_null": 0.03,
+              "z": 3.95,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 1.2886,
+              "null_mean": 1.2727,
+              "above_null": 0.0159,
+              "z": 2.44,
+              "p": 0.011988011988011988
+            }
+          }
+        },
+        {
+          "group": "all open pages",
+          "pairs": 24263,
+          "boundary_last_sign_bits": 0.2135,
+          "word": {
+            "corpus": {
+              "observed": 1.0491,
+              "null_mean": 0.9292,
+              "above_null": 0.1199,
+              "z": 26.87,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 1.0491,
+              "null_mean": 0.9816,
+              "above_null": 0.0675,
+              "z": 15.58,
+              "p": 0.000999000999000999
+            }
+          },
+          "two": {
+            "corpus": {
+              "observed": 0.9414,
+              "null_mean": 0.8628,
+              "above_null": 0.0786,
+              "z": 18.08,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 0.9414,
+              "null_mean": 0.9019,
+              "above_null": 0.0395,
+              "z": 10.48,
+              "p": 0.000999000999000999
+            }
+          }
+        }
+      ]
+    },
+    {
+      "transliteration": "ZL3b",
+      "grouping": "char",
+      "groups": [
+        {
+          "group": "Currier B",
+          "pairs": 16712,
+          "boundary_last_sign_bits": 0.2564,
+          "word": {
+            "corpus": {
+              "observed": 0.8924,
+              "null_mean": 0.8019,
+              "above_null": 0.0905,
+              "z": 17.72,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 0.8924,
+              "null_mean": 0.8231,
+              "above_null": 0.0693,
+              "z": 13.68,
+              "p": 0.000999000999000999
+            }
+          },
+          "two": {
+            "corpus": {
+              "observed": 0.8181,
+              "null_mean": 0.7556,
+              "above_null": 0.0625,
+              "z": 13.01,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 0.8181,
+              "null_mean": 0.7775,
+              "above_null": 0.0407,
+              "z": 9.15,
+              "p": 0.000999000999000999
+            }
+          }
+        },
+        {
+          "group": "Currier A",
+          "pairs": 7128,
+          "boundary_last_sign_bits": 0.1554,
+          "word": {
+            "corpus": {
+              "observed": 1.2102,
+              "null_mean": 1.1624,
+              "above_null": 0.0479,
+              "z": 6.5,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 1.2102,
+              "null_mean": 1.1808,
+              "above_null": 0.0294,
+              "z": 4.07,
+              "p": 0.000999000999000999
+            }
+          },
+          "two": {
+            "corpus": {
+              "observed": 1.09,
+              "null_mean": 1.0656,
+              "above_null": 0.0244,
+              "z": 3.5,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 1.09,
+              "null_mean": 1.074,
+              "above_null": 0.0161,
+              "z": 2.51,
+              "p": 0.006993006993006993
+            }
+          }
+        },
+        {
+          "group": "all open pages",
+          "pairs": 24263,
+          "boundary_last_sign_bits": 0.2027,
+          "word": {
+            "corpus": {
+              "observed": 0.9267,
+              "null_mean": 0.8261,
+              "above_null": 0.1006,
+              "z": 25.23,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 0.9267,
+              "null_mean": 0.8666,
+              "above_null": 0.0601,
+              "z": 15.01,
+              "p": 0.000999000999000999
+            }
+          },
+          "two": {
+            "corpus": {
+              "observed": 0.8459,
+              "null_mean": 0.7782,
+              "above_null": 0.0677,
+              "z": 17.33,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 0.8459,
+              "null_mean": 0.8085,
+              "above_null": 0.0373,
+              "z": 10.16,
+              "p": 0.000999000999000999
+            }
+          }
+        }
+      ]
+    },
+    {
+      "transliteration": "IT2a",
+      "grouping": "glyph",
+      "groups": [
+        {
+          "group": "Currier B",
+          "pairs": 16442,
+          "boundary_last_sign_bits": 0.2471,
+          "word": {
+            "corpus": {
+              "observed": 0.9649,
+              "null_mean": 0.8723,
+              "above_null": 0.0925,
+              "z": 17.98,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 0.9649,
+              "null_mean": 0.8955,
+              "above_null": 0.0693,
+              "z": 13.35,
+              "p": 0.000999000999000999
+            }
+          },
+          "two": {
+            "corpus": {
+              "observed": 0.8867,
+              "null_mean": 0.8189,
+              "above_null": 0.0678,
+              "z": 12.74,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 0.8867,
+              "null_mean": 0.8424,
+              "above_null": 0.0443,
+              "z": 9.17,
+              "p": 0.000999000999000999
+            }
+          }
+        },
+        {
+          "group": "Currier A",
+          "pairs": 6962,
+          "boundary_last_sign_bits": 0.1499,
+          "word": {
+            "corpus": {
+              "observed": 1.4884,
+              "null_mean": 1.4285,
+              "above_null": 0.0599,
+              "z": 7.1,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 1.4884,
+              "null_mean": 1.4557,
+              "above_null": 0.0327,
+              "z": 4.12,
+              "p": 0.000999000999000999
+            }
+          },
+          "two": {
+            "corpus": {
+              "observed": 1.3241,
+              "null_mean": 1.29,
+              "above_null": 0.0341,
+              "z": 4.43,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 1.3241,
+              "null_mean": 1.3077,
+              "above_null": 0.0164,
+              "z": 2.47,
+              "p": 0.005994005994005994
+            }
+          }
+        },
+        {
+          "group": "all open pages",
+          "pairs": 23812,
+          "boundary_last_sign_bits": 0.1953,
+          "word": {
+            "corpus": {
+              "observed": 1.0619,
+              "null_mean": 0.9463,
+              "above_null": 0.1156,
+              "z": 26.67,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 1.0619,
+              "null_mean": 0.9997,
+              "above_null": 0.0622,
+              "z": 14.65,
+              "p": 0.000999000999000999
+            }
+          },
+          "two": {
+            "corpus": {
+              "observed": 0.9683,
+              "null_mean": 0.8868,
+              "above_null": 0.0815,
+              "z": 18.51,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 0.9683,
+              "null_mean": 0.9278,
+              "above_null": 0.0405,
+              "z": 10.1,
+              "p": 0.000999000999000999
+            }
+          }
+        }
+      ]
+    },
+    {
+      "transliteration": "IT2a",
+      "grouping": "char",
+      "groups": [
+        {
+          "group": "Currier B",
+          "pairs": 16442,
+          "boundary_last_sign_bits": 0.2366,
+          "word": {
+            "corpus": {
+              "observed": 0.9046,
+              "null_mean": 0.816,
+              "above_null": 0.0886,
+              "z": 17.84,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 0.9046,
+              "null_mean": 0.8389,
+              "above_null": 0.0657,
+              "z": 13.16,
+              "p": 0.000999000999000999
+            }
+          },
+          "two": {
+            "corpus": {
+              "observed": 0.8417,
+              "null_mean": 0.776,
+              "above_null": 0.0657,
+              "z": 13.59,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 0.8417,
+              "null_mean": 0.8,
+              "above_null": 0.0417,
+              "z": 8.63,
+              "p": 0.000999000999000999
+            }
+          }
+        },
+        {
+          "group": "Currier A",
+          "pairs": 6962,
+          "boundary_last_sign_bits": 0.1294,
+          "word": {
+            "corpus": {
+              "observed": 1.2198,
+              "null_mean": 1.1762,
+              "above_null": 0.0436,
+              "z": 5.59,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 1.2198,
+              "null_mean": 1.1957,
+              "above_null": 0.0242,
+              "z": 3.23,
+              "p": 0.000999000999000999
+            }
+          },
+          "two": {
+            "corpus": {
+              "observed": 1.1146,
+              "null_mean": 1.0862,
+              "above_null": 0.0285,
+              "z": 3.81,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 1.1146,
+              "null_mean": 1.0992,
+              "above_null": 0.0154,
+              "z": 2.33,
+              "p": 0.011988011988011988
+            }
+          }
+        },
+        {
+          "group": "all open pages",
+          "pairs": 23812,
+          "boundary_last_sign_bits": 0.185,
+          "word": {
+            "corpus": {
+              "observed": 0.9357,
+              "null_mean": 0.8377,
+              "above_null": 0.098,
+              "z": 24.15,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 0.9357,
+              "null_mean": 0.8796,
+              "above_null": 0.0561,
+              "z": 13.71,
+              "p": 0.000999000999000999
+            }
+          },
+          "two": {
+            "corpus": {
+              "observed": 0.8664,
+              "null_mean": 0.7957,
+              "above_null": 0.0708,
+              "z": 18.06,
+              "p": 0.000999000999000999
+            },
+            "pagepos": {
+              "observed": 0.8664,
+              "null_mean": 0.8286,
+              "above_null": 0.0378,
+              "z": 10.16,
+              "p": 0.000999000999000999
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

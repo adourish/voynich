@@ -33,7 +33,8 @@ Near-unanimous, and it applies to the whole body of work, not one test:
 
 - **Show the work on a second transliteration and a second way of grouping signs.** Everything so far runs on one
   transliteration (ZL3b) and one sign-grouping. A finding that holds on a second transliteration (IT2a, already on disk)
-  and a second grouping is far harder to dismiss as an artefact of how we read the glyphs.
+  and a second grouping is far harder to dismiss as an artefact of how we read the glyphs. *(Done for the grid test: it
+  holds on both transliterations and both groupings — see GRID.md, "Robustness".)*
 - **Report effect sizes with a confidence range, not just a z-score and a p-value.** A page-block bootstrap gives an
   honest range for each "extra bits" figure. (The grid re-check already does this; the rest should follow.)
 - **Correct for multiple testing.** We have run many tests; the p-values should be adjusted for how many.

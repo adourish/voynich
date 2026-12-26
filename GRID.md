@@ -101,6 +101,23 @@ What changes:
 - **Currier A's beyond-two-signs part is now only marginal** (z 2.4). So the earlier claim that A also has wider-word
   structure past the boundary is softened: in A it is mostly a two-sign boundary effect, with at most a faint wider-word trace.
 
+### Robustness: a second transliteration and a second sign-grouping
+
+Round 6 also asked for the whole thing to be shown on a second transliteration and a second way of grouping the signs. We
+re-ran the page×line-third test across both axes — transliteration ZL3b versus IT2a, and grouping glyphs (ch, sh, cth… as
+one sign) versus raw EVA characters — four combinations in all (`src/grid_robust_run.py`, 1000 shuffles). The result barely
+moves:
+
+| | beyond last sign (page×third) | beyond last two (page×third) |
+|---|---|---|
+| Currier B | +0.066 to +0.074 bits (z 13–15) | +0.041 to +0.045 (z 9) |
+| Currier A | +0.024 to +0.039 (z 3–5) | +0.015 to +0.016 (z 2.3–2.5, marginal) |
+| All open pages | +0.056 to +0.068 (z 14–16) | +0.037 to +0.041 (z 10) |
+
+So the corrected finding does not depend on how the script is read or how the signs are grouped: the word-level part holds
+in Currier B and across all pages on both transliterations and both groupings, and Currier A's beyond-two part is
+consistently marginal in every cell.
+
 ## Caveats
 
 - "The whole word adds X" means beyond its last sign. The follow-up shows this is genuinely wider-word structure, not only a
