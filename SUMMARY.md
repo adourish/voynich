@@ -29,6 +29,7 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 | Shortened Latin | Built by the scribes' own rules | Ruled out: letters get harder, not easier | [IDEAS.md](IDEAS.md) |
 | Each word is one symbol (like a Chinese character) | Free, and built from parts | No nearer: no tie, word shape too stiff | [IDEAS.md](IDEAS.md) |
 | A code with many, changing spellings per letter | Built our own, 3,200 settings | No single setting fits; a cipher of this exact kind: open, about 6 in 10 against | [VERBOSE.md](VERBOSE.md) |
+| Line-by-line making with no message (the "line maker") | Page settings, sign-chain words, a tie that restarts each line, copying from above, marks by place | Closest so far: 4 of 7 hard measures on unseen pages; still misses split words, near copies, the period finder | [LINEMAKER.md](LINEMAKER.md) |
 
 ## How was it written?
 

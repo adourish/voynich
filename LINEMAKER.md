@@ -1,8 +1,8 @@
 # The line maker: the panel's making process, built and scored
 
-**Short answer so far (first half of the pages): the line maker hits 4 of the 7 hard measures in Currier B, where our
-best cipher hit 1.** It still misses split words, near copies and the period finder. The score on the second half is
-added at the end, after the guess below was published.
+**Short answer: a text-maker with no message hits 4 of the 7 hard measures in Currier B, on the half of the pages it was
+fitted on and again on the half it never saw. Our best cipher hit 1.** It still misses split words, near copies and the
+period finder, so it is not a match for the book.
 
 ## What it is
 
@@ -72,6 +72,50 @@ The setting is frozen. On the second half of the Currier B pages, with new page 
 - All measures: 7 to 10 of 17.
 - If it hits 2 or fewer of the hard seven, the first-half score was a fit to that half and the maker is no better than
   what we had.
+
+## Second half: the result
+
+Run once, after the guess above was published (commit `4470c3d`). The setting was frozen; the maker learned only from
+the first half and was given the second half's page shapes. Numbers: `results/line_full_check_B.json`.
+
+| Measure | Book, second half (range) | Line maker | |
+|---|---|---|---|
+| **The tie** | 0.25 (0.22 to 0.27) | 0.25 to 0.27 | Hit |
+| **Tie across line ends** | 0.00 (−0.05 to 0.04) | −0.01 to 0.01 | Hit |
+| **Words seen once** | 0.70 (0.68 to 0.71) | 0.68 to 0.70 | Hit |
+| **Slot order** | 0.27 (0.23 to 0.27) | 0.25 to 0.26 | Hit |
+| **Split words** | 0.13 (0.09 to 0.16) | 0.03 to 0.06 | Miss |
+| **Near copies** | 0.068 (0.056 to 0.080) | 0.046 to 0.054 | Miss |
+| **Period finder** | not flagged | flagged | Miss |
+| Share of the tie left at line ends | −0.08 (−0.29 to 0.12) | −0.12 to 0.00 | Hit |
+| Endings of neighbours | 0.012 (0.008 to 0.017) | 0.002 to 0.008 | Hit |
+| Pairs come back | 0.07 (−0.05 to 0.19) | −0.05 to 0.08 | Hit |
+| Signs in a word | 4.59 (4.52 to 4.66) | 4.56 to 4.68 | Hit |
+| Share of the tie in its biggest pair | 0.39 (0.35 to 0.44) | 0.38 to 0.40 | Hit |
+| Tie two words away | 0.008 (−0.001 to 0.017) | −0.003 to 0.003 | Hit |
+| Letters | 1.99 (1.96 to 2.01) | 2.20 to 2.21 | Miss |
+| Word order | −0.013 (−0.019 to −0.007) | −0.003 to 0.000 | Miss |
+| Space rule | 0.77 (0.76 to 0.78) | 0.73 to 0.74 | Miss |
+| What the whole first word adds | 0.081 (0.060 to 0.103) | 0.000 to 0.025 | Miss |
+
+**Hard: 4 of 7. All: 10 of 17.** The guess held: 3 to 5 of the hard seven, the same four hits, the same three misses.
+
+| Maker (Currier B) | Hard measures hit, of 7 |
+|---|---|
+| Many-spellings cipher, best of 800 settings ([VERBOSE.md](VERBOSE.md)) | 1 |
+| Line maker, first half | 4 |
+| Line maker, second half (never fitted) | 4 |
+
+## What this means
+
+- **The picture from the last rounds holds up as a recipe.** Page settings, sign-chain words, a tie that restarts each
+  line, copying from above and dressing by place together reproduce the tie, its stop at the line end, the share of
+  once-only words and the slot order, on pages the maker never saw.
+- **It is not a match.** Three hard measures still miss, and the miss on "what the whole first word adds" is large: the
+  book's word-level tie is real and this maker has none.
+- **What to build next is clear from the misses:** richer copying (to lift split words and near copies), copying from a
+  nearby place instead of exactly the same place (to remove the beat the period finder sees), a word-level part in the
+  tie, and a stricter rule for word shape.
 
 ## Caveats
 
