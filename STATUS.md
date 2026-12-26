@@ -66,10 +66,12 @@ each line would look like this too.
 
 In this order:
 
-- **Round 11** ([ROUND11.md](ROUND11.md)) is part done: 7 of 13 models answered before the computer ran short of
-  memory. They agree on a design for text-maker version 4 (reuse by count with a discount; new words made by
-  changing one slot of an existing word). Version 4 was built and tried on the first half: 5 of 7, no better than
-  versions 2 and 3, so the second half was not spent on it ([LINEMAKER.md](LINEMAKER.md)). To do: ask the other six.
+- **Round 11** ([ROUND11.md](ROUND11.md)) is complete: all 13 models answered. Twelve say the writing process sets
+  a page's spelling; one (DeepSeek R1) says the scribe copied from source sheets that drifted. The first seven agreed
+  on a design for text-maker version 4 (reuse by count with a discount; new words made by changing one slot of an
+  existing word). Version 4 was built and tried on the first half: 5 of 7, no better than versions 2 and 3, so the
+  second half was not spent on it ([LINEMAKER.md](LINEMAKER.md)). One new idea from the later six is untried: a
+  built word may never repeat (Grok 4.7).
 
 - **Line maker version 3 is built and scored** ([LINEMAKER.md](LINEMAKER.md)): 5 of 7 hard measures on the second
   half, as guessed. It gets near copies right for the first time and fixes the rule-breaking, but now re-uses words

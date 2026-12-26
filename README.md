@@ -76,7 +76,7 @@ question, the agreed answer and every model's reply in full.
 | 8: [ROUND8.md](ROUND8.md) | Leads from a blind reading of the whole text ([READING.md](READING.md)) | [SWAP.md](SWAP.md), [PAGETAIL.md](PAGETAIL.md), [UNDRESS.md](UNDRESS.md) |
 | 9: [ROUND9.md](ROUND9.md) | More blind-reading tests | [BLIND2.md](BLIND2.md), [BLIND3.md](BLIND3.md), [LINEMAKER.md](LINEMAKER.md) |
 | 10: [ROUND10.md](ROUND10.md) | Back to the page photographs: is a finding the book's or the typist's? | [STROKES.md](STROKES.md), [UNDER.md](UNDER.md), [INK.md](INK.md). Also a second blind reading: [BLIND4.md](BLIND4.md) |
-| 11: [ROUND11.md](ROUND11.md) (7 of 13 models so far) | What sets a page's spelling, and how to give the text-maker both heavy reuse and many once-only words | Where once-only words come from (in the round's page); the section test in [HANDS.md](HANDS.md) |
+| 11: [ROUND11.md](ROUND11.md) (all 13 models) | What sets a page's spelling, and how to give the text-maker both heavy reuse and many once-only words | Where once-only words come from (in the round's page); the section test in [HANDS.md](HANDS.md) |
 
 ## The brainstorm
 
@@ -314,7 +314,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [INK.md](INK.md) | Pen refills from ink darkness: the test could not see them (line-edge words are simply paler) |
 | [BLIND4.md](BLIND4.md) | Fifteen sheets, real against machine-made, read by eight models: they could not pick the real one, but their 18 counted claims show what the line maker gets wrong |
 | [HANDS.md](HANDS.md) | Do the page settings follow the scribe's hand? Mostly no; they go with the section of the book more than the scribe |
-| [ROUND11.md](ROUND11.md) | Round 11 (7 of 13 models so far): what sets a page's spelling, a shared design for the next text-maker, and a test of where once-only words come from |
+| [ROUND11.md](ROUND11.md) | Round 11 (all 13 models): what sets a page's spelling, a shared design for the next text-maker, and a test of where once-only words come from |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
