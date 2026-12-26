@@ -123,3 +123,50 @@ the first half and was given the second half's page shapes. Numbers: `results/li
   be met without one.
 - The maker draws real words from the first half. On the second half it must do without that half's own words.
 - AI wrote and ran this, and no person has checked it.
+
+---
+
+# Version 2
+
+Version 1 is kept above as it was. Version 2 (`src/line_make2.py`) changes four things, each aimed at one miss:
+
+| Change | Aimed at |
+|---|---|
+| Built words look two signs back, not one | Letters, space rule |
+| The next word's start is fitted to the whole word before when that word is common, else to its last two signs, else to its last sign | What the whole first word adds |
+| A copy comes from near the same place in the line above, or from the last three words of the same line | Near copies, the period finder's beat |
+| Sometimes a word is written as two, cut where real words are cut | Split words |
+
+It still has no message. Eight numbers were fitted on the first half (450 tries). The fit chose: built words 0.26,
+reuse on the page 0, copy from the line above 0, copy from the last three words 0.06 (nearly always with a sign
+changed), split 0.02, tie strength 2.05, candidates 4. Fit loss 4.6 (version 1: 8.0).
+
+**The fit switched off copying from the line above and reuse on the page.** With the page's spelling settings, a deeper
+tie and a little copying of the word just written, they were not needed to match these measures.
+
+## Version 2, first half
+
+**Hard: 6 of 7. All: 13 of 17.** Numbers: `results/line2_full_explore_B.json`.
+
+| Hard measure | Book (range) | Version 2 | |
+|---|---|---|---|
+| The tie | 0.26 (0.23 to 0.29) | 0.27 | Hit |
+| Tie across line ends | −0.02 (−0.06 to 0.01) | −0.01 to 0.02 | Hit |
+| Words seen once | 0.68 (0.67 to 0.70) | 0.69 to 0.70 | Hit |
+| Slot order | 0.27 (0.23 to 0.27) | 0.24 to 0.25 | Hit |
+| Split words | 0.13 (0.09 to 0.17) | 0.14 to 0.17 | Hit |
+| Period finder | not flagged | not flagged | Hit |
+| Near copies | 0.064 (0.059 to 0.069) | 0.034 to 0.043 | Miss |
+
+Also hit now: what the whole first word adds (0.057 to 0.075 against 0.059) and the tie two words away. Still missed:
+near copies, letters (2.18 against 2.00), space rule, word order.
+
+## Our guess for the second half, written before it was run
+
+This is the second time the second half is used (version 1 was scored on it once), so it is no longer untouched; the
+setting was still fitted on the first half only.
+
+- Hard measures hit: **5 or 6 of 7**. Near copies should miss again. Split words is the one most likely to slip,
+  because the fit pushed it to the top of the book's range.
+- All measures: 11 to 14 of 17. Letters and space rule should miss again.
+- If it hits 4 or fewer of the hard seven, version 2 is no better than version 1 on unseen pages.

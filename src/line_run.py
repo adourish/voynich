@@ -3,6 +3,7 @@
     python src/line_run.py fit B            search four numbers on the first half (quick loss, wide fit)
     python src/line_run.py full explore B   the frozen setting, every measure, first half
     python src/line_run.py full check B     the same on the second half: only after the guess is published
+Add "2" at the end for version 2 of the maker (line_make2.py); its files are named line2_*.
 """
 import json
 import random
@@ -14,6 +15,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import line_make as lm
+import line_make2
 import measures as m
 import verbose_run as vr
 from loader import glyphs
@@ -22,6 +24,27 @@ from period_common import book_text
 OUT = vr.RESULTS
 DRAWS, LOCAL = 160, 80
 REASON = "round 9 line maker: frozen setting scored once on the second half"
+TAG = "line"
+
+
+def draw2(rng):
+    return {"p_chain": round(rng.uniform(0, 0.8), 3), "p_reuse": round(rng.uniform(0, 0.5), 3),
+            "p_above": round(rng.uniform(0, 0.25), 3), "p_recent": round(rng.uniform(0, 0.25), 3),
+            "p_change": round(rng.uniform(0.2, 1), 3), "p_split": round(rng.uniform(0, 0.25), 3),
+            "gamma": round(rng.uniform(0, 3), 2), "k": rng.choice([2, 4, 8, 16])}
+
+
+TOPS = {"p_chain": 0.95, "p_reuse": 0.7, "p_above": 0.4, "p_recent": 0.4, "p_change": 1.0, "p_split": 0.4, "gamma": 4}
+
+
+def near2(s, rng):
+    t = dict(s)
+    key = rng.choice(list(TOPS) + ["k"])
+    if key == "k":
+        t["k"] = rng.choice([2, 4, 8, 16])
+    else:
+        t[key] = round(min(TOPS[key], max(0.0, t[key] + rng.gauss(0, 0.12 * TOPS[key]))), 3)
+    return t
 
 
 def draw(rng):
@@ -62,7 +85,7 @@ def fit(language):
     out = {"language": language, "target": target, "best": best, "tries": len(tries), "loss quartiles (wide)": quart,
            "counted off the first half": {k: L[k] if not isinstance(L[k], tuple) else L[k][0]
                                           for k in ("first line p", "f share", "end m", "para", "line")}}
-    (OUT / f"line_fit_{language}.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
+    (OUT / f"{TAG}_fit_{language}.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     print("target", {k: round(v, 3) for k, v in target.items()})
     print("best  ", {k: round(v, 3) for k, v in best["quick"].items()}, best["setting"], "loss", best["loss"], quart,
           f"{time.time() - t:.0f}s")
@@ -71,7 +94,7 @@ def fit(language):
 def full(stage, language):
     explore = vr.Side("explore", language)
     L = lm.learn(explore.pages)
-    setting = json.loads((OUT / f"line_fit_{language}.json").read_text(encoding="utf-8"))["best"]["setting"]
+    setting = json.loads((OUT / f"{TAG}_fit_{language}.json").read_text(encoding="utf-8"))["best"]["setting"]
     if stage == "explore":
         side = explore
     else:
@@ -100,13 +123,17 @@ def full(stage, language):
     out = {"stage": stage, "language": language, "setting": setting, "measures": rows,
            "hard hit of 7": int(sum(bool(v) for v in hard.values())), "hard": hard,
            "all hit": int(sum(bool(v) for v in hits.values())), "all measured": len(hits)}
-    (OUT / f"line_full_{stage}_{language}.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
+    (OUT / f"{TAG}_full_{stage}_{language}.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     for k, r in rows.items():
         print(f"{vr.PLAIN_NAMES.get(k, k):46} {'HIT ' if r['hit'] else 'miss'} {json.dumps({a: b for a, b in r.items() if a != 'hit'})}")
     print("hard:", out["hard hit of 7"], "of 7 |", "all:", out["all hit"], "of", out["all measured"])
 
 
 if __name__ == "__main__":
+    if sys.argv[-1] == "2":
+        sys.argv.pop()
+        lm, TAG, draw, near, DRAWS, LOCAL = line_make2, "line2", draw2, near2, 300, 150
+        REASON = "round 9 line maker version 2: frozen setting scored once on the second half"
     if sys.argv[1] == "fit":
         fit(sys.argv[2])
     else:

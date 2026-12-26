@@ -1,0 +1,225 @@
+{
+ "stage": "explore",
+ "language": "B",
+ "setting": {
+  "p_chain": 0.255,
+  "p_reuse": 0.0,
+  "p_above": 0.0,
+  "p_recent": 0.064,
+  "p_change": 0.926,
+  "p_split": 0.02,
+  "gamma": 2.054,
+  "k": 4
+ },
+ "measures": {
+  "M1": {
+   "book": 1.9964,
+   "book range": [
+    1.9711,
+    2.0217
+   ],
+   "made, low to high": [
+    2.1759,
+    2.19
+   ],
+   "hit": false
+  },
+  "M2": {
+   "book": -0.0134,
+   "book range": [
+    -0.0204,
+    -0.0064
+   ],
+   "made, low to high": [
+    -0.0055,
+    -0.0024
+   ],
+   "hit": false
+  },
+  "M3": {
+   "book": 0.2603,
+   "book range": [
+    0.2349,
+    0.2857
+   ],
+   "made, low to high": [
+    0.2663,
+    0.2735
+   ],
+   "hit": true
+  },
+  "M4": {
+   "book": -0.1139,
+   "book range": [
+    -0.2515,
+    0.0236
+   ],
+   "made, low to high": [
+    -0.0997,
+    0.0173
+   ],
+   "hit": true
+  },
+  "M5": {
+   "book": 0.7776,
+   "book range": [
+    0.7609,
+    0.7943
+   ],
+   "made, low to high": [
+    0.7214,
+    0.7279
+   ],
+   "hit": false
+  },
+  "M6": {
+   "book": 0.1274,
+   "book range": [
+    0.0888,
+    0.166
+   ],
+   "made, low to high": [
+    0.1385,
+    0.1686
+   ],
+   "hit": true
+  },
+  "M7": {
+   "book": 0.0137,
+   "book range": [
+    0.0059,
+    0.0216
+   ],
+   "made, low to high": [
+    0.0028,
+    0.009
+   ],
+   "hit": true
+  },
+  "M8": {
+   "book": 0.6823,
+   "book range": [
+    0.6663,
+    0.6983
+   ],
+   "made, low to high": [
+    0.6878,
+    0.6976
+   ],
+   "hit": true
+  },
+  "M9": {
+   "book": 0.0869,
+   "book range": [
+    -0.1232,
+    0.2971
+   ],
+   "made, low to high": [
+    -0.0102,
+    0.104
+   ],
+   "hit": true
+  },
+  "M10": {
+   "book": 0.064,
+   "book range": [
+    0.059,
+    0.069
+   ],
+   "made, low to high": [
+    0.034,
+    0.0432
+   ],
+   "hit": false
+  },
+  "length": {
+   "book": 4.6474,
+   "book range": [
+    4.5292,
+    4.7656
+   ],
+   "made, low to high": [
+    4.645,
+    4.69
+   ],
+   "hit": true
+  },
+  "line-end tie": {
+   "book": -0.0245,
+   "book range": [
+    -0.061,
+    0.012
+   ],
+   "made, low to high": [
+    -0.0051,
+    0.0223
+   ],
+   "hit": true
+  },
+  "two away": {
+   "book": 0.0088,
+   "book range": [
+    0.0035,
+    0.014
+   ],
+   "made, low to high": [
+    -0.0006,
+    0.0104
+   ],
+   "hit": true
+  },
+  "biggest pair": {
+   "book": 0.4156,
+   "book range": [
+    0.3895,
+    0.4417
+   ],
+   "made, low to high": [
+    0.4103,
+    0.4395
+   ],
+   "hit": true
+  },
+  "whole first word": {
+   "book": 0.0586,
+   "book range": [
+    0.0368,
+    0.0803
+   ],
+   "made, low to high": [
+    0.0565,
+    0.0752
+   ],
+   "hit": true
+  },
+  "slot order": {
+   "book": {
+    "value": 0.2657284204608479,
+    "low": 0.22835130970724193,
+    "high": 0.26943802925327176
+   },
+   "made": {
+    "value": 0.2680778986561402,
+    "low": 0.24263093788063334,
+    "high": 0.25155393053016456
+   },
+   "hit": true
+  },
+  "period": {
+   "made flagged": false,
+   "hit": true
+  }
+ },
+ "hard hit of 7": 6,
+ "hard": {
+  "M3": true,
+  "line-end tie": true,
+  "M6": true,
+  "M10": false,
+  "M8": true,
+  "slot order": true,
+  "period": true
+ },
+ "all hit": 13,
+ "all measured": 17
+}
