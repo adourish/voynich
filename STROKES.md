@@ -72,6 +72,29 @@ of the words typed with two e, most likely because the two are joined, so it is 
 depends more on the glyph map's letter places here than in the `-ain` test, and those places were made from the
 typed reading. Currier A has only 7 usable pages (r 0.39, not clear of chance).
 
+## The counter on made-up cut-outs (added 26 December 2026)
+
+The panel asked for a check where the answer is known. `src/strokes_fake.py` draws rows of 2 to 5 slanted strokes on
+a parchment-like ground, joined at the foot, blurred and with noise, and runs the counter unchanged. No manuscript
+pixel is used.
+
+| Made-up cut-outs | Counted right | Wrong in which direction |
+|---|---|---|
+| Clear strokes | 96% to 97% | Always one too few, never too many |
+| Cramped, faint and blurred | 10% to 24% | Too few, often by more than one |
+
+So the counter is sound on clear writing and fails by joining strokes when the writing is cramped. It never adds a
+stroke. That matters for the page test: a cramped page would be pushed toward the short form in the ink count.
+
+**Does cramped writing explain the result? No.** As a measure of how cramped a page is we took the middle width of
+its "o" letters against their height. With that taken out, the typed and ink page leans still agree: r 0.72 for
+`-ain` / `-aiin` and 0.49 for one e / two e.
+
+**A lead that came out of this.** Pages with narrower letters are typed with more of the long forms (r -0.55 for
+`-aiin`, -0.50 for two e, Currier B). The spelling setting of a page goes with how its letters were written. That
+points toward a scribe's habit, and makes the test against the five scribe hands the next thing to run. It is a
+lead, not a result: letter widths come from the glyph map's machine-placed boxes.
+
 ## What this does and does not show
 
 - It shows the typed `-ain` / `-aiin` page lean in Currier B matches what is on the page.
@@ -88,7 +111,7 @@ typed reading. Currier A has only 7 usable pages (r 0.39, not clear of chance).
 - **Where to cut uses the glyph map**, whose letter places are mostly machine-made from the typed reading. Only the
   place of the last "a" and the band of small letters are taken from it; the count itself is from the photograph.
 - **The dividing line between "short" and "long"** (5.5 crossings) was set from the typed endings.
-- **Not yet done:** the test on made-up cut-outs with a known stroke count that the panel asked for; whether the
+- **Not yet done:** whether the
   counts form two clean humps for each stem; Currier A with a better counter.
 - One transliteration and one set of photographs.
 

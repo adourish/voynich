@@ -72,7 +72,10 @@ In this order:
    the ink ourselves.
    **Done for `-ain` / `-aiin` in Currier B: the lean is in the ink** ([STROKES.md](STROKES.md)). The same holds for one e or two.
    Near copies do not sit under their source ([UNDER.md](UNDER.md)), so glancing up the page is not where they come
-   from. Still to do: Currier A, the made-up cut-out check, and whether near-copy pairs look alike as handwriting.
+   from. The counter passed a check on made-up cut-outs and cramped writing does not explain the result. The
+   pen-refill test could not see refills ([INK.md](INK.md)). New lead: pages with narrower letters use more of the
+   long forms, so the page settings may be a scribe's habit. Still to do: the five scribe hands, Currier A, and
+   whether near-copy pairs look alike as handwriting.
 
 1. **Do the page settings follow the scribe hands?** Scholars have split the book among five hands. If a page's
    settings match its hand, they are a scribe's spelling. If they cut across hands, they belong to the making of the

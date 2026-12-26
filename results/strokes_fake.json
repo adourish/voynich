@@ -1,0 +1,46 @@
+{
+ "clear": {
+  "2 strokes": {
+   "counted right": 0.963,
+   "one too few": 0.037,
+   "one too many": 0.0
+  },
+  "3 strokes": {
+   "counted right": 0.968,
+   "one too few": 0.028,
+   "one too many": 0.0
+  },
+  "4 strokes": {
+   "counted right": 0.965,
+   "one too few": 0.025,
+   "one too many": 0.0
+  },
+  "5 strokes": {
+   "counted right": 0.958,
+   "one too few": 0.033,
+   "one too many": 0.0
+  }
+ },
+ "cramped, faint and blurred": {
+  "2 strokes": {
+   "counted right": 0.237,
+   "one too few": 0.762,
+   "one too many": 0.0
+  },
+  "3 strokes": {
+   "counted right": 0.158,
+   "one too few": 0.328,
+   "one too many": 0.003
+  },
+  "4 strokes": {
+   "counted right": 0.107,
+   "one too few": 0.14,
+   "one too many": 0.005
+  },
+  "5 strokes": {
+   "counted right": 0.095,
+   "one too few": 0.122,
+   "one too many": 0.0
+  }
+ }
+}

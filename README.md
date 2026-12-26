@@ -252,6 +252,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [ROUND10.md](ROUND10.md) | Round 10: back to the page images. Which findings could be the typists' and not the book's, and the tests to check |
 | [STROKES.md](STROKES.md) | Counting strokes from the page photographs: the `-ain` / `-aiin` and one e / two e page leans in Currier B are in the ink, not the typist |
 | [UNDER.md](UNDER.md) | Does a near copy sit under the word it copies? No: no sign of glancing up the page |
+| [INK.md](INK.md) | Pen refills from ink darkness: the test could not see them (line-edge words are simply paler) |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |

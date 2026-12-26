@@ -1,0 +1,36 @@
+{
+ "A": {
+  "pages": 47,
+  "steps at a line start": 674,
+  "steps inside a line": 3600,
+  "share of line-start steps that are refills": 0.1335,
+  "share of inside steps that are refills": 0.0983,
+  "z": 2.5,
+  "same with each line read backwards (line-start share)": 0.1499,
+  "ink strength by place in line (first word, early, middle, late, last word)": [
+   -0.5,
+   -0.14,
+   0.82,
+   0.57,
+   -1.14
+  ],
+  "strength against place (r)": -0.0
+ },
+ "B": {
+  "pages": 48,
+  "steps at a line start": 1577,
+  "steps inside a line": 11573,
+  "share of line-start steps that are refills": 0.1604,
+  "share of inside steps that are refills": 0.0931,
+  "z": 7.0,
+  "same with each line read backwards (line-start share)": 0.1674,
+  "ink strength by place in line (first word, early, middle, late, last word)": [
+   -0.92,
+   0.04,
+   0.61,
+   0.48,
+   -1.62
+  ],
+  "strength against place (r)": -0.002
+ }
+}
