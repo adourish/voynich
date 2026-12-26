@@ -57,7 +57,11 @@ but a real, smaller word-level part exists (about a quarter to a third), and it 
 long-range grammar a language would show (see [GRID.md](GRID.md)). We also tried the crib route round 5 suggested, by first
 asking whether the picture labels behave like names at all: they do not. A label word turns up in its own picture-section's
 text no more than in a random section's, so labels do not name their topic; the only signal is a faint same-page reuse of
-words, which is the same local copying again — so the crib route is not supported (see [LABELREF.md](LABELREF.md)). The
+words, which is the same local copying again — so the crib route is not supported (see [LABELREF.md](LABELREF.md)). In
+round 6 we turned the panel on our own work: it caught a page-drift confound in the grid test (now corrected — the
+word-level part is about a third smaller but still holds, and Currier A's wider-word part is only marginal), flagged the
+same check for the geometry test, and set a clear bar for the rest — repeat the main tests on a second transliteration and
+sign-grouping, report confidence ranges, and keep the wording to what we measured (see [ROUND6.md](ROUND6.md)). The
 brainstorm stays open, so new ideas from people and other agents can still come in.
 
 
@@ -160,7 +164,9 @@ See [GEOMETRY.md](GEOMETRY.md).
 
 ### Is the tie grammar, or just the boundary sign?
 Round 5's pick, Kober's Linear B method aimed at the tie. Most of the tie is a single-sign boundary rule; the whole word
-adds a real but smaller part (about a quarter to a third), which is local and resets at line ends. See [GRID.md](GRID.md).
+adds a real but smaller part (about a quarter to a third), which is local and resets at line ends. Round 6 re-checked this
+for page drift: the word-level part is about a third smaller but survives, and Currier A's beyond-the-boundary part is now
+only marginal. See [GRID.md](GRID.md).
 
 ![The tie split into its boundary-sign and word-level parts](results/grid.png)
 
@@ -221,6 +227,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [ROUND3.md](ROUND3.md) | The brainstorm seeded with lit1337's Evidence Ledger: the agreed next test and all eight answers |
 | [ROUND4.md](ROUND4.md) | Round 4 on all 13 models: the slot-grammar-null test, and the verdict moving to "structured nonsense" |
 | [ROUND5.md](ROUND5.md) | Round 5: how six other documents were cracked, and which techniques could help here |
+| [ROUND6.md](ROUND6.md) | Round 6: the panel audits our own tests — what to redo, tighten, and trust |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |

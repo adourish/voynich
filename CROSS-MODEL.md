@@ -32,6 +32,11 @@ So far, five rounds:
    crib route has been checked too, by first asking whether the picture labels behave like names: they do not. A label word
    turns up in its own picture-section's text no more than in a random section's, so the crib attempt is not supported. See
    [LABELREF.md](LABELREF.md).
+6. All thirteen then audited our own finished tests. They caught a page-drift confound in the grid test (now corrected — the
+   word-level part is about a third smaller but holds, and Currier A's wider-word part is only marginal), flagged the same
+   check for the geometry test, and set a shared bar: a second transliteration and sign-grouping, effect sizes with
+   confidence ranges, multiple-testing correction, more shuffles, and wording kept to what we measured. See
+   [ROUND6.md](ROUND6.md).
 
 **Where we are:** the top test — stacked repeats — has been run (a modest yes, strongest in Currier A; see
 [STACK.md](STACK.md)), and so has round 3's pick, the near-copy test, which came back weak (see [NEARCOPY.md](NEARCOPY.md)).

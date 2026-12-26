@@ -75,10 +75,38 @@ sign (all p around 0.002). The two hands differ: in Currier B the wider word add
 0.052), so A's word-level part is more of a two-sign boundary effect. This fits B being the richer hand, with the stronger
 tie. The code is `src/grid_twosign_run.py`.
 
+## Round-6 re-check: taking out page drift
+
+A later model-panel audit (see [ROUND6.md](ROUND6.md)) flagged a real confound. Words cluster by page, and pages differ in
+which first signs they use, so a corpus-wide null can let that page-to-page drift leak in and look like word-level structure.
+We re-ran the test with stricter nulls that shuffle the next word's first sign only **within the same page**, within the same
+third of a line, and within page-and-line-third together, and also with exact repeated word-pairs dropped. The code is
+`src/grid_recheck_run.py`; effect sizes carry a page-block bootstrap 95% range. 2000 shuffles.
+
+Page drift is real — it accounts for about a third of the raw effect — but the word-level signal survives every stricter null.
+
+| Group | whole word beyond last sign: corpus null → page×line-third null | beyond last **two** signs: corpus → page×line-third |
+|---|---|---|
+| Currier B | +0.096 → **+0.074 bits** (z 14) | +0.065 → **+0.044** (z 9) |
+| Currier A | +0.066 → **+0.038 bits** (z 5) | +0.029 → **+0.016** (z 2.4, p 0.008 — marginal) |
+| All open pages | +0.120 → **+0.068 bits** (z 16) | +0.079 → **+0.040** (z 10) |
+
+What changes:
+
+- The headline holds. The whole word still adds a real slice beyond its last sign, in both hands and overall, after page
+  drift is removed. But the figures are about a third smaller than the corpus-null numbers higher up, so treat the
+  page-controlled numbers here as the honest ones.
+- The genuine beyond-two-signs structure (the "rest of the word" column in the follow-up) stays solid in Currier B and across
+  all pages, and survives dropping exact repeats.
+- **Currier A's beyond-two-signs part is now only marginal** (z 2.4). So the earlier claim that A also has wider-word
+  structure past the boundary is softened: in A it is mostly a two-sign boundary effect, with at most a faint wider-word trace.
+
 ## Caveats
 
-- "The whole word adds X" means beyond its last sign. The follow-up above shows this is genuinely wider-word structure, not
-  only a two-sign rule — most clearly in Currier B.
+- "The whole word adds X" means beyond its last sign. The follow-up shows this is genuinely wider-word structure, not only a
+  two-sign rule — most clearly in Currier B. After the round-6 page-drift control the word-level figures are about a third
+  smaller; use the page-controlled numbers in the round-6 section as the honest ones, and read Currier A's wider-word part as
+  marginal.
 - The measure predicts only the next word's **first sign**, which is what the tie is about; it is not a full grammar probe.
 - Information is in bits, debiased against the permutation null; raw (undebiased) figures are higher and should not be used.
 - AI wrote and ran this, and no person has checked it.
