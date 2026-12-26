@@ -1,0 +1,68 @@
+[
+ {
+  "group": "Currier B",
+  "pages": 66,
+  "first-line p/f words": 592,
+  "body-line p/f words": 156,
+  "swap to t/k found on same page: first line": 0.1841,
+  "swap to t/k found on same page: body lines": 0.1282,
+  "first-line swap looked up on a random other page": 0.1354,
+  "first-line swap to d/l/r/s (per sign)": 0.0414,
+  "first-line p/f deleted": 0.1622,
+  "body t/k words: twin with the other of t/k on same page": 0.3665,
+  "tall signs, first lines": {
+   "p-type per word": 0.1742,
+   "t/k-type per word": 0.4777,
+   "all tall per word": 0.6519
+  },
+  "tall signs, body lines": {
+   "p-type per word": 0.0121,
+   "t/k-type per word": 0.4954,
+   "all tall per word": 0.5075
+  }
+ },
+ {
+  "group": "Currier A",
+  "pages": 84,
+  "first-line p/f words": 247,
+  "body-line p/f words": 79,
+  "swap to t/k found on same page: first line": 0.1822,
+  "swap to t/k found on same page: body lines": 0.2025,
+  "first-line swap looked up on a random other page": 0.0774,
+  "first-line swap to d/l/r/s (per sign)": 0.0202,
+  "first-line p/f deleted": 0.0688,
+  "body t/k words: twin with the other of t/k on same page": 0.128,
+  "tall signs, first lines": {
+   "p-type per word": 0.2041,
+   "t/k-type per word": 0.2883,
+   "all tall per word": 0.4925
+  },
+  "tall signs, body lines": {
+   "p-type per word": 0.0135,
+   "t/k-type per word": 0.4336,
+   "all tall per word": 0.4471
+  }
+ },
+ {
+  "group": "all open pages",
+  "pages": 159,
+  "first-line p/f words": 854,
+  "body-line p/f words": 244,
+  "swap to t/k found on same page: first line": 0.1815,
+  "swap to t/k found on same page: body lines": 0.1475,
+  "first-line swap looked up on a random other page": 0.0803,
+  "first-line swap to d/l/r/s (per sign)": 0.0345,
+  "first-line p/f deleted": 0.1335,
+  "body t/k words: twin with the other of t/k on same page": 0.297,
+  "tall signs, first lines": {
+   "p-type per word": 0.1812,
+   "t/k-type per word": 0.4257,
+   "all tall per word": 0.6069
+  },
+  "tall signs, body lines": {
+   "p-type per word": 0.0128,
+   "t/k-type per word": 0.4752,
+   "all tall per word": 0.488
+  }
+ }
+]

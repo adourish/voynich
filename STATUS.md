@@ -1,0 +1,90 @@
+# Where we are and what is next
+
+*Updated 25 December 2026. The one-page progress note. The full list of everything tried is in
+[SUMMARY.md](SUMMARY.md).*
+
+**It is not solved, and we are not close to reading it.** We do not try to translate it. What has changed this month is
+that we now have a fairly sharp picture of how the text was put on the page.
+
+## The picture so far
+
+1. **It is not plain prose in a simple code.** A plain language written letter for letter is ruled out, and so is a
+   one-sign-per-letter code ([RESULTS.md](RESULTS.md), [KNOWN.md](KNOWN.md)).
+2. **Words are built from slots**: a front part, a middle and an ending.
+3. **Neighbouring words are tied, but only inside a line.** The last sign of a word limits how the next word starts.
+   A smaller part of that tie depends on the whole word ([GRID.md](GRID.md)).
+4. **The line is a unit.** The word-level tie stops at the line break. In Latin, Italian and German prose wrapped the
+   same way it carries straight across ([LINEBREAK.md](LINEBREAK.md)). Undoing the marks at line edges does not bring
+   it back ([UNDRESS.md](UNDRESS.md)).
+5. **A word's place changes how it is dressed.** A paragraph's first word gets a tall sign in front of an ordinary word
+   ([OPENER.md](OPENER.md)). A paragraph's first line is packed with p and f ([SWAP.md](SWAP.md)). Line-first words often
+   carry an extra d, y or s. Words ending in m sit at the line end.
+6. **In Currier B a page has settings.** A page leans to `-ain` or `-aiin`, to one e or two, to k or t, to ch or sh, and
+   unrelated words on the page lean the same way ([PAGETAIL.md](PAGETAIL.md)). Currier A barely does this.
+7. **There is a thin layer of copying from nearby lines** ([GEOMETRY.md](GEOMETRY.md), [NEARCOPY.md](NEARCOPY.md)).
+8. **Picture labels do not behave like names** ([LABELREF.md](LABELREF.md)).
+9. **A cipher with many changing spellings, as we built it, does not fit**, and that "no" has teeth: the same search
+   gets close to a cipher we planted ourselves ([POWER.md](POWER.md)).
+
+Put together: **line-by-line, locally built text with page-level habits.** Not readable prose, and not noise. This does
+not tell us whether it carries meaning. Text made line by line (a list, verse, entries) or a cipher that starts again on
+each line would look like this too.
+
+## What happened in the last few days
+
+- **A second transliteration and a second way of grouping signs** gave the same answer for the word-level tie
+  ([GRID.md](GRID.md)).
+- **A large outside audit** (223 graded findings from a Reddit user's public sheet) was added to
+  [community/](community/README.md).
+- **Round 7:** the 13-model panel chose three tests; all three were run ([ROUND7.md](ROUND7.md)): the opener test, the
+  line-break test and the power check.
+- **A blind reading of the whole text.** Six fresh AI readers read all of it, three the real text and three a scrambled
+  copy, without being told which. All six told them apart. Their 277 claims were sorted, and most were things already
+  measured ([READING.md](READING.md)).
+- **Round 8:** the panel turned the new claims into three tests and a step-by-step "making process"
+  ([ROUND8.md](ROUND8.md)). All three tests were run:
+
+| Test | Result |
+|---|---|
+| Are first-line p words the page's t and k words in disguise? | Partly. Yes in Currier A; in Currier B the p is mostly an added sign ([SWAP.md](SWAP.md)) |
+| Does a page pick its word-ending? | Yes in Currier B, clearly. Barely in Currier A ([PAGETAIL.md](PAGETAIL.md)) |
+| With the dressing undone, does the tie cross the line break? | No. The line stays a fresh start ([UNDRESS.md](UNDRESS.md)) |
+
+## How the panel's predictions did
+
+| Prediction | Outcome |
+|---|---|
+| The tie still stops at the line break once dressing is undone (most models) | Held |
+| The tie would rise to over 60% across the break (Opus 5.5) | Failed |
+| Page switches act on every word-start alike and are independent of each other (Sonnet 5.5) | Held in Currier B, with one exception (`-aiin` pages avoid sh) |
+| Undressing makes the stock of once-only words fall sharply (most models) | Failed: it fell by about 2% |
+| First-line p is a swap for the page's t or k (most models) | Half right: Currier A yes, Currier B mostly no |
+
+## What is next
+
+In this order:
+
+1. **Do the page settings follow the scribe hands?** Scholars have split the book among five hands. If a page's
+   settings match its hand, they are a scribe's spelling. If they cut across hands, they belong to the making of the
+   text.
+2. **Run the page-setting test on a second transliteration.** `-ain` against `-aiin` rests on counting short strokes,
+   which transcribers find hard.
+3. **Does the front sign of a line-first word depend on the line above?** The undressing test hints that it does. This
+   would tie the dressing to the known habit that a line avoids the first sign of the line above
+   ([LINESTARTS.md](LINESTARTS.md)).
+4. **The remaining blind-reading leads:** a rare form running over neighbouring lines, the same word ending lines in a
+   row, and hidden paragraph starts inside long bath-section paragraphs.
+5. **Build the panel's making process as a text-maker** (page settings, slot table, line by line, nearby copying,
+   dressing last) and score it on the full set of measures, on held-back pages. This is the real test of the picture
+   above: nothing we have built so far matches the book on everything.
+6. **Smaller items still owed:** confidence ranges across all tests, a note on how many tests we have run, and a planted
+   check for the "not a plain language" claim.
+
+## What would change our mind
+
+- A built text of some kind matching the book on every measure, on pages kept back for the check.
+- The page settings turning out to be a transcriber's habit, not the book's.
+- An outside reader finding a mistake. Ideas and corrections are welcome through a GitHub issue (see
+  [README.md](README.md)).
+
+AI wrote and ran all of this, and no person has checked it.

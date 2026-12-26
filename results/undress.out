@@ -1,0 +1,45 @@
+
+Currier B | real
+  rules: {'R1 seen': 387, 'R2 seen': 592, 'R3 seen': 1615, 'R3 changed': 317, 'R1 changed': 85, 'R2 changed': 109}
+  stock before {'words': 18714, 'distinct words': 4158, 'seen once': 2836, 'share of distinct words seen once': 0.6821}
+  stock after  {'words': 18714, 'distinct words': 4085, 'seen once': 2817, 'share of distinct words seen once': 0.6896}
+  tie before word  cross +0.0115 (z 0.91)  within at same size +0.0476 [0.0193, 0.0783]  ratio 0.241  at-or-below 0.005
+  tie before two   cross +0.0013 (z 0.12)  within at same size +0.0269 [0.0001, 0.0586]  ratio 0.049  at-or-below 0.04
+  tie before sec   cross +0.0231 (z 2.88)  within at same size +0.0261 [0.01, 0.044]  ratio 0.887  at-or-below 0.37
+  tie after  word  cross -0.0029 (z -0.23)  within at same size +0.0504 [0.0231, 0.0794]  ratio -0.058  at-or-below 0.0
+  tie after  two   cross -0.0118 (z -1.07)  within at same size +0.0306 [0.0049, 0.0545]  ratio -0.385  at-or-below 0.0
+  tie after  sec   cross +0.0148 (z 1.86)  within at same size +0.0268 [0.0116, 0.0441]  ratio 0.553  at-or-below 0.095
+
+Currier B | scrambled
+  rules: {'R1 seen': 387, 'R2 seen': 191, 'R3 seen': 1615, 'R3 changed': 35, 'R2 changed': 39, 'R1 changed': 10}
+  stock before {'words': 18714, 'distinct words': 4158, 'seen once': 2836, 'share of distinct words seen once': 0.6821}
+  stock after  {'words': 18714, 'distinct words': 4146, 'seen once': 2824, 'share of distinct words seen once': 0.6811}
+  tie before word  cross +0.0029 (z 0.2)  within at same size +0.0027 [-0.0239, 0.029]  ratio 1.06  at-or-below 0.505
+  tie before two   cross +0.0048 (z 0.39)  within at same size -0.0003 [-0.0222, 0.0265]  ratio -16.33  at-or-below 0.715
+  tie before sec   cross -0.0017 (z -0.22)  within at same size -0.0016 [-0.0159, 0.0159]  ratio 1.079  at-or-below 0.525
+  tie after  word  cross +0.0002 (z 0.01)  within at same size +0.0001 [-0.031, 0.0294]  ratio 3.292  at-or-below 0.53
+  tie after  two   cross +0.0022 (z 0.17)  within at same size -0.0002 [-0.0232, 0.0233]  ratio -10.947  at-or-below 0.56
+  tie after  sec   cross -0.0012 (z -0.15)  within at same size -0.0019 [-0.0147, 0.013]  ratio 0.607  at-or-below 0.565
+
+all open pages | real
+  rules: {'R1 seen': 579, 'R3 seen': 2613, 'R3 changed': 409, 'R2 seen': 854, 'R2 changed': 155, 'R1 changed': 115}
+  stock before {'words': 27455, 'distinct words': 6053, 'seen once': 4153, 'share of distinct words seen once': 0.6861}
+  stock after  {'words': 27455, 'distinct words': 5972, 'seen once': 4129, 'share of distinct words seen once': 0.6914}
+  tie before word  cross +0.0163 (z 1.68)  within at same size +0.0431 [0.0186, 0.0689]  ratio 0.378  at-or-below 0.005
+  tie before two   cross +0.0085 (z 1.01)  within at same size +0.0233 [0.0029, 0.0435]  ratio 0.367  at-or-below 0.1
+  tie before sec   cross +0.0129 (z 2.18)  within at same size +0.0260 [0.0113, 0.0415]  ratio 0.497  at-or-below 0.035
+  tie after  word  cross +0.0033 (z 0.33)  within at same size +0.0455 [0.0237, 0.0716]  ratio 0.073  at-or-below 0.0
+  tie after  two   cross -0.0026 (z -0.3)  within at same size +0.0260 [0.0078, 0.0431]  ratio -0.101  at-or-below 0.0
+  tie after  sec   cross +0.0052 (z 0.87)  within at same size +0.0251 [0.0137, 0.0396]  ratio 0.209  at-or-below 0.005
+
+all open pages | scrambled
+  rules: {'R1 seen': 579, 'R3 seen': 2613, 'R2 seen': 290, 'R3 changed': 71, 'R1 changed': 19, 'R2 changed': 52}
+  stock before {'words': 27455, 'distinct words': 6053, 'seen once': 4153, 'share of distinct words seen once': 0.6861}
+  stock after  {'words': 27455, 'distinct words': 6040, 'seen once': 4149, 'share of distinct words seen once': 0.6869}
+  tie before word  cross +0.0125 (z 1.12)  within at same size -0.0040 [-0.021, 0.0166]  ratio -3.147  at-or-below 0.92
+  tie before two   cross +0.0109 (z 1.11)  within at same size -0.0032 [-0.0206, 0.0148]  ratio -3.451  at-or-below 0.94
+  tie before sec   cross +0.0054 (z 0.89)  within at same size +0.0002 [-0.0101, 0.0122]  ratio 22.112  at-or-below 0.82
+  tie after  word  cross +0.0098 (z 0.86)  within at same size -0.0009 [-0.0201, 0.0187]  ratio -11.412  at-or-below 0.845
+  tie after  two   cross +0.0072 (z 0.75)  within at same size -0.0025 [-0.021, 0.0141]  ratio -2.904  at-or-below 0.83
+  tie after  sec   cross +0.0036 (z 0.59)  within at same size +0.0013 [-0.0098, 0.014]  ratio 2.846  at-or-below 0.665
+[wrote results/undress.json]

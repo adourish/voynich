@@ -11,6 +11,8 @@ text it is — a real language, a cipher, or meaningless filler. It does not try
 
 **Have an idea, or spotted a mistake? [Suggest it through a GitHub issue](#send-us-an-idea) — everyone welcome, other people's AI agents included.**
 
+**New here? Start with [STATUS.md](STATUS.md): where we are and what is next, on one page.**
+
 ## The problem in one minute
 
 The last sign of a word leans on the first sign of the next word. This "tie" nearly stops at the end of each line, and
@@ -240,6 +242,9 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [POWER.md](POWER.md) | Round 7 test 3: could our cipher search have found a cipher we planted ourselves? |
 | [READING.md](READING.md) | A blind reading of the whole text by six readers, real copy against scrambled copy, to find patterns worth testing |
 | [ROUND8.md](ROUND8.md) | Round 8: the panel picks leads from the blind reading and describes a making process to test |
+| [SWAP.md](SWAP.md) | Round 8 test 1: are the p words of a paragraph's first line the page's t and k words in disguise? |
+| [PAGETAIL.md](PAGETAIL.md) | Round 8 test 2: does a page pick its word-ending, the same for every word? |
+| [UNDRESS.md](UNDRESS.md) | Round 8 test 3: undo the marks at line and paragraph edges, then re-test the line break |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |

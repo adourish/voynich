@@ -1,0 +1,405 @@
+{
+ "rules": "fixed before any measure was run. \"Plain words\" of a page = its paragraph words that are neither\nthe first word of a line nor on a paragraph's first line.\n  R1  first word of a paragraph: if it starts with p, t, k or f, is not itself a plain word of the page,\n      and what is left after taking that sign off IS a plain word of the page -> take the sign off.\n  R2  other words on a paragraph's first line holding exactly one of p, f, cph, cfh: put t or k (cth or\n      ckh) in its place if that gives a plain word of the page (the commoner one if both do).\n  R3  first word of any other line: if it starts with d, y or s, is not itself a plain word of the page,\n      and what is left IS a plain word of the page -> take the sign off.\n  Words ending in m are left alone.\nThe same rules are run on a scrambled copy (each page's words dealt at random into the same lines), where\nthey should create nothing.",
+ "runs": [
+  {
+   "group": "Currier B",
+   "copy": "real",
+   "rule counts": {
+    "R1 seen": 387,
+    "R2 seen": 592,
+    "R3 seen": 1615,
+    "R3 changed": 317,
+    "R1 changed": 85,
+    "R2 changed": 109
+   },
+   "stock before": {
+    "words": 18714,
+    "distinct words": 4158,
+    "seen once": 2836,
+    "share of distinct words seen once": 0.6821
+   },
+   "stock after": {
+    "words": 18714,
+    "distinct words": 4085,
+    "seen once": 2817,
+    "share of distinct words seen once": 0.6896
+   },
+   "tie before": {
+    "group": "Currier B real before",
+    "within_pairs": 16712,
+    "cross_pairs": 1936,
+    "sec": {
+     "cross": 0.0231,
+     "cross_z": 2.88,
+     "within_matched_mean": 0.0261,
+     "within_matched_95": [
+      0.01,
+      0.044
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.37,
+     "ratio": 0.887
+    },
+    "word": {
+     "cross": 0.0115,
+     "cross_z": 0.91,
+     "within_matched_mean": 0.0476,
+     "within_matched_95": [
+      0.0193,
+      0.0783
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.005,
+     "ratio": 0.241
+    },
+    "two": {
+     "cross": 0.0013,
+     "cross_z": 0.12,
+     "within_matched_mean": 0.0269,
+     "within_matched_95": [
+      0.0001,
+      0.0586
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.04,
+     "ratio": 0.049
+    }
+   },
+   "tie after": {
+    "group": "Currier B real undressed",
+    "within_pairs": 16712,
+    "cross_pairs": 1936,
+    "sec": {
+     "cross": 0.0148,
+     "cross_z": 1.86,
+     "within_matched_mean": 0.0268,
+     "within_matched_95": [
+      0.0116,
+      0.0441
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.095,
+     "ratio": 0.553
+    },
+    "word": {
+     "cross": -0.0029,
+     "cross_z": -0.23,
+     "within_matched_mean": 0.0504,
+     "within_matched_95": [
+      0.0231,
+      0.0794
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.0,
+     "ratio": -0.058
+    },
+    "two": {
+     "cross": -0.0118,
+     "cross_z": -1.07,
+     "within_matched_mean": 0.0306,
+     "within_matched_95": [
+      0.0049,
+      0.0545
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.0,
+     "ratio": -0.385
+    }
+   }
+  },
+  {
+   "group": "Currier B",
+   "copy": "scrambled",
+   "rule counts": {
+    "R1 seen": 387,
+    "R2 seen": 191,
+    "R3 seen": 1615,
+    "R3 changed": 35,
+    "R2 changed": 39,
+    "R1 changed": 10
+   },
+   "stock before": {
+    "words": 18714,
+    "distinct words": 4158,
+    "seen once": 2836,
+    "share of distinct words seen once": 0.6821
+   },
+   "stock after": {
+    "words": 18714,
+    "distinct words": 4146,
+    "seen once": 2824,
+    "share of distinct words seen once": 0.6811
+   },
+   "tie before": {
+    "group": "Currier B scrambled before",
+    "within_pairs": 16712,
+    "cross_pairs": 1936,
+    "sec": {
+     "cross": -0.0017,
+     "cross_z": -0.22,
+     "within_matched_mean": -0.0016,
+     "within_matched_95": [
+      -0.0159,
+      0.0159
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.525,
+     "ratio": 1.079
+    },
+    "word": {
+     "cross": 0.0029,
+     "cross_z": 0.2,
+     "within_matched_mean": 0.0027,
+     "within_matched_95": [
+      -0.0239,
+      0.029
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.505,
+     "ratio": 1.06
+    },
+    "two": {
+     "cross": 0.0048,
+     "cross_z": 0.39,
+     "within_matched_mean": -0.0003,
+     "within_matched_95": [
+      -0.0222,
+      0.0265
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.715,
+     "ratio": -16.33
+    }
+   },
+   "tie after": {
+    "group": "Currier B scrambled undressed",
+    "within_pairs": 16712,
+    "cross_pairs": 1936,
+    "sec": {
+     "cross": -0.0012,
+     "cross_z": -0.15,
+     "within_matched_mean": -0.0019,
+     "within_matched_95": [
+      -0.0147,
+      0.013
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.565,
+     "ratio": 0.607
+    },
+    "word": {
+     "cross": 0.0002,
+     "cross_z": 0.01,
+     "within_matched_mean": 0.0001,
+     "within_matched_95": [
+      -0.031,
+      0.0294
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.53,
+     "ratio": 3.292
+    },
+    "two": {
+     "cross": 0.0022,
+     "cross_z": 0.17,
+     "within_matched_mean": -0.0002,
+     "within_matched_95": [
+      -0.0232,
+      0.0233
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.56,
+     "ratio": -10.947
+    }
+   }
+  },
+  {
+   "group": "all open pages",
+   "copy": "real",
+   "rule counts": {
+    "R1 seen": 579,
+    "R3 seen": 2613,
+    "R3 changed": 409,
+    "R2 seen": 854,
+    "R2 changed": 155,
+    "R1 changed": 115
+   },
+   "stock before": {
+    "words": 27455,
+    "distinct words": 6053,
+    "seen once": 4153,
+    "share of distinct words seen once": 0.6861
+   },
+   "stock after": {
+    "words": 27455,
+    "distinct words": 5972,
+    "seen once": 4129,
+    "share of distinct words seen once": 0.6914
+   },
+   "tie before": {
+    "group": "all open pages real before",
+    "within_pairs": 24263,
+    "cross_pairs": 3033,
+    "sec": {
+     "cross": 0.0129,
+     "cross_z": 2.18,
+     "within_matched_mean": 0.026,
+     "within_matched_95": [
+      0.0113,
+      0.0415
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.035,
+     "ratio": 0.497
+    },
+    "word": {
+     "cross": 0.0163,
+     "cross_z": 1.68,
+     "within_matched_mean": 0.0431,
+     "within_matched_95": [
+      0.0186,
+      0.0689
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.005,
+     "ratio": 0.378
+    },
+    "two": {
+     "cross": 0.0085,
+     "cross_z": 1.01,
+     "within_matched_mean": 0.0233,
+     "within_matched_95": [
+      0.0029,
+      0.0435
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.1,
+     "ratio": 0.367
+    }
+   },
+   "tie after": {
+    "group": "all open pages real undressed",
+    "within_pairs": 24263,
+    "cross_pairs": 3033,
+    "sec": {
+     "cross": 0.0052,
+     "cross_z": 0.87,
+     "within_matched_mean": 0.0251,
+     "within_matched_95": [
+      0.0137,
+      0.0396
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.005,
+     "ratio": 0.209
+    },
+    "word": {
+     "cross": 0.0033,
+     "cross_z": 0.33,
+     "within_matched_mean": 0.0455,
+     "within_matched_95": [
+      0.0237,
+      0.0716
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.0,
+     "ratio": 0.073
+    },
+    "two": {
+     "cross": -0.0026,
+     "cross_z": -0.3,
+     "within_matched_mean": 0.026,
+     "within_matched_95": [
+      0.0078,
+      0.0431
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.0,
+     "ratio": -0.101
+    }
+   }
+  },
+  {
+   "group": "all open pages",
+   "copy": "scrambled",
+   "rule counts": {
+    "R1 seen": 579,
+    "R3 seen": 2613,
+    "R2 seen": 290,
+    "R3 changed": 71,
+    "R1 changed": 19,
+    "R2 changed": 52
+   },
+   "stock before": {
+    "words": 27455,
+    "distinct words": 6053,
+    "seen once": 4153,
+    "share of distinct words seen once": 0.6861
+   },
+   "stock after": {
+    "words": 27455,
+    "distinct words": 6040,
+    "seen once": 4149,
+    "share of distinct words seen once": 0.6869
+   },
+   "tie before": {
+    "group": "all open pages scrambled before",
+    "within_pairs": 24263,
+    "cross_pairs": 3033,
+    "sec": {
+     "cross": 0.0054,
+     "cross_z": 0.89,
+     "within_matched_mean": 0.0002,
+     "within_matched_95": [
+      -0.0101,
+      0.0122
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.82,
+     "ratio": 22.112
+    },
+    "word": {
+     "cross": 0.0125,
+     "cross_z": 1.12,
+     "within_matched_mean": -0.004,
+     "within_matched_95": [
+      -0.021,
+      0.0166
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.92,
+     "ratio": -3.147
+    },
+    "two": {
+     "cross": 0.0109,
+     "cross_z": 1.11,
+     "within_matched_mean": -0.0032,
+     "within_matched_95": [
+      -0.0206,
+      0.0148
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.94,
+     "ratio": -3.451
+    }
+   },
+   "tie after": {
+    "group": "all open pages scrambled undressed",
+    "within_pairs": 24263,
+    "cross_pairs": 3033,
+    "sec": {
+     "cross": 0.0036,
+     "cross_z": 0.59,
+     "within_matched_mean": 0.0013,
+     "within_matched_95": [
+      -0.0098,
+      0.014
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.665,
+     "ratio": 2.846
+    },
+    "word": {
+     "cross": 0.0098,
+     "cross_z": 0.86,
+     "within_matched_mean": -0.0009,
+     "within_matched_95": [
+      -0.0201,
+      0.0187
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.845,
+     "ratio": -11.412
+    },
+    "two": {
+     "cross": 0.0072,
+     "cross_z": 0.75,
+     "within_matched_mean": -0.0025,
+     "within_matched_95": [
+      -0.021,
+      0.0141
+     ],
+     "share_of_within_draws_at_or_below_cross": 0.83,
+     "ratio": -2.904
+    }
+   }
+  }
+ ]
+}

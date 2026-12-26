@@ -85,6 +85,10 @@ What the panel expects from the undressed text:
 3. Build the undressed text by rules fixed in advance, run it and the scrambled copy through the measures, and read off
    the fork on the line break.
 
+**Update: all three were run.** The swap is partly true ([SWAP.md](SWAP.md)); a page does pick its ending in Currier B
+([PAGETAIL.md](PAGETAIL.md)); and with the dressing undone the tie still stops at the line break
+([UNDRESS.md](UNDRESS.md)). The scorecard of predictions is in [STATUS.md](STATUS.md).
+
 AI wrote and ran this, and no person has checked it.
 
 ## The 13 answers in full

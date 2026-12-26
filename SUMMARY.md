@@ -1,7 +1,7 @@
 # What we have tried, and where it stands
 
 A plain list of every idea this project has tested, newest at the bottom of each group, so you can see at a glance what is
-ruled out and what is still open. The full numbers are in the files named. Every "try" is also a row in
+ruled out and what is still open. For the one-page progress note, see [STATUS.md](STATUS.md). The full numbers are in the files named. Every "try" is also a row in
 [TRIED.csv](TRIED.csv), failures included.
 
 **The short of it:** it does not look like a plain language; we cannot tell a code from nonsense; nothing we built matches
@@ -48,6 +48,10 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 | The tie between neighbouring words | Real; at least two parts; stronger the closer the words stand | [TIE.md](TIE.md), [GAPS.md](GAPS.md) |
 | The tie stops at a line end | Nearly; verse does the same, so it is not a sign of nonsense | [SEARCH.md](SEARCH.md) |
 | A line avoids the first sign of the line above | Real; others found it first; cause unsettled | [LINESTARTS.md](LINESTARTS.md) |
+| The line is a unit | The word-level tie does not cross a line break; in wrapped real prose it does. Undoing the marks at line edges does not bring it back | [LINEBREAK.md](LINEBREAK.md), [UNDRESS.md](UNDRESS.md) |
+| Paragraph-first words | An ordinary word with a tall sign put in front, not new vocabulary | [OPENER.md](OPENER.md) |
+| p and f on a paragraph's first line | About 14 times the usual rate; a swap for t or k in Currier A, mostly an added sign in Currier B | [SWAP.md](SWAP.md) |
+| A page picks its spelling | In Currier B a page leans to `-ain` or `-aiin`, one e or two, k or t, ch or sh, across unrelated words; barely in Currier A | [PAGETAIL.md](PAGETAIL.md) |
 
 ## The drawings
 
