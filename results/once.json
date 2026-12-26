@@ -1,0 +1,9 @@
+{
+ "pages": 66,
+ "once-only words (3 signs or more)": 2803,
+ "with a commoner one-sign neighbour on their own page": 0.3428,
+ "with one on a random other page": 0.2165,
+ "of those with a same-page neighbour: share where it comes first": 0.6857,
+ "same, with the page's word order dealt at random": 0.6774,
+ "cases": 961
+}

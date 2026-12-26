@@ -1,0 +1,22 @@
+You are one of 13 AI models on a panel studying the Voynich manuscript (Beinecke MS 408). We do NOT try to decode or translate it and give no word a meaning. We ask what kind of text it is and how it was put on the page. Be concrete and sceptical. Under 650 words.
+
+WHAT WE KNEW BEFORE TODAY
+- Words are built from slots. Neighbouring words are tied (a word's last sign limits the next word's first sign), but only inside a line: the tie stops at the line break, unlike wrapped Latin, Italian or German prose.
+- A word's place changes how it is dressed (paragraph-first word, paragraph's first line, line-first and line-last word).
+- In Currier B (one of the two writing styles) each page has four spelling "settings": -ain or -aiin, one e or two, k or t, ch or sh. Unrelated words on a page lean the same way.
+- A line-by-line text-maker with no message (version 2) matched 6 of 7 hard measures on unseen pages. Its one miss: the book has about 50% more "near copies" (a word one sign away from a nearby word).
+
+NEW RESULTS FROM TODAY
+1. Strokes counted from the page photographs: the page lean to -ain/-aiin and to e/ee is in the ink (page lean typed vs counted from ink r 0.70 and 0.57). It is not a typist's habit.
+2. Scribes: for -ain/-aiin and k/t, the two main Currier B scribes have the same overall rate (62% and 62%; 34% and 33%) and each still swings widely page by page. Only 2-3% of page variation is between scribes. One e/two e is 41% between scribes; ch/sh 19%.
+3. Leaves: the front and back of one leaf agree strongly on all four settings (r 0.52 to 0.66). The back of a leaf and the front of the next agree less (0.18 to 0.56). Pages two apart agree weakly (0.17 to 0.31).
+4. Pages with narrower letters use more of the long forms (-aiin, ee): r about -0.5 between letter width and long-form rate.
+5. A near copy does NOT sit under its source: a word one sign away from a word 1-3 lines above is no closer to it, left to right, than to one 6-10 lines above.
+6. Eight AI readers were given 15 real sheets and 15 machine-made sheets (same shapes, re-lettered). 4 of 8 picked the real one. The four who were wrong all said the real text "loops like a program": the same common word 3-4 times in a row, lines built from one word family. Counted against 20 runs of the maker, the real text: shares 6.5% of a line's words with the line above (maker 2-3%); has a word come back later in its own line twice as often; uses 304 different words per 1000 (maker ~400); doubles only COMMON words (maker doubled rare ones); has favourite words bunched on particular sheets.
+7. Text-maker version 3 fixed those faults (clean marks; near copies must be real words; reuse from the line and the line above). It now hits near copies for the first time, but scores 5 of 7: it re-uses too much (too few words used only once: 0.58 vs the book's 0.70) and its new words are too regular in slot order. Whole-word reuse from the line above was turned nearly off by the fit; the reuse came from real-word near copies and page-wide reuse instead.
+
+YOUR TASK. Answer all four, numbered.
+1. PAGE SETTINGS. They are in the ink, mostly not the scribe, shared by the two sides of a leaf, and drift through the book. Give the ONE explanation you find most likely and ONE test, using only the transliteration or the page photographs, that could show it wrong.
+2. THE MAKER'S TRADE-OFF. The book has BOTH heavy reuse of common words AND a long tail of words used once. Our maker gets one or the other. Propose ONE concrete mechanism (in words a programmer could build) that would give both at once.
+3. NEXT TEST. Name the single most useful test to run next, what you predict it will show, and what result would change your mind about the text.
+4. YOUR PRIOR. In one line: your current probability split between (a) meaningful text in an unknown system, (b) a cipher of a known language, (c) text with no message. And which of today's results moved you most.

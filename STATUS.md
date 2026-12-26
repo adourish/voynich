@@ -1,6 +1,6 @@
 # Where we are and what is next
 
-*Updated 25 December 2026. The one-page progress note. The full list of everything tried is in
+*Updated 27 December 2026. The one-page progress note. The full list of everything tried is in
 [SUMMARY.md](SUMMARY.md).*
 
 **It is not solved, and we are not close to reading it.** We do not try to translate it. What has changed this month is
@@ -65,6 +65,10 @@ each line would look like this too.
 ## What is next
 
 In this order:
+
+- **Round 11** ([ROUND11.md](ROUND11.md)) is part done: 7 of 13 models answered before the computer ran short of
+  memory. They agree on a design for text-maker version 4 (reuse by count with a discount; new words made by
+  changing one slot of an existing word). To do: ask the other six, then build version 4.
 
 - **Line maker version 3 is built and scored** ([LINEMAKER.md](LINEMAKER.md)): 5 of 7 hard measures on the second
   half, as guessed. It gets near copies right for the first time and fixes the rule-breaking, but now re-uses words
