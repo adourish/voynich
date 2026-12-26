@@ -84,6 +84,10 @@ back in the running.
 Three tests, in order of how cheap and decisive they are:
 
 1. The paragraph-opener strip test (cheap, settles whether the audit's one big positive is content or decoration).
+   **Done — see [OPENER.md](OPENER.md).** The effect replicates (openers are once-only words three to four times as often
+   as chance), but 83–87% of openers begin with a decorative opening gallows, and once that sign is stripped the residue
+   is an ordinary attested word at the matched-random rate. So the audit's one big positive is a formatting flourish, not
+   a new-word class — it folds into the mechanical/local picture rather than opening a content lead.
 2. The cross-line-break word-tie test with a real-prose positive control (the "is the line the unit" question).
 3. The "not a language" power check: a planted enciphered real text through our whole battery.
 
