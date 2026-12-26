@@ -47,6 +47,28 @@ def near2(s, rng):
     return t
 
 
+def draw3(rng):
+    return {"p_chain": round(rng.uniform(0, 0.5), 3), "p_same": round(rng.uniform(0, 0.3), 3),
+            "p_up": round(rng.uniform(0, 0.3), 3), "p_near": round(rng.uniform(0, 0.2), 3),
+            "p_reuse": round(rng.uniform(0, 0.5), 3), "p_split": round(rng.uniform(0, 0.1), 3),
+            "gamma": round(rng.uniform(0, 3), 2), "k": rng.choice([2, 4, 8, 16])}
+
+
+TOPS3 = {"p_chain": 0.9, "p_same": 0.5, "p_up": 0.5, "p_near": 0.4, "p_reuse": 0.7, "p_split": 0.3, "gamma": 4}
+EXTRA = None                                             # version 3 adds two reuse numbers to the fit
+EXTRA_SCALE = {"line above": 0.01, "comes back": 0.006}
+
+
+def near3(s, rng):
+    t = dict(s)
+    key = rng.choice(list(TOPS3) + ["k"])
+    if key == "k":
+        t["k"] = rng.choice([2, 4, 8, 16])
+    else:
+        t[key] = round(min(TOPS3[key], max(0.0, t[key] + rng.gauss(0, 0.12 * TOPS3[key]))), 3)
+    return t
+
+
 def draw(rng):
     return {"p_chain": round(rng.uniform(0, 0.6), 3), "p_reuse": round(rng.uniform(0, 0.7), 3),
             "p_copy": round(rng.uniform(0, 0.3), 3), "gamma": round(rng.uniform(0, 3), 2), "k": rng.choice([2, 4, 8, 16])}
@@ -67,12 +89,22 @@ def fit(language):
     side = vr.Side("explore", language)
     L = lm.learn(side.pages)
     target = vr.quick_text(m.from_manuscript(side.pages, glyphs))
+    global EXTRA
+    if TAG == "line3":
+        EXTRA = lm.reuse(side.lines)
+        print("reuse target", EXTRA)
     rng = random.Random(20261229)
     tries = []
 
     def one(s, i):
-        got = vr.quick(lm.make(s, L, L["shape"], seed=1000 + i))
-        tries.append({"setting": s, "quick": got, "loss": {f: vr.loss(got, target, f) for f in vr.FITS}})
+        text = lm.make(s, L, L["shape"], seed=1000 + i)
+        got = vr.quick(text)
+        ls = {f: vr.loss(got, target, f) for f in vr.FITS}
+        if EXTRA:
+            r = lm.reuse(text)
+            got = dict(got, **r)
+            ls["wide"] += sum(((r[k] - EXTRA[k]) / EXTRA_SCALE[k]) ** 2 for k in EXTRA)
+        tries.append({"setting": s, "quick": got, "loss": ls})
 
     t = time.time()
     for i in range(DRAWS):
@@ -134,6 +166,11 @@ if __name__ == "__main__":
         sys.argv.pop()
         lm, TAG, draw, near, DRAWS, LOCAL = line_make2, "line2", draw2, near2, 300, 150
         REASON = "round 9 line maker version 2: frozen setting scored once on the second half"
+    if sys.argv[-1] == "3":
+        sys.argv.pop()
+        import line_make3
+        lm, TAG, draw, near, DRAWS, LOCAL = line_make3, "line3", draw3, near3, 700, 500
+        REASON = "line maker version 3 (after the second blind reading): frozen setting scored once on the second half"
     if sys.argv[1] == "fit":
         fit(sys.argv[2])
     else:

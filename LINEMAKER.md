@@ -122,7 +122,39 @@ the first half and was given the second half's page shapes. Numbers: `results/li
 - A maker with no message that matches more measures does not show the book has no message. It shows these measures can
   be met without one.
 - The maker draws real words from the first half. On the second half it must do without that half's own words.
-- AI wrote and ran this, and no person has checked it.
+- ## Version 3 (27 December 2026)
+
+Built from the faults eight AI readers found when they read real sheets beside version 2's sheets
+([BLIND4.md](BLIND4.md)). Program: `src/line_make3.py`. Versions 1 and 2 are left as they were.
+
+**What changed**
+
+- New words come only from words seen inside lines, so marks that belong to a place (line start, line end, a
+  paragraph's first line) are not carried to other places.
+- A line-start or paragraph-start sign is not added to a word that already begins with one.
+- A changed copy must be a real word one sign away, not a word with a random sign dropped in.
+- A word can be taken unchanged from earlier in its line or from the line above, common words favoured.
+- The fit now also aims at two reuse numbers: the share of a line's words found in the line above, and how often a
+  word comes back later in its own line.
+
+**Fitting, said plainly.** The first search (450 tries) gave a setting that scored 4 of 7 hard measures on the first
+half: words too short and the tie too weak. A longer search (1,200 tries) found a better one, loss 2.2 against
+version 2's 4.6, though the two losses are not the same sum, since version 3's has two more terms. Both fits are
+kept (`results/line3_fit_B_first.json`, `results/line3_fit_B.json`). All of this used the first half only.
+
+Setting: new words by chain 0.70, same line 0.01, line above 0.00, near copy 0.11, page reuse 0.14, split 0.008,
+tie strength 2.1, choices 4. The search turned whole-word reuse from the line and the line above almost off, and
+got the reuse numbers from near copies and page reuse instead.
+
+**First half:** hard 5 of 7, all 13 of 17. It hits the tie, the line-end tie, split words, near copies and the period
+finder. It misses words seen once (too few) and slot order. Version 2 scored 6 of 7 here but missed near copies.
+
+**Our guess for the second half, written before the run:** hard 5 of 7, with the same two misses (words seen once,
+slot order), and 12 of 17 overall. If near copies turn into a miss on the second half, the fix did not carry over.
+
+The second half has been used twice before (versions 1 and 2), so this score is weaker proof than a first use.
+
+AI wrote and ran this, and no person has checked it.
 
 ---
 
