@@ -8,11 +8,15 @@ on:
 
 jobs:
   mirror:
+    # Only the main repository mirrors; the copy on the backup account must not run this.
+    if: github.repository == 'adourish/voynich'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          # Without this, the checkout step's own sign-in is used for the push and the mirror refuses it.
+          persist-credentials: false
       - name: Push main to the mirror
         run: |
           git push --force "https://x-access-token:${MIRROR_TOKEN}@github.com/unclebulgaria9001/voynich.git" HEAD:main
