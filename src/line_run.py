@@ -69,6 +69,26 @@ def near3(s, rng):
     return t
 
 
+def draw4(rng):
+    return {"alpha": round(100 * 15 ** rng.random(), 1), "d": round(rng.uniform(0.3, 0.95), 3),
+            "local": round(rng.uniform(0, 2), 3), "p_edit": round(rng.uniform(0, 0.8), 3),
+            "p_chain": round(rng.uniform(0, 0.7), 3), "p_split": round(rng.uniform(0, 0.1), 3),
+            "gamma": round(rng.uniform(0, 3), 2), "k": rng.choice([2, 4, 8, 16])}
+
+
+TOPS4 = {"alpha": 2500, "d": 0.99, "local": 3, "p_edit": 0.95, "p_chain": 0.9, "p_split": 0.3, "gamma": 4}
+
+
+def near4(s, rng):
+    t = dict(s)
+    key = rng.choice(list(TOPS4) + ["k"])
+    if key == "k":
+        t["k"] = rng.choice([2, 4, 8, 16])
+    else:
+        t[key] = round(min(TOPS4[key], max(0.0, t[key] + rng.gauss(0, 0.1 * TOPS4[key]))), 3)
+    return t
+
+
 def draw(rng):
     return {"p_chain": round(rng.uniform(0, 0.6), 3), "p_reuse": round(rng.uniform(0, 0.7), 3),
             "p_copy": round(rng.uniform(0, 0.3), 3), "gamma": round(rng.uniform(0, 3), 2), "k": rng.choice([2, 4, 8, 16])}
@@ -90,7 +110,7 @@ def fit(language):
     L = lm.learn(side.pages)
     target = vr.quick_text(m.from_manuscript(side.pages, glyphs))
     global EXTRA
-    if TAG == "line3":
+    if TAG in ("line3", "line4"):
         EXTRA = lm.reuse(side.lines)
         print("reuse target", EXTRA)
     rng = random.Random(20261229)
@@ -171,6 +191,11 @@ if __name__ == "__main__":
         import line_make3
         lm, TAG, draw, near, DRAWS, LOCAL = line_make3, "line3", draw3, near3, 700, 500
         REASON = "line maker version 3 (after the second blind reading): frozen setting scored once on the second half"
+    if sys.argv[-1] == "4":
+        sys.argv.pop()
+        import line_make4
+        lm, TAG, draw, near, DRAWS, LOCAL = line_make4, "line4", draw4, near4, 500, 400
+        REASON = "line maker version 4 (round 11 design): frozen setting scored once on the second half"
     if sys.argv[1] == "fit":
         fit(sys.argv[2])
     else:

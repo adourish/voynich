@@ -194,6 +194,44 @@ to too small, and when version 3 doubles a word it still doubles rare ones where
 (to bring back words seen once), and let reuse favour common words more strongly. The slot-order miss needs a look
 of its own: the chain that builds new words now makes them too regular.
 
+## Version 4: tried on the first half only (27 December 2026)
+
+Built on the design six of seven panel models gave in round 11 ([ROUND11.md](ROUND11.md)). Program:
+`src/line_make4.py`.
+
+- A running count of every word written on the page. An existing word is reused with weight (its count minus a
+  discount), so words used once have little pull. Words in this line or the line above get a small extra weight.
+- Otherwise a new word is made: sometimes by changing one slot of a word already on the page (kept only if every
+  step in it is a step seen in real words), otherwise fresh as before.
+- Marks by place, page settings and the tie are as in version 3.
+
+Fitted on the first half (900 tries, loss 4.9; version 3's was 2.2). Setting: new-word weight 461, discount 0.56,
+local 0.42, change-a-word 0.22, chain 0.85, split 0.013, tie strength 2.2, choices 4.
+
+**First half: hard 5 of 7, all 11 of 17.**
+
+| Hard measure | Version 2 | Version 3 | Version 4 |
+|---|---|---|---|
+| The tie | hit | hit | hit |
+| Tie across line ends | hit | hit | hit |
+| Split words | hit | hit | hit |
+| Near copies | miss | hit | miss (book 0.064, made 0.029 to 0.039) |
+| Words seen once | hit | miss (0.60 to 0.63) | miss, but closer (0.62 to 0.64; book 0.68) |
+| Slot order | hit | miss | hit |
+| Period finder | hit | hit | hit |
+
+**We did not score version 4 on the second half.** It does not beat version 2 or 3 on the first half, and the
+second half has already been used three times. Spending it again on a version that is not ahead would only wear it
+out.
+
+**What this tells us.** The panel's mechanism did what they said for slot order (new words made from real ones are
+less tidy) and moved words seen once the right way. But it lost near copies again, and its letters are too evenly
+mixed. Four versions in, each one fixes a miss by opening another. No version has heavy reuse, a long tail of
+once-only words and the right number of near copies all at once. The book does.
+
+That is a result in its own right, and it should temper the "no message" reading: a text-maker that matches 6 of 7
+measures is not the same as one that matches the text.
+
 AI wrote and ran this, and no person has checked it.
 
 ---

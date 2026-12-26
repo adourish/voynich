@@ -38,7 +38,8 @@ measures), but it still misses, and coming close does not tell us whether the bo
   ([PAGETAIL.md](PAGETAIL.md)). **These are in the ink, not a typist's habit:** we counted the strokes from the page
   photographs ([STROKES.md](STROKES.md)).
 - **A text-maker with no message matches 6 of our 7 hard measures** on pages it never saw
-  ([LINEMAKER.md](LINEMAKER.md)). A later version gets near copies right but scores 5 of 7; no version gets all 7. The best cipher we built matches 1 ([VERBOSE.md](VERBOSE.md), [POWER.md](POWER.md)).
+  ([LINEMAKER.md](LINEMAKER.md)). Two later versions each fix one miss and open another; no version gets all 7, and none has the book's heavy
+  reuse, its many once-only words and its near copies all at once. The best cipher we built matches 1 ([VERBOSE.md](VERBOSE.md), [POWER.md](POWER.md)).
 - **Picture labels do not behave like names** ([LABELREF.md](LABELREF.md)).
 
 **What we do not know**
