@@ -309,7 +309,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [STROKES.md](STROKES.md) | Counting strokes from the page photographs: the `-ain` / `-aiin` and one e / two e page leans in Currier B are in the ink, not the typist |
 | [UNDER.md](UNDER.md) | Does a near copy sit under the word it copies? No: no sign of glancing up the page |
 | [INK.md](INK.md) | Pen refills from ink darkness: the test could not see them (line-edge words are simply paler) |
-| [BLIND4.md](BLIND4.md) | Fifteen sheets, real against machine-made, read by seven models: they could not pick the real one, but their 18 counted claims show what the line maker gets wrong |
+| [BLIND4.md](BLIND4.md) | Fifteen sheets, real against machine-made, read by eight models: they could not pick the real one, but their 18 counted claims show what the line maker gets wrong |
 | [HANDS.md](HANDS.md) | Do the page settings follow the scribe's hand? Mostly no: two of four have nothing to do with the scribe |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |

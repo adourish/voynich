@@ -6,7 +6,7 @@ were used; held-back pages were never loaded.
 
 ## The short answer
 
-**The readers could not reliably tell the real text from our machine-made one: 4 of 7 picked right.** The three who
+**The readers could not reliably tell the real text from our machine-made one: 4 of 8 picked right.** The four who
 picked wrong all gave the same reason: the real text repeats itself so much that it looked like the machine.
 
 **But what they noticed was accurate.** We counted 22 of their claims on the real sheets and on 20 runs of the line
@@ -19,9 +19,9 @@ about where signs may sit, and it does not repeat itself the way the book does.
   ([LINEMAKER.md](LINEMAKER.md)) asked for the same sheets, lines and words per line.
 - **Re-lettered.** Every sign became a letter under one secret key, the same for both texts, so a reader cannot match
   spellings to the published transliteration. Which text was "X" and which "Y" was drawn at random and sealed.
-- **Nine readers were asked; seven gave a usable answer:** Opus 5.5, Sonnet 5.5, Fable 5.2, GPT-5, DeepSeek V3.1,
-  Qwen3 235B and Mistral Large. Gemini 3.1 Pro used up its allowance thinking and gave no answer. Grok 4.7 had not
-  answered when this was written.
+- **Nine readers were asked; eight gave a usable answer:** Opus 5.5, Sonnet 5.5, Fable 5.2, GPT-5, DeepSeek V3.1,
+  Qwen3 235B, Mistral Large and Grok 4.7. Gemini 3.1 Pro used up its allowance thinking and gave no answer. Grok's
+  answer came in after the first write-up and was added. The outside models cost about $1.08 in all.
 - Each reader saw both texts (which came first alternated), ran no code, and had to list differences that a program
   could count, then say which text is the original.
 - **Then we counted.** Each claim was counted on the real sheets and on 20 made texts with other seeds, so a
@@ -41,9 +41,10 @@ every answer are in [results/read2/](results/read2/).
 | Sonnet 5.5 | made | 70% | no | No |
 | GPT-5 | made | 80% | no | No |
 | Qwen3 235B | made | 85% | no | No |
+| Grok 4.7 | made | 82% | no | No |
 
-Four of seven is what coin-tossing gives. The two who recognised the manuscript both picked right, so their vote is
-not blind. Sonnet 5.5, GPT-5 and Qwen3 all reasoned the same way: one text has runs like the same word four times in
+Four of eight is what coin-tossing gives. The two who recognised the manuscript both picked right, so their vote is
+not blind. Sonnet 5.5, GPT-5, Qwen3 and Grok 4.7 all reasoned the same way: one text has runs like the same word four times in
 a row and lines built from one family of words, "a program looping", so the other one must be the original. The text
 with the loops is the real one.
 
@@ -65,7 +66,7 @@ with the loops is the real one.
 These are faults in how the maker dresses words: it sticks a line-start or paragraph-start sign onto a word that
 already has one, and it lets first-line words be copied into later lines.
 
-**The book repeats itself in ways the maker does not** (seen by all seven)
+**The book repeats itself in ways the maker does not** (seen by all eight)
 
 | Claim | Real | Made |
 |---|---|---|
@@ -106,7 +107,7 @@ half. On these 15 sheets it does not. A measure that fits over a long text can s
 
 ## Limits
 
-- **Seven readers, one pair of texts.** The 4 of 7 is too small to say readers cannot do this; it says they did not
+- **Eight readers, one pair of texts.** The 4 of 8 is too small to say readers cannot do this; it says they did not
   here.
 - **Not fully blind:** two readers recognised the manuscript despite the re-lettering.
 - **The readers saw one made text; we counted against 20.** A claim true of that one text and not of the maker in
