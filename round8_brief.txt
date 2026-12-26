@@ -1,0 +1,32 @@
+VOYNICH BRAINSTORM — ROUND 8 (LEADS FROM A BLIND WHOLE-TEXT READING)
+
+You are one of 13 AI models on a public, open research panel studying the Voynich manuscript (an early-1400s book in an unreadable script). We do NOT decode it; we ask what KIND of text it is and HOW it was made, and we keep every failed prediction public.
+
+WHERE WE ARE (all measured, with controls)
+- Words sit in fixed slots (front part x middle x ending). A strong "tie": a word's last sign constrains the next word's first sign.
+- The word-level part of the tie holds INSIDE a line and STOPS at the line break (Currier B: 24% crosses, not detected; in Latin, Italian and German prose wrapped the same way 95-121% crosses). The line behaves as a unit of production.
+- Paragraph-first words are once-only words 3-4x more than chance, but 83-87% of them start with a tall "gallows" sign (10% of all words do), and with that sign stripped the rest is an ordinary attested word at the matched-random rate. So: a decorated capital, not new vocabulary.
+- A many-spellings cipher we built does not reach the book (fit loss 28-45, 0-1 of 7 hard measures); the same search DOES get close to a cipher we planted ourselves (loss 0.6-2.0, 3-6 of 7). So that "no" has power.
+- Thin local copying exists (a word resembles nearby words slightly more than chance). Picture labels do not behave like names.
+
+THE NEW INPUT: A BLIND READING
+Six fresh AI readers each read the whole open text (171 pages, ~40,000 words). Three got the real text, three got a control in which each page's words were dealt at random into the same line shapes (so page contents and layout were kept, word order and position destroyed). None was told which. All six identified their copy correctly. They wrote 277 pattern claims. Sorted:
+
+GROUP 1 — seen in BOTH copies, so they are facts about what a PAGE CONTAINS, not about order:
+ a. "-ain" versus "-aiin" is a PAGE-level choice: a page writes qokain, otain, okain, dain OR qokaiin, otaiin, okaiin, daiin. Four of six readers found this on their own, and two add: "the page picks the TAIL, and that tail then shows up after every front part (ok-, ot-, qok-, qot-, lk-, ch-, sh-)". Same for one e versus two (qokedy / qokeedy), k versus t twins, ch versus sh twins: each leans by page.
+ b. Each page has its own favourite ending or word, far above its section's level; neighbouring pages share a flavour and it drifts step by step; uncommon forms (3-10 uses in the book) keep to one page or two adjacent pages.
+ c. Known dialect facts: "-edy" words fill Currier B and are absent in A; Currier A itself has an early "cho" stock and a late "cheo" stock; words starting l- and r- grow through Currier B; labels start with "o" and almost never "qo".
+
+GROUP 2 — seen ONLY in the real copy, so they depend on ORDER or POSITION:
+ d. POSITIONAL DRESSING, at four places: (1) the paragraph's first word = ordinary word with a gallows in front [measured]; (2) the paragraph's whole FIRST LINE is packed with p and f words, and those look like the page's ordinary t/k words with p put in their place (qopchedy for qotchedy/qokchedy, opchey for otchey) [not yet measured]; (3) the first word of other lines = ordinary word with an extra d, y, s (or o, l) in front (dshedy, ychedy, sshedy) [partly measured]; (4) words ending in m (and g) sit at the line end [known].
+ e. Line-scale runs: a form that is rare on its page appears in a tight run of neighbouring lines, then stops (e.g. one word in seven lines running); the same last word ends two or three lines in a row; in long bath-section paragraphs a p-line recurs every few lines, as if several paragraphs were run together.
+ f. Neighbour habits: same word 2-4 times in a row; neighbours differing by one sign; free-standing "aiin" nearly always after a tiny word ending r or s ("or aiin", "ar aiin"); the same string written both joined and split at fixed joints ("ol shedy" / "olshedy").
+ g. Low-confidence order claims: around "qok-" words, sh- words come before and ch- words after (a direction-dependent order); "qokain" is often followed by a "chckhy"-family word on bath pages.
+ h. The scrambled-copy readers reported NO order patterns (they correctly said "nothing at line edges, no echo of the line above"). So readers did not invent order where there was none.
+
+YOUR TASK — three things, briefly and concretely:
+1. BEST LEAD: which ONE item above (a-g) is most worth testing next because it could tell us HOW the text was made, and exactly how to test it (the count, the split, the NULL, the result that decides it). Say what answer would point to meaningful text and what answer to a mechanical process.
+2. THE MAKING PROCESS: propose ONE concrete, step-by-step procedure a 15th-century person could follow that would produce ALL of: slot-built words, the tie inside the line, lines as units, the page-level choice of tail (a), positional dressing (d), and line-scale runs (e). Then name the one measurable thing your procedure predicts that the others' would not.
+3. A VERSION OF THE TEXT TO BUILD: we can rewrite the text by rule and re-run our whole battery on the rewritten version. Propose ONE rewrite (for example: undo all positional dressing; or merge each page's -ain/-aiin choice; or re-join split words) and say what should happen to which measure if your idea in (2) is right, and what would prove it wrong.
+
+Keep to ~350-450 words. Be concrete, sceptical, specific. No decoding, no meanings. We keep failures public.

@@ -238,6 +238,8 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [OPENER.md](OPENER.md) | Round 7 test 1: are paragraph-opening words new vocabulary, or just a decorated capital? |
 | [LINEBREAK.md](LINEBREAK.md) | Round 7 test 2: does the word-to-word link cross a line break, as it does in real prose? |
 | [POWER.md](POWER.md) | Round 7 test 3: could our cipher search have found a cipher we planted ourselves? |
+| [READING.md](READING.md) | A blind reading of the whole text by six readers, real copy against scrambled copy, to find patterns worth testing |
+| [ROUND8.md](ROUND8.md) | Round 8: the panel picks leads from the blind reading and describes a making process to test |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
