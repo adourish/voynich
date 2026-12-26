@@ -1,0 +1,257 @@
+Do not use any tools and do not run code: read and answer from reading alone.
+
+Below are 10 pairs of passages in an unfamiliar writing. Every sign has been swapped for a letter by one secret
+key, the same key for the whole sheet. Spaces separate words; each row is one line.
+
+In each pair, passage REAL is the original. Passage MADE was produced by a machine: it has the same number of
+lines, the same number of words on each line and the same word lengths, and each of its words was built by
+picking, for each place in the word, a sign that the original text uses in that place in words of that length.
+
+Your job: say what MADE gets wrong. List up to 10 differences between REAL and MADE, strongest first. Each must
+be something a program could count on a large text. For each give:
+- difference: one plain sentence
+- examples: two or three, quoted from the passages, with the pair number
+- count: exactly what to count
+- direction: which of REAL or MADE has more of it
+
+Do not say what the text is or what any word means. Describe only form, order and position.
+
+## Pair 1
+REAL:
+furfa Urfa HKcrra BKbbD grfa KcKB IbB urKKB KYcurfa uKUIT
+UuKBKA grKY HKUuA KYurrA KUufa HKUKY YRurfa KcIB Ycrurfa RufIT
+aurrA ufIbbD uKUIbD uKYcrrfa HKUua uKfa HKUIbD Ycura Yura BKB
+AIbbD gK grKfa KcIbbD fIYurfa KUrrK urfa
+UufKB gKBIbY uKfIbbD ucKY ucuKY HKUurf HKUura fRurfa HWUIT
+agrrf Yurfa Ycurfa AKBIbbD
+RufIBKfa Rurrf BIB UurKfa RKYurf YRufa UKY BurrA mKB KBIbB cKY
+KcrrK cIbbD Ycrrra YcKB grrfa uKva HKvrrfa HKcrua Ycrra YfIbbD
+AIbbD uKY HKUIbD HKcIbD uY YB ufIbD HKUrra Burra B IB BKfIT
+fIbD IB KUrra HKUrKY cIB a grK Ycrufa HKcIB HKcra YcK BKcrrfa Yf
+MADE:
+cKrfa ubbY KKKbfa ubIfa Kbfa hcrT fra AuucB HIYrrfa aUcrB
+KKcIba Kcba KvrrY uKUrbK fIufT YUUfa KYUrbD Kvba HrcIIbD ucrIY
+YrIfa AUbYfB uBrrba HuKIIgfa HUrrY fcKa KhrrfD fKrfD grKD KID
+UrIrD IK ucrfa uKrrfa HKRIbID KRrfa urba
+KccbD Krrrba HrfrAfa fuIB aIcrT KKrcfB KcIrra KUIIfT KurIa
+HUgbA uKvfa KKIIfD HKhIbKa
+HUcfIuba HcKfa gIY HYIrfa IruIfa aKrAB uKB ccFIa HIa KPIba ura
+KUBfB uKffN KKcrIa fgIa fufba urIa HccUrra uUcbKa HgbrD HUrbff
+aUuba uIY gKcura HKKcfa YY KB uKcrY aKcrKY curKY Q KB KruuD
+ucKa KY AKUra HKbIID IcB K uIa aKrffa RrcrB cKbra IIa HfcIrfD HB
+
+## Pair 2
+REAL:
+fIva YcITK acrra Ygra cIY fa gra Kc gra HKcrrfa
+gra cIB ura vra B IbD KY KYgrrfa HKcrra HKca
+RuracrrKB KYca fIB Kcra HKcIbD uPa HKcrrfa HKca
+Rurfa HKcgfa aUIbD urfa HKcIB ua YKY urfa HKca
+AKB ura HKcIBfa fgrva HKcIbD uva Ygrfa Kcrrfa
+HKcufa uPa YK HKcrfa HKcID urva HKcIB KYurfa AIY
+fgKB HKUIB ufa gra HKcIbD uva fa KUra Urfa Yurfa
+HKcrrfa HKcIbB KYa HKcrrfa fa HKcIY KcIB grfa fKB urcIT
+Agrva HKcIY KYa gra B KY urra gra fa KYgrfa HKca
+Rurfa crrfa HKcrfa HKcrfa HKcrfa HKcrfa HKcIbD KYgrfa
+MADE:
+KccB KUcAa AcuKD YcIa uKY HY UKa Ia grY aIUrrfa
+uIa KKY uIT fra B uKa KY fIcuYba Kccbba rYba
+UYYufIIfa RcrY AUY urrB RKcrIa WIa HKcfbbD Kcfa
+arrIY HcurfB HKKfa UrKa fgrKY KY IYY ucra urID
+ura gfa AKUrrfD KubfY HYcbfD IIY uKrba UUfffa
+HUcbfa fKB IB acrrba YIBbB KrfY uccca Krcbba uIB
+Krra gcKba KfY HIN Kccufa uIB KB KrIB gKfB aKrIa
+fYRrbfD KcrBfD uPA Hbcrrfa fB YurfD Irba Hvfa ufB aYrIa
+UKbKa UucfD gUa uKB A Ka IrUD Aba YY fKcrrY fbKa
+gKKbT KIrra YKIuIa HKcIfa HKIrbB KKcrfY fccrba YurrbT
+
+## Pair 3
+REAL:
+acIB urfa grcKfa HKUKfa HKUIB Kcrfa fIB uKrUua fIT KUIbD a UIT
+curfa urfa fIYa urKfa urKYcrrRua
+RgrAa KUra cgfa KRufa crfIB Kcrfa ufa gKmJa faUa fa Rufa crfa fIT
+aUurfa urfa urKfa ga HKbbbD grrrca urfa fIbD ga acKYKB KUIbbD KYf
+fgrfa HKUrfa fKB urra KfIbD
+RgfIB grf Kfa HKUrfa ahufa HKvJfa KRufa fIbbD HKcrfa fafafa HKUIB
+aUurfa Ua gKY UKYfa gKfa KUrrfa gfa KUKYKY gf KYca aUKY KUIBa urca fa
+fKB gKY HKcKY grfa HKUrfa HKcrrfa HKcKfa Kcrrfa KUrfa grfa KUa aUa fa AIbbD
+Ugrf HKgrvra Kfrrrfa HrKcrra HKUrfa fIbbD gKfKfa gKuKY uva a crfafa
+acrKfa urva uKUrra KfIbD uvJJa uKcKBIbbD
+MADE:
+crKa HKfD HKgrfa HrIIfD YKcra aKrIa gIB KcIIID afa KgYra a uvY
+uKrIa crca crKD uuurY HUUYYcrbuD
+KKrfD urra KcUa KccIa uuubY fIrba gIa KUcbD crIY fY grfK IrIa Ura
+aYrrba YrIB KrrrD KB Khcrra Kccrba UKbD gIfD Ia KKcruD HKrrfa ffB
+YgrIa aKbrba uIa IIbT RcrKD
+gKIrD ura urD KUIrfD Hrbaa uKUKua Hurra YKrIa Hcrbfa HIUrfD HUuIA
+KUIrra KY uKa aIbKD BKfa cucrfa fIa KKrrra gB urfa uKra RucIa Hcfa Ia
+ura ufA RKrKa urIY KrUrrf uIUIKbD uKcrrY KfcbbY HIrKY IrrB fIN ura KB KKbbD
+YuIa HKrIbfa YKrUbfa HKcfYfa KPIrba YfrID HbUIbD fKrKY urT f HcrIIa
+HKrbra grrD HKIbra KfUrB Kcufa UurrbDBba
+
+## Pair 4
+REAL:
+fIbbD gIY HKcrfa HKrrua KcIbD KUrra urva Ycrrfa HKcrrfIB IBIbbD KcIT
+AgrrfIY KY Ycrfa Ycrrfa urfIYcrfa Ycrrfa HKcrurfa KUrfIbD KUrra YKY
+furfa grfa HKcrrf HKUrrfa HKUrrfa IBIbD IY crrfa
+RKYIbbD KcrfIbD KcIY KUurfa HKcrrfa BIBIbbD K crrfa HKcIB HKcIY fIT
+KrrrfIbD ura YKcrra Yurfa YKrUa HKcrrfa HKcrra HKcIB Kcrrfa crfIBMa
+RurfIbbD Kcrfa KUrfIY Ycrfrrf KcrfIB Kcrra HKUrKY Ycrfa KUra BIbbD IT
+agrrfa Kcrrfa KUrrfa HKcrrfa Kcrrfa Kcrrfa urfIY KcIB HKUrrfIB KUa
+HKcrrK fIB urfIT uYIY KcIYfIbD grrf Yurfa Y crrfa urf crY Pfa
+KY urra YrrfIbbD gvIbbD KcrIY KcIB IBIYKB KT grr cIbUJa urPIT
+AIbD IY crrf IbD KYcrrrf HKcrfa Ycrrfa uK YcIbD KUrga grfa frrfa
+MADE:
+KgYIa YKa HKcrfa YKcRfa uKrIa HKcuD uKfD KKcbfa RrrfIbbD KuIcba urrD
+YKBrKfa Ha KcKIB uUrufa HUrffIrbD HcIrra HKKbBIfD HYucbfD ucrKa HbB
+YrfIY fIrD Hcrrua AcKRrbD rKcIbfa furbY fa KUbbY
+HKcubIa HYcKbfB Krba KIrrfD HucYbIa HIcrKbY K urufD ccrfD KurbD KbY
+aKcruIba HrY KKcrfD UIcfY HIrrT uKRIKfa aKYbKD ucrfa HUrIrD UKKruua
+RrhrIrJa KKIKa KKhrrY Krbrbfa HKcrbD cUrIa HKKrba Brrfa KrID Krura IK
+KKrffD KrIrfa HKUYbD gKYrIfD Hucrfa HKrafD KaIfa KIKa HKccIbfa frY
+Hgcrba fIY KIrIB grfD uKKrrcfB gBbB uUBbY a gurIA uKY fra uIY
+YY KrKD KgYcIRfD KKrbba YKbra urKY ucrrfB IY gUB HKUbba KYura
+KYba fB gcfa fIT HKcrrIB Kcurfa KKKbfa HY KIIbD HRbfa KKcY KrgfY
+
+## Pair 5
+REAL:
+fIbB uKUIbbD urKf urKYcrrfa
+RfIB KY gfIbB HKRurrfa fIY ufIY uKB grhgKBK BIbbD fKYKB IbbD KRIcIT
+UfIbD KcrKfa Yufa YcKB KrrArIBa fIB grfIbbD KUK fIbbD fYIB IT
+BgrKfIB HKPa cIB KcIbbD acrrrKfa HKUIY KY A IbbD KY fIYfa gKfa
+fIBKB grrfa crKfa KUrKfa A IB IbbD urrfa KUIbbD fIB IY KfIbbbD
+HKcrrKfIbbD ura KcIbbD KcIY IY fY grKcra urKcIbbD KY crrK fIY KYca
+gKbbD HKcIB KcIB a urra
+RKYca gra KYcrfIbbD gKB mrfa fIbB gmJa KRura gUKB IbbDgIT
+KYcrra KUura HKcrfa HKfIbbD uoUIJa urmra KUgra HKcgra Aufa fIT
+Kcua Kcufa KUurfa fIT YIT
+MADE:
+KbKa IKIIrbY gKfa KuKrKIbbY
+ucKa KY agbfa KKrcfbra urY cKra gvK HKcrbba uuurD Urrua KrKa HcIufa
+KKRKa KYcbba frfa gvIK RcUrrrbD uIY HIcrfba AKa fcAra IUfa YY
+uucIrrD uurD gPa HKrrba KucfIbbY uurua IY K uIra IB HYufK HrIa
+HUrfa uruba cIIKB HKIrfa a YY RaIa acUrT HKUrfa YfK KB HKKcYbB
+HKYbrKBfrIK fBY HKUbra urra KB KY RKubra KIcUfIba aY ubfa YIY Krba
+YKYrY cKcfa IrIB Y urra
+AYrfA IKa aUrKIrrra fIa gcua crra RUUT UccKa HIIa HKbcBba
+gIrrba HIbKf cKcrKa KccrrID KKcfbA KrPrD KcrfY uccrba cubB grB
+uIIa guKba cYYKra KIa IKY
+
+## Pair 6
+REAL:
+fgrKfIB grK HKcrurKA urKA B uIB HKcuIB HKYurra Ycrfa HKUIY
+gKf acIbbD ufa HKUurfa fuKY fIbbD HKRKY HKcIbBKB YurI BIbbD fYuf
+AKB ura KcIbbD HKcrra HKcrrfa HKIbbD urfa HKUIbbD urUa YIbbD urfa
+a urra HKUIbbD uKcrrra uvra HKca IbbD urra Ycrrfa KcKJa uKcuIbbD
+urrK Y crrra Kcrra BIbbD urca
+RKgrKA IBIY uIbbD gcurfa KUIbA uAb uRuIB IB IY KfIbbD uma fa
+fIbbD urra HKrc uKfa HKfIbD grra fIB KBIDKY
+AKBKYA urKA Ycgra HKcuK BIbbD ucga HKA IbbD Kcura RuIB
+fKB urKY uKU HKUua HKcua AKY BIbbD gra curfa fIbbD grfa HKUa
+a ura crra HKfIbD urKfa HKcKB
+MADE:
+HKUrbfa YIa HgrKIbKa arUA Y AUa aKIJba HKcIIfa HKKrY HcUra
+BKa KYuIfa Rba fKcIbbD KrIa fKrra YKIID uKuIbffa uKba KfrfB arra
+gKB YKD HIuAfT HKcYbD KKcrrfD HKurbD Yrba KKRIrrD urba ugbKa UubB
+Y Irfa HKcIbfa KKcurfD gKIf IBIa HKra IKIB HcmrfD gIrba Kcrrrffa
+Krva I KYfID KrrrY YRYfY KIbY
+Hbrrba KUbD BBIff KRcIIa IrrbB ggB uUrra KB HY KrUbbD YYa KY
+fKmIa KvfA KIID gura YrrbfD grra gBa YKIbfa
+KKYIgD frrf hKrfa AgrfD HIrcB gUfN gKa urra HIrfA IKIa
+Bra gbfa Bra HKcIa KKbKa YIa Ucbra urT KIcrB KrIra uIfa KfbT
+Y ura cuba YKcrfa HIbIa Yrvfa
+
+## Pair 7
+REAL:
+Yurfa KY urfIB grfa YKB grfIYfa KBIbD
+HKhurKY KRurfa HKcIbD KR urfa Yura mIB KY KcIYKB
+urfa Ygrfa KYgrfa KUIbbD KY HKcIB grfa aUrrfa
+KcKY gra KY grfa KcIY Kcura KcrKY KY urfa HKY
+HKY urfa Kcrga HKUrrfa Kcrrfa KY grfa HKcrfa fa
+aUIbbD grfa KY grrfa KYgfa gra cgfa gKY crfa
+UrrKY KYcrgra HKYurKY KY KB grvrfa KB KY gIT
+HKcIbbD KB grrfa KUIbD KY grfa AKY hurfa KUIYfa
+YKY cIB gB B KY KYA grra KY urfa KYUIB KYcIbbD
+KYcIbD gra HKcra KcIB KY KUrrfa uPa YKA IbbD f
+MADE:
+fcrfD IY gcrbY KUfB fua AKUIrfa HUbKK
+HIrIbfY gKIrfD aUUrbY IY grfa grbf HIB KB aKrbba
+urID HuIra KucrfD KKcubT KB HKbIa cIfa HKrrfa
+gubD gIB IT grra ugfa Kucba Krbff YY IrrB gfY
+urY guKa gKbfD HYcIbKD aKcIKY IY Uura HKIrfD IB
+HcIffa gvfa Ia KKrrD uKrIa KrY KbrY gIA crfY
+agcIa AbcuIfa gKKRfIa IU IY agcbbD IY KB gIB
+cKrrrba Kc uUbca HIIra KY aYkY KIa HIrID HcJrfY
+IIB fKf ua A Ka uva Krma KB gffa HKRbD ARcrbba
+aUurba YIa gubff uubY IB HKcbbD ura BKB grUB B
+
+## Pair 8
+REAL:
+HKRurfa HKY urfa HKcrra KfIbbD BIbD fIYa
+fgrfa HKcIY KYcrra KUrra KYgra KUra YKY
+HKUIY urfa HKY KY fIbbD KY urfIB KY KYa
+ura KcIbD grva AKbbD ura Yura
+RIB Kfa grma urKY HKUIYfIB KUrfa KYa
+AIB grfa HKY KUIbD KcIbB KcIY urfa fa
+Rurfa HKcra KUrKY HKY grKB grfa HPfaA
+AKY urfa HKcrfa KYcrfa fKY HKcurfa
+HKcrAfa urfa HKcIB ura UIbbD KUra YuY
+a grrfa ga ura Y uPa aUIB KYcIbbD KY
+MADE:
+KKcrrfa fra gBfD KKUIba HKcrbD ucIY grKa
+IRIrB KKcfa YKcrra KrYIB HccfY UubB AIY
+ArrIY urbB KIa If fUbIa BB gKbrD cY IKa
+fUB YUuIA IIbD HrUfD uIY gcKa
+uKY urY frfa IPPY KKrKrIba KuIIa gKa
+urY uvba uIa KrcKD KKrbf uKfa AIba KB
+HKIfA KIrrD Bcrbf uKY gKrB RrfD Kurba
+fIa IrIa KKRIIT HKfKbD KKf uKUIrfD
+HKcubfD aIBA ucIbB uUY cUcfY IYfa fvB
+Y grcfY YB Yra Y uIY uRbB HucIrfY IY
+
+## Pair 9
+REAL:
+KfIbbD K IY cIB IB KB aUfIB HKcrrra UrK fa Ura UIB IW aUIBIB
+agrKIB HKUrKfa HKcIB gKfa HKcIY Uura aUua UIY UIB
+KfIbbD KUurrA ura uKfIbbD grfa KUIY cuKY ga KYcrrrIBa
+UKY cIbbD aUufa uKY aUrfa aUIbD HKfIbbD aUKfa acrga IB
+fgra aUua fa HKUIY gfa KB IbbD uKfa ura KY UrKfa IbbD
+HKcrra KY cIbbD KY cIbD KYcrrfa HKRurra KUa fIbbD KUIT
+KUrra KY Ura uKIbbD agrrfa aurfa aUIbbD KUIT IbbD
+aura KB IbbD aUIbB aUIbT KUIY gKf HKcua HKKfa A IbT
+gKfa HKUa uKfa aUKfa KYcra KUKYKUa KYUIY Kca fIT
+fuKY urfa HKUIbD KUIbbD KY urKfa KYcrrKfa KBrrrN
+MADE:
+HYrIrY K YB uIa KA Ka fAbra HKfKKrY uUa IY uKa uaB Ka KccbfD
+uKIrfD ccrIrbD HgrIa Kcrf fKrIa KrKa KrIf uKT gva
+HKrrrK RKIrfa uUY HKcrrfa ugUY fYba grra IY HUKYKARIa
+HfB HUrbD HruKa gIa gKrfa aKrba HIcIrfa KIUKa gcrua KB
+arbB gYfa KB KIrIA HIa KB KrfT urPf ura Ka HKcba grrB
+Ycrrfa IY urrIa ff IIBa HRUrbfD HKcuTfD UrK KUcID IbbY
+KUrra IB fgB HKBrfD HcrrKa KucIB KUcIga KrfK Hrca
+HuvY Ia urva Kvura KIurf grfY YRY HUrbD KubKa a KIN
+ugfa uurB urKa KJbKB KUrfa HKcIraD KUIrY QIY RIa
+UrcD IvfD YKcIrY aaUbrD KY HrrbY HcrKrbfa HIcDba
+
+## Pair 10
+REAL:
+aurfa HKUra Kcrfa UrfaKY grrfa HKcrra HKUrrfa YKY
+AIB KY grra HKcrrfa HKcrura HKY
+Rurfa Ygrvrfa HKcrra HKcIbbD KYca KRurfa Rurfa
+KYurra Yurfa HKYcrrfa HKcIbD uva KUIB KYcIT
+Rgfa Khufa HKcrfa HKUrrfa HKcrfa HKYUrfa HKUrfa Kca
+fIbD IB KYgra faUIbD HKcIbD urPa Kcrrfa HKcrrfa BKB
+HKcrra HKcrfa Kcrra HKcKY grrfa HKcrrfa BKYura HKcrrfa
+aUrrfa HKcrrfa HKcIbD KYcrra urKcIbD fa Urra HKcIbD
+fKY grra HKY KYcgra HKcrrfa KYcrrfa HKY KcIbbD KYa
+HKY grra uKY KY fIB HKcIbbD urrcra HKca KUIbD KBIT
+MADE:
+HcUfa HKUKa fgfrB HYcrIa fcYra KKcrKa HUYrrba Hva
+HcB Ka grbY HccIrfa KuccKbB Hra
+fUrba HKrrbaB aYIrfc gKrruba grIY aKcrfa HgIYa
+Hrcbba UmrID uucBrbIa KKrufD KfY KrKY KuIIa
+Kcfa cIrfU IRcrfA uucrrbD cUcbba HKgrIfD uKUffD fIa
+KKbI KY HrIbT Yrcrra KKrffa AubD YKgIba HKYIrfY gPa
+YKUIKa KKrrfD HUcrB BcUbD Kgrba HuUIbbD KRcrfa gKcrrrD
+BYIrfa KKcrbfD KUrbbD HKrcfD HKcrbba KY KKra RKIrba
+uIa Hbba UfY gKuIfY HKhgrba Hrcrrfa fra KKarKB BPY
+fKB Kcfa uKB KY ura HKcIIra gUfrbD urfa HrRbD UcKB

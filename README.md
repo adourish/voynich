@@ -247,6 +247,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [UNDRESS.md](UNDRESS.md) | Round 8 test 3: undo the marks at line and paragraph edges, then re-test the line break |
 | [ROUND9.md](ROUND9.md) | Round 9: the panel designs more blind-reading tests, with fixes for the first one's weak points |
 | [BLIND2.md](BLIND2.md) | Round 9, first run: the readers did not qualify, the sign swap did not hide the text, and they spot our machine-made text at once |
+| [BLIND3.md](BLIND3.md) | Round 9 follow-up: what gives our machine-made text away, counted, and a first league of text-makers |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |

@@ -1,0 +1,242 @@
+{
+ "Q000": {
+  "maker": "shuffle",
+  "odd": "shuffle",
+  "answer": "A"
+ },
+ "Q001": {
+  "maker": "chain",
+  "odd": "real",
+  "answer": "A"
+ },
+ "Q002": {
+  "maker": "stock",
+  "odd": "stock",
+  "answer": "C"
+ },
+ "Q003": {
+  "maker": "stock",
+  "odd": "stock",
+  "answer": "B"
+ },
+ "Q004": {
+  "maker": "shuffle",
+  "odd": "shuffle",
+  "answer": "B"
+ },
+ "Q005": {
+  "maker": "shuffle",
+  "odd": "real",
+  "answer": "C"
+ },
+ "Q006": {
+  "maker": "slot",
+  "odd": "slot",
+  "answer": "B"
+ },
+ "Q007": {
+  "maker": "shuffle",
+  "odd": "real",
+  "answer": "A"
+ },
+ "Q008": {
+  "maker": "slot",
+  "odd": "real",
+  "answer": "A"
+ },
+ "Q009": {
+  "maker": "chain",
+  "odd": "chain",
+  "answer": "B"
+ },
+ "Q010": {
+  "maker": "chain",
+  "odd": "chain",
+  "answer": "A"
+ },
+ "Q011": {
+  "maker": "stock",
+  "odd": "real",
+  "answer": "A"
+ },
+ "Q012": {
+  "maker": "shuffle",
+  "odd": "shuffle",
+  "answer": "B"
+ },
+ "Q013": {
+  "maker": "chain",
+  "odd": "real",
+  "answer": "A"
+ },
+ "Q014": {
+  "maker": "slot",
+  "odd": "real",
+  "answer": "A"
+ },
+ "Q015": {
+  "maker": "slot",
+  "odd": "slot",
+  "answer": "B"
+ },
+ "Q016": {
+  "maker": "chain",
+  "odd": "real",
+  "answer": "A"
+ },
+ "Q017": {
+  "maker": "stock",
+  "odd": "real",
+  "answer": "B"
+ },
+ "Q018": {
+  "maker": "chain",
+  "odd": "chain",
+  "answer": "A"
+ },
+ "Q019": {
+  "maker": "shuffle",
+  "odd": "shuffle",
+  "answer": "C"
+ },
+ "Q020": {
+  "maker": "shuffle",
+  "odd": "real",
+  "answer": "B"
+ },
+ "Q021": {
+  "maker": "stock",
+  "odd": "stock",
+  "answer": "C"
+ },
+ "Q022": {
+  "maker": "shuffle",
+  "odd": "shuffle",
+  "answer": "A"
+ },
+ "Q023": {
+  "maker": "slot",
+  "odd": "real",
+  "answer": "B"
+ },
+ "Q024": {
+  "maker": "chain",
+  "odd": "chain",
+  "answer": "C"
+ },
+ "Q025": {
+  "maker": "shuffle",
+  "odd": "real",
+  "answer": "B"
+ },
+ "Q026": {
+  "maker": "shuffle",
+  "odd": "real",
+  "answer": "A"
+ },
+ "Q027": {
+  "maker": "stock",
+  "odd": "real",
+  "answer": "A"
+ },
+ "Q028": {
+  "maker": "chain",
+  "odd": "real",
+  "answer": "A"
+ },
+ "Q029": {
+  "maker": "stock",
+  "odd": "stock",
+  "answer": "B"
+ },
+ "Q030": {
+  "maker": "chain",
+  "odd": "real",
+  "answer": "C"
+ },
+ "Q031": {
+  "maker": "slot",
+  "odd": "slot",
+  "answer": "C"
+ },
+ "Q032": {
+  "maker": "slot",
+  "odd": "real",
+  "answer": "C"
+ },
+ "Q033": {
+  "maker": "slot",
+  "odd": "slot",
+  "answer": "C"
+ },
+ "Q034": {
+  "maker": "stock",
+  "odd": "real",
+  "answer": "B"
+ },
+ "Q035": {
+  "maker": "shuffle",
+  "odd": "shuffle",
+  "answer": "A"
+ },
+ "Q036": {
+  "maker": "slot",
+  "odd": "slot",
+  "answer": "A"
+ },
+ "Q037": {
+  "maker": "chain",
+  "odd": "chain",
+  "answer": "C"
+ },
+ "Q038": {
+  "maker": "stock",
+  "odd": "stock",
+  "answer": "C"
+ },
+ "Q039": {
+  "maker": "slot",
+  "odd": "real",
+  "answer": "A"
+ },
+ "Q040": {
+  "maker": "chain",
+  "odd": "real",
+  "answer": "C"
+ },
+ "Q041": {
+  "maker": "shuffle",
+  "odd": "real",
+  "answer": "B"
+ },
+ "Q042": {
+  "maker": "chain",
+  "odd": "chain",
+  "answer": "C"
+ },
+ "Q043": {
+  "maker": "slot",
+  "odd": "slot",
+  "answer": "B"
+ },
+ "Q044": {
+  "maker": "slot",
+  "odd": "real",
+  "answer": "A"
+ },
+ "Q045": {
+  "maker": "stock",
+  "odd": "stock",
+  "answer": "A"
+ },
+ "Q046": {
+  "maker": "stock",
+  "odd": "real",
+  "answer": "B"
+ },
+ "Q047": {
+  "maker": "stock",
+  "odd": "real",
+  "answer": "C"
+ }
+}

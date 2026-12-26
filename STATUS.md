@@ -83,6 +83,8 @@ In this order:
    The first run ([BLIND2.md](BLIND2.md)) did not pass its own check: readers could not tell Latin from shuffled
    Latin in short passages, so it says nothing yet about the manuscript's lines. It did show that readers spot our
    slot-table text 7 times in 10.
+   A follow-up ([BLIND3.md](BLIND3.md)) asked what they saw, counted it, and found that a maker which chooses
+   each sign from the one before is no longer told apart in short passages.
 7. **Smaller items still owed:** confidence ranges across all tests, a note on how many tests we have run, and a planted
    check for the "not a plain language" claim.
 

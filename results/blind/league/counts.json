@@ -1,0 +1,42 @@
+{
+ "real": {
+  "sign pairs inside words that real text (almost) never uses, per 100": 0.54,
+  "same sign twice in a row (not e or i), per 100 pairs": 0.1,
+  "words that are real Currier B words, %": 100.0,
+  "words whose form comes at least twice on the page, %": 53.9,
+  "words the same as the word before, %": 0.88,
+  "lines starting with one of the 4 commonest line-first signs, %": 57.1
+ },
+ "slot": {
+  "sign pairs inside words that real text (almost) never uses, per 100": 26.27,
+  "same sign twice in a row (not e or i), per 100 pairs": 4.57,
+  "words that are real Currier B words, %": 18.8,
+  "words whose form comes at least twice on the page, %": 14.0,
+  "words the same as the word before, %": 0.11,
+  "lines starting with one of the 4 commonest line-first signs, %": 33.6
+ },
+ "chain": {
+  "sign pairs inside words that real text (almost) never uses, per 100": 0.44,
+  "same sign twice in a row (not e or i), per 100 pairs": 0.1,
+  "words that are real Currier B words, %": 75.5,
+  "words whose form comes at least twice on the page, %": 47.7,
+  "words the same as the word before, %": 0.59,
+  "lines starting with one of the 4 commonest line-first signs, %": 30.9
+ },
+ "stock": {
+  "sign pairs inside words that real text (almost) never uses, per 100": 0.52,
+  "same sign twice in a row (not e or i), per 100 pairs": 0.11,
+  "words that are real Currier B words, %": 100.0,
+  "words whose form comes at least twice on the page, %": 50.8,
+  "words the same as the word before, %": 0.48,
+  "lines starting with one of the 4 commonest line-first signs, %": 36.1
+ },
+ "shuffle": {
+  "sign pairs inside words that real text (almost) never uses, per 100": 0.54,
+  "same sign twice in a row (not e or i), per 100 pairs": 0.1,
+  "words that are real Currier B words, %": 100.0,
+  "words whose form comes at least twice on the page, %": 53.9,
+  "words the same as the word before, %": 0.59,
+  "lines starting with one of the 4 commonest line-first signs, %": 31.0
+ }
+}
