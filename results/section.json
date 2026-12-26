@@ -1,0 +1,202 @@
+{
+ "-ain / -aiin": {
+  "pages": 53,
+  "share of page variation between sections": {
+   "share": 0.324,
+   "if dealt at random": 0.078,
+   "p": 0.0015
+  },
+  "share of page variation between hands": {
+   "share": 0.059,
+   "if dealt at random": 0.059,
+   "p": 0.3873
+  },
+  "share of page variation between section and hand together": {
+   "share": 0.369,
+   "if dealt at random": 0.131,
+   "p": 0.003
+  },
+  "section taken out: two sides of one leaf": {
+   "pairs": 25,
+   "r": 0.235,
+   "p": 0.1349
+  },
+  "section taken out: back of one leaf and front of the next": {
+   "pairs": 15,
+   "r": 0.422,
+   "p": 0.056
+  },
+  "section means": {
+   "herbal": [
+    13,
+    0.76
+   ],
+   "text only": [
+    5,
+    0.8
+   ],
+   "balneological": [
+    15,
+    0.48
+   ],
+   "cosmological": [
+    2,
+    0.75
+   ],
+   "stars": [
+    18,
+    0.62
+   ]
+  }
+ },
+ "one e / two e": {
+  "pages": 53,
+  "share of page variation between sections": {
+   "share": 0.464,
+   "if dealt at random": 0.077,
+   "p": 0.0005
+  },
+  "share of page variation between hands": {
+   "share": 0.375,
+   "if dealt at random": 0.057,
+   "p": 0.0005
+  },
+  "share of page variation between section and hand together": {
+   "share": 0.521,
+   "if dealt at random": 0.156,
+   "p": 0.0005
+  },
+  "section taken out: two sides of one leaf": {
+   "pairs": 24,
+   "r": 0.174,
+   "p": 0.2099
+  },
+  "section taken out: back of one leaf and front of the next": {
+   "pairs": 16,
+   "r": -0.157,
+   "p": 0.7021
+  },
+  "section means": {
+   "herbal": [
+    13,
+    0.21
+   ],
+   "text only": [
+    5,
+    0.26
+   ],
+   "balneological": [
+    15,
+    0.3
+   ],
+   "cosmological": [
+    2,
+    0.3
+   ],
+   "stars": [
+    18,
+    0.43
+   ]
+  }
+ },
+ "k / t": {
+  "pages": 65,
+  "share of page variation between sections": {
+   "share": 0.217,
+   "if dealt at random": 0.063,
+   "p": 0.0045
+  },
+  "share of page variation between hands": {
+   "share": 0.063,
+   "if dealt at random": 0.062,
+   "p": 0.4098
+  },
+  "share of page variation between section and hand together": {
+   "share": 0.29,
+   "if dealt at random": 0.14,
+   "p": 0.019
+  },
+  "section taken out: two sides of one leaf": {
+   "pairs": 34,
+   "r": 0.242,
+   "p": 0.082
+  },
+  "section taken out: back of one leaf and front of the next": {
+   "pairs": 19,
+   "r": 0.244,
+   "p": 0.1634
+  },
+  "section means": {
+   "herbal": [
+    24,
+    0.31
+   ],
+   "text only": [
+    5,
+    0.38
+   ],
+   "balneological": [
+    15,
+    0.3
+   ],
+   "cosmological": [
+    3,
+    0.55
+   ],
+   "stars": [
+    18,
+    0.34
+   ]
+  }
+ },
+ "ch / sh": {
+  "pages": 65,
+  "share of page variation between sections": {
+   "share": 0.367,
+   "if dealt at random": 0.062,
+   "p": 0.0005
+  },
+  "share of page variation between hands": {
+   "share": 0.109,
+   "if dealt at random": 0.061,
+   "p": 0.1029
+  },
+  "share of page variation between section and hand together": {
+   "share": 0.421,
+   "if dealt at random": 0.14,
+   "p": 0.0005
+  },
+  "section taken out: two sides of one leaf": {
+   "pairs": 34,
+   "r": 0.519,
+   "p": 0.002
+  },
+  "section taken out: back of one leaf and front of the next": {
+   "pairs": 19,
+   "r": -0.018,
+   "p": 0.5207
+  },
+  "section means": {
+   "herbal": [
+    24,
+    0.25
+   ],
+   "text only": [
+    5,
+    0.4
+   ],
+   "balneological": [
+    15,
+    0.43
+   ],
+   "cosmological": [
+    3,
+    0.28
+   ],
+   "stars": [
+    18,
+    0.26
+   ]
+  }
+ }
+}
