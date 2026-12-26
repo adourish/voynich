@@ -94,6 +94,10 @@ Three tests, in order of how cheap and decisive they are:
    not detected and sits below 99% of like-for-like within-line draws. Currier A has too few breaks to tell. So the line
    behaves as a unit of production, which counts against continuous prose, plain or enciphered sign by sign.
 3. The "not a language" power check: a planted enciphered real text through our whole battery.
+   **Done — see [POWER.md](POWER.md).** A cipher we planted ourselves stood in for the book. The true method hit all seven
+   hard measures, and the same search came close to it (fitted loss 0.6 to 2.0, 3 to 6 of 7 hard measures) where on the
+   manuscript it stays at 28 to 45 and 0 or 1. So "dead as built" has power for that cipher family. Separately, our
+   nearest-neighbour labeller only tells ordered text from shuffled text, so its label is not evidence about language.
 
 The class-versus-identity and long-range-recurrence tests follow from there.
 

@@ -1,0 +1,10 @@
+nearest to the book (the search's best B setting, new key) | truth hits 7 {'M3': True, 'line-end tie': True, 'M6': True, 'M10': True, 'M8': True, 'slot order': True, 'period': True} (46s)
+nearest to the book (the search's best B setting, new key) | search narrow loss 0.75 hits 3 {'rule': False, 'K': True, 'unit': True, 'book': True, 'tables': False}
+nearest to the book (the search's best B setting, new key) | search wide loss 2.04 hits 5 {'rule': False, 'K': True, 'unit': True, 'book': True, 'tables': True}
+counter by word, 8 spellings, letter pieces, Italian | truth hits 7 {'M3': True, 'line-end tie': True, 'M6': True, 'M10': True, 'M8': True, 'slot order': True, 'period': True} (47s)
+counter by word, 8 spellings, letter pieces, Italian | search narrow loss 0.62 hits 5 {'rule': False, 'K': True, 'unit': True, 'book': False, 'tables': True}
+counter by word, 8 spellings, letter pieces, Italian | search wide loss 0.97 hits 5 {'rule': False, 'K': True, 'unit': True, 'book': False, 'tables': True}
+counter by line, 2 spellings, whole words, Latin | truth hits 7 {'M3': True, 'line-end tie': True, 'M6': True, 'M10': True, 'M8': True, 'slot order': True, 'period': True} (206s)
+counter by line, 2 spellings, whole words, Latin | search narrow loss 0.73 hits 6 {'rule': False, 'K': True, 'unit': True, 'book': True, 'tables': True}
+counter by line, 2 spellings, whole words, Latin | search wide loss 0.73 hits 6 {'rule': False, 'K': True, 'unit': True, 'book': True, 'tables': True}
+[wrote results/verbose_power.json]
