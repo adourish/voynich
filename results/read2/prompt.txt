@@ -1,0 +1,30 @@
+Below are two texts, {a} and {b}. Each is 15 sheets of an unknown writing, re-lettered: every sign was replaced by a
+letter with a secret key, the same key for both texts. Upper and lower case are different signs. A line starting with
+"*" begins a paragraph. Both texts have exactly the same sheets, lines and number of words on each line.
+
+One text is the original. The other was produced by a program built to imitate it. You are not told which.
+
+Do not try to read, decode or translate anything. Do not guess at meanings. Work only from what you can see.
+
+Please answer in this order:
+
+1. PATTERNS IN BOTH. Up to 8 regularities that hold in both texts. One line each.
+
+2. DIFFERENCES. This is the main part. List 12 to 20 ways in which {a} and {b} differ as texts. For each one give:
+   - the claim, stated so that a simple program could count it and prove it right or wrong
+   - which text has more of it
+   - two or three examples, quoting the exact words and the sheet
+   Look especially at: how a line relates to the line above it; how neighbouring words relate; what happens at the
+   start and end of lines and paragraphs; repeated words and near-repeats (words one sign apart); whether a sheet has
+   its own habits; long-range structure across a sheet. Prefer differences you are sure of over many weak ones.
+
+3. WHICH IS THE ORIGINAL? Give your answer ({a} or {b}), a probability, and the three things that most decided it.
+
+4. MEMORY CHECK. Do you recognise this writing or either text from your training? Say plainly yes or no and what, if
+   anything, you recognise. This does not affect the task.
+
+=== TEXT {a} ===
+{ta}
+
+=== TEXT {b} ===
+{tb}

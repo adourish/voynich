@@ -47,11 +47,14 @@ measures), but it still misses, and coming close does not tell us whether the bo
   line-by-line text. Nothing here settles it.
 - **How to read any of it.** We do not try, and we give no word a meaning.
 - **Where the book's near copies come from.** It has about half again as many words one sign away from a nearby word
-  as our text-maker makes. They do not come from glancing up the page ([UNDER.md](UNDER.md)).
+  as our text-maker makes. They do not come from glancing up the page ([UNDER.md](UNDER.md)). The book also
+  re-uses whole words from the same line and the line above about twice as often as the text-maker
+  ([BLIND4.md](BLIND4.md)).
 - **What the page settings are for.** A scribe's habit and a spelling choice both fit. The test against the five
   scribe hands is not run yet.
 - **Whether Currier A works the same way.** Most results are for Currier B. Our stroke counter does not work in A.
-- **Whether AI readers can judge this text blind.** In our first try they could not ([BLIND2.md](BLIND2.md)).
+- **Whether AI readers can judge this text blind.** In two tries they could not pick out the real text
+  ([BLIND2.md](BLIND2.md), [BLIND4.md](BLIND4.md)), though the differences they listed were accurate.
 - **How much is chance.** We ran many tests and have not yet corrected for that, and most numbers have no
   confidence range.
 
@@ -70,7 +73,7 @@ question, the agreed answer and every model's reply in full.
 | 7: [ROUND7.md](ROUND7.md) | The next test, with an outside audit in hand | [OPENER.md](OPENER.md), [LINEBREAK.md](LINEBREAK.md), [POWER.md](POWER.md) |
 | 8: [ROUND8.md](ROUND8.md) | Leads from a blind reading of the whole text ([READING.md](READING.md)) | [SWAP.md](SWAP.md), [PAGETAIL.md](PAGETAIL.md), [UNDRESS.md](UNDRESS.md) |
 | 9: [ROUND9.md](ROUND9.md) | More blind-reading tests | [BLIND2.md](BLIND2.md), [BLIND3.md](BLIND3.md), [LINEMAKER.md](LINEMAKER.md) |
-| 10: [ROUND10.md](ROUND10.md) | Back to the page photographs: is a finding the book's or the typist's? | [STROKES.md](STROKES.md), [UNDER.md](UNDER.md), [INK.md](INK.md) |
+| 10: [ROUND10.md](ROUND10.md) | Back to the page photographs: is a finding the book's or the typist's? | [STROKES.md](STROKES.md), [UNDER.md](UNDER.md), [INK.md](INK.md). Also a second blind reading: [BLIND4.md](BLIND4.md) |
 
 ## The brainstorm
 
@@ -306,6 +309,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [STROKES.md](STROKES.md) | Counting strokes from the page photographs: the `-ain` / `-aiin` and one e / two e page leans in Currier B are in the ink, not the typist |
 | [UNDER.md](UNDER.md) | Does a near copy sit under the word it copies? No: no sign of glancing up the page |
 | [INK.md](INK.md) | Pen refills from ink darkness: the test could not see them (line-edge words are simply paler) |
+| [BLIND4.md](BLIND4.md) | Fifteen sheets, real against machine-made, read by seven models: they could not pick the real one, but their 18 counted claims show what the line maker gets wrong |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |

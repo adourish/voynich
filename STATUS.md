@@ -66,6 +66,11 @@ each line would look like this too.
 
 In this order:
 
+- **Fix the line maker using the second blind reading** ([BLIND4.md](BLIND4.md)). Seven models read 15 real sheets
+  beside 15 machine-made ones. They could not pick the real one (4 of 7), but 18 of their counted claims hold: the
+  maker breaks rules about where signs sit, and the book re-uses words from the same line and the line above about
+  twice as often, from a smaller stock.
+
 0. **Check our findings against the page images** ([ROUND10.md](ROUND10.md)). So far everything ran on typed
    transliterations, not the pictures. All 13 models named the page spelling settings as the finding most likely to be
    a typist's habit, because `-ain` against `-aiin` rests on counting short strokes. First test: count the strokes from
