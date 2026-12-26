@@ -136,3 +136,11 @@ How it is cut:
 | What was taken | 161 pictures, 423 MB. The 52 pictures of pages on held-back leaves were skipped and never downloaded |
 | Where they are | `data/images` on the working machine, left out of git. No photograph or cut-out is in this repository |
 | Used for | `STROKES.md` and the other image tests in `ROUND10.md` |
+
+## Scribe hands (26 December 2026)
+
+| What | Detail |
+|---|---|
+| Source | Lisa Fagin Davis, "How Many Glyphs and How Many Scribes? Digital Paleography and the Voynich Manuscript", *Manuscript Studies* 5(1), 2020 |
+| How we have it | The hand of each page is carried in the Zandbergen-Landini transliteration file; nothing else was taken |
+| Used for | `HANDS.md` |

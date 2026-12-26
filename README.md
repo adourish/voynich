@@ -50,8 +50,8 @@ measures), but it still misses, and coming close does not tell us whether the bo
   as our text-maker makes. They do not come from glancing up the page ([UNDER.md](UNDER.md)). The book also
   re-uses whole words from the same line and the line above about twice as often as the text-maker
   ([BLIND4.md](BLIND4.md)).
-- **What the page settings are for.** A scribe's habit and a spelling choice both fit. The test against the five
-  scribe hands is not run yet.
+- **What the page settings are for.** They are mostly not the scribe's identity: two of the four are the same for
+  both main scribes and still swing page by page ([HANDS.md](HANDS.md)). What sets them on each page is open.
 - **Whether Currier A works the same way.** Most results are for Currier B. Our stroke counter does not work in A.
 - **Whether AI readers can judge this text blind.** In two tries they could not pick out the real text
   ([BLIND2.md](BLIND2.md), [BLIND4.md](BLIND4.md)), though the differences they listed were accurate.
@@ -310,6 +310,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [UNDER.md](UNDER.md) | Does a near copy sit under the word it copies? No: no sign of glancing up the page |
 | [INK.md](INK.md) | Pen refills from ink darkness: the test could not see them (line-edge words are simply paler) |
 | [BLIND4.md](BLIND4.md) | Fifteen sheets, real against machine-made, read by seven models: they could not pick the real one, but their 18 counted claims show what the line maker gets wrong |
+| [HANDS.md](HANDS.md) | Do the page settings follow the scribe's hand? Mostly no: two of four have nothing to do with the scribe |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |

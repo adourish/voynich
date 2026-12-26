@@ -79,7 +79,8 @@ In this order:
    Near copies do not sit under their source ([UNDER.md](UNDER.md)), so glancing up the page is not where they come
    from. The counter passed a check on made-up cut-outs and cramped writing does not explain the result. The
    pen-refill test could not see refills ([INK.md](INK.md)). New lead: pages with narrower letters use more of the
-   long forms, so the page settings may be a scribe's habit. Still to do: the five scribe hands, Currier A, and
+   long forms, so the page settings may be a scribe's habit. The scribe test is done ([HANDS.md](HANDS.md)): mostly the settings do not follow the hand.
+   Still to do: Currier A, and
    whether near-copy pairs look alike as handwriting.
 
 1. **Do the page settings follow the scribe hands?** Scholars have split the book among five hands. If a page's

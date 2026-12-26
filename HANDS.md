@@ -1,0 +1,81 @@
+# Do the page spelling settings follow the scribe's hand?
+
+Exploratory. No decoding. Open pages only, Currier B (one of the book's two writing styles).
+
+## The short answer
+
+**Mostly no.** Two of the four settings (`-ain` or `-aiin`, and k or t) have nothing to do with which scribe wrote
+the page. Pages by the same scribe differ from each other as much as pages by different scribes. One setting (one e
+or two) is partly a scribe's habit, and one (ch or sh) a little.
+
+So a page's settings are mostly something that changes from page to page inside one scribe's work. They are not
+simply "who held the pen".
+
+## Why this was checked
+
+[PAGETAIL.md](PAGETAIL.md) found that each Currier B page leans one way on four two-way choices.
+[STROKES.md](STROKES.md) showed the lean is in the ink, and that pages with narrower letters use more of the long
+forms. That pointed at a scribe's habit. The transliteration carries a hand for every page, from published
+handwriting research that tells five scribes apart, so the idea can be tested.
+
+## What was measured
+
+Currier B pages with 15 or more cases of a choice. Hands in Currier B: hand 2 (36 pages), hand 3 (23), hand 5 (5),
+hand 4 (1).
+
+1. Of all the page-to-page variation in a setting, what share lies between hands? Compared with hands dealt at
+   random among the same pages, 2,000 times.
+2. Inside one hand, do pages still differ more than the mix of word stems and chance would give?
+
+Program: `src/hands_run.py`. Numbers: `results/hands.json`.
+
+## What came out
+
+| Setting | Share of page variation between hands | If hands were dealt at random | Chance of that | Hand 2 rate | Hand 3 rate |
+|---|---|---|---|---|---|
+| `-ain` / `-aiin` | 2% | 5% | 0.63 | 62% `-aiin` | 62% `-aiin` |
+| k / t | 3% | 5% | 0.68 | 34% t | 33% t |
+| ch / sh | 19% | 6% | 0.01 | 38% sh | 28% sh |
+| one e / two e | 41% | 5% | 0.0005 | 29% two e | 45% two e |
+
+**Inside one hand, pages still differ a great deal:**
+
+| Setting | Hand 2: spread of page rates, against expected | Hand 3: spread, against expected |
+|---|---|---|
+| `-ain` / `-aiin` | 0.25 against 0.11 (z 22) | 0.16 against 0.07 (z 19) |
+| k / t | 0.13 against 0.07 (z 16) | 0.07 against 0.05 (z 5) |
+| ch / sh | 0.10 against 0.06 (z 8) | 0.12 against 0.05 (z 19) |
+| one e / two e | 0.10 against 0.05 (z 12) | 0.09 against 0.09 (z -0.5) |
+
+The one exception is in the last row. Hand 3 uses two e much more than hand 2, and inside hand 3 the pages do not
+differ beyond chance. For that scribe, "two e" looks like a steady personal habit. For hand 2 it still moves page
+by page.
+
+## What this means
+
+- The page settings are **not** just scribe identity. For `-ain` / `-aiin` and k / t the two main Currier B scribes
+  have the same overall rate and the same large page-to-page swing.
+- Something sets these choices page by page, for each scribe. A source text copied page by page with its own
+  spelling, a habit that drifts through a writing session, or a deliberate choice per page would all fit. This test
+  cannot tell them apart.
+- The earlier lead (narrower letters go with more long forms) is not explained by hand either, since the main hands
+  share the same `-aiin` rate. It may be about how cramped a given page is.
+
+## Limits
+
+- The hand labels are one scholar's published judgement; other scholars count the scribes differently.
+- Hands 4 and 5 have too few Currier B pages to say anything.
+- Hand and section of the book overlap (a hand tends to write whole sections), so "between hands" also holds some
+  "between sections".
+- One transliteration. Many tests have been run in this project and no correction for that is made here.
+
+## Sources and credit
+
+- **Hand of each page:** the five-scribe study by Lisa Fagin Davis, "How Many Glyphs and How Many Scribes? Digital
+  Paleography and the Voynich Manuscript", *Manuscript Studies* 5(1), 2020, as carried in the transliteration file.
+- **Typed text:** the Zandbergen-Landini transliteration, https://www.voynich.nu/transcr.html , of Beinecke MS 408,
+  Beinecke Rare Book and Manuscript Library, Yale University, https://collections.library.yale.edu/catalog/2002046 .
+- **Currier's two "languages":** Prescott Currier's 1976 observations, described at https://www.voynich.nu .
+- Full list: [SOURCES.md](SOURCES.md).
+
+AI wrote and ran this, and no person has checked it.
