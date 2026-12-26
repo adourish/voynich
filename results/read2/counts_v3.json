@@ -1,0 +1,178 @@
+{
+ "q not at the start of its word (per 1000 words)": {
+  "real": 1.148,
+  "made, low to high": [
+   0.328,
+   1.64
+  ],
+  "verdict": "inside the maker's range"
+ },
+ "q not followed by o (per 1000 words)": {
+  "real": 4.263,
+  "made, low to high": [
+   2.131,
+   4.919
+  ],
+  "verdict": "inside the maker's range"
+ },
+ "p or f words outside a paragraph's first line (per 1000)": {
+  "real": 11.037,
+  "made, low to high": [
+   12.078,
+   19.783
+  ],
+  "verdict": "real lower"
+ },
+ "two tall signs side by side in a word (per 1000)": {
+  "real": 0.0,
+  "made, low to high": [
+   0.0,
+   0.0
+  ],
+  "verdict": "inside the maker's range"
+ },
+ "line-first word starts with two of y, d, s (per 1000 line starts)": {
+  "real": 3.072,
+  "made, low to high": [
+   0.0,
+   4.608
+  ],
+  "verdict": "inside the maker's range"
+ },
+ "same word twice in a row (per 1000 pairs)": {
+  "real": 9.919,
+  "made, low to high": [
+   10.654,
+   17.45
+  ],
+  "verdict": "real lower"
+ },
+ "  of those, one of the ten commonest words (share)": {
+  "real": 0.593,
+  "made, low to high": [
+   0.138,
+   0.476
+  ],
+  "verdict": "real higher"
+ },
+ "  of those, a rare word, 3 uses or fewer (share)": {
+  "real": 0.0,
+  "made, low to high": [
+   0.04,
+   0.164
+  ],
+  "verdict": "real lower"
+ },
+ "same word three times in a row (count)": {
+  "real": 5,
+  "made, low to high": [
+   1,
+   17
+  ],
+  "verdict": "inside the maker's range"
+ },
+ "neighbours one sign apart (per 1000 pairs)": {
+  "real": 42.248,
+  "made, low to high": [
+   40.779,
+   52.351
+  ],
+  "verdict": "inside the maker's range"
+ },
+ "two lines in a row end with the same word (per 1000 line pairs)": {
+  "real": 10.938,
+  "made, low to high": [
+   3.125,
+   12.5
+  ],
+  "verdict": "inside the maker's range"
+ },
+ "two lines in a row start with the same word (per 1000 line pairs)": {
+  "real": 7.812,
+  "made, low to high": [
+   0.0,
+   9.375
+  ],
+  "verdict": "inside the maker's range"
+ },
+ "share of a line's words also in the line above": {
+  "real": 0.065,
+  "made, low to high": [
+   0.051,
+   0.062
+  ],
+  "verdict": "real higher"
+ },
+ "a word comes back later in its line, not next to itself (per 1000 words)": {
+  "real": 35.088,
+  "made, low to high": [
+   25.086,
+   34.596
+  ],
+  "verdict": "real higher"
+ },
+ "twenty commonest words: share of uses on the busiest sheet": {
+  "real": 0.207,
+  "made, low to high": [
+   0.148,
+   0.198
+  ],
+  "verdict": "real higher"
+ },
+ "different words per 1000 words": {
+  "real": 303.656,
+  "made, low to high": [
+   257.747,
+   278.078
+  ],
+  "verdict": "real higher"
+ },
+ "share of words used once": {
+  "real": 0.209,
+  "made, low to high": [
+   0.152,
+   0.172
+  ],
+  "verdict": "real higher"
+ },
+ "words used 2 or 3 times that turn up on more than one sheet (share)": {
+  "real": 0.875,
+  "made, low to high": [
+   0.63,
+   0.699
+  ],
+  "verdict": "real higher"
+ },
+ "sheet-to-sheet swing in -aiin against -ain (sd)": {
+  "real": 0.249,
+  "made, low to high": [
+   0.121,
+   0.262
+  ],
+  "verdict": "inside the maker's range"
+ },
+ "words ending in m that are not last in the line (share)": {
+  "real": 0.18,
+  "made, low to high": [
+   0.178,
+   0.31
+  ],
+  "verdict": "inside the maker's range"
+ },
+ "words with three e in a row (per 1000)": {
+  "real": 15.576,
+  "made, low to high": [
+   11.313,
+   16.724
+  ],
+  "verdict": "inside the maker's range"
+ },
+ "words of 1 to 3 signs (share)": {
+  "real": 0.222,
+  "made, low to high": [
+   0.268,
+   0.302
+  ],
+  "verdict": "real lower"
+ }
+}

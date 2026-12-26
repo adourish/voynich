@@ -154,6 +154,46 @@ slot order), and 12 of 17 overall. If near copies turn into a miss on the second
 
 The second half has been used twice before (versions 1 and 2), so this score is weaker proof than a first use.
 
+**Result on the second half (run once, after the guess was published):** hard 5 of 7, all 13 of 17. The guess held
+(5 of 7; we guessed 12 of 17 overall).
+
+| Hard measure | Version 2 | Version 3 |
+|---|---|---|
+| The tie | hit | hit |
+| Tie across line ends | hit | hit |
+| Split words | hit | hit |
+| Near copies | miss | **hit** (book 0.068, made 0.051 to 0.062, book's range 0.056 to 0.080) |
+| Words seen once | hit | **miss** (book 0.70, made 0.58 to 0.59) |
+| Slot order | hit | **miss** |
+| Period finder | hit | hit |
+
+Version 3 is not better on the score: 5 of 7 against version 2's 6 of 7. It trades one miss for two. It is the first
+version to get near copies right, and it does so by copying real words one sign away. The price is too much reuse
+overall: too few words are used only once.
+
+**The readers' claims, counted again** (`results/read2/counts_v3.json`). Of the 22 counted claims in
+[BLIND4.md](BLIND4.md), version 2 was inside the book's value on 4. Version 3 is inside on 11.
+
+| Claim | Real | Version 2 | Version 3 |
+|---|---|---|---|
+| q away from the start of its word, per 1,000 words | 1.1 | 15 to 22 | 0.3 to 1.6 |
+| Two tall signs side by side, per 1,000 words | 0 | 7.5 to 12 | 0 |
+| Line-first word starting with two of y, d, s, per 1,000 | 3 | 29 to 58 | 0 to 4.6 |
+| p or f words outside a paragraph's first line, per 1,000 | 11 | 64 to 74 | 12 to 20 |
+| Words ending in m that are not last in the line | 18% | 47% to 58% | 18% to 31% |
+| Share of a line's words also in the line above | 6.5% | 2.0% to 2.9% | 5.1% to 6.2% |
+| A word comes back later in its line, per 1,000 words | 35 | 11 to 18 | 25 to 35 |
+| Different words per 1,000 words | 304 | 393 to 414 | 258 to 278 |
+| Share of words used once | 21% | 28% to 30% | 15% to 17% |
+| Doubled words that are among the ten commonest | 59% | 19% to 44% | 14% to 48% |
+
+The rule-breaking is fixed. Reuse from the line above is nearly right. But the stock of words went from too large
+to too small, and when version 3 doubles a word it still doubles rare ones where the book doubles common ones.
+
+**What to try next.** Keep version 3's clean marks and real-word near copies. Make new words a little more often
+(to bring back words seen once), and let reuse favour common words more strongly. The slot-order miss needs a look
+of its own: the chain that builds new words now makes them too regular.
+
 AI wrote and ran this, and no person has checked it.
 
 ---

@@ -66,7 +66,10 @@ each line would look like this too.
 
 In this order:
 
-- **Fix the line maker using the second blind reading** ([BLIND4.md](BLIND4.md)). Eight models read 15 real sheets
+- **Line maker version 3 is built and scored** ([LINEMAKER.md](LINEMAKER.md)): 5 of 7 hard measures on the second
+  half, as guessed. It gets near copies right for the first time and fixes the rule-breaking, but now re-uses words
+  too much (too few words seen once). Version 2 still has the best score, 6 of 7.
+- **Done: fix the line maker using the second blind reading** ([BLIND4.md](BLIND4.md)). Eight models read 15 real sheets
   beside 15 machine-made ones. They could not pick the real one (4 of 8), but 18 of their counted claims hold: the
   maker breaks rules about where signs sit, and the book re-uses words from the same line and the line above about
   twice as often, from a smaller stock.

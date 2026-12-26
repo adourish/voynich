@@ -4,7 +4,8 @@ The readers saw one made text. Here each claim is counted on the real 15 sheets 
 shapes (different seeds), so a difference has to hold against the maker in general, not one run. Signs are counted
 as signs (ch, sh and the like are one sign).
 
-    python -I src/read2_count.py
+    python -I src/read2_count.py        (version 2 of the maker)
+    python -I src/read2_count.py 3      (version 3)
 """
 import json
 import sys
@@ -91,10 +92,15 @@ def measures(text, shape):
 
 
 def main():
+    global lm
+    tag, name = "line2", "counts.json"
+    if sys.argv[-1] == "3":
+        import line_make3
+        lm, tag, name = line_make3, "line3", "counts_v3.json"
     key = json.loads((OUT / "key.json").read_text(encoding="utf-8"))
     side = vr.Side("explore", "B")
     L = lm.learn(side.pages)
-    setting = json.loads((ROOT / "results" / "line2_fit_B.json").read_text(encoding="utf-8"))["best"]["setting"]
+    setting = json.loads((ROOT / "results" / f"{tag}_fit_B.json").read_text(encoding="utf-8"))["best"]["setting"]
     by = {p.name: lm.page_rows([p])[0] for p in side.pages}
     rows = [by[n] for n in key["pages"]]
     shape = [[(s, len(ws)) for s, ws in r] for r in rows]
@@ -109,7 +115,7 @@ def main():
         lo, hi = min(xs), max(xs)
         out[k] = {"real": round(v, 3), "made, low to high": [round(lo, 3), round(hi, 3)],
                   "verdict": "real higher" if v > hi else "real lower" if v < lo else "inside the maker's range"}
-    (OUT / "counts.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
+    (OUT / name).write_text(json.dumps(out, indent=1), encoding="utf-8")
     for k, r in out.items():
         print(f"{k:72} {r['real']:>8} {str(r['made, low to high']):>20}  {r['verdict']}")
 
