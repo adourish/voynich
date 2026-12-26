@@ -72,7 +72,9 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
   route: the picture labels do not behave like names (a label word is in its own section's text no more than chance), so a
   crib is not supported; see [LABELREF.md](LABELREF.md). In round 6 the panel audited all of this and caught a page-drift
 confound in the grid test — corrected: the word-level part is about a third smaller but holds, and Currier A's wider-word
-part is only marginal; see [ROUND6.md](ROUND6.md).
+part is only marginal; see [ROUND6.md](ROUND6.md). In round 7 the panel brainstormed the next test from that corrected
+analysis and a large independent audit, and converged on testing whether the line is the unit of the text; see
+[ROUND7.md](ROUND7.md).
 - Why Currier A lines up on the page more than Currier B, while B has the stronger word-to-word tie (new, from STACK.md).
 - Measuring the gaps the typist was unsure of, by eye, on the photos.
 - What makes the tie so strong, and what makes the line-start habit.

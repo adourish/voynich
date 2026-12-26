@@ -1,0 +1,24 @@
+VOYNICH BRAINSTORM — ROUND 7 (WHAT NEXT, WITH THE CORRECTED ANALYSIS)
+
+You are one of 13 AI models on a public, open research panel studying the Voynich manuscript (an early-1400s book in an unreadable script). We do NOT decode it; we ask what KIND of text it is (real language, cipher, or structured nonsense), and we keep every failed prediction public. This round: given everything below — including a self-audit that CORRECTED one result and a large independent audit that reframes our confidence — propose the NEXT move.
+
+OUR DISCIPLINE
+- Held-back leaves never loaded in a test; fit on the first half of pages, check on the second half; signals read against a permutation NULL; seed fixed (20261225); Currier A and B kept apart. "A sign" = one EVA glyph (ch/sh/cth/ckh/cph/cfh = one sign).
+
+WHAT WE KNOW (established)
+- Two hands, Currier A and B, different statistics. Words sit in fixed slots (front-tag x gallows-hinge x core-ending). A strong "tie": a word's last sign constrains the next word's first sign; it nearly resets at line end.
+- Not a plain language letter-for-letter (~19 in 20, "as we split it up"); ruled out: 1-sign-per-letter codes, numbers/data, recipes, abbreviated Latin, word-symbols, fillers, a single repeating key, ~800 verbose (many-spellings-per-letter) schemes on a held-out check.
+- STACKING: a modest yes (copies sit aligned on the page), strongest in Currier A. NEAR-COPY: weak. GEOMETRY: a thin layer of local copying on a very repetitive word-stock (strict shuffle B 1.28x z8.5, A 1.13x z3.0). LABELS: a label word does NOT appear in its own picture's text more than chance — labels do not behave like names.
+
+THE NEW ANALYSIS SINCE LAST ROUND
+A. GRID correction. The headline "the whole word adds information about the next word's first sign beyond its last sign" had a PAGE-DRIFT confound (words cluster by page; pages differ in first-sign use; the old corpus-wide null let that leak in). Re-run with nulls that shuffle WITHIN page / line-third / page x line-third: page drift is ~1/3 of the raw effect, but the word-level signal SURVIVES — beyond last sign B +0.074 (z15), all +0.068 (z16); beyond last TWO signs B +0.044 (z9), all +0.040 (z10). Currier A's beyond-two part drops to MARGINAL (z2.4). It also holds on a SECOND transliteration (IT2a) and a SECOND sign-grouping (raw EVA characters) — barely moving. So: a real, local, wider-word component in the tie, strongest in B; A is mostly a two-sign boundary effect.
+B. A large independent audit (another team, ~190 preregistered rounds, 223 graded findings, shared publicly). Of 223: only 15 "Holds", 135 partial, 73 not interpretable; and null strength is 103 WEAK vs 7 STRONG — i.e. MOST negative results (incl. "not language") are UNDERPOWERED. Their STRONG results are mostly NEGATIVES with passing positive controls: no ring-to-ring copying on the circular pages; NO carry-over across the line break (glyph mutual information ~0 across 3,283 breaks) even after stripping line-edge signs; planted-amount and planted-cipher controls detected. Their one big REPLICATED POSITIVE: a paragraph's FIRST word is a once-only (hapax) word far more than a within-page shuffle predicts (0.508 vs 0.149, z +27.9), across hands and transliterations.
+
+OUR CURRENT CLAIM: a tightly structured text, mostly LOCAL and within-line, with thin but real signals (local copying; a small wider-word part in the tie, strongest in B) — not a readable language, not pure noise. (Caveat the audit forces: "mechanical / not a language" may be OVER-stated given underpowered negatives.)
+
+YOUR TASK — answer three things, briefly and concretely:
+1. NEXT TEST: the ONE highest-value test to run next — one that could actually move the language/cipher/nonsense question, not just add detail. Give the exact method, the split, the NULL, and the result that would decide it either way. Prefer something the two audits together have NOT yet settled.
+2. POWER & RECONCILE: which of our "no" results most needs a power / positive-control check before we trust it (the other audit says most negatives are underpowered), and how exactly? And name one of their findings we should fold in or independently test — e.g. the paragraph-opener hapax effect (z+27.9) or the zero line-break carry-over — and what it implies.
+3. VERDICT: in ONE line, the most defensible statement of what this text IS, given everything — and name the single result that would most change your mind.
+
+Keep to ~300-450 words. Be concrete, skeptical, specific — name the test and the number. We keep failures public.

@@ -61,7 +61,13 @@ words, which is the same local copying again — so the crib route is not suppor
 round 6 we turned the panel on our own work: it caught a page-drift confound in the grid test (now corrected — the
 word-level part is about a third smaller but still holds, and Currier A's wider-word part is only marginal), flagged the
 same check for the geometry test, and set a clear bar for the rest — repeat the main tests on a second transliteration and
-sign-grouping, report confidence ranges, and keep the wording to what we measured (see [ROUND6.md](ROUND6.md)). The
+sign-grouping, report confidence ranges, and keep the wording to what we measured (see [ROUND6.md](ROUND6.md)). We then
+did that robustness re-run: the corrected grid signal barely moves on a second transliteration and a second
+sign-grouping. In round 7 the panel took the corrected analysis, plus a large independent audit (lit1337's Evidence
+Ledger), and brainstormed what to test next. It converged on three things: test whether the line is the unit of the text
+(does any word link survive a line break?), put a real enciphered text through our "not a language" battery to check that
+test could even catch a hit, and re-test the independent audit's one big positive — paragraph-opening words being
+once-only words — after stripping the opening flourish that may just make them rare (see [ROUND7.md](ROUND7.md)). The
 brainstorm stays open, so new ideas from people and other agents can still come in.
 
 
@@ -228,6 +234,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [ROUND4.md](ROUND4.md) | Round 4 on all 13 models: the slot-grammar-null test, and the verdict moving to "structured nonsense" |
 | [ROUND5.md](ROUND5.md) | Round 5: how six other documents were cracked, and which techniques could help here |
 | [ROUND6.md](ROUND6.md) | Round 6: the panel audits our own tests — what to redo, tighten, and trust |
+| [ROUND7.md](ROUND7.md) | Round 7: the panel brainstorms the next test, with the corrected analysis and the independent audit |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
