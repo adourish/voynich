@@ -1,0 +1,62 @@
+{
+ "B": {
+  "one sign away, 1 to 3 lines above": {
+   "pairs": 8712,
+   "share close": 0.1919,
+   "share close if places dealt at random": 0.1634,
+   "z": 7.2,
+   "middle distance (pixels)": 456.0
+  },
+  "one sign away, 6 to 10 lines above": {
+   "pairs": 10722,
+   "share close": 0.1842,
+   "share close if places dealt at random": 0.1568,
+   "z": 8.0,
+   "middle distance (pixels)": 471.0
+  },
+  "exact repeat, 1 to 3 lines above": {
+   "pairs": 2385,
+   "share close": 0.1996,
+   "share close if places dealt at random": 0.1619,
+   "z": 5.1,
+   "middle distance (pixels)": 429.0
+  },
+  "exact repeat, 6 to 10 lines above": {
+   "pairs": 2835,
+   "share close": 0.2042,
+   "share close if places dealt at random": 0.159,
+   "z": 6.9,
+   "middle distance (pixels)": 446.0
+  }
+ },
+ "A": {
+  "one sign away, 1 to 3 lines above": {
+   "pairs": 2494,
+   "share close": 0.2041,
+   "share close if places dealt at random": 0.1857,
+   "z": 2.5,
+   "middle distance (pixels)": 398.0
+  },
+  "one sign away, 6 to 10 lines above": {
+   "pairs": 1654,
+   "share close": 0.2122,
+   "share close if places dealt at random": 0.1842,
+   "z": 3.0,
+   "middle distance (pixels)": 403.0
+  },
+  "exact repeat, 1 to 3 lines above": {
+   "pairs": 834,
+   "share close": 0.2134,
+   "share close if places dealt at random": 0.1887,
+   "z": 1.8,
+   "middle distance (pixels)": 380.0
+  },
+  "exact repeat, 6 to 10 lines above": {
+   "pairs": 522,
+   "share close": 0.2241,
+   "share close if places dealt at random": 0.1819,
+   "z": 2.5,
+   "middle distance (pixels)": 393.0
+  }
+ }
+}

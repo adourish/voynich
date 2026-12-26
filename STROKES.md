@@ -8,8 +8,9 @@ Round 10, test 1 ([ROUND10.md](ROUND10.md)). Exploratory. No decoding. Pages on 
 counter that looks only at the page photographs finds the same pages leaning the same way as the typed files do.
 So this half of the page settings ([PAGETAIL.md](PAGETAIL.md)) is not a typist's habit.
 
-In Currier A the counter is not good enough to say anything. The other stroke-count setting (one e or two) has not
-been checked yet.
+**The same holds for one e against two** (added later the same day, below).
+
+In Currier A the `-ain` counter is not good enough to say anything, and there are too few pages for the e test.
 
 ## Why this was checked
 
@@ -52,6 +53,25 @@ words a person had checked in the glyph map, the means are 4.85 and 5.85.
 counter does not separate them there, so the A result (no link, r 0.06) says nothing either way. The typed finding
 was weak in A to begin with.
 
+## One e or two (added 26 December 2026)
+
+Same method (`src/strokes_e.py`). For words ending `-edy`, `-eedy`, `-ey` or `-eey`, the photograph is cut between the
+letter before the run of e and the letter after it, and the ink crossings are counted.
+
+| Currier B | Result |
+|---|---|
+| Words measured | 2,316 typed with one e, 1,550 with two |
+| Mean ink count | 0.94 for one e, 1.56 for two. Mean width 1.01 against 1.66 letter-heights |
+| Word-by-word agreement with the typing | 77% |
+| Page lean from typing against page lean from ink, 38 pages | r 0.57; shuffled pages reach this 1 time in 2,000 |
+| Spread of the ink page leans | 0.077 against 0.050 expected from stem mix and chance (z 4.2) |
+| With page darkness taken out | r 0.56 |
+
+So the page lean to one e or two is also in the ink. Two cautions. The counter sees only one crossing in nearly half
+of the words typed with two e, most likely because the two are joined, so it is a blunt tool. And where to cut
+depends more on the glyph map's letter places here than in the `-ain` test, and those places were made from the
+typed reading. Currier A has only 7 usable pages (r 0.39, not clear of chance).
+
 ## What this does and does not show
 
 - It shows the typed `-ain` / `-aiin` page lean in Currier B matches what is on the page.
@@ -69,7 +89,7 @@ was weak in A to begin with.
   place of the last "a" and the band of small letters are taken from it; the count itself is from the photograph.
 - **The dividing line between "short" and "long"** (5.5 crossings) was set from the typed endings.
 - **Not yet done:** the test on made-up cut-outs with a known stroke count that the panel asked for; whether the
-  counts form two clean humps for each stem; the one e / two e setting; Currier A with a better counter.
+  counts form two clean humps for each stem; Currier A with a better counter.
 - One transliteration and one set of photographs.
 
 ## Sources and credit

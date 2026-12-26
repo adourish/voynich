@@ -1,0 +1,48 @@
+{
+ "B": {
+  "words": 3866,
+  "cut": 1.5,
+  "word-by-word agreement": 0.771,
+  "pages": 38,
+  "page lean, typed against ink (r)": 0.574,
+  "p (pages shuffled)": 0.0005,
+  "spread of ink page lean (sd)": 0.077,
+  "spread expected from stem mix and chance (sd)": 0.05,
+  "spread z": 4.2,
+  "ink lean against page darkness (r)": 0.15,
+  "typed against ink with darkness taken out (r)": 0.562,
+  "inside one typed class: mean ink count against the page's typed lean": {
+   "typed -ain": {
+    "pages": 38,
+    "r": -0.007
+   },
+   "typed -aiin": {
+    "pages": 37,
+    "r": -0.086
+   }
+  }
+ },
+ "A": {
+  "words": 422,
+  "cut": 1.5,
+  "word-by-word agreement": 0.789,
+  "pages": 7,
+  "page lean, typed against ink (r)": 0.389,
+  "p (pages shuffled)": 0.1879,
+  "spread of ink page lean (sd)": 0.162,
+  "spread expected from stem mix and chance (sd)": 0.108,
+  "spread z": 2.0,
+  "ink lean against page darkness (r)": -0.259,
+  "typed against ink with darkness taken out (r)": 0.598,
+  "inside one typed class: mean ink count against the page's typed lean": {
+   "typed -ain": {
+    "pages": 7,
+    "r": -0.205
+   },
+   "typed -aiin": {
+    "pages": 6,
+    "r": -0.194
+   }
+  }
+ }
+}

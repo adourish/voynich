@@ -89,7 +89,8 @@ def main():
     rng = random.Random(SEED)
     np.random.seed(SEED)
     rows = []
-    with (ROOT / "results" / "strokes_words.csv").open(encoding="utf-8") as f:
+    name = sys.argv[1] if len(sys.argv) > 1 else "strokes"
+    with (ROOT / "results" / f"{name}_words.csv").open(encoding="utf-8") as f:
         for r in csv.DictReader(f):
             if r["end run"] and r["typed i"] in ("1", "2"):
                 rows.append({"page": r["page"], "lang": r["language"], "stem": r["stem"], "typed": int(r["typed i"]),
@@ -97,7 +98,7 @@ def main():
     class R:                                             # numpy shuffles in place with the seeded generator
         shuffle = staticmethod(np.random.shuffle)
     out = {L: run([r for r in rows if r["lang"] == L], R) for L in ("B", "A")}
-    (ROOT / "results" / "strokes_test.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
+    (ROOT / "results" / f"{name}_test.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     print(json.dumps(out, indent=1))
 
 
